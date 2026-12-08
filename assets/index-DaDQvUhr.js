@@ -1319,11 +1319,11 @@ const ZzA = (function () {
 
     if (phase === "done") {
       const v = verdict(sc);
-      return o.jsxs("div", { className: "en-actions", children: [
+      return o.jsxs(o.Fragment, { children: [o.jsx("p", { className: "en-wa", children: ["سمعت: ", o.jsx("span", { dir: "ltr", children: heard || "—" })] }), o.jsxs("div", { className: "en-actions", children: [
         o.jsx("span", { className: "en-tag " + (v.ok ? "done" : "weak"), children: v.ok ? "نطقك قريب" : "محتاج تدريب" }),
         o.jsx("span", { className: "en-meter-v", children: Math.round(sc * 100) + "%" }),
         o.jsx(I, { compact: !0, variant: "secondary", onClick: function () { setPhase("idle"); start() }, children: "تاني 🔁" })
-      ] });
+      ] })] });
     }
 
     if (!asked) return o.jsxs("div", { children: [
