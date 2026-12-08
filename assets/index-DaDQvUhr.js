@@ -1132,7 +1132,7 @@ const ZzA = (function () {
     const nid = neuralId();
     if (nid) {
       const meta = ((audioIdx && audioIdx.voices) || []).filter(function (v) { return v.id === nid })[0];
-      return { auto: false, neural: nid, name: meta ? ("احترافي · " + meta.name) : "صوت احترافي", lang: meta ? meta.lang : "en-US", uri: "neural:" + nid, local: true };
+      return { auto: false, neural: nid, name: meta ? ("احترافي · " + meta.name) : "صوت احترافي محمّل", lang: meta ? meta.lang : "en-US", uri: "neural:" + nid, local: true };
     }
     const v = activeVoice();
     return { auto: !u, neural: "", name: v ? v.name : "", lang: v ? v.lang : "", uri: v ? v.voiceURI : "", local: v ? !!v.localService : true };
@@ -1155,7 +1155,7 @@ const ZzA = (function () {
   function fnv(s) {
     let h = 0x811c9dc5;
     const bytes = new TextEncoder().encode(s);
-    for (let i = 0; i < bytes.length; i++) { h ^= bytes[i]; h = (h * 0x01000193) >>> 0 }
+    for (let i = 0; i < bytes.length; i++) { h ^= bytes[i]; h = Math.imul(h, 0x01000193) >>> 0 }
     return ("0000000" + h.toString(16)).slice(-8);
   }
 
