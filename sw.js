@@ -1,5 +1,5 @@
 /* Offline support for the English A1-B2 app (GitHub Pages). v2 */
-const VERSION = 'v2b-2026-12-08';
+const VERSION = 'v2c-2026-12-08';
 const CACHE = 'a1b2-' + VERSION;
 const AUDIO = 'a1b2-audio-v1';
 const BASE = '/english-a1-b2/';

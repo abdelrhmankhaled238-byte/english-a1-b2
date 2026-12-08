@@ -1113,7 +1113,7 @@ const ZzA = (function () {
 
   function pickVoice() {
     const u = ls(VKEY) || "";
-    if (!u) return null;
+    if (!u || u.indexOf("neural:") === 0) return null;
     const vs = allVoices();
     if (!vs.length) return null;
     if (vCache.uri === u && vCache.v) return vCache.v;
