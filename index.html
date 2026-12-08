@@ -18,11 +18,25 @@
     <body>
         <div id="root"></div>
     <script>
-      if ('serviceWorker' in navigator) {
+      (function () {
+        if (!('serviceWorker' in navigator)) return;
+        var reloaded = false;
+        function stamp() { try { return sessionStorage.getItem('b2sw-reload') } catch (e) { return null } }
         window.addEventListener('load', function () {
-          navigator.serviceWorker.register('/english-a1-b2/sw.js', { scope: '/english-a1-b2/' }).catch(function () {});
+          navigator.serviceWorker.register('/english-a1-b2/sw.js', { scope: '/english-a1-b2/' }).then(function (reg) {
+            try { reg.update(); } catch (e) {}
+            setInterval(function () { try { reg.update() } catch (e) {} }, 60 * 60 * 1000);
+          }).catch(function () {});
         });
-      }
+        navigator.serviceWorker.addEventListener('controllerchange', function () {
+          if (reloaded) return;
+          var s = stamp();
+          if (s && Date.now() - Number(s) < 20000) return;
+          reloaded = true;
+          try { sessionStorage.setItem('b2sw-reload', String(Date.now())) } catch (e) {}
+          location.reload();
+        });
+      })();
     </script>
     </body>
 </html>
