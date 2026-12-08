@@ -1132,7 +1132,8 @@ const ZzA = (function () {
     const nid = neuralId();
     if (nid) {
       const meta = ((audioIdx && audioIdx.voices) || []).filter(function (v) { return v.id === nid })[0];
-      return { auto: false, neural: nid, name: meta ? ("احترافي · " + meta.name) : "صوت احترافي محمّل", lang: meta ? meta.lang : "en-US", uri: "neural:" + nid, local: true };
+      const shipName = { f: "HFC Female", m: "Ryan" }[nid] || nid;
+      return { auto: false, neural: nid, name: "احترافي · " + (meta ? meta.name : shipName), lang: meta ? meta.lang : "en-US", uri: "neural:" + nid, local: true };
     }
     const v = activeVoice();
     return { auto: !u, neural: "", name: v ? v.name : "", lang: v ? v.lang : "", uri: v ? v.voiceURI : "", local: v ? !!v.localService : true };
