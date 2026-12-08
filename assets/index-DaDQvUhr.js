@@ -1543,7 +1543,7 @@ const ZzA = (function () {
             { label: "كلمات في المراجعة", value: String(info.seen) },
             { label: "كلمات متقنة", value: String(info.mastered) },
             { label: "غلطات محفوظة", value: String(st.mis.length) },
-            { label: "آخر نسخة", value: last && last.at ? new Date(last.at).toLocaleString("ar-EG") : "لسه" }
+            { label: "آخر نسخة", value: last && last.at ? String(last.at).slice(0, 16).replace("T", " ") : "لسه" }
           ] }),
           o.jsx(E, { children: "بيتنسخ كمان سجل الأيام والستريك والمهارات واليوميات والصوت اللي اخترته." })
         ] }),
