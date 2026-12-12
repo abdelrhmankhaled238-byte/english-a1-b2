@@ -105,6 +105,31 @@ export function readingScreen(ctx, params) {
 }
 
 /* ---------------- writing ---------------- */
+/* What a screen can honestly check without a model: capital letter, full stop, a real
+   sentence length, the pronoun I written as a capital, and whether the words of the model
+   answer show up at all. Every note is one specific thing he can fix. */
+export function assessWriting(text, model) {
+  const modelWords = new Set(String(model || '').toLowerCase().match(/[a-z']+/g) || []);
+  const rows = String(text || '')
+    .split(/(?<=[.!?])\s+|\n+/)
+    .map((t) => t.trim())
+    .filter(Boolean)
+    .map((sentence) => {
+      const notes = [];
+      const words = sentence.match(/[A-Za-z']+/g) || [];
+      if (!/^[A-Z"']/.test(sentence)) notes.push('ابدأ الجملة بحرف كبير.');
+      if (!/[.!?]$/.test(sentence)) notes.push('اقفل الجملة بنقطة.');
+      if (words.length < 3) notes.push('الجملة قصيرة أوي؛ خليها 3 كلمات على الأقل.');
+      if (/\bi\b/.test(sentence)) notes.push('الضمير I بيتكتب كابيتال دايمًا.');
+      if (modelWords.size) {
+        const hit = words.filter((w) => modelWords.has(w.toLowerCase())).length;
+        if (words.length && hit / words.length < 0.3) notes.push('جرّب تستخدم كلمات من نموذج الإجابة، أو كلمات الأسبوع.');
+      }
+      return { text: sentence, ok: notes.length === 0, notes };
+    });
+  return { rows, ok: rows.filter((r) => r.ok).length, total: rows.length };
+}
+
 export function writingScreen(ctx, params) {
   const weekNo = parseWeek(params && params[0]);
   const week = ctx.course.weeks[weekNo - 1] || ctx.course.weeks[0];
@@ -136,17 +161,33 @@ export function writingScreen(ctx, params) {
     el('p', { class: 'card-title', text: 'نموذج للإجابة' }),
     el('p', { class: 'card-sub', dir: 'ltr', text: model || 'مفيش نموذج محفوظ للأسبوع ده.' })
   ]);
+  const marks = el('div', { class: 'stack' });
+  card.appendChild(marks);
   card.appendChild(el('button', {
     class: 'btn btn-primary btn-block',
     onclick: () => {
-      if ((area.value || '').trim().length < 10) { toast('اكتب جملتين على الأقل الأول'); return; }
+      const text = (area.value || '').trim();
+      if (text.length < 10) { toast('اكتب جملتين على الأقل الأول'); return; }
+      clear(marks);
+      const review = assessWriting(text, model);
+      review.rows.forEach((row) => {
+        marks.appendChild(el('div', { class: 'card stack', style: 'gap: var(--s2)' }, [
+          el('p', { dir: 'ltr', style: 'font-size: var(--fs-body)', text: row.text }),
+          el('p', { class: row.ok ? 'pill good' : 'pill', text: row.ok ? 'صح' : 'محتاجة شغل' }),
+          ...(row.notes.length ? row.notes.map((n) => el('p', { class: 'card-sub', text: n })) : [])
+        ]));
+      });
+      marks.appendChild(el('p', { class: 'card-sub', text: `${fmt.n(review.ok)} من ${fmt.n(review.total)} جملة سليمة.` }));
       modelCard.classList.remove('is-hidden');
-      const points = markDone(ctx.state, { week: week.n, n: 1 }, 'writing', 6) ? 6 : 0;
+      const passed = review.ok > 0 && review.ok * 2 >= review.total;
+      const points = passed && markDone(ctx.state, { week: week.n, n: 1 }, 'writing', 6) ? 6 : 0;
       ctx.state.xp += points;
       ctx.save();
-      toast(points ? `اتسجلت، خدت ${fmt.n(points)} نقطة` : 'اتسجلت');
+      if (points) toast(`اتسجلت، خدت ${fmt.n(points)} نقطة`);
+      else if (passed) toast('اتسجلت قبل كده');
+      else toast('شوف الملاحظات تحت كل جملة، وصحّح وأسلّم تاني', 5000);
     }
-  }, ['سلّم وحاول تشوف النموذج']));
+  }, ['سلّم وصحّحلي']));
   host.appendChild(card);
   host.appendChild(modelCard);
   return host;
