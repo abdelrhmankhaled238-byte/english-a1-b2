@@ -68,6 +68,23 @@ export function accountScreen(ctx) {
     }, ['استرجع بيانات النسخة القديمة'])
   ]));
 
+  const paste = el('textarea', { class: 'nb-textarea', dir: 'ltr', placeholder: '{"at":…,"state":{…}}' });
+  const restore = (text) => {
+    const raw = String(text || '').trim();
+    if (!raw) { toast('المربع فاضي. الصق نص النسخة الأول.', 5000); return; }
+    let parsed = null;
+    try { parsed = JSON.parse(raw); } catch { parsed = null; }
+    if (!parsed || typeof parsed !== 'object' || !parsed.state || typeof parsed.state !== 'object') {
+      toast('النص ده مش نسخة احتياطية. النسخة بتبدأ بـ { وفيها كلمة state. اتأكد إنك نسخت كل النص.', 7000);
+      return;
+    }
+    Object.assign(state, parsed.state);
+    ctx.save();
+    ctx.render();
+    /* render clears toasts on purpose, so this one is raised after it */
+    toast(`اترجعت نسخة ${new Date(parsed.at || Date.now()).toLocaleDateString('en-GB')}: ${fmt.n(state.xp)} نقطة.`, 6000);
+  };
+
   host.appendChild(el('div', { class: 'card stack' }, [
     el('p', { class: 'card-title', text: 'نسخة احتياطية' }),
     el('p', { class: 'card-sub', text: 'تقدّمك محفوظ على الموبايل ده. النسخة بتخليك تنقله لموبايل تاني.' }),
@@ -85,17 +102,24 @@ export function accountScreen(ctx) {
       el('button', {
         class: 'btn btn-block',
         onclick: async () => {
+          let text = '';
           try {
-            const text = await navigator.clipboard.readText();
-            const parsed = JSON.parse(text);
-            if (!parsed || !parsed.state) throw new Error('bad');
-            Object.assign(state, parsed.state);
-            ctx.save();
-            toast('رجعت النسخة');
-            ctx.render();
-          } catch { toast('النص اللي في الكليبورد مش نسخة صالحة'); }
+            text = await navigator.clipboard.readText();
+          } catch {
+            /* the clipboard API often refuses on a phone without a gesture or permission:
+               that is a different failure from a bad backup and must say so */
+            paste.classList.remove('is-hidden');
+            toast('المتصفح مش سامحلي أقرا الكليبورد. الصق النسخة في المربع اللي تحت.', 6000);
+            return;
+          }
+          restore(text);
         }
-      }, ['استرجع من الكليبورد'])
+      }, ['استرجع من الكليبورد']),
+      el('div', { class: 'stack is-hidden', style: 'margin-top: var(--s2)' }, [
+        el('p', { class: 'card-sub', text: 'الصق نص النسخة هنا:' }),
+        paste,
+        el('button', { class: 'btn btn-block', onclick: () => restore(paste.value) }, ['استرجع من النص ده'])
+      ])
     ])
   ]));
 
