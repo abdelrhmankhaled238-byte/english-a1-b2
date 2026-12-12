@@ -13,7 +13,8 @@ export function todayScreen(ctx) {
   const xpToday = state.days[new Date().toISOString().slice(0, 10)] || 0;
   const streak = streakOf(state.days);
 
-  const startTask = tasksFor(day, course).find((t) => !isDone(state, day, t.id)) || tasksFor(day, course)[0];
+  const plan = tasksFor(day, course, state.onb);
+  const startTask = plan.find((t) => !isDone(state, day, t.id)) || plan[0];
   const atEnd = day.global >= course.days.length;
   const finished = atEnd && done === total;
 
@@ -36,7 +37,14 @@ export function todayScreen(ctx) {
     ];
   }
 
+  const setupBanner = (state.onb && state.onb.done) ? null : el('div', { class: 'card stack' }, [
+    el('p', { class: 'card-title', text: 'ظبط خطتك الأول' }),
+    el('p', { class: 'card-sub', text: 'خمس أسئلة صغيرة: هدفك، وقتك في اليوم، وإيه أصعب حاجة عندك. خطة النهارده بعدها بتتظبط على إجاباتك.' }),
+    el('button', { class: 'btn btn-primary btn-block', onclick: () => ctx.go('#/onb') }, ['ظبط خطتك (دقيقة)'])
+  ]);
+
   return [
+    ...(setupBanner ? [setupBanner] : []),
     el('div', { class: 'card' }, [
       el('div', { class: 'row-between' }, [
         el('div', { class: 'stack' }, [
@@ -79,7 +87,7 @@ export function todayScreen(ctx) {
         el('h2', { text: 'مهام النهارده' }),
         el('button', { text: 'الخطة كلها', onclick: () => ctx.go('#/learn') })
       ]),
-      el('div', { class: 'rows' }, tasksFor(day, course).map((task, i) => el('button', {
+      el('div', { class: 'rows' }, plan.map((task, i) => el('button', {
         class: 'rowitem',
         onclick: () => ctx.go(`#/session/${task.kind}/w${day.week}d${day.n}`)
       }, [

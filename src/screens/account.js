@@ -11,6 +11,21 @@ export function accountScreen(ctx) {
     el('p', { class: 'screen-sub', text: 'إعداداتك ونسختك الاحتياطية. مفيش حساب ولا نت مطلوب.' })
   ]));
 
+  const onb = ctx.state.onb || {};
+  const goalList = (ctx.extra && ctx.extra.GOALS) || [];
+  const skillAr = { vocab: 'المفردات', grammar: 'القواعد', listening: 'الاستماع', speaking: 'الكلام', reading: 'القراءة', writing: 'الكتابة' };
+  const whenAr = { morning: 'الصبح', noon: 'وسط اليوم', night: 'بالليل' };
+  const goalAr = (goalList.find((g) => g.id === onb.goal) || {}).ar || 'مش محدد';
+  const weakAr = (onb.weak || []).map((w) => skillAr[w]).filter(Boolean).join('، ') || 'مش محددة';
+  host.appendChild(el('div', { class: 'card stack' }, [
+    el('p', { class: 'card-title', text: 'إعدادات التعلم' }),
+    el('div', { class: 'row-between' }, [el('span', { class: 'card-sub', text: 'الهدف' }), el('b', { text: goalAr })]),
+    el('div', { class: 'row-between' }, [el('span', { class: 'card-sub', text: 'وقت اليوم' }), el('b', { text: onb.mins ? `${fmt.n(onb.mins)} دقيقة` : 'مش محدد' })]),
+    el('div', { class: 'row-between' }, [el('span', { class: 'card-sub', text: 'أضعف مهارة' }), el('b', { text: weakAr })]),
+    el('div', { class: 'row-between' }, [el('span', { class: 'card-sub', text: 'وقت الدراسة' }), el('b', { text: whenAr[onb.when] || 'مش محدد' })]),
+    el('button', { class: 'btn btn-primary btn-block', onclick: () => ctx.go('#/onb') }, [onb.done ? 'عدّل الخطة' : 'ظبط خطتك (دقيقة)'])
+  ]));
+
   host.appendChild(el('div', { class: 'card stack' }, [
     el('p', { class: 'card-title', text: 'الشكل' }),
     el('div', { class: 'row', style: 'gap: var(--s2)' }, [

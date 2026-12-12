@@ -69,7 +69,7 @@ export function dayScreen(ctx, params) {
   ]));
   const card = el('div', { class: 'card' });
   const rows = el('div', { class: 'rows' });
-  tasksFor(day, ctx.course).forEach((task, i) => {
+  tasksFor(day, ctx.course, ctx.state.onb).forEach((task, i) => {
     const done = isDone(ctx.state, day, task.id);
     rows.appendChild(el('button', {
       class: 'rowitem',

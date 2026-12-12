@@ -1,7 +1,14 @@
 /* What a day contains. One list, used by the today screen, the learn screen and the session. */
 import { dayKey } from './data.js';
 
-export function tasksFor(day, course) {
+/* Minutes and weak skills from ظبط خطتك do real work here, the way the old app's
+   missionPlan did: the daily minutes decide how many tasks today's plan holds, and a weak
+   skill pulls its own task to the front. */
+const TASK_MINS = { words: 12, exercise: 8, lesson: 15, grammar: 12, listen: 10, speak: 10 };
+const TASK_PRIORITY = ['words', 'exercise', 'listen', 'lesson', 'grammar', 'speak'];
+const SKILL_TASK = { vocab: 'words', grammar: 'grammar', listening: 'listen', speaking: 'speak', reading: 'lesson' };
+
+export function tasksFor(day, course, onb) {
   const words = day.words.map((id) => course.words[id]).filter(Boolean);
   const lesson = day.lesson;
   const list = [
@@ -14,7 +21,34 @@ export function tasksFor(day, course) {
   }
   list.push({ id: 'listen', kind: 'listen', title: 'استماع وإملاء', sub: `${Math.min(4, words.length)} جمل تسمعها وتكتبها` });
   list.push({ id: 'speak', kind: 'speak', title: 'نطق وكلام', sub: 'اسمع وقول بصوت عالي' });
-  return list;
+
+  if (!onb || typeof onb !== 'object') return list;
+
+  let out = list.slice();
+  const mins = Number(onb.mins) || 0;
+  if (mins > 0) {
+    const total = out.reduce((sum, t) => sum + (TASK_MINS[t.id] || 10), 0);
+    if (mins < total) {
+      const picked = [];
+      let sum = 0;
+      TASK_PRIORITY.forEach((id) => {
+        const task = out.find((t) => t.id === id);
+        if (!task || sum >= mins) return;
+        picked.push(task);
+        sum += TASK_MINS[id] || 10;
+      });
+      if (!picked.length) picked.push(out[0]);
+      out = out.filter((t) => picked.includes(t));
+    }
+  }
+
+  const weak = Array.isArray(onb.weak) ? onb.weak : [];
+  const firstId = weak.map((skill) => SKILL_TASK[skill]).find((id) => out.some((t) => t.id === id));
+  if (firstId) {
+    const first = out.find((t) => t.id === firstId);
+    out = [first, ...out.filter((t) => t !== first)];
+  }
+  return out;
 }
 
 export function doneKey(day, taskId) {
@@ -34,7 +68,7 @@ export function markDone(state, day, taskId, points = 5) {
 }
 
 export function dayDone(state, day, course) {
-  const list = tasksFor(day, course);
+  const list = tasksFor(day, course, state.onb);
   const done = list.filter((t) => isDone(state, day, t.id)).length;
   return { done, total: list.length };
 }
@@ -68,7 +102,7 @@ export function applyLegacy(state, course) {
     const mask = Number(done[key]) || 0;
     const day = course.days[dayNumber - 1];
     if (!day) return;
-    const list = tasksFor(day, course);
+    const list = tasksFor(day, course, state.onb);
     for (let i = 0; i < 16; i++) {
       if (mask & (1 << i)) {
         const task = list[i];
@@ -103,7 +137,7 @@ export function wordsInSchedule(state, course, week) {
 export function advanceIfDone(state, course) {
   const day = currentDay(state, course);
   if (!day) return false;
-  const list = tasksFor(day, course);
+  const list = tasksFor(day, course, state.onb);
   if (!list.length || !list.every((task) => isDone(state, day, task.id))) return false;
   if (day.global >= course.days.length) {
     state.finishedAt = state.finishedAt || Date.now();

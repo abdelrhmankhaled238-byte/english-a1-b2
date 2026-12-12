@@ -17,6 +17,7 @@ import { readingScreen, writingScreen, orderScreen } from './screens/tasks.js';
 import { soundsScreen, levelScreen, realScreen } from './screens/extra.js';
 import { storiesScreen } from './screens/stories.js';
 import { wordsScreen } from './screens/words.js';
+import { onboardScreen } from './screens/onboard.js';
 
 const TABS = [
   { id: 'today', svg: "<svg viewBox='0 0 24 24' width='20' height='20' fill='none' stroke='currentColor' stroke-width='1.8' stroke-linecap='round'><circle cx='12' cy='12' r='4'/><path d='M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M19 5l-1.5 1.5M6.5 17.5L5 19'/></svg>", label: 'النهارده', icon: '☀️', route: '#/today' },
@@ -65,6 +66,7 @@ function screenFor({ head, rest }) {
     case 'scenes': return storiesScreen(ctx, ['scenes', ...rest]);
     case 'songs': return storiesScreen(ctx, ['songs', ...rest]);
     case 'words': return wordsScreen(ctx);
+    case 'onb': return onboardScreen(ctx);
     default: return todayScreen(ctx);
   }
 }
@@ -72,6 +74,7 @@ function screenFor({ head, rest }) {
 function tabFor(head) {
   if (head === 'day' || head === 'learn') return 'learn';
   if (['session', 'chant', 'reading', 'writing', 'order', 'sounds', 'level', 'real', 'stories', 'scenes', 'songs', 'words', 'notebook'].includes(head)) return 'drill';
+  if (head === 'onb') return 'account';
   return TABS.some((t) => t.id === head) ? head : 'today';
 }
 
@@ -151,7 +154,7 @@ async function boot() {
   loadIndex();
   fetch('content/extra.json')
     .then((r) => (r.ok ? r.json() : null))
-    .then((data) => { if (data && Array.isArray(data.PLACEMENT)) { ctx.placement = data.PLACEMENT; render(); } })
+    .then((data) => { if (data) { ctx.extra = data; if (Array.isArray(data.PLACEMENT)) ctx.placement = data.PLACEMENT; render(); } })
     .catch(() => {});
   if (!location.hash) location.replace('#/today');
   window.addEventListener('hashchange', render);
