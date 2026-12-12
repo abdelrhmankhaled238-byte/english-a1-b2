@@ -845,10 +845,13 @@ export function assessRubric(text, rubric) {
     note: words.length < minW ? `محتاج ${minW}-${maxW} كلمة` : words.length > maxW ? `طويل عن ${maxW} كلمة` : missing.length ? `ناقص: ${missing.join('، ')}` : 'الطول والعناصر المطلوبة موجودين'
   });
 
+  const gentle = minW < 30;
   out.push({
     id: 'organisation',
     label: 'التنظيم والربط',
-    ok: (paragraphs.length >= 2 || sentences.length >= 4) && linkers.length >= 2,
+    ok: gentle
+      ? sentences.length >= 2 && linkers.length >= 1
+      : (paragraphs.length >= 2 || sentences.length >= 4) && linkers.length >= 2,
     note: linkers.length >= 2 ? `روابط استخدمتها: ${linkers.slice(0, 4).join('، ')}` : 'استخدم رابطين على الأقل من: ' + (rubric.linkers || []).slice(0, 6).join('، ')
   });
 

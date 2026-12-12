@@ -4,6 +4,16 @@ import { dueCards } from '../srs.js';
 import { fmt, ratio } from '../ui.js';
 import { challenges, recommendations } from '../challenges.js';
 
+/* Units rebuilt to the new standard. When the day he is on has one, the day screen offers it
+   above the ordinary task list, so it is part of his flow instead of something he has to find. */
+const DAY_UNITS = {
+  'w1d1': { id: 'w1u1', title: 'أول لقاء: سلّم وعرّف نفسك', minutes: 14 },
+  'w1d4': { id: 'w1u4', title: 'اعرف نفسك وعرّف غيرك', minutes: 14 },
+  'w10d1': { id: 'w10u1', title: 'قرار مهني: تاخد المخاطرة ولا لأ؟', minutes: 22 },
+  'w11d1': { id: 'w11u1', title: 'خبر علمي: نصدّق إيه؟', minutes: 20 },
+  'w12d1': { id: 'w12u1', title: 'مقابلة شغل: تتكلم عن نفسك بثقة', minutes: 20 }
+};
+
 export function todayScreen(ctx) {
   const { state, course } = ctx;
   const day = currentDay(state, course);
@@ -61,8 +71,21 @@ export function todayScreen(ctx) {
     ...tips.map((line) => el('p', { class: 'card-sub', text: line }))
   ]);
 
+  const unitToday = DAY_UNITS[`w${day.week}d${day.n}`];
+  const unitCard = unitToday ? el('div', { class: 'card stack' }, [
+    el('div', { class: 'row-between' }, [
+      el('div', { class: 'stack' }, [
+        el('p', { class: 'card-title', text: `وحدة اليوم · ${unitToday.title}` }),
+        el('p', { class: 'card-sub', text: `${fmt.n(unitToday.minutes)} دقيقة · شرح، تدريب، كتابة، واختبار إتقان` })
+      ]),
+      el('span', { class: 'pill good', text: 'جديد' })
+    ]),
+    el('button', { class: 'btn btn-primary btn-block', onclick: () => ctx.go(`#/unit/${unitToday.id}`) }, ['ابدأ الوحدة'])
+  ]) : null;
+
   return [
     ...(setupBanner ? [setupBanner] : []),
+    ...(unitCard ? [unitCard] : []),
     chCard,
     whyCard,
     el('div', { class: 'card' }, [

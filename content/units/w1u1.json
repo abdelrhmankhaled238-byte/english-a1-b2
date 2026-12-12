@@ -1,0 +1,308 @@
+{
+  "unitId": "w1u1",
+  "contentVersion": 1,
+  "reviewStatus": "needs-human-review",
+  "level": "A1",
+  "week": 1,
+  "day": 1,
+  "title": "أول لقاء: سلّم وعرّف نفسك",
+  "communicativeObjective": "تسلّم على حد، تعرّف نفسك، وتشكر وتعتذر بأدب",
+  "learningObjectives": [
+    { "id": "obj.a1.greet", "ar": "السلام والوداع: hello / goodbye / welcome", "skill": "vocab" },
+    { "id": "obj.a1.polite", "ar": "الأدب: please / thanks / sorry في مكانها", "skill": "vocab" },
+    { "id": "obj.a1.thisis", "ar": "التعريف: This is my …", "skill": "grammar" },
+    { "id": "obj.a1.caps", "ar": "حرف كبير في أول الجملة وفي I والأسماء", "skill": "writing" }
+  ],
+  "prerequisiteIds": [],
+  "targetVocabularyIds": ["hello", "goodbye", "please", "thanks", "sorry", "welcome"],
+  "targetGrammarIds": ["obj.a1.thisis"],
+  "skillTargets": { "vocab": 4, "grammar": 2, "listening": 2, "speaking": 1, "writing": 1 },
+  "estimatedMinutes": 14,
+  "stages": [
+    {
+      "stage": "situation",
+      "title": "الموقف",
+      "scene": "عند باب فصل إنجليزي، أول يوم",
+      "lines": [
+        { "en": "Hello! Are you a new student?", "ar": "أهلاً! إنت طالب جديد؟" },
+        { "en": "Hello. Yes, I am. My name is Omar.", "ar": "أهلاً. أيوه. اسمي عمر." },
+        { "en": "Welcome, Omar. This is my friend, Sara.", "ar": "أهلاً وسهلاً يا عمر. دي صاحبتي سارة." },
+        { "en": "Nice to meet you.", "ar": "تشرّفت." },
+        { "en": "Sorry, I am late. Please sit here.", "ar": "آسف، أنا اتأخرت. اتفضل اقعد هنا." },
+        { "en": "Thanks!", "ar": "شكراً!" },
+        { "en": "Goodbye. See you tomorrow.", "ar": "مع السلامة. أشوفك بكرة." }
+      ],
+      "activities": [
+        {
+          "activityId": "w1u1.s2.a1",
+          "activityType": "pick",
+          "skill": "listening",
+          "objectiveId": "obj.a1.greet",
+          "prompt": "إيه اسم الطالب الجديد؟",
+          "options": ["Omar", "Sara", "Ali"],
+          "correctAnswers": ["Omar"],
+          "hints": ["هو قال اسمه في السطر التاني"],
+          "feedback": { "correct": "صح، اسمه عمر.", "wrongCategory": { "meaning": "هو قال: My name is Omar." } },
+          "errorCategories": ["meaning"],
+          "masteryTargets": []
+        }
+      ]
+    },
+    {
+      "stage": "input",
+      "title": "المدخل",
+      "intro": "ست جمل قصيرة بصوت مسجّل. اسمع كل واحدة واقرا معناها.",
+      "items": [
+        { "en": "Hello, my name is Omar.", "ar": "أهلاً، اسمي عمر.", "word": "hello" },
+        { "en": "Goodbye, see you tomorrow.", "ar": "مع السلامة، أشوفك بكرة.", "word": "goodbye" },
+        { "en": "Please sit down here.", "ar": "اتفضل اقعد هنا.", "word": "please" },
+        { "en": "Thanks for your help.", "ar": "شكراً على مساعدتك.", "word": "thanks" },
+        { "en": "Sorry, I am late.", "ar": "آسف، أنا اتأخرت.", "word": "sorry" },
+        { "en": "Welcome to our home.", "ar": "أهلاً وسهلاً في بيتنا.", "word": "welcome" }
+      ],
+      "extra": [
+        { "en": "This is my friend.", "ar": "ده صاحبي.", "note": "بنعرّف حد بـ This is" }
+      ]
+    },
+    {
+      "stage": "noticing",
+      "title": "لاحظ",
+      "notes": [
+        {
+          "id": "note.greet",
+          "title": "hello و goodbye و welcome",
+          "rule": "hello في الأول، goodbye في الآخر، و welcome لما حد يدخل مكانك. كلهم كلمة واحدة وبسيطة.",
+          "pair": [{ "en": "Hello! How are you?", "ar": "أهلاً! إزيك؟" }, { "en": "Goodbye. See you tomorrow.", "ar": "مع السلامة. أشوفك بكرة." }],
+          "arabic": "زي «أهلاً» و«مع السلامة» بالظبط، ومش محتاجة ترجمة حرفية.",
+          "error": "الغلط الشائع: hello في آخر المقابلة — الصح goodbye."
+        },
+        {
+          "id": "note.polite",
+          "title": "please و thanks و sorry",
+          "rule": "please مع أي طلب، thanks بعد أي مساعدة، و sorry لو غلطت أو اتأخرت. تلات كلمات بيخلّوا الإنجليزي مؤدب.",
+          "pair": [{ "en": "Please sit down.", "ar": "اتفضل اقعد." }, { "en": "Sorry, I am late.", "ar": "آسف، أنا اتأخرت." }],
+          "arabic": "«لو سمحت» و«شكراً» و«آسف» — نفس الاستخدام بالظبط.",
+          "error": "الغلط الشائع: سيب please برة الطلب — الإنجليزي بيحسها جافة."
+        },
+        {
+          "id": "note.thisis",
+          "title": "This is my …",
+          "rule": "لما تعرّف حد بنفسك: This is my friend / my teacher / my brother. مش محتاج فعل تاني.",
+          "pair": [{ "en": "This is my friend, Sara.", "ar": "دي صاحبتي سارة." }, { "en": "This is my teacher.", "ar": "ده مدرّسي." }],
+          "arabic": "«ده صاحبي» — in English: This is my friend.",
+          "error": "الغلط الشائع: This my friend — ناقص is."
+        }
+      ]
+    },
+    {
+      "stage": "guided",
+      "title": "تمرين موجّه",
+      "activities": [
+        {
+          "activityId": "w1u1.s4.a1",
+          "activityType": "build",
+          "skill": "grammar",
+          "objectiveId": "obj.a1.thisis",
+          "prompt": "ركّب الجملة: ده صاحبي.",
+          "model": "This is my friend.",
+          "tiles": ["This", "is", "my", "friend", "are", "your"],
+          "correctAnswers": ["This is my friend"],
+          "acceptedVariants": ["This is my friend.", "this is my friend"],
+          "hints": ["This + is + my + friend"],
+          "feedback": { "correct": "صح: This is my friend.", "wrongCategory": { "agreement": "This معاها is." } },
+          "errorCategories": ["agreement", "word-order"],
+          "masteryTargets": ["obj.a1.thisis"]
+        },
+        {
+          "activityId": "w1u1.s4.a2",
+          "activityType": "type_sentence",
+          "skill": "vocab",
+          "objectiveId": "obj.a1.polite",
+          "prompt": "اكتب بالإنجليزي: شكراً على مساعدتك.",
+          "correctAnswers": ["Thanks for your help"],
+          "acceptedVariants": ["Thanks for your help.", "thanks for your help", "Thank you for your help", "thank you for your help"],
+          "hints": ["تبدأ بـ Thanks"],
+          "feedback": { "correct": "صح: Thanks for your help.", "wrongCategory": { "word-order": "الترتيب: Thanks + for + your help." } },
+          "errorCategories": ["word-order", "spelling"],
+          "masteryTargets": ["obj.a1.polite"]
+        },
+        {
+          "activityId": "w1u1.s4.a3",
+          "activityType": "type_sentence",
+          "skill": "vocab",
+          "objectiveId": "obj.a1.polite",
+          "prompt": "اكتب بالإنجليزي: آسف، أنا اتأخرت.",
+          "correctAnswers": ["Sorry, I am late"],
+          "acceptedVariants": ["Sorry, I am late.", "Sorry I am late", "sorry, i am late", "Sorry, I'm late"],
+          "hints": ["Sorry + I am + late"],
+          "feedback": { "correct": "صح: Sorry, I am late.", "wrongCategory": { "word-order": "الترتيب: Sorry, I am late." } },
+          "errorCategories": ["word-order", "spelling"],
+          "masteryTargets": ["obj.a1.polite"]
+        }
+      ]
+    },
+    {
+      "stage": "retrieval2",
+      "title": "استرجاع نشط",
+      "intro": "من غير اختيارات. اكتب من دماغك.",
+      "activities": [
+        {
+          "activityId": "w1u1.s5.a1",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.a1.greet",
+          "prompt": "أهلاً",
+          "correctAnswers": ["hello"],
+          "acceptedVariants": ["hello", "hi"],
+          "hints": ["بتبدأ بـ h"],
+          "feedback": { "correct": "hello = أهلاً.", "wrongCategory": { "spelling": "hello: h-e-l-l-o." } },
+          "errorCategories": ["spelling", "meaning"],
+          "masteryTargets": ["obj.a1.greet"]
+        },
+        {
+          "activityId": "w1u1.s5.a2",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.a1.polite",
+          "prompt": "من فضلك",
+          "correctAnswers": ["please"],
+          "acceptedVariants": ["please"],
+          "hints": ["بتبدأ بـ p"],
+          "feedback": { "correct": "please = من فضلك.", "wrongCategory": { "spelling": "please: p-l-e-a-s-e." } },
+          "errorCategories": ["spelling", "meaning"],
+          "masteryTargets": ["obj.a1.polite"]
+        },
+        {
+          "activityId": "w1u1.s5.a3",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.a1.greet",
+          "prompt": "مع السلامة",
+          "correctAnswers": ["goodbye"],
+          "acceptedVariants": ["goodbye", "bye", "good bye"],
+          "hints": ["good + bye"],
+          "feedback": { "correct": "goodbye = مع السلامة.", "wrongCategory": { "spelling": "goodbye: good + bye." } },
+          "errorCategories": ["spelling", "meaning"],
+          "masteryTargets": ["obj.a1.greet"]
+        }
+      ]
+    },
+    {
+      "stage": "discuss",
+      "title": "مناقشة",
+      "intro": "قولها بصوت عالي الأول، وبعدين اكتبها. مفيش درجة هنا.",
+      "prompts": [
+        { "q": "How do you greet a new classmate?", "ar": "تسلّم إزاي على زميل جديد؟", "starters": ["Hello, my name is", "Nice to meet you"] },
+        { "q": "What do you say when you are late?", "ar": "بتقول إيه لما تتأخر؟", "starters": ["Sorry, I am"] }
+      ]
+    },
+    {
+      "stage": "independent",
+      "title": "استخدم لوحدك",
+      "prompt": "اكتب 3 جمل قصيرة: سلّم، عرّف نفسك، وعرّف صاحبك. ابدأ كل جملة بحرف كبير.",
+      "model": "Hello, my name is Omar. This is my friend, Sara. Goodbye, see you tomorrow.",
+      "rubric": {
+        "objectiveId": "obj.a1.caps",
+        "minWords": 10,
+        "maxWords": 40,
+        "requiredPhrases": ["my name"],
+        "linkers": ["this is", "hello", "goodbye", "thanks", "sorry", "please"],
+        "structures": [
+          { "re": "this\\s+is", "label": "This is" },
+          { "re": "my\\s+name", "label": "My name" }
+        ]
+      },
+      "checklist": [
+        "سلّمت في الأول",
+        "قلت اسمك",
+        "عرّفت صاحبك بـ This is",
+        "كل جملة بتبدأ بحرف كبير وتنتهي بنقطة"
+      ],
+      "minWords": 10,
+      "timeWords": ["hello", "goodbye", "thanks", "sorry"]
+    },
+    {
+      "stage": "mastery",
+      "title": "اختبار الإتقان",
+      "passMark": 4,
+      "intro": "خمسة أسئلة. محتاج 4 من 5.",
+      "activities": [
+        {
+          "activityId": "w1u1.s8.a1",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.a1.polite",
+          "prompt": "شكراً",
+          "correctAnswers": ["thanks"],
+          "acceptedVariants": ["thanks", "thank you"],
+          "hints": ["بتبدأ بـ th"],
+          "feedback": { "correct": "thanks = شكراً.", "wrongCategory": { "spelling": "thanks: t-h-a-n-k-s." } },
+          "errorCategories": ["spelling", "meaning"],
+          "masteryTargets": ["obj.a1.polite"]
+        },
+        {
+          "activityId": "w1u1.s8.a2",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.a1.greet",
+          "prompt": "أهلاً وسهلاً",
+          "correctAnswers": ["welcome"],
+          "acceptedVariants": ["welcome"],
+          "hints": ["بتبدأ بـ w"],
+          "feedback": { "correct": "welcome = أهلاً وسهلاً.", "wrongCategory": { "spelling": "welcome: w-e-l-c-o-m-e." } },
+          "errorCategories": ["spelling", "meaning"],
+          "masteryTargets": ["obj.a1.greet"]
+        },
+        {
+          "activityId": "w1u1.s8.a3",
+          "activityType": "build",
+          "skill": "grammar",
+          "objectiveId": "obj.a1.thisis",
+          "prompt": "ركّب الجملة: ده مدرّسي.",
+          "tiles": ["This", "is", "my", "teacher", "are", "your"],
+          "correctAnswers": ["This is my teacher"],
+          "acceptedVariants": ["This is my teacher.", "this is my teacher"],
+          "hints": ["This + is + my + teacher"],
+          "feedback": { "correct": "صح: This is my teacher.", "wrongCategory": { "agreement": "This معاها is." } },
+          "errorCategories": ["agreement", "word-order"],
+          "masteryTargets": ["obj.a1.thisis"]
+        },
+        {
+          "activityId": "w1u1.s8.a4",
+          "activityType": "type_sentence",
+          "skill": "vocab",
+          "objectiveId": "obj.a1.polite",
+          "prompt": "اكتب بالإنجليزي: من فضلك اقعد.",
+          "correctAnswers": ["Please sit down"],
+          "acceptedVariants": ["Please sit down.", "please sit down", "Please sit down here", "Please sit"],
+          "hints": ["Please + sit down"],
+          "feedback": { "correct": "صح: Please sit down.", "wrongCategory": { "word-order": "Please بتيجي في الأول: Please sit down." } },
+          "errorCategories": ["word-order", "spelling"],
+          "masteryTargets": ["obj.a1.polite"]
+        },
+        {
+          "activityId": "w1u1.s8.a5",
+          "activityType": "pick",
+          "skill": "listening",
+          "objectiveId": "obj.a1.greet",
+          "prompt": "إنت داخل بيت صاحبك. تقول إيه؟",
+          "options": ["Welcome!", "Hello! Thanks for having me.", "Goodbye!"],
+          "correctAnswers": ["Hello! Thanks for having me."],
+          "hints": ["إنت اللي داخل، مش صاحب البيت"],
+          "feedback": { "correct": "صح: إنت داخل فبتسلّم وتشكر.", "wrongCategory": { "meaning": "welcome بتتقال للي داخل عندك، مش لما إنت تدخل." } },
+          "errorCategories": ["meaning", "register"],
+          "masteryTargets": []
+        }
+      ]
+    }
+  ],
+  "review": {
+    "wordIds": ["hello", "goodbye", "please", "thanks", "sorry", "welcome"],
+    "objectiveOffsets": {
+      "obj.a1.greet": [1, 3, 7],
+      "obj.a1.polite": [1, 3, 7],
+      "obj.a1.thisis": [1, 3, 7],
+      "obj.a1.caps": [2, 7]
+    }
+  }
+}
