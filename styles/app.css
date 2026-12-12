@@ -245,3 +245,15 @@ bdi.num { white-space: nowrap; }
 .unit-head { flex: 1; min-width: 0; font-size: var(--fs-h); text-align: left; }
 .unit-reading .unit-para { font-size: var(--fs-body); line-height: 1.75; direction: ltr; text-align: left; }
 .unit-reading .unit-para + .unit-para { margin-top: var(--s3); }
+
+/* English body text is LTR wherever it appears, even inside the RTL page: a paragraph read
+   right-to-left puts its full stops at the start of the line and looks broken. Arabic
+   instructions around it stay RTL. */
+.reading-text, .unit-para, .story-text, .unit-en, .word-ex, .nb-item p,
+.answer, .unit-input, .nb-textarea, .unit-built, .unit-tile {
+  direction: ltr;
+  text-align: left;
+}
+.reading-text { text-align: left; }
+.word-ex { text-align: left; }
+.unit-para + .unit-para { margin-top: var(--s3); }

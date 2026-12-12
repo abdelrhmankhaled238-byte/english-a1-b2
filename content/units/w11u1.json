@@ -1,0 +1,377 @@
+{
+  "unitId": "w11u1",
+  "contentVersion": 1,
+  "reviewStatus": "needs-human-review",
+  "level": "B2",
+  "week": 11,
+  "day": 1,
+  "title": "خبر علمي: نصدّق إيه؟",
+  "communicativeObjective": "تقرا خبر علمي وتفرّق بين الدليل والتخمين، وتناقش دراسة بحدودها، وتكتب تقييم قصير",
+  "learningObjectives": [
+    { "id": "obj.b2.gerund-infinitive", "ar": "gerund و infinitive بعد الأفعال وحروف الجر", "skill": "grammar" },
+    { "id": "obj.b2.have-done", "ar": "have something done: تعمل حاجة ليك حد تاني", "skill": "grammar" },
+    { "id": "obj.b2.speculation", "ar": "التخمين: must / might / can't + have", "skill": "grammar" },
+    { "id": "obj.b2.evaluate", "ar": "تقييم ادّعاء: دليل، حدود، واستنتاج", "skill": "writing" }
+  ],
+  "prerequisiteIds": ["obj.b2.past-perfect"],
+  "targetVocabularyIds": ["evidence", "theory", "conclusion", "research", "result", "analyse", "nevertheless", "furthermore"],
+  "targetGrammarIds": ["obj.b2.gerund-infinitive", "obj.b2.have-done", "obj.b2.speculation"],
+  "skillTargets": { "vocab": 3, "grammar": 4, "reading": 4, "writing": 1 },
+  "estimatedMinutes": 20,
+  "stages": [
+    {
+      "stage": "retrieval",
+      "title": "استرجاع",
+      "activities": [
+        {
+          "activityId": "w11u1.s1.a1",
+          "activityType": "type_sentence",
+          "skill": "grammar",
+          "objectiveId": "obj.b2.past-perfect",
+          "prompt": "اكتب بالإنجليزي: التجربة كانت خلصت قبل ما ينشر النتايج.",
+          "correctAnswers": ["The experiment had finished before he published the results"],
+          "acceptedVariants": ["The experiment had finished before he published the results.", "the experiment had finished before he published the results", "The experiment had been finished before he published the results"],
+          "hints": ["الحدث الأسبق: had finished"],
+          "feedback": { "correct": "صح: had finished قبل published.", "wrongCategory": { "verb-form": "الحدث الأسبق بياخد had + التصريف التالت." } },
+          "errorCategories": ["verb-form", "word-order"],
+          "masteryTargets": []
+        },
+        {
+          "activityId": "w11u1.s1.a2",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.b2.evaluate",
+          "prompt": "دليل",
+          "correctAnswers": ["evidence"],
+          "acceptedVariants": ["evidence"],
+          "hints": ["بتبدأ بـ e"],
+          "feedback": { "correct": "evidence = دليل.", "wrongCategory": { "spelling": "evidence: e-v-i-d-e-n-c-e." } },
+          "errorCategories": ["spelling", "meaning"],
+          "masteryTargets": []
+        }
+      ]
+    },
+    {
+      "stage": "reading",
+      "title": "قراءة",
+      "text": "A headline last month claimed that sleeping less than six hours makes you forget what you learn. The study behind it followed 120 students for three weeks. Each night the students recorded their sleep, and each morning they took a short memory test. Those who slept less than six hours scored, on average, eleven percent lower than those who slept seven or eight.\n\nThe result is interesting, but the study cannot support the headline. First, the students were not chosen at random: they volunteered, and volunteers tend to be more motivated than average. Second, sleep was self-reported, and people are poor at estimating how long they sleep. Third, eleven percent is an average; some students who slept badly still did well.\n\nNone of this means the finding is wrong. The evidence points in the same direction as larger studies, and the mechanism is plausible: memory is consolidated during sleep. Nevertheless, a headline that says \"makes you forget\" goes further than three weeks of self-reported data can carry. The honest version is that short sleep is associated with lower scores, and that the size of the effect in real life is still being measured.\n\nWhat should a reader do with a story like this? Read the claim, then look for three things: who was studied, how the data was collected, and how big the effect was. If one of those is missing, the headline is doing work the study did not do.",
+      "glossary": [
+        { "en": "self-reported", "ar": "بيقولها بنفسه" },
+        { "en": "at random", "ar": "عشوائي" },
+        { "en": "consolidated", "ar": "بيتثبت في الذاكرة" },
+        { "en": "plausible", "ar": "معقول" },
+        { "en": "associated with", "ar": "مرتبط بـ" }
+      ],
+      "questions": [
+        {
+          "id": "w11u1.s2.q1",
+          "kind": "gist",
+          "q": "إيه موقف الكاتب من العنوان؟",
+          "options": ["The study is useful but the headline claims more than the data supports.", "The study is worthless and should be ignored.", "The headline is exactly what the study shows."],
+          "correctAnswers": ["The study is useful but the headline claims more than the data supports."],
+          "explain": "النص بيقول: النتيجة مثيرة، بس الدراسة مش بتدعم العنوان، والدليل بيتجه نفس اتجاه دراسات أكبر."
+        },
+        {
+          "id": "w11u1.s2.q2",
+          "kind": "detail",
+          "q": "ليه اختيار الطلبة مشكلة؟",
+          "options": ["They volunteered, so they may be more motivated than average.", "They were too young to answer questions.", "They were chosen from one classroom."],
+          "correctAnswers": ["They volunteered, so they may be more motivated than average."],
+          "explain": "مكتوب: the students were not chosen at random: they volunteered."
+        },
+        {
+          "id": "w11u1.s2.q3",
+          "kind": "infer",
+          "q": "إيه اللي الكاتب شايفه أقرب للحقيقة؟",
+          "options": ["Short sleep is linked to lower scores, and the real size of the effect is still unknown.", "Short sleep definitely causes forgetting.", "Sleep has no effect on memory."],
+          "correctAnswers": ["Short sleep is linked to lower scores, and the real size of the effect is still unknown."],
+          "explain": "«associated with» و«still being measured» — ارتباط مش سببية مؤكدة، وحجم الأثر لسه بيتقاس."
+        },
+        {
+          "id": "w11u1.s2.q4",
+          "kind": "detail",
+          "q": "إيه التلات حاجات اللي القاري لازم يدور عليها؟",
+          "options": ["Who was studied, how the data was collected, and how big the effect was.", "The name of the journal, the country, and the author.", "The number of pages, the price, and the date."],
+          "correctAnswers": ["Who was studied, how the data was collected, and how big the effect was."],
+          "explain": "آخر فقرة بتقول التلاتة بالظبط."
+        }
+      ]
+    },
+    {
+      "stage": "noticing",
+      "title": "لاحظ",
+      "notes": [
+        {
+          "id": "note.gerund",
+          "title": "gerund ولا infinitive؟",
+          "rule": "بعض الأفعال بياخد -ing (enjoy, avoid, suggest, keep, finish)، وبعضها to + فعل (decide, manage, fail, hope, want). وبعد حروف الجر دايمًا -ing: after doing, before leaving, interested in learning.",
+          "pair": [
+            { "en": "She avoided answering the question.", "ar": "هي تجنبت تجاوب على السؤال." },
+            { "en": "They decided to repeat the test.", "ar": "قرروا يعيدوا الاختبار." }
+          ],
+          "arabic": "في المصري الفعل التاني بيجي زي ما هو؛ في الإنجليزي لازم تختار الصيغة الصح حسب الفعل الأول.",
+          "error": "الغلط الشائع: I enjoy to read — الصح I enjoy reading."
+        },
+        {
+          "id": "note.havedone",
+          "title": "have something done",
+          "rule": "لو حد تاني عمل لك الحاجة: have + المفعول + التصريف التالت. I had my laptop repaired = حد تاني صلّحه لي.",
+          "pair": [
+            { "en": "I had my laptop repaired.", "ar": "صلّحت اللابتوب عند حد." },
+            { "en": "She is having the results checked.", "ar": "هي بتخلي حد يراجع النتايج." }
+          ],
+          "arabic": "«عملت» في المصري مش بتوضح مين نفّذ؛ التركيب ده بيوضح إن حد تاني نفّذ.",
+          "error": "الغلط الشائع: I repaired my laptop by someone."
+        },
+        {
+          "id": "note.speculation",
+          "title": "التخمين: must / might / can't + have",
+          "rule": "للتخمين في الماضي: must have + التصريف التالت (أكيد حصل)، might have (ممكن)، can't have (مستحيل).",
+          "pair": [
+            { "en": "They must have tested it twice.", "ar": "أكيد اختبروه مرتين." },
+            { "en": "The result can't have been a coincidence.", "ar": "مستحيل تكون صدفة." }
+          ],
+          "arabic": "«أكيد» و«مستحيل» و«ممكن» في المصري بتتقال لوحدها؛ في الإنجليزي بيتغير الفعل المساعد.",
+          "error": "الغلط الشائع: They must tested it — الصح They must have tested it."
+        }
+      ]
+    },
+    {
+      "stage": "guided",
+      "title": "تمرين موجّه",
+      "activities": [
+        {
+          "activityId": "w11u1.s4.a1",
+          "activityType": "transform",
+          "skill": "grammar",
+          "objectiveId": "obj.b2.gerund-infinitive",
+          "prompt": "كمّل: I enjoy ___ (read) about science.",
+          "model": "reading",
+          "correctAnswers": ["reading"],
+          "acceptedVariants": ["reading"],
+          "hints": ["enjoy بياخد -ing"],
+          "feedback": { "correct": "صح: enjoy reading.", "wrongCategory": { "verb-form": "enjoy من الأفعال اللي بتاخد -ing." } },
+          "errorCategories": ["verb-form", "spelling"],
+          "masteryTargets": ["obj.b2.gerund-infinitive"]
+        },
+        {
+          "activityId": "w11u1.s4.a2",
+          "activityType": "type_sentence",
+          "skill": "grammar",
+          "objectiveId": "obj.b2.have-done",
+          "prompt": "اكتب بالإنجليزي: صلّحت اللابتوب عند حد.",
+          "correctAnswers": ["I had my laptop repaired"],
+          "acceptedVariants": ["I had my laptop repaired.", "i had my laptop repaired"],
+          "hints": ["have + المفعول + التصريف التالت: had my laptop repaired"],
+          "feedback": { "correct": "صح: I had my laptop repaired.", "wrongCategory": { "verb-form": "التركيب: had + my laptop + repaired." } },
+          "errorCategories": ["verb-form", "word-order"],
+          "masteryTargets": ["obj.b2.have-done"]
+        },
+        {
+          "activityId": "w11u1.s4.a3",
+          "activityType": "type_sentence",
+          "skill": "grammar",
+          "objectiveId": "obj.b2.speculation",
+          "prompt": "اكتب بالإنجليزي: أكيد اختبروه مرتين.",
+          "correctAnswers": ["They must have tested it twice"],
+          "acceptedVariants": ["They must have tested it twice.", "they must have tested it twice"],
+          "hints": ["must have + التصريف التالت"],
+          "feedback": { "correct": "صح: must have tested.", "wrongCategory": { "verb-form": "التخمين في الماضي: must have + التصريف التالت." } },
+          "errorCategories": ["verb-form", "word-order"],
+          "masteryTargets": ["obj.b2.speculation"]
+        },
+        {
+          "activityId": "w11u1.s4.a4",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.b2.evaluate",
+          "prompt": "نظرية",
+          "correctAnswers": ["theory"],
+          "acceptedVariants": ["theory", "a theory"],
+          "hints": ["بتبدأ بـ th"],
+          "feedback": { "correct": "theory = نظرية.", "wrongCategory": { "spelling": "theory: t-h-e-o-r-y." } },
+          "errorCategories": ["spelling", "meaning"],
+          "masteryTargets": []
+        }
+      ]
+    },
+    {
+      "stage": "retrieval2",
+      "title": "استرجاع نشط",
+      "intro": "من غير اختيارات.",
+      "activities": [
+        {
+          "activityId": "w11u1.s5.a1",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.b2.evaluate",
+          "prompt": "استنتاج",
+          "correctAnswers": ["conclusion"],
+          "acceptedVariants": ["conclusion", "a conclusion"],
+          "hints": ["بتبدأ بـ con"],
+          "feedback": { "correct": "conclusion = استنتاج.", "wrongCategory": { "spelling": "conclusion: con + clusion." } },
+          "errorCategories": ["spelling", "meaning"],
+          "masteryTargets": []
+        },
+        {
+          "activityId": "w11u1.s5.a2",
+          "activityType": "type_sentence",
+          "skill": "grammar",
+          "objectiveId": "obj.b2.gerund-infinitive",
+          "prompt": "اكتب بالإنجليزي: هي تجنبت تجاوب على السؤال.",
+          "correctAnswers": ["She avoided answering the question"],
+          "acceptedVariants": ["She avoided answering the question.", "she avoided answering the question"],
+          "hints": ["avoid + -ing"],
+          "feedback": { "correct": "صح: avoided answering.", "wrongCategory": { "verb-form": "avoid بياخد -ing: avoided answering." } },
+          "errorCategories": ["verb-form", "word-order"],
+          "masteryTargets": ["obj.b2.gerund-infinitive"]
+        },
+        {
+          "activityId": "w11u1.s5.a3",
+          "activityType": "type_sentence",
+          "skill": "grammar",
+          "objectiveId": "obj.b2.speculation",
+          "prompt": "اكتب بالإنجليزي: مستحيل تكون النتيجة صدفة.",
+          "correctAnswers": ["The result can't have been a coincidence"],
+          "acceptedVariants": ["The result can't have been a coincidence.", "The result cannot have been a coincidence", "the result can't have been a coincidence"],
+          "hints": ["can't have + التصريف التالت"],
+          "feedback": { "correct": "صح: can't have been.", "wrongCategory": { "verb-form": "المستحيل في الماضي: can't have + التصريف التالت." } },
+          "errorCategories": ["verb-form", "word-order", "spelling"],
+          "masteryTargets": ["obj.b2.speculation"]
+        }
+      ]
+    },
+    {
+      "stage": "discuss",
+      "title": "مناقشة",
+      "intro": "أسئلة رأي على النص. اكتب إجابتك، وبعدها قولها بصوت عالي. مفيش درجة هنا.",
+      "prompts": [
+        { "q": "Would you trust a study that followed 120 volunteers for three weeks? Why?", "ar": "تثق في دراسة تابعوا 120 متطوع تلات أسابيع؟ ليه؟", "starters": ["As far as I am concerned,", "The main limitation is", "Furthermore,"] },
+        { "q": "What should a newspaper do when the study is weak but the story is interesting?", "ar": "الصحافة تعمل إيه لما الدراسة ضعيفة بس القصة مشوقة؟", "starters": ["They ought to", "On the other hand,", "Nevertheless,"] },
+        { "q": "How do you decide whether a health claim online is worth acting on?", "ar": "بتقرر إزاي إن ادّعاء صحي على النت يستاهل تعمل بيه؟", "starters": ["I usually check", "If the source is", "It depends on"] }
+      ]
+    },
+    {
+      "stage": "independent",
+      "title": "استخدم لوحدك",
+      "prompt": "اكتب 90-130 كلمة تقييم للدراسة: ادّعاء الدراسة، حدّين على الأقل، وحكم نهائي. استخدم nevertheless أو furthermore مرة، وتركيب have something done أو التخمين مرة.",
+      "model": "The study suggests that short sleep is linked to lower memory scores. Nevertheless, the design limits what we can conclude: the students volunteered, and sleep was self-reported. Furthermore, an eleven percent average hides the students who slept badly and still did well. The authors might have checked sleep with a device rather than asking. My conclusion is that the finding is worth following up, but the headline claims more than the evidence supports.",
+      "rubric": {
+        "objectiveId": "obj.b2.evaluate",
+        "minWords": 90,
+        "maxWords": 130,
+        "requiredPhrases": ["nevertheless"],
+        "linkers": ["nevertheless", "furthermore", "moreover", "however", "therefore", "in addition"],
+        "structures": [
+          { "re": "(must|might|can't|cannot)\\s+have\\s+\\w+", "label": "تخمين + have" },
+          { "re": "had\\s+\\w+\\s+\\w+ed", "label": "have something done" },
+          { "re": "\\b\\w+ing\\b", "label": "gerund" }
+        ]
+      },
+      "checklist": [
+        "قلت ادّعاء الدراسة في جملة",
+        "ذكرت حدّين على الأقل",
+        "قلت حكم نهائي واضح",
+        "استخدمت nevertheless أو furthermore",
+        "استخدمت تركيب من الوحدة (تخمين / have done / gerund)"
+      ],
+      "minWords": 90,
+      "timeWords": ["nevertheless", "furthermore", "however", "therefore"]
+    },
+    {
+      "stage": "mastery",
+      "title": "اختبار الإتقان",
+      "passMark": 5,
+      "intro": "ستة أسئلة على حاجة جديدة. محتاج 5 من 6.",
+      "activities": [
+        {
+          "activityId": "w11u1.s8.a1",
+          "activityType": "transform",
+          "skill": "grammar",
+          "objectiveId": "obj.b2.gerund-infinitive",
+          "prompt": "كمّل: They decided ___ (repeat) the test.",
+          "correctAnswers": ["to repeat"],
+          "acceptedVariants": ["to repeat"],
+          "hints": ["decide بياخد to + فعل"],
+          "feedback": { "correct": "صح: decided to repeat.", "wrongCategory": { "verb-form": "decide من الأفعال اللي بتاخد to + فعل." } },
+          "errorCategories": ["verb-form", "spelling"],
+          "masteryTargets": ["obj.b2.gerund-infinitive"]
+        },
+        {
+          "activityId": "w11u1.s8.a2",
+          "activityType": "type_sentence",
+          "skill": "grammar",
+          "objectiveId": "obj.b2.have-done",
+          "prompt": "اكتب بالإنجليزي: هي بتخلي حد يراجع النتايج.",
+          "correctAnswers": ["She is having the results checked"],
+          "acceptedVariants": ["She is having the results checked.", "she is having the results checked"],
+          "hints": ["is having + المفعول + التصريف التالت"],
+          "feedback": { "correct": "صح: is having the results checked.", "wrongCategory": { "verb-form": "التركيب: having + the results + checked." } },
+          "errorCategories": ["verb-form", "word-order"],
+          "masteryTargets": ["obj.b2.have-done"]
+        },
+        {
+          "activityId": "w11u1.s8.a3",
+          "activityType": "type_sentence",
+          "skill": "grammar",
+          "objectiveId": "obj.b2.speculation",
+          "prompt": "اكتب بالإنجليزي: ممكن يكونوا نسيو يسجلوا الساعات.",
+          "correctAnswers": ["They might have forgotten to record the hours"],
+          "acceptedVariants": ["They might have forgotten to record the hours.", "they might have forgotten to record the hours"],
+          "hints": ["might have + التصريف التالت + to + فعل"],
+          "feedback": { "correct": "صح: might have forgotten to record.", "wrongCategory": { "verb-form": "التخمين: might have + forgotten، وبعدها to record." } },
+          "errorCategories": ["verb-form", "word-order"],
+          "masteryTargets": ["obj.b2.speculation", "obj.b2.gerund-infinitive"]
+        },
+        {
+          "activityId": "w11u1.s8.a4",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.b2.evaluate",
+          "prompt": "نتيجة",
+          "correctAnswers": ["result"],
+          "acceptedVariants": ["result", "a result"],
+          "hints": ["بتبدأ بـ r"],
+          "feedback": { "correct": "result = نتيجة.", "wrongCategory": { "spelling": "result: r-e-s-u-l-t." } },
+          "errorCategories": ["spelling", "meaning"],
+          "masteryTargets": []
+        },
+        {
+          "activityId": "w11u1.s8.a5",
+          "activityType": "pick",
+          "skill": "reading",
+          "objectiveId": "obj.b2.evaluate",
+          "prompt": "أي جملة بتفرّق بين الارتباط والسببية؟",
+          "options": ["Short sleep is associated with lower scores, but the study cannot show that it causes them.", "Short sleep makes you forget everything you learn.", "The study proves that sleep is not important."],
+          "correctAnswers": ["Short sleep is associated with lower scores, but the study cannot show that it causes them."],
+          "hints": ["دور على كلمة associated مع تحفّظ على السببية"],
+          "feedback": { "correct": "صح: ارتباط ≠ سببية.", "wrongCategory": { "meaning": "الجملة الصح بتقول associated ومش بتدّعي سببية." } },
+          "errorCategories": ["meaning", "register"],
+          "masteryTargets": []
+        },
+        {
+          "activityId": "w11u1.s8.a6",
+          "activityType": "transform",
+          "skill": "grammar",
+          "objectiveId": "obj.b2.speculation",
+          "prompt": "حوّل للتخمين المؤكد: I am sure they checked the data twice. (ابدأ بـ They must…)",
+          "correctAnswers": ["They must have checked the data twice"],
+          "acceptedVariants": ["They must have checked the data twice.", "they must have checked the data twice"],
+          "hints": ["must have + التصريف التالت من check"],
+          "feedback": { "correct": "صح: must have checked.", "wrongCategory": { "verb-form": "اليقين في الماضي: must have + التصريف التالت." } },
+          "errorCategories": ["verb-form", "word-order"],
+          "masteryTargets": ["obj.b2.speculation"]
+        }
+      ]
+    }
+  ],
+  "review": {
+    "wordIds": ["evidence", "theory", "conclusion", "research", "result", "analyse"],
+    "objectiveOffsets": {
+      "obj.b2.gerund-infinitive": [1, 3, 7],
+      "obj.b2.have-done": [1, 3, 7],
+      "obj.b2.speculation": [1, 3, 7],
+      "obj.b2.evaluate": [2, 7, 14]
+    }
+  }
+}
