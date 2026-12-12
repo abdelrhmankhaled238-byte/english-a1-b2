@@ -158,9 +158,17 @@ Ordered by the audit's severity, not by ease:
 
 ## Phase 7 — Evaluation  `[ ]`
 
-- [ ] `docs/PERFORMANCE_REPORT.md` with before/after numbers once Phase 4 lands.
-- [ ] `docs/FINAL_VALIDATION_REPORT.md` — only when there is real evidence. No proficiency claims
-      without learner data.
+- [x] `docs/PERFORMANCE_REPORT.md` written with measured numbers: first contentful paint 236 ms cold
+      and 180 ms warm at 390x844 against the deployed site, DOMContentLoaded 165/132 ms, 45 resources
+      on a first visit, 115 precache entries about 1.5 MB, 12 MB of audio cached only as it is played,
+      and an offline reload that served the app with zero failed requests. It states what was not
+      measured: no real phone, no iOS Safari, no slow-connection profile, no Lighthouse score, and
+      transfer size unreadable cross-origin.
+- [x] `docs/FINAL_VALIDATION_REPORT.md` written from real evidence only: the automated content
+      checks, 25 units driven end to end (at least two per week), the wrong-answer and failed-mastery
+      paths, the offline reload, and the screenshots inspected. It lists what was not validated (no
+      real device, no teacher review, no learner data, no full route sweep yet, no JSON Schema) and
+      makes no proficiency claim.
 - [x] `docs/ASSESSMENT_FRAMEWORK.md` written and checked against the code: what is measured at word,
       activity, objective, unit and week level; how typed answers are classified; the mastery pass
       mark as it actually stands (4 of 5 in 62 units, 5 of 6 in three, 6 of 7 in one); how assisted
