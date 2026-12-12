@@ -141,7 +141,16 @@ Ordered by the audit's severity, not by ease:
 
 ## Phase 6 — QA  `[ ]`
 
-- [ ] Ship the content checks that this audit ran ad hoc as `tools/check-content.mjs`
+- [x] Content checks shipped as `tools/check-content.mjs` (commit next): parses every unit, checks
+      unit id matches the file name, unique activity ids across all 66 files, pick items have at least
+      two options with the answer among them and no duplicates, build items can be assembled from
+      their own tiles, typed items carry accepted variants, every activity points at an objective the
+      unit declares, every unit has a mastery stage of at least five items and an independent writing
+      stage, and `sw.js` precaches exactly the unit files on disk. It exits non-zero on failure, so a
+      push can be gated on it. First run found one real defect and it is fixed: `w11u1.s1.a1` used
+      `obj.b2.past-perfect`, which the unit never declared, so that answer was never recorded against
+      an objective; the objective is now declared.
+- [ ] The rest of the original QA item:
       (ids unique, answer keys present, options >= 2, accepted variants non-empty, audio hash present
       for every word and example, no duplicate sentences, no Latin letters in Arabic fields).
 - [ ] Schema validation for unit files.
