@@ -25,6 +25,7 @@ export function sessionScreen(ctx, params) {
     logDay(ctx.state, { n: 1, x: points, t: TASK_MINUTES[kind] || 8 });
     if (kind === 'listen') logDay(ctx.state, { l: 1 });
     if (kind === 'speak') logDay(ctx.state, { s: 1 });
+    if (kind === 'grammar' || kind === 'lesson') scheduleGrammar(ctx, day);
     if (day && taskId && markDone(ctx.state, day, taskId, points)) {
       ctx.state.xp = (ctx.state.xp || 0) + points;
       const key = new Date().toISOString().slice(0, 10);
@@ -495,29 +496,54 @@ export function sessionScreen(ctx, params) {
       host.appendChild(body);
       clear(body);
       body.appendChild(el('p', { class: 'card-title', text: w.ar }));
-      const grid = el('div', { class: 'answer-grid', style: 'margin-top: var(--s3)' });
-      const others = shuffle(weekWords.filter((o) => o.id !== w.id)).slice(0, 2).map((o) => o.en);
-      let done = false;
-      shuffle([w.en, ...others]).forEach((option) => {
-        grid.appendChild(el('button', {
-          class: 'answer',
-          onclick: (e) => {
-            if (done) return;
-            done = true;
-            const ok = option === w.en;
-            if (ok) hits += 1;
-            e.currentTarget.classList.add(ok ? 'ok' : 'no');
-            if (!ok) [...grid.children].forEach((b) => { if (b.textContent === w.en) b.classList.add('ok'); });
-            const rec = ctx.state.srs[w.id] || newRecord();
-            ctx.state.srs[w.id] = grade(rec, ok ? 'good' : 'again');
-            recordAnswer(ctx.state, 'vocab', ok);
-            logDay(ctx.state, { v: 1 });
-            ctx.save();
-            setTimeout(() => { i += 1; saveAt(i); showWeek(); }, ok ? 450 : 900);
-          }
-        }, [option]));
+      body.appendChild(el('p', { class: 'card-sub', text: 'اكتب الكلمة بالإنجليزي.' }));
+      const input = el('input', {
+        class: 'nb-textarea', dir: 'ltr', placeholder: 'English word',
+        autocapitalize: 'off', autocomplete: 'off', spellcheck: 'false',
+        style: 'min-height:0;height:56px;margin-top:var(--s3)'
       });
-      body.appendChild(grid);
+      const actions = el('div', { class: 'stack' });
+      let attempts = 0;
+      let done = false;
+      const settle = (ok, quality, category) => {
+        if (done) return;
+        done = true;
+        if (ok) hits += 1;
+        const rec = ctx.state.srs[w.id] || newRecord();
+        ctx.state.srs[w.id] = grade(rec, quality);
+        recordAnswer(ctx.state, 'vocab', ok);
+        logDay(ctx.state, { v: 1 });
+        if (!ok) recordMistake(ctx, w, 'meaning', category);
+        ctx.save();
+        setTimeout(() => { i += 1; saveAt(i); showWeek(); }, ok ? 450 : 1000);
+      };
+      const drawActions = () => {
+        clear(actions);
+        actions.appendChild(el('button', {
+          class: 'btn btn-primary btn-block',
+          onclick: () => {
+            const verdict = classify(input.value, [w.en], ['spelling']);
+            attempts += 1;
+            if (verdict.ok) { settle(true, attempts === 1 ? 'good' : 'hard'); return; }
+            if (attempts === 1) {
+              actions.appendChild(el('p', { class: 'pill', text: explainError(verdict.category, w.en) }));
+              actions.appendChild(el('p', { class: 'card-sub', text: `أول حرف: ${w.en.charAt(0)} · عدد الحروف: ${w.en.length}` }));
+              input.focus();
+              return;
+            }
+            actions.appendChild(el('p', { class: 'card-sub', text: `الصح: ${w.en}` }));
+            const grid = el('div', { class: 'answer-grid' });
+            shuffle([w.en, ...shuffle(weekWords.filter((o) => o.id !== w.id)).slice(0, 2).map((o) => o.en)]).forEach((option) => {
+              grid.appendChild(el('button', { class: 'answer', dir: 'ltr', onclick: () => settle(false, 'again', verdict.category) }, [option]));
+            });
+            actions.appendChild(grid);
+          }
+        }, ['تحقق']));
+      };
+      drawActions();
+      input.addEventListener('keydown', (e) => { if (e.key === 'Enter') actions.querySelector('.btn-primary')?.click(); });
+      body.appendChild(input);
+      body.appendChild(actions);
       body.appendChild(el('button', { class: 'btn btn-ghost btn-block', onclick: () => { i += 1; saveAt(i); showWeek(); } }, ['تخطي']));
     }
     showWeek();
@@ -720,6 +746,27 @@ function recordGrammarMistake(ctx, row) {
   list.unshift({ kind: 'grammar', q: row.q, answer: row.answer, options: row.options, chosen: row.chosen, at: Date.now() });
   if (list.length > 200) list.length = 200;
   ctx.save();
+}
+
+/* Grammar used to be tested and then forgotten: the only trace of a lesson was a task flag and,
+   if he got one wrong, a row in the mistake bank. A lesson he finished now enters the same review
+   schedule as the words, so the structure comes back at +1, +3 and +7 days. */
+function scheduleGrammar(ctx, day) {
+  if (!day || !day.lesson || !day.lesson.id) return;
+  const state = ctx.state;
+  if (!state.objectives || typeof state.objectives !== 'object') state.objectives = {};
+  const id = `obj.${day.lesson.id}`;
+  if (state.objectives[id]) return;
+  const today = Math.floor(Date.now() / 86400000);
+  state.objectives[id] = {
+    offsets: [1, 3, 7],
+    step: 0,
+    nextDueDay: today + 1,
+    at: Date.now(),
+    kind: 'grammar',
+    label: day.lesson.title,
+    unitId: `w${day.week}d${day.n}`
+  };
 }
 
 function recordMistake(ctx, word, kind, category) {

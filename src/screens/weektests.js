@@ -3,6 +3,7 @@
    week screen, so he can see where he stands without a history nobody asked for. */
 import { el, clear, toast, fmt, icon } from '../ui.js';
 import * as audio from '../audio.js';
+import { classify, explainError } from '../feedback.js';
 
 const PASS = 70;
 
@@ -40,13 +41,26 @@ export function buildWeekTest(course, weekNumber) {
   week.days.forEach((day) => {
     if (day.lesson && Array.isArray(day.lesson.exercises)) exercises.push(...day.lesson.exercises);
   });
-  shuffle(exercises).slice(0, 8).forEach((ex) => {
+  shuffle(exercises).slice(0, 6).forEach((ex) => {
     if (!ex || !ex.sentence || !Array.isArray(ex.options) || ex.options.length < 2) return;
     questions.push({
       prompt: ex.sentence,
       options: shuffle(ex.options.slice(0, 3)),
       answer: ex.answer,
       ltr: true
+    });
+  });
+
+  /* Four items have to be produced, not picked: a test that can be passed by recognition
+     alone does not say whether he can use the week's language. */
+  shuffle(pool).slice(0, 4).forEach((w) => {
+    if (!w.en || !w.ar) return;
+    questions.push({
+      prompt: `اكتب الكلمة الإنجليزي لـ: ${w.ar}`,
+      typed: true,
+      answer: w.en,
+      accepted: [w.en],
+      word: w
     });
   });
 
@@ -116,6 +130,41 @@ export function weekTestScreen(ctx, params) {
     let done = false;
     body.appendChild(el('p', { class: 'screen-sub', text: `${fmt.n(index + 1)} من ${fmt.n(questions.length)}` }));
     body.appendChild(el('p', { class: 'card-title', dir: q.ltr ? 'ltr' : 'auto', text: q.prompt }));
+
+    if (q.typed) {
+      const input = el('input', {
+        class: 'nb-textarea', dir: 'ltr', placeholder: 'English word',
+        autocapitalize: 'off', autocomplete: 'off', spellcheck: 'false',
+        style: 'min-height:0;height:56px;margin-top:var(--s3)'
+      });
+      let attempts = 0;
+      const check = () => {
+        if (done) return;
+        const verdict = classify(input.value, [...(q.accepted || []), q.answer], ['spelling']);
+        attempts += 1;
+        if (verdict.ok) {
+          done = true;
+          correct += 1;
+          feedback.appendChild(el('p', { class: 'pill good', style: 'width: fit-content', text: 'صح' }));
+          feedback.appendChild(el('button', { class: 'btn btn-primary btn-block', onclick: () => { index += 1; draw(); } }, [index + 1 >= questions.length ? 'شوف نتيجتك' : 'التالي']));
+          return;
+        }
+        if (attempts === 1) {
+          feedback.appendChild(el('p', { class: 'pill', style: 'width: fit-content', text: explainError(verdict.category, q.answer) }));
+          input.focus();
+          return;
+        }
+        done = true;
+        feedback.appendChild(el('p', { class: 'pill', style: 'width: fit-content', text: `الصح: ${q.answer}` }));
+        feedback.appendChild(el('button', { class: 'btn btn-primary btn-block', onclick: () => { index += 1; draw(); } }, [index + 1 >= questions.length ? 'شوف نتيجتك' : 'التالي']));
+      };
+      input.addEventListener('keydown', (e) => { if (e.key === 'Enter') check(); });
+      body.appendChild(input);
+      body.appendChild(el('button', { class: 'btn btn-primary btn-block', style: 'margin-top: var(--s2)', onclick: check }, ['تحقق']));
+      body.appendChild(feedback);
+      return;
+    }
+
     shuffle(q.options).forEach((option) => {
       grid.appendChild(el('button', {
         class: 'answer',
@@ -126,7 +175,7 @@ export function weekTestScreen(ctx, params) {
           if (ok) correct += 1;
           e.currentTarget.classList.add(ok ? 'ok' : 'no');
           if (!ok) [...grid.children].forEach((b) => { if (b.textContent === q.answer) b.classList.add('ok'); });
-          feedback.appendChild(el('p', { class: ok ? 'pill good' : 'pill', style: 'width: fit-content', text: ok ? 'صح' : `لأ، الصح: ${q.answer}` }));
+          feedback.appendChild(el('p', { class: ok ? 'pill good' : 'pill', style: 'width: fit-content', text: ok ? 'صح' : explainError(classify(option, [q.answer], ['article', 'verb-form', 'agreement', 'plural']).category, q.answer) }));
           feedback.appendChild(el('button', {
             class: 'btn btn-primary btn-block',
             onclick: () => { index += 1; draw(); }
