@@ -33,6 +33,8 @@ const ASSETS = [
   'src/screens/chant.js',
   'src/screens/stories.js',
   'src/screens/words.js',
+  'src/screens/onboard.js',
+  'src/screens/weektests.js',
   'src/speech.js',
   'src/screens/tasks.js',
   'src/screens/extra.js'
