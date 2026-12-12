@@ -88,7 +88,7 @@ export function drillScreen(ctx) {
         el('span', { class: 'rowitem-main' }, [el('b', { dir: 'ltr', text: x.word.en }), el('small', { text: x.word.ar })]),
         el('span', { class: 'pill', text: `${fmt.n(x.score)} / 100` })
       ]))),
-      el('button', { class: 'btn btn-primary btn-block', onclick: () => ctx.go(`#/session/speak/ww${day.week}d${day.n}`) }, ['عيد النطق'])
+      el('button', { class: 'btn btn-primary btn-block', onclick: () => ctx.go(`#/session/speak/w${day.week}d${day.n}`) }, ['عيد النطق'])
     ]));
   }
 

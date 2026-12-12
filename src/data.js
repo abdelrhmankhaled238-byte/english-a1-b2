@@ -126,6 +126,13 @@ export function buildCourse(rawWeeks) {
   return { weeks, words, lessons, days: allDays, weekCount: weeks.length, wordCount: Object.keys(words).length };
 }
 
+/* Route week segment: accepts "w5" (the canonical form) or a bare "5". A bare Number()
+   of "w5" is NaN, which used to pin these screens to week 1. */
+export function weekNo(param, fallback = 1) {
+  const m = /^w?(\d+)$/.exec(String(param == null ? '' : param));
+  return m ? Number(m[1]) : fallback;
+}
+
 export function dayKey(day) {
   return `w${day.week}d${day.n}`;
 }

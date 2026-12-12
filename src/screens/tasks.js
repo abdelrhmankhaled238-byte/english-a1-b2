@@ -4,6 +4,7 @@ import { el, clear, toast, fmt, icon } from '../ui.js';
 import { grade, newRecord } from '../srs.js';
 import { markDone } from '../plan.js';
 import * as audio from '../audio.js';
+import { weekNo as parseWeek } from '../data.js';
 
 const voice = (ctx) => ctx.state.voice || 'f';
 
@@ -36,7 +37,7 @@ function header(ctx, title, sub, back) {
 
 /* ---------------- reading ---------------- */
 export function readingScreen(ctx, params) {
-  const weekNo = Number(params && params[0]) || 1;
+  const weekNo = parseWeek(params && params[0]);
   const week = ctx.course.weeks[weekNo - 1] || ctx.course.weeks[0];
   const reading = week.reading;
   const host = el('div', { class: 'stack' });
@@ -105,7 +106,7 @@ export function readingScreen(ctx, params) {
 
 /* ---------------- writing ---------------- */
 export function writingScreen(ctx, params) {
-  const weekNo = Number(params && params[0]) || 1;
+  const weekNo = parseWeek(params && params[0]);
   const week = ctx.course.weeks[weekNo - 1] || ctx.course.weeks[0];
   const raw = week.write;
   const prompt = Array.isArray(raw) ? raw[0] : String(raw || '').split('|')[0];
@@ -153,7 +154,7 @@ export function writingScreen(ctx, params) {
 
 /* ---------------- sentence ordering ---------------- */
 export function orderScreen(ctx, params) {
-  const weekNo = Number(params && params[0]) || 1;
+  const weekNo = parseWeek(params && params[0]);
   const week = ctx.course.weeks[weekNo - 1] || ctx.course.weeks[0];
   const items = week.words.slice(0, 4).map((id) => ctx.course.words[id]).filter(Boolean);
   const host = el('div', { class: 'stack' });

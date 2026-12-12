@@ -1,6 +1,6 @@
 /* Offline support. The shell and the whole course are precached on install; audio is cached
    the first time it is played, so a lesson he has heard keeps working with no network. */
-const VERSION = 'b3-2026-12-12e';
+const VERSION = 'b3-202612121346';
 const SHELL = 'shell-' + VERSION;
 const AUDIO = 'audio-v1';
 const ASSETS = [
@@ -32,7 +32,10 @@ const ASSETS = [
   'src/screens/account.js',
   'src/screens/chant.js',
   'src/screens/stories.js',
-  'src/screens/words.js'
+  'src/screens/words.js',
+  'src/speech.js',
+  'src/screens/tasks.js',
+  'src/screens/extra.js'
 ];
 
 self.addEventListener('install', (event) => {
@@ -70,18 +73,25 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  event.respondWith(
-    caches.match(request).then((hit) => {
-      if (hit) {
-        fetch(request).then((fresh) => {
-          if (fresh.ok) caches.open(SHELL).then((cache) => cache.put(request, fresh));
-        }).catch(() => {});
-        return hit;
-      }
-      return fetch(request).then((response) => {
-        if (response.ok) caches.open(SHELL).then((cache) => cache.put(request, response.clone()));
-        return response;
-      }).catch(() => caches.match('index.html'));
-    })
-  );
+  const code = /\.(?:js|css|html|json)$/.test(url.pathname) || url.pathname.endsWith('/');
+  event.respondWith(code ? networkFirst(request) : staleWhileRevalidate(request));
 });
+
+/* Code goes to the network first, so a deploy lands on the next load; the cache is the
+   offline fallback. Data files and images stay cache-first and refresh in the background. */
+function networkFirst(request) {
+  return fetch(request).then((response) => {
+    if (response && response.ok) caches.open(SHELL).then((cache) => cache.put(request, response.clone()));
+    return response;
+  }).catch(() => caches.match(request).then((hit) => hit || caches.match('index.html')));
+}
+
+function staleWhileRevalidate(request) {
+  return caches.match(request).then((hit) => {
+    const fresh = fetch(request).then((response) => {
+      if (response && response.ok) caches.open(SHELL).then((cache) => cache.put(request, response.clone()));
+      return response;
+    }).catch(() => null);
+    return hit || fresh.then((r) => r || new Response('', { status: 504 }));
+  });
+}

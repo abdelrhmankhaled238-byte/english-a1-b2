@@ -2,9 +2,10 @@
    on the syllable. Everything here is generated or ours; nothing is licensed. */
 import { el, clear, toast, fmt, icon } from '../ui.js';
 import { Chant } from '../chant.js';
+import { weekNo as parseWeek } from '../data.js';
 
 export function chantScreen(ctx, params) {
-  const weekNo = Number(params && params[0]) || 1;
+  const weekNo = parseWeek(params && params[0]);
   const week = ctx.course.weeks[weekNo - 1] || ctx.course.weeks[0];
   const words = week.words.map((id) => ctx.course.words[id]).filter(Boolean).slice(0, 8);
 

@@ -71,7 +71,7 @@ function screenFor({ head, rest }) {
 
 function tabFor(head) {
   if (head === 'day' || head === 'learn') return 'learn';
-  if (['session', 'chant', 'reading', 'writing', 'order', 'sounds', 'level', 'real', 'stories', 'scenes', 'songs', 'words'].includes(head)) return 'drill';
+  if (['session', 'chant', 'reading', 'writing', 'order', 'sounds', 'level', 'real', 'stories', 'scenes', 'songs', 'words', 'notebook'].includes(head)) return 'drill';
   return TABS.some((t) => t.id === head) ? head : 'today';
 }
 
@@ -162,6 +162,15 @@ boot();
 
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => {
-    navigator.serviceWorker.register('sw.js').catch(() => {});
+    navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' })
+      .then((reg) => { reg.update().catch(() => {}); })
+      .catch(() => {});
+  });
+  /* A new worker taking over means new code is live; load the page once so it is used. */
+  let reloaded = false;
+  navigator.serviceWorker.addEventListener('controllerchange', () => {
+    if (reloaded) return;
+    reloaded = true;
+    location.reload();
   });
 }
