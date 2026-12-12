@@ -43,6 +43,7 @@ export function notebookScreen(ctx) {
   }, ['احفظ الجملة']);
 
   host.appendChild(el('div', { class: 'card stack' }, [prompt, input, save]));
+  host.appendChild(el('button', { class: 'btn btn-block', onclick: () => ctx.go('#/diary') }, ['اكتب بالعربي الأول (يومياتي)']));
 
   if (due.length) {
     host.appendChild(el('div', { class: 'card stack' }, [
