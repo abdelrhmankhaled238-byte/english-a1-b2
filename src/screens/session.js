@@ -6,6 +6,7 @@ import { markDone, advanceIfDone, currentDay } from '../plan.js';
 import * as audio from '../audio.js';
 import { listen, score as scoreSpeech, band, supported as micSupported } from '../speech.js';
 import { recordAnswer, logDay, TASK_MINUTES } from '../stats.js';
+import { classify, explainError } from '../feedback.js';
 
 const GRADES = [
   { id: 'again', label: 'مش فاهم', hint: 'هترجع بكرة' },
@@ -116,32 +117,60 @@ export function sessionScreen(ctx, params) {
       setProgress(i, due.length);
       clear(body);
       body.appendChild(el('div', { class: 'word-card' }, [
-        el('p', { class: 'word-en', text: w.en }),
-        el('button', { class: 'btn', onclick: () => audio.play(w.en, { voice }) }, [icon('speaker'), ' اسمع'])
+        el('p', { class: 'word-ar', text: w.ar }),
+        el('p', { class: 'word-hint', text: 'اكتب الكلمة بالإنجليزي' })
       ]));
-      body.appendChild(el('p', { class: 'card-sub', text: 'إيه معنى الكلمة دي؟' }));
-      const others = shuffle(pool.filter((o) => o.ar !== w.ar)).slice(0, 2).map((o) => o.ar);
-      const options = shuffle([w.ar, ...others]);
-      const grid = el('div', { class: 'answer-grid' });
-      let done = false;
-      options.forEach((option) => {
-        grid.appendChild(el('button', {
-          class: 'answer',
-          onclick: (e) => {
-            if (done) return;
-            done = true;
-            const ok = option === w.ar;
-            if (ok) correct += 1;
-            e.currentTarget.classList.add(ok ? 'ok' : 'no');
-            if (!ok) [...grid.children].forEach((b) => { if (b.textContent === w.ar) b.classList.add('ok'); });
-            const rec = ctx.state.srs[w.id] || newRecord();
-            ctx.state.srs[w.id] = grade(rec, ok ? 'good' : 'again');
-            ctx.save();
-            setTimeout(() => { i += 1; saveAt(i); show(); }, ok ? 550 : 1500);
-          }
-        }, [option]));
+      body.appendChild(el('p', { class: 'card-sub', text: 'اكتب الكلمة بالإنجليزي. المراجعة بالإنتاج بتثبّت أكتر من إنك تختار من اختيارات.' }));
+      const input = el('input', {
+        class: 'nb-textarea', dir: 'ltr', placeholder: 'English word',
+        autocapitalize: 'off', autocomplete: 'off', spellcheck: 'false',
+        style: 'min-height:0;height:56px;margin-top:var(--s2)'
       });
-      body.appendChild(grid);
+      const actions = el('div', { class: 'stack' });
+      let attempts = 0;
+      let done = false;
+      const settle = (ok, quality, category) => {
+        if (done) return;
+        done = true;
+        const rec = ctx.state.srs[w.id] || newRecord();
+        ctx.state.srs[w.id] = grade(rec, quality);
+        recordAnswer(ctx.state, 'vocab', ok);
+        logDay(ctx.state, { v: 1 });
+        if (!ok) recordMistake(ctx, w, 'meaning', category);
+        ctx.save();
+        setTimeout(() => { i += 1; saveAt(i); show(); }, ok ? 550 : 1400);
+      };
+      const drawActions = () => {
+        clear(actions);
+        actions.appendChild(el('button', {
+          class: 'btn btn-primary btn-block',
+          onclick: () => {
+            const verdict = classify(input.value, [w.en], ['spelling']);
+            attempts += 1;
+            if (verdict.ok) {
+              if (attempts === 1) correct += 1;
+              settle(true, attempts === 1 ? 'good' : 'hard');
+              return;
+            }
+            if (attempts === 1) {
+              actions.appendChild(el('p', { class: 'pill', text: explainError(verdict.category, w.en) }));
+              actions.appendChild(el('p', { class: 'card-sub', text: `أول حرف: ${w.en.charAt(0)} · عدد الحروف: ${w.en.length}` }));
+              input.focus();
+              return;
+            }
+            actions.appendChild(el('p', { class: 'card-sub', text: `الصح: ${w.en}. الكلمة دي هترجعلك بكرة.` }));
+            const grid = el('div', { class: 'answer-grid' });
+            shuffle([w.en, ...shuffle(pool.filter((o) => o.en !== w.en)).slice(0, 2).map((o) => o.en)]).forEach((option) => {
+              grid.appendChild(el('button', { class: 'answer', dir: 'ltr', onclick: () => settle(false, 'again', verdict.category) }, [option]));
+            });
+            actions.appendChild(grid);
+          }
+        }, ['تحقق']));
+      };
+      drawActions();
+      input.addEventListener('keydown', (e) => { if (e.key === 'Enter') actions.querySelector('.btn-primary')?.click(); });
+      body.appendChild(input);
+      body.appendChild(actions);
       host.appendChild(body);
     };
     show();
@@ -278,7 +307,7 @@ export function sessionScreen(ctx, params) {
             e.currentTarget.classList.add(ok ? 'ok' : 'no');
             if (!ok) {
               [...grid.children].forEach((b) => { if (b.textContent === q.answer) b.classList.add('ok'); });
-              if (q.word) recordMistake(ctx, q.word, 'meaning');
+              if (q.word) recordMistake(ctx, q.word, 'meaning', classify(option, [q.answer], ['spelling']).category);
               else if (kind === 'grammar') {
                 /* a grammar error was thrown away before this: bank the sentence, the right
                    answer, the options and what he picked, so it can be asked again */
@@ -291,23 +320,24 @@ export function sessionScreen(ctx, params) {
             }
             recordAnswer(ctx.state, kind === 'grammar' ? 'grammar' : 'vocab', ok);
             ctx.save();
-            showFeedback(ok);
+            showFeedback(ok, option);
             next.classList.remove('is-hidden');
             next.textContent = i + 1 >= questions.length ? 'خلصت' : 'التالي';
           }
         }, [option]));
       });
 
-      /* a wrong answer must say what the right one is, in Arabic, and let him hear it again */
-      function showFeedback(ok) {
+      /* a wrong answer must say WHY it is wrong, in Arabic, and let him hear it again */
+      function showFeedback(ok, chosen) {
         const spoken = q.word ? q.word.en : q.prompt;
+        const verdict = ok ? null : classify(chosen || '', [q.answer], q.word ? ['spelling'] : ['article', 'verb-form', 'agreement', 'plural']);
+        const why = ok ? '' : explainError(verdict.category, q.answer);
         const card = el('div', { class: 'card stack', style: 'gap: var(--s2); margin-top: var(--s3)' }, [
           el('p', { class: 'card-title', text: ok ? 'صح' : 'مش صح' }),
           ok
             ? el('p', { class: 'card-sub', text: q.word ? `${q.word.en} يعني «${q.word.ar}»` : `الإجابة: ${q.answer}` })
-            : el('p', { class: 'card-sub', text: q.word
-                ? `الصح: ${q.answer}، ومعناها «${q.word.ar}». الكلمة دي هترجعلك تاني في المراجعة.`
-                : `الصح: ${q.answer}. اقرا الجملة كاملة بالصح.` }),
+            : el('p', { class: 'card-sub', text: why }),
+          !ok && q.word ? el('p', { class: 'card-sub', text: `ومعناها «${q.word.ar}»، وهترجعلك تاني في المراجعة.` }) : null,
           el('button', { class: 'btn btn-ghost', style: 'justify-content:flex-start', onclick: () => audio.play(spoken, { voice }) }, [icon('speaker'), ' اسمعها تاني'])
         ]);
         body.appendChild(card);
@@ -329,9 +359,9 @@ export function sessionScreen(ctx, params) {
         if (q.word) {
           const rec = ctx.state.srs[q.word.id] || newRecord();
           ctx.state.srs[q.word.id] = grade(rec, 'again');
-          recordMistake(ctx, q.word, 'meaning');
+          recordMistake(ctx, q.word, 'meaning', 'meaning');
         }
-        showFeedback(false);
+        showFeedback(false, '');
         next.classList.remove('is-hidden');
         next.textContent = i + 1 >= questions.length ? 'خلصت' : 'التالي';
       };
@@ -692,9 +722,9 @@ function recordGrammarMistake(ctx, row) {
   ctx.save();
 }
 
-function recordMistake(ctx, word, kind) {
+function recordMistake(ctx, word, kind, category) {
   const list = ctx.state.mistakes || (ctx.state.mistakes = []);
-  list.unshift({ w: word.id, en: word.en, ar: word.ar, kind, at: Date.now() });
+  list.unshift({ w: word.id, en: word.en, ar: word.ar, kind, category: category || null, at: Date.now() });
   if (list.length > 200) list.length = 200;
   ctx.save();
 }
