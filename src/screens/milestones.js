@@ -24,7 +24,9 @@ export function milestonesScreen(ctx) {
       el('span', { class: 'pill' }, [ratio(level.into, level.size)])
     ]),
     el('div', { class: 'meter' }, [el('i', { style: `width: ${fmt.pct(level.into, level.size)}%` })]),
-    el('p', { class: 'card-sub', text: `إجمالي ${fmt.n(minutes)} دقيقة مهام من أول ما بدأت.` })
+    el('p', { class: 'card-sub', text: minutes
+      ? `إجمالي ${fmt.n(minutes)} دقيقة مهام من أول ما بدأت.`
+      : 'الدقايق بتتحسب من دلوقتي ورايح. الأيام اللي جت من النسخة القديمة محفوظة بنقطها بس.' })
   ]));
 
   host.appendChild(el('div', { class: 'card stack' }, [

@@ -176,8 +176,12 @@ export function weeklyReport(state) {
   const best = [...skills].sort((a, b) => b.acc - a.acc)[0] || null;
   const worst = [...skills].sort((a, b) => a.acc - b.acc)[0] || null;
   const lines = [];
-  if (!week.n) {
+  if (!week.n && !week.x && !week.active) {
     lines.push('الأسبوع ده مفيش مهام متسجلة. ابدأ بمهمة واحدة النهارده وخلاص.');
+  } else if (!week.n) {
+    /* days that came from the old app carry points and no task counts: say that, do not
+       pretend the week was empty */
+    lines.push(`الأسبوع ده كنت بتتعلم ${week.active} ${week.active === 1 ? 'يوم' : 'أيام'} وجمعت ${week.x} نقطة. تفاصيل المهام بتتسجل من دلوقتي ورايح.`);
   } else {
     lines.push(`الأسبوع ده خلصت ${week.n} مهمة في ${Math.round(week.t)} دقيقة، وراجعت ${week.v} كلمة.`);
     if (best && best.acc >= 0.7) lines.push(`أحسن مهارة عندك دلوقتي: ${skillName(best.skill)} (${Math.round(best.acc * 100)}% صح).`);

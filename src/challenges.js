@@ -41,7 +41,9 @@ export function challenges(state, course) {
   const month = lastDays(state, 30);
   const counts = srsCounts(state);
   const conv = Object.keys(state.real || {}).filter((id) => id.startsWith('sc-') && state.real[id]).length;
-  const C = (id, ar, have, need, period) => ({ id, ar, have: Math.min(have, need), need, done: have >= need, period });
+    /* the labels carry Arabic-Indic digits while the ratios are Western; one system everywhere */
+  const toWestern = (text) => String(text).replace(/[\u0660-\u0669]/g, (d) => String(d.charCodeAt(0) - 0x0660));
+  const C = (id, ar, have, need, period) => ({ id, ar: toWestern(ar), have: Math.min(have, need), need, done: have >= need, period });
   return [
     C('d1', 'راجع ١٠ كلمات النهارده', today.v || 0, 10, 'day'),
     C('d2', 'صحّح ٣ غلطات من بنك الغلطات', today.m || 0, 3, 'day'),

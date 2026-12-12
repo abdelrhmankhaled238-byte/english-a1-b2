@@ -43,6 +43,61 @@ export function blankState() {
 }
 
 /* Old day numbers are epoch days; anything bigger is already a timestamp. */
+
+/* The old app's mistakes were {k, q, o, i, a, n, d, w}: a question, its options, the answer
+   index, the answer, a count and a date. The new bank reads {kind, q, answer, options,
+   chosen}. Copying the old rows verbatim left every field undefined, so the bank asked an
+   empty question with no right answer and could never be cleared. */
+export function normalizeMistakes(rows) {
+  if (!Array.isArray(rows)) return [];
+  return rows
+    .map((m) => {
+      if (!m || typeof m !== 'object') return null;
+      /* already in the new shape */
+      if (typeof m.q === 'string' && typeof m.answer === 'string') {
+        return { ...m, kind: m.kind || 'grammar' };
+      }
+      const options = Array.isArray(m.o) ? m.o.filter((x) => typeof x === 'string') : [];
+      const answer = typeof m.a === 'string' ? m.a : (options[Number(m.i)] || '');
+      const question = typeof m.q === 'string' ? m.q : '';
+      if (!question || !answer) return null;
+      const chosen = options[Number(m.i)] && options[Number(m.i)] !== answer ? options[Number(m.i)] : '';
+      return {
+        kind: m.k === 'grammar' ? 'grammar' : 'meaning',
+        q: question,
+        answer,
+        options,
+        chosen,
+        w: typeof m.w === 'string' ? m.w : undefined,
+        n: Number(m.n) || 1,
+        at: m.d ? (Number.isFinite(Date.parse(m.d)) ? Date.parse(m.d) : Date.now()) : Date.now()
+      };
+    })
+    .filter(Boolean);
+}
+
+/* Points were always kept per day in state.days; the log is the richer record the report
+   reads. A state that came from the old app has days and no log, which made the report say
+   "nothing this week" while تقدمي showed bars. Backfill the log from the days so every screen
+   agrees on one history. */
+export function backfillLog(state) {
+  if (!state) return 0;
+  if (!state.log || typeof state.log !== 'object') state.log = {};
+  const days = state.days || {};
+  let added = 0;
+  Object.keys(days).forEach((key) => {
+    const points = Number(days[key]) || 0;
+    if (!points) return;
+    if (state.log[key]) {
+      if (!Number(state.log[key].x)) state.log[key].x = points;
+      return;
+    }
+    state.log[key] = { v: 0, x: points, n: 0, t: 0, l: 0, s: 0, m: 0 };
+    added += 1;
+  });
+  return added;
+}
+
 export function oldDueToDate(d) {
   const n = Number(d) || 0;
   return n > 1e11 ? n : n * 86400000;
@@ -95,7 +150,7 @@ export function migrate(oldProg, oldSrs, oldMis, oldLog, oldReal, now = Date.now
   state.srs = srs;
 
   const mis = oldMis && Array.isArray(oldMis.e) ? oldMis.e : [];
-  state.mistakes = mis.filter((m) => m && typeof m === 'object').map((m) => ({ ...m }));
+  state.mistakes = normalizeMistakes(mis);
   state.log = oldLog && typeof oldLog === 'object' ? { ...oldLog } : {};
   state.real = oldReal && typeof oldReal === 'object' ? { ...oldReal } : {};
   /* the placement estimate the old app stored, so he is not asked to place again */
@@ -110,6 +165,7 @@ export function migrate(oldProg, oldSrs, oldMis, oldLog, oldReal, now = Date.now
         : { id: 'old' + i, en: entry.en || entry.text || '', at: entry.at || Date.now(), dueAt: Date.now(), interval: 1 }))
       .filter((c) => c.en);
   }
+  backfillLog(state);
   return state;
 }
 
@@ -211,7 +267,12 @@ export function load() {
   const saved = read(STATE_KEY, null);
   /* a blank state written before the old data was seen must not block the migration */
   if (saved && saved.v === 1 && !(isEmpty(saved) && hasOldData())) {
-    if (repairSrs(saved)) save(saved);
+    let changed = repairSrs(saved) > 0;
+    if (backfillLog(saved)) changed = true;
+    const fixedMistakes = normalizeMistakes(saved.mistakes || []);
+    if (fixedMistakes.length !== (saved.mistakes || []).length) { saved.mistakes = fixedMistakes; changed = true; }
+    else if (JSON.stringify(fixedMistakes) !== JSON.stringify(saved.mistakes || [])) { saved.mistakes = fixedMistakes; changed = true; }
+    if (changed) save(saved);
     return saved;
   }
   if (hasOldData()) {
