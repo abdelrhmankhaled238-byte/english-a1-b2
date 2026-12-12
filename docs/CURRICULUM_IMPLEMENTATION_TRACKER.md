@@ -112,8 +112,29 @@ Ordered by the audit's severity, not by ease:
       guided production, active retrieval by typing, a discussion task, writing assessed against a
       rubric, and a mastery check. Files: `content/units/w1u1..w1u7.json`. The day screen offers the
       day's own unit by name (`وحدة يوم N`), so it sits in his flow instead of behind the plan tab.
-- [ ] Weeks 2-9: same treatment, seven units per week (52 units left). Each week follows the grammar
-      spine in the CEFR map and the words already in `weeks.json` for that day.
+- [x] **Weeks 2-9 are rebuilt at the same standard** (commit 471c8e1): 56 units, `content/units/w2u1` …
+      `w9u7`, seven per week, one per day, built from that day's own words and recorded example
+      sentences plus one authored grammar point, discussion prompts and a writing task each. 82
+      activities per week across the ten stages. `src/units.js` now holds one list of every unit, so
+      the plan screen (`UNITS_BY_WEEK`) and the day screen (`UNITS_BY_DAY`) both read it instead of
+      keeping a hard-coded map, and `sw.js` precaches all 66 unit files.
+      Content defect found and fixed in the same pass: two generated build items (`w6u6.s8.a5`,
+      `w8u7.s4.a2`) asked for a sentence containing a year that was not among their tiles, so they
+      could not be completed. Every build item in all 66 units is now checked so its answer can be
+      assembled from its own tiles.
+      Verified by scripted walk-through: w2u1, w4u1, w6u4, w8u3, w8u7, w9u7 each reached the end
+      card with every answer accepted and the rubric shown; week 2 and week 5 list seven unit cards;
+      the day card reads `وحدة يوم 29 · الصحة والأكل والمقارنة · يوم 1` on week 5 day 1.
+- [x] **Second question bank per objective, first pass** (commit 0409935): a failed mastery check no
+      longer re-asks the identical item. On retry the engine swaps in a different item for the same
+      objective, drawn from the practice already in that unit (`swapMasteryItems` in
+      `src/screens/unit.js`), the button says `راجع وأعد الاختبار بأسئلة تانية`, and a short notice says
+      the second attempt uses different questions on the same points. Coverage measured: 331 of 335
+      mastery items have a different item available for their objective. Verified on `w2u1`: the retry
+      replaced four of the five items (`s5.a1`, `s5.a2`, `s4.a1`, `s4.a2` in place of `s8.a1`-`s8.a4`).
+- [ ] Second question bank, second pass: objectives whose unit holds fewer practice items than mastery
+      items still repeat one question (the fifth item in `w2u1` is the example). Fix is to author a
+      third item per objective, which is content work, not engine work.
 - [ ] Pre-A1 survival module (see map section 5).
 - [ ] Add the missing grammar spine items listed in the map (used to, purpose, so/such, too/enough,
       as...as, participle clauses, question tags, phrasal verbs).
