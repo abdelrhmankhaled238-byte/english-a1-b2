@@ -5,6 +5,7 @@ import { grade, newRecord, dueCards } from '../srs.js';
 import { markDone, advanceIfDone, currentDay } from '../plan.js';
 import * as audio from '../audio.js';
 import { listen, score as scoreSpeech, band, supported as micSupported } from '../speech.js';
+import { recordAnswer, logDay, TASK_MINUTES } from '../stats.js';
 
 const GRADES = [
   { id: 'again', label: 'مش فاهم', hint: 'هترجع بكرة' },
@@ -20,6 +21,9 @@ export function sessionScreen(ctx, params) {
   const voice = ctx.state.voice || 'f';
 
   const finish = (taskId, points) => {
+    logDay(ctx.state, { n: 1, x: points, t: TASK_MINUTES[kind] || 8 });
+    if (kind === 'listen') logDay(ctx.state, { l: 1 });
+    if (kind === 'speak') logDay(ctx.state, { s: 1 });
     if (day && taskId && markDone(ctx.state, day, taskId, points)) {
       ctx.state.xp = (ctx.state.xp || 0) + points;
       const key = new Date().toISOString().slice(0, 10);
@@ -188,6 +192,9 @@ export function sessionScreen(ctx, params) {
           onclick: () => {
             const rec = ctx.state.srs[w.id] || newRecord();
             ctx.state.srs[w.id] = grade(rec, g.id);
+            recordAnswer(ctx.state, 'vocab', g.id !== 'again');
+            logDay(ctx.state, { v: 1 });
+            ctx.save();
             i += 1;
             if (i >= words.length) finish(kind === 'review' ? null : 'words', 10);
             else show();
@@ -275,6 +282,8 @@ export function sessionScreen(ctx, params) {
               const rec = ctx.state.srs[q.word.id] || newRecord();
               ctx.state.srs[q.word.id] = grade(rec, ok ? 'good' : 'again');
             }
+            recordAnswer(ctx.state, kind === 'grammar' ? 'grammar' : 'vocab', ok);
+            ctx.save();
             showFeedback(ok);
             next.classList.remove('is-hidden');
             next.textContent = i + 1 >= questions.length ? 'خلصت' : 'التالي';
@@ -392,6 +401,8 @@ export function sessionScreen(ctx, params) {
               if (m.w && ctx.state.srs[m.w]) {
                 ctx.state.srs[m.w] = grade(ctx.state.srs[m.w], 'good');
               }
+              recordAnswer(ctx.state, m.kind === 'grammar' ? 'grammar' : 'vocab', true);
+              logDay(ctx.state, { m: 1 });
               ctx.save();
             }
             body.appendChild(el('p', { class: ok ? 'pill good' : 'pill', text: ok ? 'صح، خرجت من البنك' : `لسه غلط. الصح: ${answer}` }));
@@ -461,6 +472,9 @@ export function sessionScreen(ctx, params) {
             if (!ok) [...grid.children].forEach((b) => { if (b.textContent === w.en) b.classList.add('ok'); });
             const rec = ctx.state.srs[w.id] || newRecord();
             ctx.state.srs[w.id] = grade(rec, ok ? 'good' : 'again');
+            recordAnswer(ctx.state, 'vocab', ok);
+            logDay(ctx.state, { v: 1 });
+            ctx.save();
             setTimeout(() => { i += 1; showWeek(); }, ok ? 450 : 900);
           }
         }, [option]));
@@ -496,6 +510,9 @@ export function sessionScreen(ctx, params) {
           toast(ok ? 'صح، تمام' : `الجملة كانت: ${w.ex}`, 3200);
           const rec = ctx.state.srs[w.id] || newRecord();
           ctx.state.srs[w.id] = grade(rec, ok ? 'good' : 'again');
+          recordAnswer(ctx.state, 'listening', ok);
+          logDay(ctx.state, { v: 1 });
+          ctx.save();
           i += 1;
           show();
         }

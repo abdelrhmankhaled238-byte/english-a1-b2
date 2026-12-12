@@ -1,6 +1,7 @@
 import { el, fmt, ratio } from '../ui.js';
 import { status, dueCards } from '../srs.js';
 import { streakOf } from './today.js';
+import { skillStats, lastDays } from '../stats.js';
 
 export function progressScreen(ctx) {
   const { state, course } = ctx;
@@ -40,6 +41,26 @@ export function progressScreen(ctx) {
       style: `height: ${Math.round((d.xp / max) * 100)}%`,
       title: `${d.key}: ${d.xp}`
     })))
+  ]));
+
+  const skills = skillStats(state);
+  const week = lastDays(state, 7);
+  const SKILL_AR = { vocab: 'المفردات', grammar: 'القواعد', listening: 'الاستماع', speaking: 'الكلام', reading: 'القراءة', writing: 'الكتابة' };
+  host.appendChild(el('div', { class: 'card stack' }, [
+    el('div', { class: 'row-between' }, [
+      el('p', { class: 'card-title', text: 'مهاراتك' }),
+      el('span', { class: 'pill', text: week.n ? `${fmt.n(week.n)} مهمة الأسبوع ده` : 'لسه مفيش' })
+    ]),
+    ...skills.map((row) => el('div', { class: 'stack', style: 'gap: var(--s1)' }, [
+      el('div', { class: 'row-between' }, [
+        el('span', { class: 'card-sub', text: SKILL_AR[row.skill] }),
+        el('span', { class: 'pill' + (row.n >= 6 && row.acc >= 0.8 ? ' good' : '') }, [
+          row.n ? ratio(row.c, row.n) : el('span', { text: 'لسه' })
+        ])
+      ]),
+      el('div', { class: 'meter' }, [el('i', { style: `width: ${row.n ? fmt.pct(row.c, row.n) : 0}%` })])
+    ])),
+    el('p', { class: 'card-sub', text: week.active ? `${fmt.n(week.active)} يوم فيهم نشاط الأسبوع ده، و${fmt.n(week.t)} دقيقة مهام.` : 'لسه مفيش نشاط الأسبوع ده. أول مهمة تبدأ منها.' })
   ]));
 
   host.appendChild(el('div', { class: 'card stack' }, [
