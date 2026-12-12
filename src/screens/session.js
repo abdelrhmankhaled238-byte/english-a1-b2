@@ -61,12 +61,10 @@ export function sessionScreen(ctx, params) {
       : (day ? day.words.map((id) => ctx.course.words[id]).filter(Boolean) : []);
 
     if (!words.length) {
-      clear(host);
-      host.appendChild(el('div', { class: 'card' }, [
-        el('p', { class: 'card-title', text: 'مفيش كلمات مستنية مراجعة' }),
-        el('p', { class: 'card-sub', text: 'كمّل مهام النهارده الأول، وبعدها المراجعة هتبقى ليها حاجة.' }),
-        el('button', { class: 'btn btn-primary btn-block', style: 'margin-top: var(--s4)', onclick: () => ctx.go('#/today') }, ['رجوع'])
-      ]));
+      /* nothing due is not a screen: send him back to the tab he came from, with the
+         reason, instead of replacing the app with an empty card */
+      toast('مفيش كلمات مستنية مراجعة دلوقتي. كمّل مهام النهارده وهتلاقيها بكرة.');
+      ctx.go('#/drill');
       return host;
     }
 

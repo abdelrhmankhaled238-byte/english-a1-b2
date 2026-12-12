@@ -26,7 +26,11 @@ export function drillScreen(ctx) {
       ]),
       el('span', { class: 'pill' + (due ? ' good' : ''), text: fmt.n(due) })
     ]),
-    el('button', { class: 'btn btn-primary btn-block', disabled: !due, onclick: () => ctx.go('#/session/review') }, ['ابدأ المراجعة'])
+    el('button', {
+      class: 'btn btn-primary btn-block',
+      disabled: !due,
+      onclick: () => ctx.go('#/session/review')
+    }, [due ? 'ابدأ المراجعة' : 'مفيش كلمات مستنية — كمّل مهام النهارده'])
   ]));
 
   host.appendChild(el('div', { class: 'card stack' }, [
