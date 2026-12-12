@@ -84,6 +84,21 @@ const LEVELS = [
   { level: 'B2', day: 73 }
 ];
 
+/* one question per lesson across the course, so the test spans weeks 1 to 12 */
+export function levelQuestions(ctx) {
+  const pool = [];
+  [0, 2, 4, 6, 8, 10].forEach((wi) => {
+    const week = ctx.course.weeks[wi];
+    if (!week) return;
+    week.days.forEach((day) => {
+      if (day.lesson && day.lesson.exercises.length && pool.length < 12) pool.push(day.lesson.exercises[0]);
+    });
+  });
+  return pool.slice(0, 12);
+}
+
+function countQuestions(ctx) { return levelQuestions(ctx).length; }
+
 export function levelScreen(ctx) {
   const { state, course } = ctx;
   const host = el('div', { class: 'stack' });
@@ -100,17 +115,7 @@ export function levelScreen(ctx) {
     ]));
   }
 
-  const pool = [];
-  [0, 2, 5, 8, 11].forEach((wi) => {
-    const week = course.weeks[wi];
-    if (!week) return;
-    week.days.forEach((day) => {
-      if (day.lesson && day.lesson.exercises.length && pool.length < 12) {
-        pool.push(day.lesson.exercises[0]);
-      }
-    });
-  });
-  const questions = pool.slice(0, 12);
+  const questions = levelQuestions(ctx);
 
   const card = el('div', { class: 'card stack' });
   host.appendChild(card);
