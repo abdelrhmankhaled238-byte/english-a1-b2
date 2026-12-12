@@ -171,3 +171,6 @@ bdi.num { white-space: nowrap; }
 .grid28 { display: grid; grid-template-columns: repeat(14, 1fr); gap: 4px; }
 .grid28 > i { display: block; aspect-ratio: 1; border-radius: 4px; background: var(--surface-2); }
 .grid28 > i.on { background: var(--accent); }
+
+/* memory match: five pairs, two columns of cards */
+.match-grid { display: grid; grid-template-columns: 1fr 1fr; gap: var(--s2); margin-top: var(--s3); }

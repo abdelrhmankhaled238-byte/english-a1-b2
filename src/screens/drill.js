@@ -42,7 +42,10 @@ export function drillScreen(ctx) {
     el('div', { class: 'stack' }, [
       el('button', { class: 'btn btn-block', onclick: () => ctx.go(`#/session/exercise/w${day.week}d${day.n}`) }, ['تمرين كلمات اليوم']),
       el('button', { class: 'btn btn-block', onclick: () => ctx.go(`#/session/listen/w${day.week}d${day.n}`) }, ['استماع وإملاء']),
-      el('button', { class: 'btn btn-block', onclick: () => ctx.go(`#/session/speak/w${day.week}d${day.n}`) }, ['نطق: اسمع وكرر'])
+      el('button', { class: 'btn btn-block', onclick: () => ctx.go(`#/session/speak/w${day.week}d${day.n}`) }, ['نطق: اسمع وكرر']),
+      el('button', { class: 'btn btn-block', onclick: () => ctx.go('#/cloze') }, ['كمّل الجملة']),
+      el('button', { class: 'btn btn-block', onclick: () => ctx.go('#/match') }, ['لعب الذاكرة']),
+      el('button', { class: 'btn btn-block', onclick: () => ctx.go('#/builder') }, ['كوّن الكلمة'])
     ])
   ]));
 
