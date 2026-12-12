@@ -52,6 +52,68 @@
  "estimatedMinutes": 15,
  "stages": [
   {
+   "stage": "situation",
+   "title": "الموقف",
+   "scene": "بتسأل عن الأخبار",
+   "lines": [
+    {
+     "en": "Have you eaten yet?",
+     "ar": "أكلت لسه؟"
+    },
+    {
+     "en": "I have just arrived, so no.",
+     "ar": "أنا لسه واصل، فأكلت لأ."
+    },
+    {
+     "en": "Have you ever been to this restaurant?",
+     "ar": "روحت المطعم ده قبل كده؟"
+    },
+    {
+     "en": "Never. I have lived here since 2020, but I have never tried it.",
+     "ar": "ولا مرة. ساكن هنا من 2020، بس عمري ما جربته."
+    },
+    {
+     "en": "Have you finished the report?",
+     "ar": "خلصت التقرير؟"
+    },
+    {
+     "en": "Not yet. I have just started it.",
+     "ar": "لسه. لسه بدأته."
+    }
+   ],
+   "activities": [
+    {
+     "activityId": "w6u6.s2.a1",
+     "activityType": "pick",
+     "skill": "listening",
+     "objectiveId": "obj.w6.words6",
+     "prompt": "ساكن هنا من إمتى؟",
+     "options": [
+      "since 2020",
+      "for 2020 years",
+      "since 2002"
+     ],
+     "correctAnswers": [
+      "since 2020"
+     ],
+     "acceptedVariants": [],
+     "hints": [
+      "الجملة الرابعة فيها التاريخ."
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "اسمعه تاني، الإجابة في المحادثة."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": []
+    }
+   ]
+  },
+  {
    "stage": "retrieval",
    "title": "استرجاع",
    "activities": [

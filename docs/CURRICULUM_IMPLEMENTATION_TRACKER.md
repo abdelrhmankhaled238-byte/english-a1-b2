@@ -201,3 +201,22 @@ Ordered by the audit's severity, not by ease:
   by design, and must never show a fabricated score.
 - No frequency list is bundled, so vocabulary prioritisation cannot be validated offline.
 - Human educational review has not happened for any of this; the docs say so where it matters.
+
+## Scene authoring progress (restart here)
+
+Every unit is meant to open on an authored scene: six to eight lines, the day's own words, the
+week's target structure, Egyptian Arabic glosses, and one listening pick answered from the dialogue.
+
+| Week | Scenes done | Commits | Verified |
+| --- | --- | --- | --- |
+| 1 | all 7 days (original build) | 81f0bb7, 79b0936, fe4f25e | yes |
+| 2 | days 2-7 | abf505a | w2u4, w2u7 driven end to end |
+| 3 | days 2-7 | e7d7aa3 | w3u2, w3u5 driven end to end |
+| 4 | days 2-7 | 8e689a2 | w4u2, w4u6 driven end to end |
+| 5 | days 2-7 | 9cd7cff | w5u2, w5u7 driven end to end |
+| 6 | days 2-7 | 9cd7cff+ | w6u2, w6u6 driven end to end |
+| 7 | days 2-7 | 9cd7cff+ | w7u3, w7u7 driven end to end |
+| 8 | not started | - | - |
+| 9 | not started | - | - |
+
+Next unit to author: **w8u2**. Weeks 10-12 open on their reading stage by design, not on a scene.
