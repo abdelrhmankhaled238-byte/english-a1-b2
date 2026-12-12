@@ -7,7 +7,8 @@ import { tasksFor, isDone, dayDone, wordsInSchedule, currentDay } from '../plan.
 const UNITS = {
   1: [{ id: 'w1u4', title: 'اعرف نفسك وعرّف غيرك', sub: '14 دقيقة · a/an والجمع و this/these · بكتابة وكلام' }],
   10: [{ id: 'w10u1', title: 'قرار مهني: تاخد المخاطرة ولا لأ؟', sub: '22 دقيقة · نص B2 كامل + مناقشة + كتابة بتقييم' }],
-  11: [{ id: 'w11u1', title: 'خبر علمي: نصدّق إيه؟', sub: '20 دقيقة · نص B2 + أسئلة استنتاج + تقييم دراسة' }]
+  11: [{ id: 'w11u1', title: 'خبر علمي: نصدّق إيه؟', sub: '20 دقيقة · نص B2 + أسئلة استنتاج + تقييم دراسة' }],
+  12: [{ id: 'w12u1', title: 'مقابلة شغل: تتكلم عن نفسك بثقة', sub: '20 دقيقة · نص B2 + تأكيد وتعابير مركبة + عرض خبرة' }]
 };
 
 /* A week opens when he has finished three of the previous week's days, or scored 80 on its

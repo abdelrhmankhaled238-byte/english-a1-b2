@@ -1,0 +1,379 @@
+{
+  "unitId": "w12u1",
+  "contentVersion": 1,
+  "reviewStatus": "needs-human-review",
+  "level": "B2",
+  "week": 12,
+  "day": 1,
+  "title": "مقابلة شغل: تتكلم عن نفسك بثقة",
+  "communicativeObjective": "تعرض خبرتك في مقابلة: موقف، نتيجة، ودرس اتعلمته — بتعابير مركبة وتأكيد واضح",
+  "learningObjectives": [
+    { "id": "obj.b2.inversion", "ar": "التأكيد بالقلب: Never have I… / Not only did…", "skill": "grammar" },
+    { "id": "obj.b2.cleft", "ar": "الجمل الانشطارية: What I learned was… / It was … that…", "skill": "grammar" },
+    { "id": "obj.b2.collocation", "ar": "تعابير مركبة: make a decision، take responsibility، pay attention", "skill": "vocab" },
+    { "id": "obj.b2.present", "ar": "عرض خبرة في مقابلة: موقف + نتيجة + درس", "skill": "writing" }
+  ],
+  "prerequisiteIds": ["obj.b2.third-conditional"],
+  "targetVocabularyIds": ["make a decision", "take responsibility", "pay attention", "make progress", "keep in touch", "take into account", "turn down", "carry out", "get used to"],
+  "targetGrammarIds": ["obj.b2.inversion", "obj.b2.cleft"],
+  "skillTargets": { "vocab": 4, "grammar": 4, "reading": 4, "writing": 1 },
+  "estimatedMinutes": 20,
+  "stages": [
+    {
+      "stage": "retrieval",
+      "title": "استرجاع",
+      "activities": [
+        {
+          "activityId": "w12u1.s1.a1",
+          "activityType": "type_sentence",
+          "skill": "grammar",
+          "objectiveId": "obj.b2.inversion",
+          "prompt": "اكتب بالإنجليزي: عمري ما شفت حجم شغل زي ده.",
+          "gloss": "استخدم Never have I…",
+          "correctAnswers": ["Never have I seen such a workload"],
+          "acceptedVariants": ["Never have I seen such a workload.", "never have i seen such a workload", "Never have I seen a workload like this"],
+          "hints": ["بعد Never بنقدّم الفعل المساعد: Never have I seen…"],
+          "feedback": { "correct": "صح: Never have I seen… (قلب بعد Never).", "wrongCategory": { "word-order": "بعد Never في بداية الجملة بنقدّم have قبل الفاعل: Never have I seen." } },
+          "errorCategories": ["word-order", "verb-form"],
+          "masteryTargets": ["obj.b2.inversion"]
+        },
+        {
+          "activityId": "w12u1.s1.a2",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.b2.collocation",
+          "prompt": "يتخذ قرار (بالفعل الصح)",
+          "correctAnswers": ["make a decision"],
+          "acceptedVariants": ["make a decision", "make a decision.", "to make a decision"],
+          "hints": ["الفعل make مش take"],
+          "feedback": { "correct": "make a decision — مش take a decision.", "wrongCategory": { "vocabulary": "التعبير الصح make a decision." } },
+          "errorCategories": ["vocabulary", "spelling"],
+          "masteryTargets": ["obj.b2.collocation"]
+        }
+      ]
+    },
+    {
+      "stage": "reading",
+      "title": "قراءة",
+      "text": "The interview had been going badly. Rami had answered three questions with three summaries of his CV, and the interviewer had stopped taking notes. Then she asked the question that changes interviews: tell me about something that went wrong.\n\nRami talked about a launch that slipped by six weeks. Not only had he underestimated the testing time, he had also failed to tell anyone until the deadline was close. What he did next mattered more than the mistake: he told the client on the same day, he took responsibility in the meeting, and he wrote a short plan that cut the launch into two releases. Rarely have I seen a candidate describe a failure without decorating it, the interviewer wrote afterwards. It was the plan, not the apology, that convinced her.\n\nHe got the job. What he says he learned is narrower than the story suggests: that bad news travels better early, and that a deadline you have not tested is a guess. He still keeps in touch with the client from that project.",
+      "glossary": [
+        { "en": "slipped by six weeks", "ar": "اتأخر ست أسابيع" },
+        { "en": "underestimated", "ar": "قلّل من تقدير" },
+        { "en": "decorating it", "ar": "بيجمّلها" },
+        { "en": "took responsibility", "ar": "تحمّل المسؤولية" },
+        { "en": "narrower", "ar": "أضيق / أقل عمومية" }
+      ],
+      "questions": [
+        {
+          "id": "w12u1.s2.q1",
+          "kind": "gist",
+          "q": "إيه اللي غيّر المقابلة؟",
+          "options": ["He described a failure honestly and showed what he did about it.", "He listed his qualifications in more detail.", "He apologised for the mistake several times."],
+          "correctAnswers": ["He described a failure honestly and showed what he did about it."],
+          "explain": "المقابلة اتغيرت لما حكى عن مشروع اتأخر وخطته، مش لما لخّص الـCV."
+        },
+        {
+          "id": "w12u1.s2.q2",
+          "kind": "detail",
+          "q": "إيه اللي عملوا في أول يوم بعد ما عرف المشكلة؟",
+          "options": ["He told the client on the same day and took responsibility in the meeting.", "He asked for a longer deadline first.", "He waited for the client to notice."],
+          "correctAnswers": ["He told the client on the same day and took responsibility in the meeting."],
+          "explain": "مكتوب: he told the client on the same day, he took responsibility in the meeting."
+        },
+        {
+          "id": "w12u1.s2.q3",
+          "kind": "infer",
+          "q": "ليه المقابِلة اقتنعت؟",
+          "options": ["Because he brought a plan, not just an apology.", "Because the client was satisfied.", "Because he had six weeks of experience."],
+          "correctAnswers": ["Because he brought a plan, not just an apology."],
+          "explain": "ملاحظتها: It was the plan, not the apology, that convinced her."
+        },
+        {
+          "id": "w12u1.s2.q4",
+          "kind": "detail",
+          "q": "إيه الدرس اللي هو نفسه بيقوله؟",
+          "options": ["Bad news travels better early, and an untested deadline is a guess.", "Never trust a client.", "Always ask for more testing time."],
+          "correctAnswers": ["Bad news travels better early, and an untested deadline is a guess."],
+          "explain": "آخر فقرة: الدرس أضيق من القصة — الأخبار الوحشة بدري، والموعد اللي مجربتوش تخمين."
+        }
+      ]
+    },
+    {
+      "stage": "noticing",
+      "title": "لاحظ",
+      "notes": [
+        {
+          "id": "note.inversion",
+          "title": "التأكيد بالقلب",
+          "rule": "لو بدأت بـ Never / Rarely / Not only / No sooner، بنقدّم الفعل المساعد قبل الفاعل: Never have I seen… / Not only did he underestimate… / Rarely have I met…",
+          "pair": [
+            { "en": "Never have I seen such a workload.", "ar": "عمري ما شفت حجم شغل زي ده." },
+            { "en": "Not only had he underestimated the time, he had also told nobody.", "ar": "مش بس قلّل تقدير الوقت، كمان مقالش لحد." }
+          ],
+          "arabic": "في المصري التأكيد بيجي بـ«عمري ما» أو «مش بس». في الإنجليزي الترتيب نفسه بيتقلب.",
+          "error": "الغلط الشائع: Never I have seen — الصح Never have I seen."
+        },
+        {
+          "id": "note.cleft",
+          "title": "الجملة الانشطارية",
+          "rule": "لتأكيد جزء معين: It was the plan that convinced her. / What I learned was patience. / What mattered was the timing.",
+          "pair": [
+            { "en": "It was the plan, not the apology, that convinced her.", "ar": "الخطة، مش الاعتذار، هي اللي أقنعتها." },
+            { "en": "What I learned from that project was patience.", "ar": "اللي اتعلمته من المشروع ده كان الصبر." }
+          ],
+          "arabic": "«هو اللي» و«اللي اتعلمته» في المصري = It was … that / What … was.",
+          "error": "الغلط الشائع: It was the plan what convinced her — الصح that."
+        },
+        {
+          "id": "note.collocation",
+          "title": "التعابير المركبة",
+          "rule": "الفعل الثابت مع الاسم هو اللي بيتحفظ: make a decision، take responsibility، pay attention، make progress، keep in touch، take into account، carry out، turn down، get used to.",
+          "pair": [
+            { "en": "He took responsibility and made progress.", "ar": "تحمّل المسؤولية وعمل تقدم." },
+            { "en": "She turned down the offer and carried out the plan.", "ar": "رفضت العرض ونفّذت الخطة." }
+          ],
+          "arabic": "لو غيّرت الفعل (take a decision) بتفهم بس بتبان أقل إجادة — ودي حاجة بتتفرق في المقابلات.",
+          "error": "الغلط الشائع: do a decision / make attention."
+        }
+      ]
+    },
+    {
+      "stage": "guided",
+      "title": "تمرين موجّه",
+      "activities": [
+        {
+          "activityId": "w12u1.s4.a1",
+          "activityType": "transform",
+          "skill": "grammar",
+          "objectiveId": "obj.b2.inversion",
+          "prompt": "حوّل بالقلب: I have rarely seen such a clear plan.",
+          "model": "Rarely have I seen such a clear plan.",
+          "correctAnswers": ["Rarely have I seen such a clear plan"],
+          "acceptedVariants": ["Rarely have I seen such a clear plan.", "rarely have i seen such a clear plan"],
+          "hints": ["Rarely في الأول، وبعدها have قبل I"],
+          "feedback": { "correct": "صح: Rarely have I seen…", "wrongCategory": { "word-order": "بعد Rarely بنقدّم have قبل الفاعل." } },
+          "errorCategories": ["word-order", "verb-form"],
+          "masteryTargets": ["obj.b2.inversion"]
+        },
+        {
+          "activityId": "w12u1.s4.a2",
+          "activityType": "transform",
+          "skill": "grammar",
+          "objectiveId": "obj.b2.cleft",
+          "prompt": "حوّل بجملة انشطارية: I learned patience from that job.",
+          "correctAnswers": ["What I learned from that job was patience"],
+          "acceptedVariants": ["What I learned from that job was patience.", "what i learned from that job was patience", "What I learned from that job was patience"],
+          "hints": ["What I learned from that job was …"],
+          "feedback": { "correct": "صح: What I learned from that job was patience.", "wrongCategory": { "word-order": "الانشطارية: What I learned … was …" } },
+          "errorCategories": ["word-order", "verb-form"],
+          "masteryTargets": ["obj.b2.cleft"]
+        },
+        {
+          "activityId": "w12u1.s4.a3",
+          "activityType": "type_sentence",
+          "skill": "vocab",
+          "objectiveId": "obj.b2.collocation",
+          "prompt": "اكتب بالإنجليزي: رفضت العرض.",
+          "correctAnswers": ["She turned down the offer"],
+          "acceptedVariants": ["She turned down the offer.", "she turned down the offer", "I turned down the offer", "He turned down the offer"],
+          "hints": ["turn down = يرفض"],
+          "feedback": { "correct": "صح: turned down the offer.", "wrongCategory": { "vocabulary": "رفض عرض = turn down the offer." } },
+          "errorCategories": ["vocabulary", "word-order"],
+          "masteryTargets": ["obj.b2.collocation"]
+        },
+        {
+          "activityId": "w12u1.s4.a4",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.b2.collocation",
+          "prompt": "ينفّذ (خطة أو قرار) — التعبير المركب",
+          "correctAnswers": ["carry out"],
+          "acceptedVariants": ["carry out", "carry out a plan", "carried out"],
+          "hints": ["carry + out"],
+          "feedback": { "correct": "carry out = ينفّذ.", "wrongCategory": { "vocabulary": "التعبير الصح carry out." } },
+          "errorCategories": ["vocabulary", "spelling"],
+          "masteryTargets": ["obj.b2.collocation"]
+        }
+      ]
+    },
+    {
+      "stage": "retrieval2",
+      "title": "استرجاع نشط",
+      "intro": "من غير اختيارات.",
+      "activities": [
+        {
+          "activityId": "w12u1.s5.a1",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.b2.collocation",
+          "prompt": "يتحمّل مسؤولية",
+          "correctAnswers": ["take responsibility"],
+          "acceptedVariants": ["take responsibility", "took responsibility", "take responsibility."],
+          "hints": ["take + responsibility"],
+          "feedback": { "correct": "take responsibility.", "wrongCategory": { "vocabulary": "التعبير الصح take responsibility." } },
+          "errorCategories": ["vocabulary", "spelling"],
+          "masteryTargets": ["obj.b2.collocation"]
+        },
+        {
+          "activityId": "w12u1.s5.a2",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.b2.collocation",
+          "prompt": "يفضل على تواصل",
+          "correctAnswers": ["keep in touch"],
+          "acceptedVariants": ["keep in touch", "keep in touch."],
+          "hints": ["keep + in touch"],
+          "feedback": { "correct": "keep in touch.", "wrongCategory": { "vocabulary": "التعبير الصح keep in touch." } },
+          "errorCategories": ["vocabulary", "spelling"],
+          "masteryTargets": ["obj.b2.collocation"]
+        },
+        {
+          "activityId": "w12u1.s5.a3",
+          "activityType": "type_sentence",
+          "skill": "grammar",
+          "objectiveId": "obj.b2.cleft",
+          "prompt": "اكتب بالإنجليزي: اللي أهم كان التوقيت.",
+          "correctAnswers": ["What mattered was the timing"],
+          "acceptedVariants": ["What mattered was the timing.", "what mattered was the timing"],
+          "hints": ["What mattered was …"],
+          "feedback": { "correct": "صح: What mattered was the timing.", "wrongCategory": { "word-order": "الانشطارية: What mattered was …" } },
+          "errorCategories": ["word-order", "verb-form"],
+          "masteryTargets": ["obj.b2.cleft"]
+        }
+      ]
+    },
+    {
+      "stage": "discuss",
+      "title": "مناقشة",
+      "intro": "أسئلة مقابلة حقيقية. اكتب إجابتك، وبعدها قولها بصوت عالي في دقيقة. مفيش درجة هنا.",
+      "prompts": [
+        { "q": "Tell me about something that went wrong and what you did about it.", "ar": "احكيلي عن حاجة غلطت وإيه اللي عملته.", "starters": ["What happened was", "Not only had I", "What I did next was"] },
+        { "q": "What would you do differently if you repeated that project?", "ar": "هتعمل إيه غير كده لو كررت المشروع؟", "starters": ["If I had", "I would have", "What I would change is"] },
+        { "q": "Why should we take you rather than another candidate?", "ar": "ليه ناخدك إنت مش حد تاني؟", "starters": ["What I bring is", "It was my", "I strongly believe"] }
+      ]
+    },
+    {
+      "stage": "independent",
+      "title": "استخدم لوحدك",
+      "prompt": "اكتب 90-130 كلمة: موقف اتعثرت فيه، إيه اللي عملته، والنتيجة، والدرس. استخدم جملة قلب واحدة (Never/Rarely/Not only) وجملة انشطارية واحدة، وتعبيرين مركبين على الأقل.",
+      "model": "Last year a launch I was responsible for slipped by three weeks. Not only had I underestimated the testing time, I had also delayed telling the client. What I did next mattered more than the mistake: I called the client the same day and took responsibility in the meeting. We carried out a shorter plan and released in two stages. Rarely have I seen a problem shrink that fast once it was named. What I learned was that bad news travels better early.",
+      "rubric": {
+        "objectiveId": "obj.b2.present",
+        "minWords": 90,
+        "maxWords": 130,
+        "requiredPhrases": ["what"],
+        "linkers": ["however", "therefore", "although", "not only", "rarely", "never", "what", "it was"],
+        "structures": [
+          { "re": "\\b(never|rarely|not only|no sooner)\\s+(have|has|had|did|do|does)\\b", "label": "قلب" },
+          { "re": "\\b(what|it was)\\b[^.]{0,60}\\b(was|that)\\b", "label": "جملة انشطارية" },
+          { "re": "(make|made|take|took|keep|kept|carry|carried)\\s+(a\\s+)?(decision|responsibility|progress|in touch|out|into account)", "label": "تعبير مركب" }
+        ]
+      },
+      "checklist": [
+        "حكيت موقف حصل فعلاً",
+        "قلت إيه اللي عملته",
+        "ذكرت النتيجة",
+        "قلت الدرس اللي اتعلمته",
+        "استخدمت جملة قلب وجملة انشطارية",
+        "استخدمت تعبيرين مركبين"
+      ],
+      "minWords": 90,
+      "timeWords": ["never", "rarely", "not only", "what"]
+    },
+    {
+      "stage": "mastery",
+      "title": "اختبار الإتقان",
+      "passMark": 5,
+      "intro": "ستة أسئلة على حاجة جديدة. محتاج 5 من 6.",
+      "activities": [
+        {
+          "activityId": "w12u1.s8.a1",
+          "activityType": "transform",
+          "skill": "grammar",
+          "objectiveId": "obj.b2.inversion",
+          "prompt": "حوّل بالقلب: He had never managed such a large team.",
+          "correctAnswers": ["Never had he managed such a large team"],
+          "acceptedVariants": ["Never had he managed such a large team.", "never had he managed such a large team"],
+          "hints": ["Never had he managed…"],
+          "feedback": { "correct": "صح: Never had he managed…", "wrongCategory": { "word-order": "بعد Never بنقدّم had قبل الفاعل." } },
+          "errorCategories": ["word-order", "verb-form"],
+          "masteryTargets": ["obj.b2.inversion"]
+        },
+        {
+          "activityId": "w12u1.s8.a2",
+          "activityType": "transform",
+          "skill": "grammar",
+          "objectiveId": "obj.b2.cleft",
+          "prompt": "حوّل بجملة انشطارية: The timing convinced her, not the apology.",
+          "correctAnswers": ["It was the timing that convinced her"],
+          "acceptedVariants": ["It was the timing that convinced her.", "it was the timing that convinced her", "What convinced her was the timing", "what convinced her was the timing"],
+          "hints": ["It was the timing that …"],
+          "feedback": { "correct": "صح: It was the timing that convinced her.", "wrongCategory": { "word-order": "الانشطارية: It was … that …" } },
+          "errorCategories": ["word-order", "verb-form"],
+          "masteryTargets": ["obj.b2.cleft"]
+        },
+        {
+          "activityId": "w12u1.s8.a3",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.b2.collocation",
+          "prompt": "ينتبه (التعبير المركب)",
+          "correctAnswers": ["pay attention"],
+          "acceptedVariants": ["pay attention", "pay attention."],
+          "hints": ["pay + attention"],
+          "feedback": { "correct": "pay attention.", "wrongCategory": { "vocabulary": "التعبير الصح pay attention." } },
+          "errorCategories": ["vocabulary", "spelling"],
+          "masteryTargets": ["obj.b2.collocation"]
+        },
+        {
+          "activityId": "w12u1.s8.a4",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.b2.collocation",
+          "prompt": "ياخد في الاعتبار",
+          "correctAnswers": ["take into account"],
+          "acceptedVariants": ["take into account", "take into account.", "took into account"],
+          "hints": ["take + into account"],
+          "feedback": { "correct": "take into account.", "wrongCategory": { "vocabulary": "التعبير الصح take into account." } },
+          "errorCategories": ["vocabulary", "spelling"],
+          "masteryTargets": ["obj.b2.collocation"]
+        },
+        {
+          "activityId": "w12u1.s8.a5",
+          "activityType": "type_sentence",
+          "skill": "grammar",
+          "objectiveId": "obj.b2.inversion",
+          "prompt": "اكتب بالإنجليزي: مش بس اتأخر، كمان مقالش لحد.",
+          "correctAnswers": ["Not only did it slip, he told nobody"],
+          "acceptedVariants": ["Not only did it slip, he told nobody.", "Not only did he miss the deadline, he told nobody", "not only did it slip, he told nobody"],
+          "hints": ["Not only did + الفاعل + الفعل الأساسي"],
+          "feedback": { "correct": "صح: Not only did … + الجملة التانية عادي.", "wrongCategory": { "word-order": "بعد Not only بنقدّم did وبعدها الفاعل والفعل في المصدر." } },
+          "errorCategories": ["word-order", "verb-form"],
+          "masteryTargets": ["obj.b2.inversion"]
+        },
+        {
+          "activityId": "w12u1.s8.a6",
+          "activityType": "pick",
+          "skill": "reading",
+          "objectiveId": "obj.b2.present",
+          "prompt": "أي إجابة مقابلة أقوى؟",
+          "options": ["Not only did I miss the deadline, I also told the client late. What I changed was the plan and the reporting.", "I am very hard working and I like challenges.", "I made a mistake but it was not my fault."],
+          "correctAnswers": ["Not only did I miss the deadline, I also told the client late. What I changed was the plan and the reporting."],
+          "hints": ["أقوى إجابة: موقف محدد + ملكية + تغيير ملموس"],
+          "feedback": { "correct": "صح: موقف محدد وملكية وتغيير.", "wrongCategory": { "register": "الإجابة القوية فيها موقف ملموس وملكية للمشكلة وتغيير، مش صفات عامة." } },
+          "errorCategories": ["register", "meaning"],
+          "masteryTargets": []
+        }
+      ]
+    }
+  ],
+  "review": {
+    "wordIds": ["make a decision", "take responsibility", "pay attention", "make progress", "keep in touch", "take into account"],
+    "objectiveOffsets": {
+      "obj.b2.inversion": [1, 3, 7],
+      "obj.b2.cleft": [1, 3, 7],
+      "obj.b2.collocation": [1, 3, 7],
+      "obj.b2.present": [2, 7, 14]
+    }
+  }
+}

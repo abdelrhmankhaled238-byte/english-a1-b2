@@ -94,10 +94,19 @@ Ordered by the audit's severity, not by ease:
 - [ ] **H7** Writing rubrics per level that check the target structure (e.g. B1 passive: does the
       paragraph contain one passive? does it use the past participle correctly?).
 
-## Phase 5 — Curriculum expansion  `[ ]`
+## Phase 5 — Curriculum expansion  `[~]`
 
-- [ ] Rebuild weeks 10-12 as real B2 (argument, register, extended listening, source-based writing)
-      before touching anything else: they are the weakest link in the level claim.
+- [x] Rebuild weeks 10-12 as real B2 (commit aaaaeb0 and 41573c4): one full B2 unit per week, each with
+      a 200-300 word reading carrying gist, detail and inference questions, a discussion task with
+      sentence starters, a writing task assessed against a rubric (task / organisation / range /
+      accuracy), and a mastery check with a transfer item. Units: `w10u1` (career decision), `w11u1`
+      (evidence and speculation), `w12u1` (interview and self-presentation).
+      Verified by scripted walk-through on 390x844: reading 4/4, every typed answer accepted, the
+      rubric correctly failed a short paragraph while passing organisation and range, mastery passed,
+      objectives scheduled.
+- [x] English body text renders LTR everywhere (41573c4): reading paragraphs, unit text, discussion
+      prompts, typed answers, writing boxes, lesson examples, story text. Measured with computed style,
+      not by eye.
 - [ ] Pre-A1 survival module (see map section 5).
 - [ ] Add the missing grammar spine items listed in the map (used to, purpose, so/such, too/enough,
       as...as, participle clauses, question tags, phrasal verbs).
