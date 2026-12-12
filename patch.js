@@ -274,6 +274,21 @@
         head.appendChild(x); head.appendChild(h); head.appendChild(s);
     }
 
+    function hint() {
+        try {
+            if (localStorage.getItem('b2nb.hint')) { return; }
+            localStorage.setItem('b2nb.hint', '1');
+        } catch (e) { return; }
+        var t = el('div', 'patch-hint');
+        t.textContent = '✍️ دفتر جملّي: اكتب جملة إنجليزي بكلامك كل يوم، والتطبيق يرجعها لك للمراجعة.';
+        var x = el('button', 'patch-hint-x', 'تمام');
+        x.type = 'button';
+        t.appendChild(x);
+        document.body.appendChild(t);
+        setTimeout(function () { if (t.parentNode) { t.parentNode.removeChild(t); } }, 9000);
+        x.addEventListener('click', function () { if (t.parentNode) { t.parentNode.removeChild(t); } });
+    }
+
     function home() {
         var d = nbLoad(), n = due(d).length;
         headFor('دفتر جملّي', d.cards.length + ' جملة');
@@ -422,6 +437,6 @@
         setTimeout(function () { queued = false; sweep(); }, 120);
     }).observe(document.body, { childList: true, subtree: true, characterData: true });
 
-    function boot() { build(); sweep(); }
+    function boot() { build(); sweep(); setTimeout(hint, 2500); }
     if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', boot); } else { boot(); }
 })();

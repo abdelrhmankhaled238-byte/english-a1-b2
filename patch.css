@@ -120,3 +120,22 @@
 
 /* a rating button we keep live must not look dimmed */
 .en-app button[data-patch-armed] { opacity: 1; }
+
+/* the idea at the bottom of the sheet needs air above it */
+.patch-nb-body > .patch-nb-prompt:last-child { margin: 18px 0 0; }
+
+/* one-time pointer to the notebook button */
+.patch-hint {
+    position: fixed; z-index: 45;
+    inset-inline: 12px; bottom: calc(68px + env(safe-area-inset-bottom));
+    padding: 12px 14px 10px; border-radius: 14px;
+    background: #fff; color: var(--ds-ink, #1d1a17);
+    border: 1px solid var(--ds-hairline, #e4e0dc);
+    box-shadow: 0 6px 20px rgba(24, 20, 16, .16);
+    font: 500 13.5px/1.6 -apple-system, system-ui, sans-serif; direction: rtl; text-align: right;
+}
+.patch-hint-x {
+    display: block; margin: 8px 0 0 auto; min-height: 36px; padding: 0 14px;
+    border: 0; border-radius: 10px; background: var(--ds-teal, #0d6d63); color: #fff;
+    font: 700 13px/1 -apple-system, system-ui, sans-serif;
+}
