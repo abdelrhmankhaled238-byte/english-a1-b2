@@ -2,11 +2,7 @@
    A clip's file name is the FNV-1a hash of the normalised text, which is how the
    shipped index is keyed. */
 /* resolved lazily so the modules can be imported and tested outside a browser */
-const base = () => new URL(
-  /* the preview copy under /next/ reuses the app's own recordings, one directory up */
-  location.pathname.includes('/next/') ? '../assets/a/' : 'assets/a/',
-  document.baseURI
-).href;
+const base = () => new URL('assets/a/', document.baseURI).href;
 const indexUrl = () => base() + 'index.json';
 
 let index = null;
