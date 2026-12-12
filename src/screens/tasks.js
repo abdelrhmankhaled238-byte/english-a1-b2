@@ -121,7 +121,15 @@ export function writingScreen(ctx, params) {
   }
   card.appendChild(el('p', { class: 'card-title', text: 'اكتب' }));
   card.appendChild(el('p', { class: 'card-sub', text: prompt }));
+  const draftKey = `w${week.n}`;
+  const drafts = ctx.state.drafts || (ctx.state.drafts = {});
   const area = el('textarea', { class: 'nb-textarea', dir: 'ltr', placeholder: 'Write here…' });
+  area.value = drafts[draftKey] || '';
+  /* what he types is kept as he types, so leaving and coming back does not lose it */
+  area.addEventListener('input', () => {
+    drafts[draftKey] = area.value;
+    ctx.save();
+  });
   card.appendChild(area);
   const modelCard = el('div', { class: 'card stack is-hidden' }, [
     el('p', { class: 'card-title', text: 'نموذج للإجابة' }),

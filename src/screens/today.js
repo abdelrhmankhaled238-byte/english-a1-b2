@@ -14,6 +14,27 @@ export function todayScreen(ctx) {
   const streak = streakOf(state.days);
 
   const startTask = tasksFor(day, course).find((t) => !isDone(state, day, t.id)) || tasksFor(day, course)[0];
+  const atEnd = day.global >= course.days.length;
+  const finished = atEnd && done === total;
+
+  if (finished) {
+    return [
+      el('div', { class: 'card stack', style: 'text-align:center' }, [
+        el('p', { class: 'screen-title', text: 'خلصت المنهج كله' }),
+        el('p', { class: 'card-sub', text: `آخر يوم في الخطة، اليوم ${fmt.n(course.days.length)}. ${fmt.n(state.xp)} نقطة و${fmt.n(streak)} يوم ورا يوم.` }),
+        el('p', { class: 'card-sub', text: 'اللي بعده: راجع كلماتك من اتمرن، واكتب في دفترك كل يوم عشان اللي اتعلمته ما يطيرش.' }),
+        el('div', { class: 'stack', style: 'margin-top: var(--s4)' }, [
+          el('button', { class: 'btn btn-primary btn-block', onclick: () => ctx.go('#/drill') }, ['راجع كلماتك']),
+          el('button', { class: 'btn btn-block', onclick: () => ctx.go('#/notebook') }, ['افتح دفتر جملّي'])
+        ])
+      ]),
+      el('div', { class: 'stat-grid' }, [
+        el('div', { class: 'stat' }, [el('b', { text: fmt.n(streak) }), el('small', { text: 'يوم ورا يوم' })]),
+        el('div', { class: 'stat' }, [el('b', { text: fmt.n(state.xp) }), el('small', { text: 'نقطة' })]),
+        el('div', { class: 'stat' }, [el('b', { text: fmt.n(Object.keys(state.srs).length) }), el('small', { text: 'كلمة في جدولك' })])
+      ])
+    ];
+  }
 
   return [
     el('div', { class: 'card' }, [

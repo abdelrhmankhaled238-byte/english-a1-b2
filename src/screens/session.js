@@ -289,7 +289,7 @@ export function sessionScreen(ctx, params) {
         onclick: () => {
           const heard = normText(input.value);
           const target = normText(w.ex);
-          const ok = heard && (heard === target || similarity(heard, target) > 0.82);
+          const ok = heard && (heard === target || wordOrderScore(heard, target) >= 0.8);
           toast(ok ? 'صح، تمام' : `الجملة كانت: ${w.ex}`, 3200);
           const rec = ctx.state.srs[w.id] || newRecord();
           ctx.state.srs[w.id] = grade(rec, ok ? 'good' : 'again');
@@ -435,6 +435,23 @@ function recordMistake(ctx, word, kind) {
 }
 
 const normText = (s) => String(s || '').toLowerCase().replace(/[^a-z' ]/g, ' ').replace(/\s+/g, ' ').trim();
+
+/* how much of the sentence arrived in the right order: a word-by-word alignment, so
+   "today bad weather the is" does not pass for "the weather is bad today" */
+function wordOrderScore(heard, target) {
+  const a = String(heard || '').split(' ').filter(Boolean);
+  const b = String(target || '').split(' ').filter(Boolean);
+  if (!a.length || !b.length) return 0;
+  let prev = Array.from({ length: b.length + 1 }, (_, j) => j);
+  for (let i = 1; i <= a.length; i++) {
+    const cur = [i];
+    for (let j = 1; j <= b.length; j++) {
+      cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+    }
+    prev = cur;
+  }
+  return 1 - prev[b.length] / Math.max(a.length, b.length);
+}
 
 function similarity(a, b) {
   if (!a.length || !b.length) return 0;

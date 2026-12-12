@@ -91,12 +91,20 @@ export function drillScreen(ctx) {
     ]));
   }
 
-  const mistakes = (state.mistakes || []).slice(0, 6);
+  const mistakes = (state.mistakes || [])
+    .map((m) => {
+      if (!m || typeof m !== 'object') return null;
+      const en = typeof m.en === 'string' ? m.en : typeof m.w === 'string' ? m.w : typeof m.q === 'string' ? m.q : '';
+      const ar = typeof m.ar === 'string' ? m.ar : '';
+      return en ? { en, ar } : null;
+    })
+    .filter(Boolean)
+    .slice(0, 6);
   if (mistakes.length) {
     host.appendChild(el('div', { class: 'card stack' }, [
       el('p', { class: 'card-title', text: 'بنك غلطاتك' }),
       el('div', { class: 'rows' }, mistakes.map((m) => el('div', { class: 'rowitem' }, [
-        el('span', { class: 'rowitem-main' }, [el('b', { dir: 'ltr', text: m.en || m.w }), el('small', { text: m.ar || '' })])
+        el('span', { class: 'rowitem-main' }, [el('b', { dir: 'ltr', text: m.en }), el('small', { text: m.ar })])
       ])))
     ]));
   }
