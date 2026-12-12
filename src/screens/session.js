@@ -345,6 +345,8 @@ export function sessionScreen(ctx, params) {
     function showWeek() {
       if (i >= list.length) {
         const pct = Math.round((hits / list.length) * 100);
+        frame('مراجعة الأسبوع');
+        host.appendChild(body);
         clear(body);
         body.appendChild(el('div', { class: 'card stack' }, [
           el('p', { class: 'card-title', text: 'خلصت مراجعة الأسبوع' }),
@@ -357,6 +359,8 @@ export function sessionScreen(ctx, params) {
       const w = list[i];
       frame('مراجعة الأسبوع');
       setProgress(i, list.length);
+      /* frame() clears the host, so the body has to be put back on every question */
+      host.appendChild(body);
       clear(body);
       body.appendChild(el('p', { class: 'card-title', text: w.ar }));
       const grid = el('div', { class: 'answer-grid', style: 'margin-top: var(--s3)' });

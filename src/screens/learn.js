@@ -1,5 +1,6 @@
 import { el, fmt, icon, ratio, num } from '../ui.js';
 import { bestOf } from './weektests.js';
+import { CHECKPOINT_WEEKS, checkpointBest } from './checkpoints.js';
 import { tasksFor, isDone, dayDone, wordsInSchedule } from '../plan.js';
 
 export function learnScreen(ctx, params) {
@@ -54,6 +55,24 @@ function dayList(ctx, week) {
       ])
     ]));
   });
+  const checkpoint = CHECKPOINT_WEEKS[week.n];
+  if (checkpoint) {
+    const cpBest = checkpointBest(ctx.state, checkpoint.id);
+    host.appendChild(el('button', {
+      class: 'card card-tight',
+      style: 'text-align:right; width:100%',
+      onclick: () => ctx.go(`#/checkpoint/${checkpoint.id}`)
+    }, [
+      el('div', { class: 'row-between' }, [
+        el('div', { class: 'stack' }, [
+          el('p', { class: 'card-title', text: checkpoint.label }),
+          el('p', { class: 'card-sub', text: cpBest === null ? 'اختبار المرحلة كامل، والنجاح من 70٪' : 'أحسن نتيجة ليك في الاختبار ده' })
+        ]),
+        el('span', { class: 'pill' + (cpBest !== null && cpBest >= 70 ? ' good' : ''), text: cpBest === null ? 'لسه' : `${fmt.n(cpBest)}٪` })
+      ])
+    ]));
+  }
+
   /* the week closes with its own test, and the row carries the best score he has */
   const best = bestOf(ctx.state, week.n);
   host.appendChild(el('button', {

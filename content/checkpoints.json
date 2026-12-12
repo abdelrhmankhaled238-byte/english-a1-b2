@@ -1,0 +1,1543 @@
+{
+ "source": "Old app src/tests.ts, extracted verbatim from the source dump /downloads/file-c28c4388.txt (CHECKPOINT_A2, CHECKPOINT_B1, FINAL_B2).",
+ "shape": "One object per test. questions is the flat order the old app asked them in: the base items first, then each passage's questions. Every question carries its own passage text (null when it has none) so it can be rendered alone, and passages[] groups them by reading. Options are in authored order and the correct one is answer / answerIndex 0; the old app shuffled at display time with a seeded shuffle, so shuffle on render and compare by string.",
+ "answerConvention": "answer is the correct option string; answerIndex 0 in every item because the source authored the correct option first.",
+ "tests": [
+  {
+   "id": "cp-a2",
+   "title": "اختبار مستوى A2",
+   "after": "نهاية الأسبوع 4",
+   "pass": 70,
+   "itemCount": 24,
+   "passageCount": 2,
+   "passageQuestionCount": 7,
+   "questionCount": 31,
+   "questions": [
+    {
+     "id": "cp-a2-1",
+     "n": 1,
+     "q": "She ___ a doctor.",
+     "opts": [
+      "is",
+      "are",
+      "am"
+     ],
+     "answer": "is",
+     "answerIndex": 0,
+     "passage": null,
+     "passageId": null
+    },
+    {
+     "id": "cp-a2-2",
+     "n": 2,
+     "q": "They ___ my friends.",
+     "opts": [
+      "are",
+      "is",
+      "am"
+     ],
+     "answer": "are",
+     "answerIndex": 0,
+     "passage": null,
+     "passageId": null
+    },
+    {
+     "id": "cp-a2-3",
+     "n": 3,
+     "q": "I have ___ umbrella.",
+     "opts": [
+      "an",
+      "a",
+      "two"
+     ],
+     "answer": "an",
+     "answerIndex": 0,
+     "passage": null,
+     "passageId": null
+    },
+    {
+     "id": "cp-a2-4",
+     "n": 4,
+     "q": "There ___ two chairs in the room.",
+     "opts": [
+      "are",
+      "is",
+      "be"
+     ],
+     "answer": "are",
+     "answerIndex": 0,
+     "passage": null,
+     "passageId": null
+    },
+    {
+     "id": "cp-a2-5",
+     "n": 5,
+     "q": "My brother ___ football every Friday.",
+     "opts": [
+      "plays",
+      "play",
+      "playing"
+     ],
+     "answer": "plays",
+     "answerIndex": 0,
+     "passage": null,
+     "passageId": null
+    },
+    {
+     "id": "cp-a2-6",
+     "n": 6,
+     "q": "She doesn't ___ coffee.",
+     "opts": [
+      "drink",
+      "drinks",
+      "drinking"
+     ],
+     "answer": "drink",
+     "answerIndex": 0,
+     "passage": null,
+     "passageId": null
+    },
+    {
+     "id": "cp-a2-7",
+     "n": 7,
+     "q": "___ he live in Cairo?",
+     "opts": [
+      "Does",
+      "Do",
+      "Is"
+     ],
+     "answer": "Does",
+     "answerIndex": 0,
+     "passage": null,
+     "passageId": null
+    },
+    {
+     "id": "cp-a2-8",
+     "n": 8,
+     "q": "The keys are ___ the table.",
+     "opts": [
+      "on",
+      "in",
+      "at"
+     ],
+     "answer": "on",
+     "answerIndex": 0,
+     "passage": null,
+     "passageId": null
+    },
+    {
+     "id": "cp-a2-9",
+     "n": 9,
+     "q": "The film starts ___ eight o'clock.",
+     "opts": [
+      "at",
+      "on",
+      "in"
+     ],
+     "answer": "at",
+     "answerIndex": 0,
+     "passage": null,
+     "passageId": null
+    },
+    {
+     "id": "cp-a2-10",
+     "n": 10,
+     "q": "I was born ___ 2002.",
+     "opts": [
+      "in",
+      "on",
+      "at"
+     ],
+     "answer": "in",
+     "answerIndex": 0,
+     "passage": null,
+     "passageId": null
+    },
+    {
+     "id": "cp-a2-11",
+     "n": 11,
+     "q": "Yesterday we ___ to the beach.",
+     "opts": [
+      "went",
+      "go",
+      "goed"
+     ],
+     "answer": "went",
+     "answerIndex": 0,
+     "passage": null,
+     "passageId": null
+    },
+    {
+     "id": "cp-a2-12",
+     "n": 12,
+     "q": "Did you ___ the match last night?",
+     "opts": [
+      "watch",
+      "watched",
+      "watching"
+     ],
+     "answer": "watch",
+     "answerIndex": 0,
+     "passage": null,
+     "passageId": null
+    },
+    {
+     "id": "cp-a2-13",
+     "n": 13,
+     "q": "She ___ a book now.",
+     "opts": [
+      "is reading",
+      "reads",
+      "read"
+     ],
+     "answer": "is reading",
+     "answerIndex": 0,
+     "passage": null,
+     "passageId": null
+    },
+    {
+     "id": "cp-a2-14",
+     "n": 14,
+     "q": "___ is your birthday? In May.",
+     "opts": [
+      "When",
+      "Who",
+      "Why"
+     ],
+     "answer": "When",
+     "answerIndex": 0,
+     "passage": null,
+     "passageId": null
+    },
+    {
+     "id": "cp-a2-15",
+     "n": 15,
+     "q": "___ is this shirt? Two hundred pounds.",
+     "opts": [
+      "How much",
+      "How many",
+      "What"
+     ],
+     "answer": "How much",
+     "answerIndex": 0,
+     "passage": null,
+     "passageId": null
+    },
+    {
+     "id": "cp-a2-16",
+     "n": 16,
+     "q": "Fish is ___ than meat.",
+     "opts": [
+      "cheaper",
+      "more cheap",
+      "cheapest"
+     ],
+     "answer": "cheaper",
+     "answerIndex": 0,
+     "passage": null,
+     "passageId": null
+    },
+    {
+     "id": "cp-a2-17",
+     "n": 17,
+     "q": "This is ___ restaurant in town.",
+     "opts": [
+      "the best",
+      "the better",
+      "the most good"
+     ],
+     "answer": "the best",
+     "answerIndex": 0,
+     "passage": null,
+     "passageId": null
+    },
+    {
+     "id": "cp-a2-18",
+     "n": 18,
+     "q": "I don't have ___ money.",
+     "opts": [
+      "any",
+      "some",
+      "a"
+     ],
+     "answer": "any",
+     "answerIndex": 0,
+     "passage": null,
+     "passageId": null
+    },
+    {
+     "id": "cp-a2-19",
+     "n": 19,
+     "q": "How ___ eggs do you need?",
+     "opts": [
+      "many",
+      "much",
+      "little"
+     ],
+     "answer": "many",
+     "answerIndex": 0,
+     "passage": null,
+     "passageId": null
+    },
+    {
+     "id": "cp-a2-20",
+     "n": 20,
+     "q": "Can you ___ me the way to the station?",
+     "opts": [
+      "tell",
+      "say",
+      "speak"
+     ],
+     "answer": "tell",
+     "answerIndex": 0,
+     "passage": null,
+     "passageId": null
+    },
+    {
+     "id": "cp-a2-21",
+     "n": 21,
+     "q": "I can ___ English a little.",
+     "opts": [
+      "speak",
+      "speaks",
+      "to speak"
+     ],
+     "answer": "speak",
+     "answerIndex": 0,
+     "passage": null,
+     "passageId": null
+    },
+    {
+     "id": "cp-a2-22",
+     "n": 22,
+     "q": "The opposite of \"cheap\" is ___ .",
+     "opts": [
+      "expensive",
+      "small",
+      "early"
+     ],
+     "answer": "expensive",
+     "answerIndex": 0,
+     "passage": null,
+     "passageId": null
+    },
+    {
+     "id": "cp-a2-23",
+     "n": 23,
+     "q": "I ___ lunch at two every day.",
+     "opts": [
+      "have",
+      "has",
+      "having"
+     ],
+     "answer": "have",
+     "answerIndex": 0,
+     "passage": null,
+     "passageId": null
+    },
+    {
+     "id": "cp-a2-24",
+     "n": 24,
+     "q": "We ___ in a small house in Alexandria.",
+     "opts": [
+      "live",
+      "lives",
+      "living"
+     ],
+     "answer": "live",
+     "answerIndex": 0,
+     "passage": null,
+     "passageId": null
+    },
+    {
+     "id": "cp-a2-25",
+     "n": 25,
+     "q": "Where does Hana live?",
+     "opts": [
+      "In Tanta",
+      "In Cairo",
+      "In Alexandria"
+     ],
+     "answer": "In Tanta",
+     "answerIndex": 0,
+     "passage": "Hana lives in Tanta with her parents and her brother. She is a student at the university. Every morning she takes the bus at seven and arrives at eight. Last weekend she visited her aunt in Cairo. They went to the market and bought some fruit. Hana is going to travel to Alexandria next month with her friends.",
+     "passageId": "cp-a2-p1"
+    },
+    {
+     "id": "cp-a2-26",
+     "n": 26,
+     "q": "How does she go to the university?",
+     "opts": [
+      "By bus",
+      "By car",
+      "On foot"
+     ],
+     "answer": "By bus",
+     "answerIndex": 0,
+     "passage": "Hana lives in Tanta with her parents and her brother. She is a student at the university. Every morning she takes the bus at seven and arrives at eight. Last weekend she visited her aunt in Cairo. They went to the market and bought some fruit. Hana is going to travel to Alexandria next month with her friends.",
+     "passageId": "cp-a2-p1"
+    },
+    {
+     "id": "cp-a2-27",
+     "n": 27,
+     "q": "What did she do last weekend?",
+     "opts": [
+      "She visited her aunt",
+      "She stayed home",
+      "She travelled to Alexandria"
+     ],
+     "answer": "She visited her aunt",
+     "answerIndex": 0,
+     "passage": "Hana lives in Tanta with her parents and her brother. She is a student at the university. Every morning she takes the bus at seven and arrives at eight. Last weekend she visited her aunt in Cairo. They went to the market and bought some fruit. Hana is going to travel to Alexandria next month with her friends.",
+     "passageId": "cp-a2-p1"
+    },
+    {
+     "id": "cp-a2-28",
+     "n": 28,
+     "q": "What is she going to do next month?",
+     "opts": [
+      "Travel to Alexandria",
+      "Visit her aunt",
+      "Study abroad"
+     ],
+     "answer": "Travel to Alexandria",
+     "answerIndex": 0,
+     "passage": "Hana lives in Tanta with her parents and her brother. She is a student at the university. Every morning she takes the bus at seven and arrives at eight. Last weekend she visited her aunt in Cairo. They went to the market and bought some fruit. Hana is going to travel to Alexandria next month with her friends.",
+     "passageId": "cp-a2-p1"
+    },
+    {
+     "id": "cp-a2-29",
+     "n": 29,
+     "q": "When do tourists usually come?",
+     "opts": [
+      "In July and August",
+      "In winter",
+      "In spring"
+     ],
+     "answer": "In July and August",
+     "answerIndex": 0,
+     "passage": "The weather in my city is hot in summer and mild in winter. There are many beaches, and tourists usually come in July and August. My family has a small shop near the beach. We sell water, ice cream and sunglasses. In summer we open at eight in the morning and close at midnight.",
+     "passageId": "cp-a2-p2"
+    },
+    {
+     "id": "cp-a2-30",
+     "n": 30,
+     "q": "What does the family sell?",
+     "opts": [
+      "Water, ice cream and sunglasses",
+      "Clothes and shoes",
+      "Books"
+     ],
+     "answer": "Water, ice cream and sunglasses",
+     "answerIndex": 0,
+     "passage": "The weather in my city is hot in summer and mild in winter. There are many beaches, and tourists usually come in July and August. My family has a small shop near the beach. We sell water, ice cream and sunglasses. In summer we open at eight in the morning and close at midnight.",
+     "passageId": "cp-a2-p2"
+    },
+    {
+     "id": "cp-a2-31",
+     "n": 31,
+     "q": "What time does the shop close in summer?",
+     "opts": [
+      "At midnight",
+      "At eight",
+      "At six"
+     ],
+     "answer": "At midnight",
+     "answerIndex": 0,
+     "passage": "The weather in my city is hot in summer and mild in winter. There are many beaches, and tourists usually come in July and August. My family has a small shop near the beach. We sell water, ice cream and sunglasses. In summer we open at eight in the morning and close at midnight.",
+     "passageId": "cp-a2-p2"
+    }
+   ],
+   "passages": [
+    {
+     "id": "cp-a2-p1",
+     "text": "Hana lives in Tanta with her parents and her brother. She is a student at the university. Every morning she takes the bus at seven and arrives at eight. Last weekend she visited her aunt in Cairo. They went to the market and bought some fruit. Hana is going to travel to Alexandria next month with her friends.",
+     "questionIds": [
+      "cp-a2-25",
+      "cp-a2-26",
+      "cp-a2-27",
+      "cp-a2-28"
+     ]
+    },
+    {
+     "id": "cp-a2-p2",
+     "text": "The weather in my city is hot in summer and mild in winter. There are many beaches, and tourists usually come in July and August. My family has a small shop near the beach. We sell water, ice cream and sunglasses. In summer we open at eight in the morning and close at midnight.",
+     "questionIds": [
+      "cp-a2-29",
+      "cp-a2-30",
+      "cp-a2-31"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cp-b1",
+   "title": "اختبار مستوى B1",
+   "after": "نهاية الأسبوع 8",
+   "pass": 70,
+   "itemCount": 24,
+   "passageCount": 2,
+   "passageQuestionCount": 7,
+   "questionCount": 31,
+   "questions": [
+    {
+     "id": "cp-b1-1",
+     "n": 1,
+     "q": "I have lived here ___ 2018.",
+     "opts": [
+      "since",
+      "for",
+      "from"
+     ],
+     "answer": "since",
+     "answerIndex": 0,
+     "passage": null,
+     "passageId": null
+    },
+    {
+     "id": "cp-b1-2",
+     "n": 2,
+     "q": "She has ___ finished her homework.",
+     "opts": [
+      "already",
+      "yet",
+      "ago"
+     ],
+     "answer": "already",
+     "answerIndex": 0,
+     "passage": null,
+     "passageId": null
+    },
+    {
+     "id": "cp-b1-3",
+     "n": 3,
+     "q": "Have you ever ___ to Italy?",
+     "opts": [
+      "been",
+      "be",
+      "went"
+     ],
+     "answer": "been",
+     "answerIndex": 0,
+     "passage": null,
+     "passageId": null
+    },
+    {
+     "id": "cp-b1-4",
+     "n": 4,
+     "q": "I ___ visit my aunt tomorrow. (my plan)",
+     "opts": [
+      "am going to",
+      "will to",
+      "go"
+     ],
+     "answer": "am going to",
+     "answerIndex": 0,
+     "passage": null,
+     "passageId": null
+    },
+    {
+     "id": "cp-b1-5",
+     "n": 5,
+     "q": "You ___ wear a seatbelt. It is the law.",
+     "opts": [
+      "must",
+      "might",
+      "don't have to"
+     ],
+     "answer": "must",
+     "answerIndex": 0,
+     "passage": null,
+     "passageId": null
+    },
+    {
+     "id": "cp-b1-6",
+     "n": 6,
+     "q": "You ___ come tomorrow. It is optional.",
+     "opts": [
+      "don't have to",
+      "mustn't",
+      "must"
+     ],
+     "answer": "don't have to",
+     "answerIndex": 0,
+     "passage": null,
+     "passageId": null
+    },
+    {
+     "id": "cp-b1-7",
+     "n": 7,
+     "q": "If it rains, we ___ at home.",
+     "opts": [
+      "will stay",
+      "would stay",
+      "stayed"
+     ],
+     "answer": "will stay",
+     "answerIndex": 0,
+     "passage": null,
+     "passageId": null
+    },
+    {
+     "id": "cp-b1-8",
+     "n": 8,
+     "q": "Wait here until I ___ back.",
+     "opts": [
+      "come",
+      "will come",
+      "came"
+     ],
+     "answer": "come",
+     "answerIndex": 0,
+     "passage": null,
+     "passageId": null
+    },
+    {
+     "id": "cp-b1-9",
+     "n": 9,
+     "q": "The bridge ___ in 2010.",
+     "opts": [
+      "was built",
+      "built",
+      "is building"
+     ],
+     "answer": "was built",
+     "answerIndex": 0,
+     "passage": null,
+     "passageId": null
+    },
+    {
+     "id": "cp-b1-10",
+     "n": 10,
+     "q": "English ___ in many countries.",
+     "opts": [
+      "is spoken",
+      "speaks",
+      "is speaking"
+     ],
+     "answer": "is spoken",
+     "answerIndex": 0,
+     "passage": null,
+     "passageId": null
+    },
+    {
+     "id": "cp-b1-11",
+     "n": 11,
+     "q": "If I ___ more money, I would buy a bigger house.",
+     "opts": [
+      "had",
+      "have",
+      "would have"
+     ],
+     "answer": "had",
+     "answerIndex": 0,
+     "passage": null,
+     "passageId": null
+    },
+    {
+     "id": "cp-b1-12",
+     "n": 12,
+     "q": "If I ___ you, I would take the job.",
+     "opts": [
+      "were",
+      "am",
+      "would be"
+     ],
+     "answer": "were",
+     "answerIndex": 0,
+     "passage": null,
+     "passageId": null
+    },
+    {
+     "id": "cp-b1-13",
+     "n": 13,
+     "q": "He said that he ___ tired.",
+     "opts": [
+      "was",
+      "is",
+      "were"
+     ],
+     "answer": "was",
+     "answerIndex": 0,
+     "passage": null,
+     "passageId": null
+    },
+    {
+     "id": "cp-b1-14",
+     "n": 14,
+     "q": "She asked me where I ___ .",
+     "opts": [
+      "lived",
+      "do live",
+      "did live"
+     ],
+     "answer": "lived",
+     "answerIndex": 0,
+     "passage": null,
+     "passageId": null
+    },
+    {
+     "id": "cp-b1-15",
+     "n": 15,
+     "q": "The man ___ lives next door is a doctor.",
+     "opts": [
+      "who",
+      "which",
+      "where"
+     ],
+     "answer": "who",
+     "answerIndex": 0,
+     "passage": null,
+     "passageId": null
+    },
+    {
+     "id": "cp-b1-16",
+     "n": 16,
+     "q": "The book ___ I bought is interesting.",
+     "opts": [
+      "that",
+      "who",
+      "where"
+     ],
+     "answer": "that",
+     "answerIndex": 0,
+     "passage": null,
+     "passageId": null
+    },
+    {
+     "id": "cp-b1-17",
+     "n": 17,
+     "q": "I look forward to ___ you.",
+     "opts": [
+      "seeing",
+      "see",
+      "saw"
+     ],
+     "answer": "seeing",
+     "answerIndex": 0,
+     "passage": null,
+     "passageId": null
+    },
+    {
+     "id": "cp-b1-18",
+     "n": 18,
+     "q": "Please ___ the light. It is dark.",
+     "opts": [
+      "turn on",
+      "turn up",
+      "turn at"
+     ],
+     "answer": "turn on",
+     "answerIndex": 0,
+     "passage": null,
+     "passageId": null
+    },
+    {
+     "id": "cp-b1-19",
+     "n": 19,
+     "q": "We ___ the meeting until next week. (postpone)",
+     "opts": [
+      "put off",
+      "put on",
+      "put out"
+     ],
+     "answer": "put off",
+     "answerIndex": 0,
+     "passage": null,
+     "passageId": null
+    },
+    {
+     "id": "cp-b1-20",
+     "n": 20,
+     "q": "She ___ her grandmother every weekend. (take care of)",
+     "opts": [
+      "looks after",
+      "looks for",
+      "looks at"
+     ],
+     "answer": "looks after",
+     "answerIndex": 0,
+     "passage": null,
+     "passageId": null
+    },
+    {
+     "id": "cp-b1-21",
+     "n": 21,
+     "q": "I am ___ at the moment, so I can't talk.",
+     "opts": [
+      "busy",
+      "easy",
+      "early"
+     ],
+     "answer": "busy",
+     "answerIndex": 0,
+     "passage": null,
+     "passageId": null
+    },
+    {
+     "id": "cp-b1-22",
+     "n": 22,
+     "q": "The ___ of living in big cities is high.",
+     "opts": [
+      "cost",
+      "price",
+      "pay"
+     ],
+     "answer": "cost",
+     "answerIndex": 0,
+     "passage": null,
+     "passageId": null
+    },
+    {
+     "id": "cp-b1-23",
+     "n": 23,
+     "q": "It is ___ to wear a helmet when you ride a motorbike.",
+     "opts": [
+      "important",
+      "importantly",
+      "import"
+     ],
+     "answer": "important",
+     "answerIndex": 0,
+     "passage": null,
+     "passageId": null
+    },
+    {
+     "id": "cp-b1-24",
+     "n": 24,
+     "q": "The government ___ a new law yesterday.",
+     "opts": [
+      "announced",
+      "announce",
+      "announcing"
+     ],
+     "answer": "announced",
+     "answerIndex": 0,
+     "passage": null,
+     "passageId": null
+    },
+    {
+     "id": "cp-b1-25",
+     "n": 25,
+     "q": "What was hard for Amr in Cairo?",
+     "opts": [
+      "The traffic",
+      "The food",
+      "His job"
+     ],
+     "answer": "The traffic",
+     "answerIndex": 0,
+     "passage": "When Amr moved to Cairo for his job, he found it hard to get used to the traffic. He used to live in a quiet village where everyone knew each other. In the first month he arrived late to work three times, and his manager told him that he should leave home earlier. Amr decided to take the metro instead of the bus. As soon as he did that, his mornings became easier. He now reads a book on the way, and he says that if he had known about the metro earlier, he would have saved a lot of time.",
+     "passageId": "cp-b1-p1"
+    },
+    {
+     "id": "cp-b1-26",
+     "n": 26,
+     "q": "What did his manager say?",
+     "opts": [
+      "He should leave home earlier",
+      "He must resign",
+      "He should live in a village"
+     ],
+     "answer": "He should leave home earlier",
+     "answerIndex": 0,
+     "passage": "When Amr moved to Cairo for his job, he found it hard to get used to the traffic. He used to live in a quiet village where everyone knew each other. In the first month he arrived late to work three times, and his manager told him that he should leave home earlier. Amr decided to take the metro instead of the bus. As soon as he did that, his mornings became easier. He now reads a book on the way, and he says that if he had known about the metro earlier, he would have saved a lot of time.",
+     "passageId": "cp-b1-p1"
+    },
+    {
+     "id": "cp-b1-27",
+     "n": 27,
+     "q": "What did Amr decide to do?",
+     "opts": [
+      "Take the metro",
+      "Buy a car",
+      "Move back to the village"
+     ],
+     "answer": "Take the metro",
+     "answerIndex": 0,
+     "passage": "When Amr moved to Cairo for his job, he found it hard to get used to the traffic. He used to live in a quiet village where everyone knew each other. In the first month he arrived late to work three times, and his manager told him that he should leave home earlier. Amr decided to take the metro instead of the bus. As soon as he did that, his mornings became easier. He now reads a book on the way, and he says that if he had known about the metro earlier, he would have saved a lot of time.",
+     "passageId": "cp-b1-p1"
+    },
+    {
+     "id": "cp-b1-28",
+     "n": 28,
+     "q": "What does he do now on the way?",
+     "opts": [
+      "Reads a book",
+      "Sleeps",
+      "Calls his friends"
+     ],
+     "answer": "Reads a book",
+     "answerIndex": 0,
+     "passage": "When Amr moved to Cairo for his job, he found it hard to get used to the traffic. He used to live in a quiet village where everyone knew each other. In the first month he arrived late to work three times, and his manager told him that he should leave home earlier. Amr decided to take the metro instead of the bus. As soon as he did that, his mornings became easier. He now reads a book on the way, and he says that if he had known about the metro earlier, he would have saved a lot of time.",
+     "passageId": "cp-b1-p1"
+    },
+    {
+     "id": "cp-b1-29",
+     "n": 29,
+     "q": "What has doubled in five years?",
+     "opts": [
+      "The number of people working from home",
+      "The number of companies",
+      "The salaries"
+     ],
+     "answer": "The number of people working from home",
+     "answerIndex": 0,
+     "passage": "A new report says that the number of people who work from home has doubled in five years. Companies which allow remote work say that their employees are happier and more productive. However, some workers complain that they are lonely and that it is difficult to separate work from family life. Experts suggest that employees should keep a regular schedule and have a separate room for work if possible.",
+     "passageId": "cp-b1-p2"
+    },
+    {
+     "id": "cp-b1-30",
+     "n": 30,
+     "q": "What do companies say about remote work?",
+     "opts": [
+      "Employees are happier and more productive",
+      "It is too expensive",
+      "It is not popular"
+     ],
+     "answer": "Employees are happier and more productive",
+     "answerIndex": 0,
+     "passage": "A new report says that the number of people who work from home has doubled in five years. Companies which allow remote work say that their employees are happier and more productive. However, some workers complain that they are lonely and that it is difficult to separate work from family life. Experts suggest that employees should keep a regular schedule and have a separate room for work if possible.",
+     "passageId": "cp-b1-p2"
+    },
+    {
+     "id": "cp-b1-31",
+     "n": 31,
+     "q": "What do some workers complain about?",
+     "opts": [
+      "They feel lonely",
+      "They earn less",
+      "They work fewer hours"
+     ],
+     "answer": "They feel lonely",
+     "answerIndex": 0,
+     "passage": "A new report says that the number of people who work from home has doubled in five years. Companies which allow remote work say that their employees are happier and more productive. However, some workers complain that they are lonely and that it is difficult to separate work from family life. Experts suggest that employees should keep a regular schedule and have a separate room for work if possible.",
+     "passageId": "cp-b1-p2"
+    }
+   ],
+   "passages": [
+    {
+     "id": "cp-b1-p1",
+     "text": "When Amr moved to Cairo for his job, he found it hard to get used to the traffic. He used to live in a quiet village where everyone knew each other. In the first month he arrived late to work three times, and his manager told him that he should leave home earlier. Amr decided to take the metro instead of the bus. As soon as he did that, his mornings became easier. He now reads a book on the way, and he says that if he had known about the metro earlier, he would have saved a lot of time.",
+     "questionIds": [
+      "cp-b1-25",
+      "cp-b1-26",
+      "cp-b1-27",
+      "cp-b1-28"
+     ]
+    },
+    {
+     "id": "cp-b1-p2",
+     "text": "A new report says that the number of people who work from home has doubled in five years. Companies which allow remote work say that their employees are happier and more productive. However, some workers complain that they are lonely and that it is difficult to separate work from family life. Experts suggest that employees should keep a regular schedule and have a separate room for work if possible.",
+     "questionIds": [
+      "cp-b1-29",
+      "cp-b1-30",
+      "cp-b1-31"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "final-b2",
+   "title": "الاختبار النهائي B2",
+   "after": "نهاية الأسبوع 12",
+   "pass": 70,
+   "itemCount": 30,
+   "passageCount": 3,
+   "passageQuestionCount": 10,
+   "questionCount": 40,
+   "questions": [
+    {
+     "id": "final-b2-1",
+     "n": 1,
+     "q": "If I ___ harder, I would have passed the exam.",
+     "opts": [
+      "had studied",
+      "studied",
+      "would study"
+     ],
+     "answer": "had studied",
+     "answerIndex": 0,
+     "passage": null,
+     "passageId": null
+    },
+    {
+     "id": "final-b2-2",
+     "n": 2,
+     "q": "I wish I ___ more time now.",
+     "opts": [
+      "had",
+      "have",
+      "would have"
+     ],
+     "answer": "had",
+     "answerIndex": 0,
+     "passage": null,
+     "passageId": null
+    },
+    {
+     "id": "final-b2-3",
+     "n": 3,
+     "q": "She said she ___ him before.",
+     "opts": [
+      "had met",
+      "has met",
+      "met"
+     ],
+     "answer": "had met",
+     "answerIndex": 0,
+     "passage": null,
+     "passageId": null
+    },
+    {
+     "id": "final-b2-4",
+     "n": 4,
+     "q": "When we arrived, the film ___ .",
+     "opts": [
+      "had already started",
+      "already started",
+      "was already start"
+     ],
+     "answer": "had already started",
+     "answerIndex": 0,
+     "passage": null,
+     "passageId": null
+    },
+    {
+     "id": "final-b2-5",
+     "n": 5,
+     "q": "I ___ when the phone rang.",
+     "opts": [
+      "was studying",
+      "studied",
+      "had studied"
+     ],
+     "answer": "was studying",
+     "answerIndex": 0,
+     "passage": null,
+     "passageId": null
+    },
+    {
+     "id": "final-b2-6",
+     "n": 6,
+     "q": "We ___ our car repaired last week.",
+     "opts": [
+      "had",
+      "did",
+      "made"
+     ],
+     "answer": "had",
+     "answerIndex": 0,
+     "passage": null,
+     "passageId": null
+    },
+    {
+     "id": "final-b2-7",
+     "n": 7,
+     "q": "I can't afford ___ a new laptop.",
+     "opts": [
+      "to buy",
+      "buying",
+      "buy"
+     ],
+     "answer": "to buy",
+     "answerIndex": 0,
+     "passage": null,
+     "passageId": null
+    },
+    {
+     "id": "final-b2-8",
+     "n": 8,
+     "q": "He is good at ___ problems.",
+     "opts": [
+      "solving",
+      "to solve",
+      "solve"
+     ],
+     "answer": "solving",
+     "answerIndex": 0,
+     "passage": null,
+     "passageId": null
+    },
+    {
+     "id": "final-b2-9",
+     "n": 9,
+     "q": "He has worked all night. He ___ be exhausted.",
+     "opts": [
+      "must",
+      "can't",
+      "should have"
+     ],
+     "answer": "must",
+     "answerIndex": 0,
+     "passage": null,
+     "passageId": null
+    },
+    {
+     "id": "final-b2-10",
+     "n": 10,
+     "q": "She ___ have seen me. I was behind the door.",
+     "opts": [
+      "can't",
+      "must",
+      "should"
+     ],
+     "answer": "can't",
+     "answerIndex": 0,
+     "passage": null,
+     "passageId": null
+    },
+    {
+     "id": "final-b2-11",
+     "n": 11,
+     "q": "The test was easy. ___ , many students failed.",
+     "opts": [
+      "Nevertheless",
+      "Therefore",
+      "Moreover"
+     ],
+     "answer": "Nevertheless",
+     "answerIndex": 0,
+     "passage": null,
+     "passageId": null
+    },
+    {
+     "id": "final-b2-12",
+     "n": 12,
+     "q": "___ the rain, we went out.",
+     "opts": [
+      "Despite",
+      "Although",
+      "However"
+     ],
+     "answer": "Despite",
+     "answerIndex": 0,
+     "passage": null,
+     "passageId": null
+    },
+    {
+     "id": "final-b2-13",
+     "n": 13,
+     "q": "He likes tea, ___ she likes coffee.",
+     "opts": [
+      "whereas",
+      "despite",
+      "so"
+     ],
+     "answer": "whereas",
+     "answerIndex": 0,
+     "passage": null,
+     "passageId": null
+    },
+    {
+     "id": "final-b2-14",
+     "n": 14,
+     "q": "Not only ___ late, but he also forgot the documents.",
+     "opts": [
+      "did he arrive",
+      "he arrived",
+      "arrived he"
+     ],
+     "answer": "did he arrive",
+     "answerIndex": 0,
+     "passage": null,
+     "passageId": null
+    },
+    {
+     "id": "final-b2-15",
+     "n": 15,
+     "q": "Never ___ such a beautiful place.",
+     "opts": [
+      "have I seen",
+      "I have seen",
+      "I saw"
+     ],
+     "answer": "have I seen",
+     "answerIndex": 0,
+     "passage": null,
+     "passageId": null
+    },
+    {
+     "id": "final-b2-16",
+     "n": 16,
+     "q": "___ I known about the delay, I would have left earlier.",
+     "opts": [
+      "Had",
+      "If had",
+      "Have"
+     ],
+     "answer": "Had",
+     "answerIndex": 0,
+     "passage": null,
+     "passageId": null
+    },
+    {
+     "id": "final-b2-17",
+     "n": 17,
+     "q": "It was my brother ___ broke the window.",
+     "opts": [
+      "who",
+      "which",
+      "what"
+     ],
+     "answer": "who",
+     "answerIndex": 0,
+     "passage": null,
+     "passageId": null
+    },
+    {
+     "id": "final-b2-18",
+     "n": 18,
+     "q": "She is said ___ the best lawyer in the city.",
+     "opts": [
+      "to be",
+      "being",
+      "be"
+     ],
+     "answer": "to be",
+     "answerIndex": 0,
+     "passage": null,
+     "passageId": null
+    },
+    {
+     "id": "final-b2-19",
+     "n": 19,
+     "q": "The new bridge ___ next year.",
+     "opts": [
+      "will be opened",
+      "will open",
+      "opens"
+     ],
+     "answer": "will be opened",
+     "answerIndex": 0,
+     "passage": null,
+     "passageId": null
+    },
+    {
+     "id": "final-b2-20",
+     "n": 20,
+     "q": "She asked me if I ___ the answer.",
+     "opts": [
+      "knew",
+      "know",
+      "will know"
+     ],
+     "answer": "knew",
+     "answerIndex": 0,
+     "passage": null,
+     "passageId": null
+    },
+    {
+     "id": "final-b2-21",
+     "n": 21,
+     "q": "I ___ play football every day when I was a child.",
+     "opts": [
+      "used to",
+      "am used to",
+      "use to"
+     ],
+     "answer": "used to",
+     "answerIndex": 0,
+     "passage": null,
+     "passageId": null
+    },
+    {
+     "id": "final-b2-22",
+     "n": 22,
+     "q": "He ___ responsibility for the mistake.",
+     "opts": [
+      "took",
+      "made",
+      "did"
+     ],
+     "answer": "took",
+     "answerIndex": 0,
+     "passage": null,
+     "passageId": null
+    },
+    {
+     "id": "final-b2-23",
+     "n": 23,
+     "q": "We need to ___ out this problem before Friday.",
+     "opts": [
+      "sort",
+      "put",
+      "take"
+     ],
+     "answer": "sort",
+     "answerIndex": 0,
+     "passage": null,
+     "passageId": null
+    },
+    {
+     "id": "final-b2-24",
+     "n": 24,
+     "q": "He turned ___ the job offer because the salary was low.",
+     "opts": [
+      "down",
+      "up",
+      "on"
+     ],
+     "answer": "down",
+     "answerIndex": 0,
+     "passage": null,
+     "passageId": null
+    },
+    {
+     "id": "final-b2-25",
+     "n": 25,
+     "q": "Fresh air and exercise are essential ___ good health.",
+     "opts": [
+      "for",
+      "to",
+      "of"
+     ],
+     "answer": "for",
+     "answerIndex": 0,
+     "passage": null,
+     "passageId": null
+    },
+    {
+     "id": "final-b2-26",
+     "n": 26,
+     "q": "The manager insisted ___ finishing the project on time.",
+     "opts": [
+      "on",
+      "in",
+      "at"
+     ],
+     "answer": "on",
+     "answerIndex": 0,
+     "passage": null,
+     "passageId": null
+    },
+    {
+     "id": "final-b2-27",
+     "n": 27,
+     "q": "The results were ___ . They did not give a clear answer.",
+     "opts": [
+      "inconclusive",
+      "conclusive",
+      "conclude"
+     ],
+     "answer": "inconclusive",
+     "answerIndex": 0,
+     "passage": null,
+     "passageId": null
+    },
+    {
+     "id": "final-b2-28",
+     "n": 28,
+     "q": "I would rather you ___ me the truth yesterday.",
+     "opts": [
+      "had told",
+      "told",
+      "tell"
+     ],
+     "answer": "had told",
+     "answerIndex": 0,
+     "passage": null,
+     "passageId": null
+    },
+    {
+     "id": "final-b2-29",
+     "n": 29,
+     "q": "Hardly had she arrived ___ it started to rain.",
+     "opts": [
+      "when",
+      "than",
+      "that"
+     ],
+     "answer": "when",
+     "answerIndex": 0,
+     "passage": null,
+     "passageId": null
+    },
+    {
+     "id": "final-b2-30",
+     "n": 30,
+     "q": "The film, ___ I saw last week, was excellent.",
+     "opts": [
+      "which",
+      "who",
+      "where"
+     ],
+     "answer": "which",
+     "answerIndex": 0,
+     "passage": null,
+     "passageId": null
+    },
+    {
+     "id": "final-b2-31",
+     "n": 31,
+     "q": "What would happen if every commuter used the metro?",
+     "opts": [
+      "Traffic would fall by forty percent",
+      "Fares would rise",
+      "Cities would close"
+     ],
+     "answer": "Traffic would fall by forty percent",
+     "answerIndex": 0,
+     "passage": "Many experts argue that cities should invest more in public transport. According to a recent study, if every commuter used the metro instead of a car, traffic would be reduced by forty percent. Moreover, air pollution would fall sharply. Critics, however, claim that building new metro lines costs billions and takes many years. Although this is true, supporters say that the benefits last for generations. In the long run, they point out, the cost of congestion and illness caused by pollution is much higher than the cost of construction.",
+     "passageId": "final-b2-p1"
+    },
+    {
+     "id": "final-b2-32",
+     "n": 32,
+     "q": "What do critics say?",
+     "opts": [
+      "New lines cost billions and take years",
+      "The metro is dangerous",
+      "People prefer walking"
+     ],
+     "answer": "New lines cost billions and take years",
+     "answerIndex": 0,
+     "passage": "Many experts argue that cities should invest more in public transport. According to a recent study, if every commuter used the metro instead of a car, traffic would be reduced by forty percent. Moreover, air pollution would fall sharply. Critics, however, claim that building new metro lines costs billions and takes many years. Although this is true, supporters say that the benefits last for generations. In the long run, they point out, the cost of congestion and illness caused by pollution is much higher than the cost of construction.",
+     "passageId": "final-b2-p1"
+    },
+    {
+     "id": "final-b2-33",
+     "n": 33,
+     "q": "What do supporters point out?",
+     "opts": [
+      "Congestion and illness cost more in the long run",
+      "The metro is cheap to build",
+      "Cars are better"
+     ],
+     "answer": "Congestion and illness cost more in the long run",
+     "answerIndex": 0,
+     "passage": "Many experts argue that cities should invest more in public transport. According to a recent study, if every commuter used the metro instead of a car, traffic would be reduced by forty percent. Moreover, air pollution would fall sharply. Critics, however, claim that building new metro lines costs billions and takes many years. Although this is true, supporters say that the benefits last for generations. In the long run, they point out, the cost of congestion and illness caused by pollution is much higher than the cost of construction.",
+     "passageId": "final-b2-p1"
+    },
+    {
+     "id": "final-b2-34",
+     "n": 34,
+     "q": "What had Nour studied?",
+     "opts": [
+      "Engineering",
+      "Literature",
+      "Medicine"
+     ],
+     "answer": "Engineering",
+     "answerIndex": 0,
+     "passage": "Nour had never planned to become a writer. She had studied engineering, and for six years she was working for a construction company when a friend suggested that she write about her experiences on a blog. At first, she did it only for fun. However, her stories attracted thousands of readers, and a publisher got in touch with her. Had she refused that offer, she would never have published her first book. She admits that giving up a stable job was a big risk, but she says that she would do it again. Her advice to young people is: do not wait until you feel completely ready.",
+     "passageId": "final-b2-p2"
+    },
+    {
+     "id": "final-b2-35",
+     "n": 35,
+     "q": "Why did she start the blog?",
+     "opts": [
+      "A friend suggested it",
+      "The company asked her",
+      "She lost her job"
+     ],
+     "answer": "A friend suggested it",
+     "answerIndex": 0,
+     "passage": "Nour had never planned to become a writer. She had studied engineering, and for six years she was working for a construction company when a friend suggested that she write about her experiences on a blog. At first, she did it only for fun. However, her stories attracted thousands of readers, and a publisher got in touch with her. Had she refused that offer, she would never have published her first book. She admits that giving up a stable job was a big risk, but she says that she would do it again. Her advice to young people is: do not wait until you feel completely ready.",
+     "passageId": "final-b2-p2"
+    },
+    {
+     "id": "final-b2-36",
+     "n": 36,
+     "q": "What would have happened if she had refused the publisher?",
+     "opts": [
+      "She would never have published her book",
+      "She would have kept the blog",
+      "She would have changed jobs"
+     ],
+     "answer": "She would never have published her book",
+     "answerIndex": 0,
+     "passage": "Nour had never planned to become a writer. She had studied engineering, and for six years she was working for a construction company when a friend suggested that she write about her experiences on a blog. At first, she did it only for fun. However, her stories attracted thousands of readers, and a publisher got in touch with her. Had she refused that offer, she would never have published her first book. She admits that giving up a stable job was a big risk, but she says that she would do it again. Her advice to young people is: do not wait until you feel completely ready.",
+     "passageId": "final-b2-p2"
+    },
+    {
+     "id": "final-b2-37",
+     "n": 37,
+     "q": "What is her advice?",
+     "opts": [
+      "Do not wait until you feel completely ready",
+      "Always keep a stable job",
+      "Study engineering"
+     ],
+     "answer": "Do not wait until you feel completely ready",
+     "answerIndex": 0,
+     "passage": "Nour had never planned to become a writer. She had studied engineering, and for six years she was working for a construction company when a friend suggested that she write about her experiences on a blog. At first, she did it only for fun. However, her stories attracted thousands of readers, and a publisher got in touch with her. Had she refused that offer, she would never have published her first book. She admits that giving up a stable job was a big risk, but she says that she would do it again. Her advice to young people is: do not wait until you feel completely ready.",
+     "passageId": "final-b2-p2"
+    },
+    {
+     "id": "final-b2-38",
+     "n": 38,
+     "q": "What does the brain do during sleep?",
+     "opts": [
+      "Organises information and moves it to long-term memory",
+      "Stops working",
+      "Forgets everything"
+     ],
+     "answer": "Organises information and moves it to long-term memory",
+     "answerIndex": 0,
+     "passage": "Scientists have discovered that sleep plays a far more important role in learning than previously thought. During sleep, the brain organises the information it has received during the day and moves it to long-term memory. Students who sleep less than six hours are likely to forget up to forty percent of what they have studied. Nevertheless, many teenagers stay up late using their phones. Doctors recommend that they should switch off all screens an hour before bed.",
+     "passageId": "final-b2-p3"
+    },
+    {
+     "id": "final-b2-39",
+     "n": 39,
+     "q": "What happens to students who sleep less than six hours?",
+     "opts": [
+      "They may forget up to forty percent",
+      "They learn faster",
+      "They remember everything"
+     ],
+     "answer": "They may forget up to forty percent",
+     "answerIndex": 0,
+     "passage": "Scientists have discovered that sleep plays a far more important role in learning than previously thought. During sleep, the brain organises the information it has received during the day and moves it to long-term memory. Students who sleep less than six hours are likely to forget up to forty percent of what they have studied. Nevertheless, many teenagers stay up late using their phones. Doctors recommend that they should switch off all screens an hour before bed.",
+     "passageId": "final-b2-p3"
+    },
+    {
+     "id": "final-b2-40",
+     "n": 40,
+     "q": "What do doctors recommend?",
+     "opts": [
+      "Switch off screens an hour before bed",
+      "Sleep during the day",
+      "Study all night"
+     ],
+     "answer": "Switch off screens an hour before bed",
+     "answerIndex": 0,
+     "passage": "Scientists have discovered that sleep plays a far more important role in learning than previously thought. During sleep, the brain organises the information it has received during the day and moves it to long-term memory. Students who sleep less than six hours are likely to forget up to forty percent of what they have studied. Nevertheless, many teenagers stay up late using their phones. Doctors recommend that they should switch off all screens an hour before bed.",
+     "passageId": "final-b2-p3"
+    }
+   ],
+   "passages": [
+    {
+     "id": "final-b2-p1",
+     "text": "Many experts argue that cities should invest more in public transport. According to a recent study, if every commuter used the metro instead of a car, traffic would be reduced by forty percent. Moreover, air pollution would fall sharply. Critics, however, claim that building new metro lines costs billions and takes many years. Although this is true, supporters say that the benefits last for generations. In the long run, they point out, the cost of congestion and illness caused by pollution is much higher than the cost of construction.",
+     "questionIds": [
+      "final-b2-31",
+      "final-b2-32",
+      "final-b2-33"
+     ]
+    },
+    {
+     "id": "final-b2-p2",
+     "text": "Nour had never planned to become a writer. She had studied engineering, and for six years she was working for a construction company when a friend suggested that she write about her experiences on a blog. At first, she did it only for fun. However, her stories attracted thousands of readers, and a publisher got in touch with her. Had she refused that offer, she would never have published her first book. She admits that giving up a stable job was a big risk, but she says that she would do it again. Her advice to young people is: do not wait until you feel completely ready.",
+     "questionIds": [
+      "final-b2-34",
+      "final-b2-35",
+      "final-b2-36",
+      "final-b2-37"
+     ]
+    },
+    {
+     "id": "final-b2-p3",
+     "text": "Scientists have discovered that sleep plays a far more important role in learning than previously thought. During sleep, the brain organises the information it has received during the day and moves it to long-term memory. Students who sleep less than six hours are likely to forget up to forty percent of what they have studied. Nevertheless, many teenagers stay up late using their phones. Doctors recommend that they should switch off all screens an hour before bed.",
+     "questionIds": [
+      "final-b2-38",
+      "final-b2-39",
+      "final-b2-40"
+     ]
+    }
+   ]
+  }
+ ]
+}
