@@ -2,6 +2,7 @@
    the header, the tab bar and the hash router, and nothing else. */
 import { load, save } from './store.js';
 import { buildCourse } from './data.js';
+import { applyLegacy } from './plan.js';
 import { el, clear, fmt } from './ui.js';
 import { loadIndex } from './audio.js';
 import { todayScreen, streakOf } from './screens/today.js';
@@ -137,6 +138,7 @@ async function boot() {
     return;
   }
   state = load();
+  if (applyLegacy(state, course)) save(state);
   if (!state.voice) state.voice = 'f';
   if (!state.goal) state.goal = 15;
   ctx.applyTheme();

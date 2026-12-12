@@ -132,9 +132,24 @@ export function sessionScreen(ctx, params) {
     }
 
     if (!questions.length) {
-      clear(host);
-      host.appendChild(el('div', { class: 'card' }, [el('p', { class: 'card-sub', text: 'مفيش أسئلة في اليوم ده.' })]));
-      return host;
+      /* never a dead end: offer the words he is actually on */
+      const fallback = ctx.course.days.find((d) => d.words.length);
+      if (fallback) {
+        const first = fallback.words.map((id) => ctx.course.words[id]).filter(Boolean);
+        questions = first.slice(0, 6).map((w) => {
+          const pool = first.filter((o) => o.id !== w.id);
+          return { prompt: `إيه الكلمة الإنجليزي لـ: ${w.ar}`, options: shuffle([w.en, ...shuffle(pool).slice(0, 2).map((o) => o.en)]), answer: w.en, word: w };
+        });
+      }
+      if (!questions.length) {
+        clear(host);
+        host.appendChild(el('div', { class: 'card stack' }, [
+          el('p', { class: 'card-title', text: 'التمرين مش جاهز' }),
+          el('p', { class: 'card-sub', text: 'جرّب كلمات اليوم من تاب النهارده.' }),
+          el('button', { class: 'btn btn-primary btn-block', onclick: () => ctx.go('#/today') }, ['افتح النهارده'])
+        ]));
+        return host;
+      }
     }
 
     let i = 0;
@@ -329,11 +344,19 @@ export function sessionScreen(ctx, params) {
 }
 
 function resolveDay(ctx, param) {
-  if (!param || param === 'review') return null;
-  const m = /^w(\d+)d(\d+)$/.exec(param);
-  if (!m) return null;
-  const week = ctx.course.weeks[Number(m[1]) - 1];
-  return week ? week.days[Number(m[2]) - 1] : null;
+  if (param && param !== 'review') {
+    const m = /^w(\d+)d(\d+)$/.exec(param);
+    if (m) {
+      const week = ctx.course.weeks[Number(m[1]) - 1];
+      const day = week && week.days[Number(m[2]) - 1];
+      if (day && day.words.length) return day;
+    }
+  }
+  /* a task must never open on nothing: fall back to the day he is on, then to day one */
+  const pos = Math.min(ctx.course.days.length, Math.max(1, (ctx.state.pos && ctx.state.pos.day) || 1));
+  const current = ctx.course.days[pos - 1];
+  if (current && current.words.length) return current;
+  return ctx.course.days.find((d) => d.words.length) || null;
 }
 
 function recordMistake(ctx, word, kind) {

@@ -1,5 +1,5 @@
 import { el, fmt, icon } from '../ui.js';
-import { tasksFor, isDone, dayDone } from '../plan.js';
+import { tasksFor, isDone, dayDone, wordsInSchedule } from '../plan.js';
 
 export function learnScreen(ctx, params) {
   const weekNo = params && params[0] ? Number(params[0]) : null;
@@ -18,7 +18,8 @@ export function learnScreen(ctx, params) {
       el('div', { class: 'row-between' }, [
         el('div', { class: 'stack' }, [
           el('p', { class: 'card-title', text: `الأسبوع ${fmt.n(week.n)} · ${week.title}` }),
-          el('p', { class: 'card-sub', text: week.theme })
+          el('p', { class: 'card-sub', text: week.theme }),
+          el('p', { class: 'card-sub', text: wordsInSchedule(ctx.state, ctx.course, week) ? `${fmt.n(wordsInSchedule(ctx.state, ctx.course, week))} كلمة من الأسبوع ده في جدول مراجعتك` : 'لسه مفيش كلمات من الأسبوع ده في المراجعة' })
         ]),
         el('span', { class: 'pill' + (done === total ? ' good' : ''), text: `${fmt.n(done)} / ${fmt.n(total)}` })
       ]),

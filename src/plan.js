@@ -39,6 +39,47 @@ export function dayDone(state, day, course) {
   return { done, total: list.length };
 }
 
+/* The old app marked work with its own ids: days in cov ('w1d1'), exercises as
+   ex{week}.{lesson}.{item}, reading as rd{week}.{item}. Those keys were carried over but no
+   new task looked at them, so every week read 0. This maps them onto the new task ids once,
+   without deleting anything. */
+export function applyLegacy(state, course) {
+  if (state.legacyApplied) return 0;
+  const done = state.progress.done || (state.progress.done = {});
+  let marked = 0;
+  const mark = (day, taskId) => {
+    const key = doneKey(day, taskId);
+    if (!done[key]) { done[key] = true; marked++; }
+  };
+
+  (state.coverage || []).forEach((entry) => {
+    const m = /^w(\d+)d(\d+)$/.exec(String(entry));
+    if (!m) return;
+    const day = course.weeks[Number(m[1]) - 1] && course.weeks[Number(m[1]) - 1].days[Number(m[2]) - 1];
+    if (!day) return;
+    tasksFor(day, course).forEach((task) => mark(day, task.id));
+  });
+
+  Object.keys(done).forEach((key) => {
+    const m = /^(?:ex|rd|gr|ls|wr|sp)(\d+)/.exec(key);
+    if (!m) return;
+    const week = course.weeks[Number(m[1]) - 1];
+    if (!week) return;
+    week.days.forEach((day) => {
+      if (day.lesson) mark(day, /^rd/.test(key) ? 'lesson' : 'grammar');
+    });
+  });
+
+  state.legacyApplied = true;
+  state.legacyMarked = (state.legacyMarked || 0) + marked;
+  return marked;
+}
+
+export function wordsInSchedule(state, course, week) {
+  const ids = new Set(week.words);
+  return Object.keys(state.srs || {}).filter((id) => ids.has(id)).length;
+}
+
 export function currentDay(state, course) {
   const index = Math.min(course.days.length - 1, Math.max(0, (state.pos.day || 1) - 1));
   return course.days[index];

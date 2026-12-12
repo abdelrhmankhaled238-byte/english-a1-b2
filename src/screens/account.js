@@ -1,4 +1,5 @@
 import { el, toast, fmt } from '../ui.js';
+import { recoverOldData } from '../store.js';
 import { voiceIds, loadIndex } from '../audio.js';
 
 export function accountScreen(ctx) {
@@ -46,6 +47,22 @@ export function accountScreen(ctx) {
     if (!idx) voiceRow.appendChild(el('p', { class: 'card-sub', text: 'الصوت المسجّل مش محمّل، هنستخدم صوت الموبايل.' }));
   });
   host.appendChild(el('div', { class: 'card stack' }, [el('p', { class: 'card-title', text: 'الصوت' }), voiceRow]));
+
+  host.appendChild(el('div', { class: 'card stack' }, [
+    el('p', { class: 'card-title', text: 'بيانات النسخة القديمة' }),
+    el('p', { class: 'card-sub', text: 'لو حسّيت إن نقاطك أو ستريكك مش ظاهرين، دوس هنا. التطبيق بيقرا بيانات النسخة القديمة تاني وبيضيف اللي ناقص، من غير ما يمسح حاجة.' }),
+    el('button', {
+      class: 'btn btn-block',
+      onclick: () => {
+        const { before, after } = recoverOldData(ctx.state);
+        ctx.save();
+        toast(after.xp !== before.xp || after.srs !== before.srs
+          ? `اترجعت: ${fmt.n(after.xp)} نقطة و${fmt.n(after.srs)} كلمة`
+          : 'مفيش بيانات قديمة زيادة على الجهاز ده');
+        ctx.render();
+      }
+    }, ['استرجع بيانات النسخة القديمة'])
+  ]));
 
   host.appendChild(el('div', { class: 'card stack' }, [
     el('p', { class: 'card-title', text: 'نسخة احتياطية' }),

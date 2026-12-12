@@ -97,6 +97,43 @@ export function migrate(oldProg, oldSrs, oldMis, oldLog, oldReal, now = Date.now
   return state;
 }
 
+/* Re-run the migration on demand and merge anything the first pass could not see. Safe to
+   press more than once: it only adds what is missing. */
+export function recoverOldData(state) {
+  const fresh = migrate(
+    read(OLD.prog, {}), null, read(OLD.mis, {}), read(OLD.log, {}), read(OLD.real, {})
+  );
+  const before = { xp: state.xp || 0, srs: Object.keys(state.srs || {}).length };
+  state.xp = Math.max(state.xp || 0, fresh.xp || 0);
+  state.days = { ...(fresh.days || {}), ...(state.days || {}) };
+  for (const [key, value] of Object.entries(state.days)) {
+    if (!value && fresh.days?.[key]) state.days[key] = fresh.days[key];
+  }
+  state.srs = { ...(fresh.srs || {}), ...(state.srs || {}) };
+  state.mistakes = (state.mistakes || []).length ? state.mistakes : fresh.mistakes;
+  state.log = Object.keys(state.log || {}).length ? state.log : fresh.log;
+  state.real = Object.keys(state.real || {}).length ? state.real : fresh.real;
+  state.progress = {
+    done: { ...(fresh.progress.done || {}), ...(state.progress?.done || {}) },
+    tally: { ...(fresh.progress.tally || {}), ...(state.progress?.tally || {}) }
+  };
+  if ((state.pos?.day || 1) <= 1 && (fresh.pos?.day || 1) > 1) state.pos = fresh.pos;
+  if (!state.theme || state.theme === 'light') state.theme = fresh.theme || state.theme;
+  /* the old app's other keys, copied literally */
+  const voice = read(OLD.voice, null);
+  if (voice && !state.voice) state.voice = String(voice).startsWith('neural:') ? String(voice).slice(7) : state.voice;
+  const diary = read('b2diary.v1', null);
+  if (Array.isArray(diary) && diary.length && !(state.notebook || []).length) {
+    state.notebook = diary
+      .map((entry, i) => (typeof entry === 'string'
+        ? { id: 'old' + i, en: entry, at: Date.now(), dueAt: Date.now(), interval: 1 }
+        : { id: 'old' + i, en: entry.en || entry.text || '', at: entry.at || Date.now(), dueAt: Date.now(), interval: 1 }))
+      .filter((c) => c.en);
+  }
+  state.recoveredAt = Date.now();
+  return { before, after: { xp: state.xp, srs: Object.keys(state.srs).length } };
+}
+
 export function hasOldData() {
   return OLD.srs.some((k) => read(k, null)) || !!read(OLD.prog, null);
 }
