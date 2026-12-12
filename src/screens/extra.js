@@ -127,7 +127,7 @@ export function levelScreen(ctx) {
   host.appendChild(el('button', { class: 'btn btn-ghost', style: 'justify-content:flex-start', onclick: () => ctx.go('#/drill') }, ['→ اتمرن']));
   host.appendChild(el('div', { class: 'stack' }, [
     el('p', { class: 'screen-title', text: 'اختبار المستوى' }),
-    el('p', { class: 'card-sub', text: '${fmt.n((ctx.placement || []).length || 12)} سؤال من أول المنهج لآخره. النتيجة بتقولك تبدأ من فين، وتقدمك الحالي مش بيتغير لوحده.' })
+    el('p', { class: 'card-sub', text: `${fmt.n((ctx.placement || []).length || 12)} سؤال من أول المنهج لآخره. النتيجة بتقولك تبدأ من فين، وتقدمك الحالي مش بيتغير لوحده.` })
   ]));
 
   if (state.levelTest) {
