@@ -232,7 +232,7 @@
         fab = el('button', 'patch-fab');
         fab.type = 'button';
         fab.setAttribute('aria-label', 'دفتر جملّي');
-        fab.innerHTML = '<span>✍️</span><span>دفتر جملّي</span><b class="patch-fab-n"></b>';
+        fab.innerHTML = '<span aria-hidden="true">✍️</span><b class="patch-fab-n"></b>';
         fab.addEventListener('click', open);
 
         sheet = el('div', 'patch-nb');
@@ -249,7 +249,7 @@
     function badge() {
         var n = due(nbLoad()).length;
         var b = fab && fab.querySelector('.patch-fab-n');
-        if (b) { b.textContent = n ? '· ' + n : ''; }
+        if (b) { b.textContent = n ? String(n) : ''; b.hidden = !n; }
     }
 
     function open() {

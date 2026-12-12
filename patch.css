@@ -47,14 +47,20 @@
 .patch-fab {
     position: fixed; z-index: 40;
     inset-inline-start: 12px; bottom: calc(14px + env(safe-area-inset-bottom));
-    display: flex; align-items: center; gap: 6px;
-    min-height: 44px; padding: 0 14px;
-    border: 1px solid var(--ds-hairline, #e4e0dc); border-radius: 22px;
-    background: var(--ds-page, #fdfcfb); color: var(--ds-ink, #1d1a17);
-    font: 600 13.5px/1 -apple-system, system-ui, "Segoe UI", sans-serif;
-    box-shadow: 0 4px 14px rgba(24, 20, 16, .14); cursor: pointer;
+    display: flex; align-items: center; justify-content: center;
+    width: 44px; height: 44px; padding: 0;
+    border: 1px solid var(--ds-hairline, #e4e0dc); border-radius: 50%;
+    background: #fff; color: var(--ds-ink, #1d1a17);
+    font: 400 19px/1 -apple-system, system-ui, "Segoe UI", sans-serif;
+    box-shadow: 0 4px 14px rgba(24, 20, 16, .16); cursor: pointer;
 }
-.patch-fab b { color: var(--ds-teal, #0d6d63); }
+.patch-fab b {
+    position: absolute; top: -5px; inset-inline-end: -5px;
+    min-width: 18px; height: 18px; padding: 0 4px; box-sizing: border-box;
+    border-radius: 9px; background: var(--ds-teal, #0d6d63); color: #fff;
+    font: 700 11px/18px -apple-system, system-ui, sans-serif; text-align: center;
+}
+.patch-fab b[hidden] { display: none; }
 
 .patch-nb {
     position: fixed; inset: 0; z-index: 60;
