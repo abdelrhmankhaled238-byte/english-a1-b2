@@ -132,9 +132,9 @@ Ordered by the audit's severity, not by ease:
       the second attempt uses different questions on the same points. Coverage measured: 331 of 335
       mastery items have a different item available for their objective. Verified on `w2u1`: the retry
       replaced four of the five items (`s5.a1`, `s5.a2`, `s4.a1`, `s4.a2` in place of `s8.a1`-`s8.a4`).
-- [ ] Second question bank, second pass: objectives whose unit holds fewer practice items than mastery
-      items still repeat one question (the fifth item in `w2u1` is the example). Fix is to author a
-      third item per objective, which is content work, not engine work.
+- [x] Second question bank, second pass: the three objectives that had no spare item now have one
+      (`w1u3` plural → `w1u3.s5.a4`, `w1u5` time phrase → `w1u5.s5.a4`, `w12u1` interview experience →
+      `w12u1.s7.a1`). Measured after the change: 335 mastery items, 0 without a spare item.
 - [ ] Pre-A1 survival module (see map section 5).
 - [ ] Add the missing grammar spine items listed in the map (used to, purpose, so/such, too/enough,
       as...as, participle clauses, question tags, phrasal verbs).
@@ -153,8 +153,19 @@ Ordered by the audit's severity, not by ease:
 - [ ] The rest of the original QA item:
       (ids unique, answer keys present, options >= 2, accepted variants non-empty, audio hash present
       for every word and example, no duplicate sentences, no Latin letters in Arabic fields).
-- [ ] Schema validation for unit files.
-- [ ] Regression sweep: every route, every button, phone viewport, plus a migrated-state run.
+- [x] Schema validation shipped: `tools/unit.schema.json` plus a dependency-free validator inside
+      `tools/check-content.mjs`. It checks unit id, week, day, title, level enum, at least one learning
+      objective with a skill from the app's own skill list (`src/stats.js`), and every stage and
+      activity shape (stage name enum, activity id, type enum, prompt, answers, options, tiles).
+      Its first run caught that the schema had to use the app's `vocab`, not `vocabulary`.
+- [x] Regression sweep shipped: `tools/sweep.py` opens 43 routes on a 390x844 viewport with a seeded
+      state and fails on an empty screen or a console error. Last run: 43 routes, 0 problems, no
+      console errors. Routes cover اليوم، اتعلم (all weeks), day screens in weeks 1/4/9, units in
+      weeks 1/4/9/10/12, the four session kinds plus review and mistakes, drill, progress, account,
+      notebook, words, level, real, stories/scenes/songs, reading, writing, order, sounds, week tests
+      1 and 12, the three checkpoints, scenarios, missions and onboarding.
+- [ ] A migrated-state run: the sweep seeds a fresh state. A sweep against a state that came from the
+      old app keys is still open.
 
 ## Phase 7 — Evaluation  `[ ]`
 

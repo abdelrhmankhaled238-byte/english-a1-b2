@@ -14,6 +14,42 @@ const PUNCT = /[.,!?;:"“”«»]/g;
 const words = (s) => String(s || '').split(/\s+/).map((w) => w.replace(PUNCT, '')).filter(Boolean);
 const TYPED = new Set(['type_word', 'type_sentence', 'transform', 'type']);
 
+/* --- schema ------------------------------------------------------------------------------ */
+/* A small validator for the subset of JSON Schema that tools/unit.schema.json uses, so the check
+   runs with no dependency. It reports the path of each failure per unit. */
+const SCHEMA = JSON.parse(readFileSync(join(ROOT, 'tools/unit.schema.json'), 'utf8'));
+function validate(node, schema, path) {
+  const problems = [];
+  const type = schema.type;
+  if (type === 'object') {
+    if (node === null || typeof node !== 'object' || Array.isArray(node)) return [`${path} is not an object`];
+    for (const key of schema.required || []) {
+      if (!(key in node)) problems.push(`${path}.${key} is required`);
+    }
+    for (const [key, sub] of Object.entries(schema.properties || {})) {
+      if (key in node) problems.push(...validate(node[key], sub, `${path}.${key}`));
+    }
+    return problems;
+  }
+  if (type === 'array') {
+    if (!Array.isArray(node)) return [`${path} is not an array`];
+    if (schema.minItems && node.length < schema.minItems) problems.push(`${path} needs at least ${schema.minItems} item(s)`);
+    if (schema.items) node.forEach((item, i) => problems.push(...validate(item, schema.items, `${path}[${i}]`)));
+    return problems;
+  }
+  if (type === 'string') {
+    if (typeof node !== 'string') return [`${path} is not a string`];
+    if (schema.minLength && node.length < schema.minLength) problems.push(`${path} is shorter than ${schema.minLength}`);
+    if (schema.enum && !schema.enum.includes(node)) problems.push(`${path} is "${node}", not one of ${schema.enum.join(', ')}`);
+    return problems;
+  }
+  if (type === 'number') {
+    if (typeof node !== 'number' || Number.isNaN(node)) return [`${path} is not a number`];
+    return problems;
+  }
+  return problems;
+}
+
 /* --- units ------------------------------------------------------------------------------- */
 const dir = join(ROOT, 'content/units');
 const files = readdirSync(dir).filter((f) => f.endsWith('.json')).sort();
@@ -31,6 +67,8 @@ for (const file of files) {
     fail(where, `does not parse (${error.message})`);
     continue;
   }
+  const schemaProblems = validate(unit, SCHEMA, where);
+  schemaProblems.slice(0, 3).forEach((problem) => fail(where, 'schema: ' + problem));
   const id = file.replace(/\.json$/, '');
   if (unit.unitId !== id) fail(where, `unitId is ${unit.unitId}, expected ${id}`);
   if (!Number.isInteger(unit.week) || !Number.isInteger(unit.day)) fail(where, 'week/day missing');
