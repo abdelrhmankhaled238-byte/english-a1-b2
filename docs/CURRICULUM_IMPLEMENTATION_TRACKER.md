@@ -107,6 +107,13 @@ Ordered by the audit's severity, not by ease:
 - [x] English body text renders LTR everywhere (41573c4): reading paragraphs, unit text, discussion
       prompts, typed answers, writing boxes, lesson examples, story text. Measured with computed style,
       not by eye.
+- [x] **Week 1 is fully rebuilt at the new standard** (commits 81f0bb7, 79b0936 and the next batch):
+      seven units, one per day, each with a situation, recorded input, two or three teaching notes,
+      guided production, active retrieval by typing, a discussion task, writing assessed against a
+      rubric, and a mastery check. Files: `content/units/w1u1..w1u7.json`. The day screen offers the
+      day's own unit by name (`وحدة يوم N`), so it sits in his flow instead of behind the plan tab.
+- [ ] Weeks 2-9: same treatment, seven units per week (52 units left). Each week follows the grammar
+      spine in the CEFR map and the words already in `weeks.json` for that day.
 - [ ] Pre-A1 survival module (see map section 5).
 - [ ] Add the missing grammar spine items listed in the map (used to, purpose, so/such, too/enough,
       as...as, participle clauses, question tags, phrasal verbs).

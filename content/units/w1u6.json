@@ -1,0 +1,624 @@
+{
+  "unitId": "w1u6",
+  "contentVersion": 1,
+  "reviewStatus": "needs-human-review",
+  "level": "A1",
+  "week": 1,
+  "day": 6,
+  "title": "بسكن فين وبدرس إيه",
+  "communicativeObjective": "تقول بتسكن فين وبتدرس إيه، وتوصف حاجة بكلمة واحدة (كبير/صغير/كويس)",
+  "learningObjectives": [
+    {
+      "id": "obj.a1.livestudy",
+      "ar": "live و study في جملة كاملة",
+      "skill": "grammar"
+    },
+    {
+      "id": "obj.a1.adjective",
+      "ar": "الوصف: big / small / good بعد is",
+      "skill": "grammar"
+    },
+    {
+      "id": "obj.a1.places",
+      "ar": "كلمات السكن والدراسة",
+      "skill": "vocab"
+    }
+  ],
+  "prerequisiteIds": [
+    "obj.a1.present"
+  ],
+  "targetVocabularyIds": [
+    "study",
+    "live",
+    "big",
+    "small",
+    "good"
+  ],
+  "targetGrammarIds": [
+    "obj.a1.livestudy",
+    "obj.a1.adjective"
+  ],
+  "skillTargets": {
+    "vocab": 4,
+    "grammar": 2,
+    "listening": 1,
+    "speaking": 1,
+    "writing": 1
+  },
+  "estimatedMinutes": 14,
+  "stages": [
+    {
+      "stage": "situation",
+      "title": "الموقف",
+      "scene": "بتتعرف على زميل جديد",
+      "lines": [
+        {
+          "en": "Where do you live?",
+          "ar": "بتسكن فين؟"
+        },
+        {
+          "en": "I live in Alexandria.",
+          "ar": "بسكن في إسكندرية."
+        },
+        {
+          "en": "Is your flat big?",
+          "ar": "شقتك كبيرة؟"
+        },
+        {
+          "en": "No, it is small, but it is good.",
+          "ar": "لأ، صغيرة، بس كويسة."
+        },
+        {
+          "en": "What do you study?",
+          "ar": "بتدرس إيه؟"
+        },
+        {
+          "en": "I study English every day.",
+          "ar": "بدرس إنجليزي كل يوم."
+        }
+      ],
+      "activities": [
+        {
+          "activityId": "w1u6.s2.a1",
+          "activityType": "pick",
+          "skill": "listening",
+          "objectiveId": "obj.a1.places",
+          "prompt": "هو بيسكن فين؟",
+          "correctAnswers": [
+            "Alexandria"
+          ],
+          "acceptedVariants": [
+            "Alexandria"
+          ],
+          "hints": [],
+          "feedback": {
+            "correct": "صح: Alexandria.",
+            "wrongCategory": {
+              "meaning": "هو قال: I live in Alexandria."
+            }
+          },
+          "errorCategories": [
+            "meaning"
+          ],
+          "masteryTargets": [],
+          "options": [
+            "Alexandria",
+            "Cairo",
+            "Tanta"
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "input",
+      "title": "المدخل",
+      "intro": "خمس جمل بكلمات النهارده.",
+      "items": [
+        {
+          "en": "I study English every day.",
+          "ar": "بدرس إنجليزي كل يوم.",
+          "word": "study"
+        },
+        {
+          "en": "We live in Alexandria.",
+          "ar": "بنسكن في إسكندرية.",
+          "word": "live"
+        },
+        {
+          "en": "This is a big house.",
+          "ar": "ده بيت كبير.",
+          "word": "big"
+        },
+        {
+          "en": "I have a small car.",
+          "ar": "عندي عربية صغيرة.",
+          "word": "small"
+        },
+        {
+          "en": "This is a good book.",
+          "ar": "ده كتاب كويس.",
+          "word": "good"
+        }
+      ]
+    },
+    {
+      "stage": "noticing",
+      "title": "لاحظ",
+      "notes": [
+        {
+          "id": "note.where",
+          "title": "live in / study",
+          "rule": "live بياخد in + المكان: I live in Cairo. و study بياخد المفعول مباشرة: I study English.",
+          "pair": [
+            {
+              "en": "I live in Cairo.",
+              "ar": "بسكن في القاهرة."
+            },
+            {
+              "en": "I study English.",
+              "ar": "بدرس إنجليزي."
+            }
+          ],
+          "arabic": "«بسكن في» = live in. متنساش in قبل البلد.",
+          "error": "الغلط الشائع: I live Cairo — الصح I live in Cairo."
+        },
+        {
+          "id": "note.adj",
+          "title": "الصفة بعد is",
+          "rule": "الصفة بتيجي بعد الفعل: The flat is big. مش قبل الاسم في الجملة دي. ومفيش جمع للصفة: big houses مش bigs.",
+          "pair": [
+            {
+              "en": "The house is big.",
+              "ar": "البيت كبير."
+            },
+            {
+              "en": "The books are good.",
+              "ar": "الكتب كويسة."
+            }
+          ],
+          "arabic": "«البيت كبير» — in English: The house is big (مش The big house is).",
+          "error": "الغلط الشائع: The house big — ناقص is."
+        }
+      ]
+    },
+    {
+      "stage": "guided",
+      "title": "تمرين موجّه",
+      "activities": [
+        {
+          "activityId": "w1u6.s4.a1",
+          "activityType": "build",
+          "skill": "grammar",
+          "objectiveId": "obj.a1.livestudy",
+          "prompt": "ركّب الجملة: بسكن في القاهرة.",
+          "correctAnswers": [
+            "I live in Cairo"
+          ],
+          "acceptedVariants": [
+            "I live in Cairo.",
+            "i live in cairo"
+          ],
+          "hints": [
+            "I + live + in + Cairo"
+          ],
+          "feedback": {
+            "correct": "صح: I live in Cairo.",
+            "wrongCategory": {
+              "preposition": "live بياخد in قبل المكان."
+            }
+          },
+          "errorCategories": [
+            "preposition",
+            "word-order"
+          ],
+          "masteryTargets": [
+            "obj.a1.livestudy"
+          ],
+          "tiles": [
+            "I",
+            "live",
+            "in",
+            "Cairo",
+            "at",
+            "am"
+          ]
+        },
+        {
+          "activityId": "w1u6.s4.a2",
+          "activityType": "type_sentence",
+          "skill": "grammar",
+          "objectiveId": "obj.a1.livestudy",
+          "prompt": "اكتب بالإنجليزي: بدرس إنجليزي كل يوم.",
+          "correctAnswers": [
+            "I study English every day"
+          ],
+          "acceptedVariants": [
+            "I study English every day.",
+            "i study english every day"
+          ],
+          "hints": [
+            "I + study + English + every day"
+          ],
+          "feedback": {
+            "correct": "صح: I study English every day.",
+            "wrongCategory": {
+              "word-order": "الترتيب: I study English every day."
+            }
+          },
+          "errorCategories": [
+            "word-order"
+          ],
+          "masteryTargets": [
+            "obj.a1.livestudy"
+          ]
+        },
+        {
+          "activityId": "w1u6.s4.a3",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.a1.places",
+          "prompt": "كبير",
+          "correctAnswers": [
+            "big"
+          ],
+          "acceptedVariants": [
+            "big"
+          ],
+          "hints": [
+            "تلات حروف"
+          ],
+          "feedback": {
+            "correct": "big = كبير.",
+            "wrongCategory": {
+              "spelling": "big: b-i-g."
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.a1.places"
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "retrieval2",
+      "title": "استرجاع نشط",
+      "intro": "من غير اختيارات.",
+      "activities": [
+        {
+          "activityId": "w1u6.s5.a1",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.a1.places",
+          "prompt": "صغير",
+          "correctAnswers": [
+            "small"
+          ],
+          "acceptedVariants": [
+            "small"
+          ],
+          "hints": [
+            "بتبدأ بـ sm"
+          ],
+          "feedback": {
+            "correct": "small = صغير.",
+            "wrongCategory": {
+              "spelling": "small: s-m-a-l-l."
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.a1.places"
+          ]
+        },
+        {
+          "activityId": "w1u6.s5.a2",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.a1.places",
+          "prompt": "كويس",
+          "correctAnswers": [
+            "good"
+          ],
+          "acceptedVariants": [
+            "good"
+          ],
+          "hints": [
+            "أربع حروف"
+          ],
+          "feedback": {
+            "correct": "good = كويس.",
+            "wrongCategory": {
+              "spelling": "good: g-o-o-d."
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.a1.places"
+          ]
+        },
+        {
+          "activityId": "w1u6.s5.a3",
+          "activityType": "type_sentence",
+          "skill": "grammar",
+          "objectiveId": "obj.a1.adjective",
+          "prompt": "اكتب بالإنجليزي: البيت كبير.",
+          "correctAnswers": [
+            "The house is big"
+          ],
+          "acceptedVariants": [
+            "The house is big.",
+            "the house is big"
+          ],
+          "hints": [
+            "The + house + is + big"
+          ],
+          "feedback": {
+            "correct": "صح: The house is big.",
+            "wrongCategory": {
+              "word-order": "الصفة بعد is: The house is big."
+            }
+          },
+          "errorCategories": [
+            "word-order"
+          ],
+          "masteryTargets": [
+            "obj.a1.adjective"
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "discuss",
+      "title": "مناقشة",
+      "intro": "قولها بصوت عالي، وبعدين اكتبها.",
+      "prompts": [
+        {
+          "q": "Where do you live?",
+          "ar": "بتسكن فين؟",
+          "starters": [
+            "I live in"
+          ]
+        },
+        {
+          "q": "Is your home big or small?",
+          "ar": "بيتك كبير ولا صغير؟",
+          "starters": [
+            "It is",
+            "My home is"
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "independent",
+      "title": "استخدم لوحدك",
+      "prompt": "اكتب 3 جمل: بتسكن فين، بيتك كبير ولا صغير، وبتدرس إيه.",
+      "model": "I live in Alexandria. My home is small but good. I study English every day.",
+      "rubric": {
+        "objectiveId": "obj.a1.adjective",
+        "minWords": 10,
+        "maxWords": 40,
+        "requiredPhrases": [
+          "live in"
+        ],
+        "linkers": [
+          "i live",
+          "is",
+          "and",
+          "but"
+        ],
+        "structures": [
+          {
+            "re": "live\\s+in",
+            "label": "live in"
+          },
+          {
+            "re": "is\\s+\\w+",
+            "label": "is + صفة"
+          }
+        ]
+      },
+      "checklist": [
+        "قلت بتسكن فين",
+        "وصفت البيت",
+        "قلت بتدرس إيه",
+        "كل جملة بحرف كبير ونقطة"
+      ],
+      "minWords": 10,
+      "timeWords": [
+        "live in",
+        "is"
+      ]
+    },
+    {
+      "stage": "mastery",
+      "title": "اختبار الإتقان",
+      "passMark": 4,
+      "intro": "خمسة أسئلة، محتاج 4.",
+      "activities": [
+        {
+          "activityId": "w1u6.s8.a1",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.a1.places",
+          "prompt": "يسكن",
+          "correctAnswers": [
+            "live"
+          ],
+          "acceptedVariants": [
+            "live"
+          ],
+          "hints": [
+            "أربع حروف"
+          ],
+          "feedback": {
+            "correct": "live = يسكن.",
+            "wrongCategory": {
+              "spelling": "live: l-i-v-e."
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.a1.places"
+          ]
+        },
+        {
+          "activityId": "w1u6.s8.a2",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.a1.places",
+          "prompt": "يدرس",
+          "correctAnswers": [
+            "study"
+          ],
+          "acceptedVariants": [
+            "study"
+          ],
+          "hints": [
+            "بتبدأ بـ st"
+          ],
+          "feedback": {
+            "correct": "study = يدرس.",
+            "wrongCategory": {
+              "spelling": "study: s-t-u-d-y."
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.a1.places"
+          ]
+        },
+        {
+          "activityId": "w1u6.s8.a3",
+          "activityType": "type_sentence",
+          "skill": "grammar",
+          "objectiveId": "obj.a1.livestudy",
+          "prompt": "اكتب بالإنجليزي: بنسكن في إسكندرية.",
+          "correctAnswers": [
+            "We live in Alexandria"
+          ],
+          "acceptedVariants": [
+            "We live in Alexandria.",
+            "we live in alexandria"
+          ],
+          "hints": [
+            "We + live + in + Alexandria"
+          ],
+          "feedback": {
+            "correct": "صح: We live in Alexandria.",
+            "wrongCategory": {
+              "preposition": "live in قبل المكان."
+            }
+          },
+          "errorCategories": [
+            "preposition",
+            "word-order"
+          ],
+          "masteryTargets": [
+            "obj.a1.livestudy"
+          ]
+        },
+        {
+          "activityId": "w1u6.s8.a4",
+          "activityType": "transform",
+          "skill": "grammar",
+          "objectiveId": "obj.a1.adjective",
+          "prompt": "كمّل: The books ___ good.",
+          "correctAnswers": [
+            "are"
+          ],
+          "acceptedVariants": [
+            "are"
+          ],
+          "hints": [
+            "books جمع"
+          ],
+          "feedback": {
+            "correct": "صح: are.",
+            "wrongCategory": {
+              "agreement": "books جمع، فالفعل are."
+            }
+          },
+          "errorCategories": [
+            "agreement",
+            "verb-form"
+          ],
+          "masteryTargets": [
+            "obj.a1.adjective"
+          ]
+        },
+        {
+          "activityId": "w1u6.s8.a5",
+          "activityType": "pick",
+          "skill": "listening",
+          "objectiveId": "obj.a1.livestudy",
+          "prompt": "إيه الصح؟",
+          "correctAnswers": [
+            "I live in a small flat."
+          ],
+          "acceptedVariants": [
+            "I live in a small flat."
+          ],
+          "hints": [],
+          "feedback": {
+            "correct": "صح: in قبل المكان.",
+            "wrongCategory": {
+              "preposition": "live in + المكان."
+            }
+          },
+          "errorCategories": [
+            "preposition"
+          ],
+          "masteryTargets": [],
+          "options": [
+            "I live in a small flat.",
+            "I live a small flat.",
+            "I am live in a small flat."
+          ]
+        }
+      ]
+    }
+  ],
+  "review": {
+    "wordIds": [
+      "study",
+      "live",
+      "big",
+      "small",
+      "good"
+    ],
+    "objectiveOffsets": {
+      "obj.a1.livestudy": [
+        1,
+        3,
+        7
+      ],
+      "obj.a1.adjective": [
+        1,
+        3,
+        7
+      ],
+      "obj.a1.places": [
+        1,
+        3,
+        7
+      ]
+    }
+  }
+}

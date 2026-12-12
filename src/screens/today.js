@@ -12,6 +12,8 @@ const DAY_UNITS = {
   'w1d3': { id: 'w1u3', title: 'ناس وأرقام: كام واحد؟', minutes: 14 },
   'w1d4': { id: 'w1u4', title: 'اعرف نفسك وعرّف غيرك', minutes: 14 },
   'w1d5': { id: 'w1u5', title: 'يومي: بعمل إيه كل يوم', minutes: 14 },
+  'w1d6': { id: 'w1u6', title: 'بسكن فين وبدرس إيه', minutes: 14 },
+  'w1d7': { id: 'w1u7', title: 'حاسس بإيه؟', minutes: 14 },
   'w10d1': { id: 'w10u1', title: 'قرار مهني: تاخد المخاطرة ولا لأ؟', minutes: 22 },
   'w11d1': { id: 'w11u1', title: 'خبر علمي: نصدّق إيه؟', minutes: 20 },
   'w12d1': { id: 'w12u1', title: 'مقابلة شغل: تتكلم عن نفسك بثقة', minutes: 20 }

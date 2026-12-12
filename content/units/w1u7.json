@@ -1,0 +1,627 @@
+{
+  "unitId": "w1u7",
+  "contentVersion": 1,
+  "reviewStatus": "needs-human-review",
+  "level": "A1",
+  "week": 1,
+  "day": 7,
+  "title": "حاسس بإيه؟",
+  "communicativeObjective": "تقول إنت حاسس بإيه وتوصف حاجة سخنة ولا باردة، وتسأل حد عن حاله",
+  "learningObjectives": [
+    {
+      "id": "obj.a1.feelings",
+      "ar": "I am / he is + صفة إحساس",
+      "skill": "grammar"
+    },
+    {
+      "id": "obj.a1.weather",
+      "title": "",
+      "ar": "hot / cold / bad للجو والأشياء",
+      "skill": "vocab"
+    },
+    {
+      "id": "obj.a1.askhow",
+      "ar": "السؤال: How are you? / Are you tired?",
+      "skill": "grammar"
+    }
+  ],
+  "prerequisiteIds": [
+    "obj.a1.adjective"
+  ],
+  "targetVocabularyIds": [
+    "bad",
+    "happy",
+    "tired",
+    "hot",
+    "cold"
+  ],
+  "targetGrammarIds": [
+    "obj.a1.feelings",
+    "obj.a1.askhow"
+  ],
+  "skillTargets": {
+    "vocab": 4,
+    "grammar": 2,
+    "listening": 1,
+    "speaking": 1,
+    "writing": 1
+  },
+  "estimatedMinutes": 14,
+  "stages": [
+    {
+      "stage": "situation",
+      "title": "الموقف",
+      "scene": "صاحبك شكله تعبان",
+      "lines": [
+        {
+          "en": "Hi! How are you?",
+          "ar": "أهلاً! إزيك؟"
+        },
+        {
+          "en": "I am tired. I am not happy today.",
+          "ar": "أنا تعبان. مش مبسوط النهارده."
+        },
+        {
+          "en": "Are you ill?",
+          "ar": "إنت عيان؟"
+        },
+        {
+          "en": "No, but the weather is bad and the tea is too hot.",
+          "ar": "لأ، بس الجو وحش والشاي سخن أوي."
+        },
+        {
+          "en": "Drink cold water and sleep early.",
+          "ar": "اشرب مية باردة ونام بدري."
+        },
+        {
+          "en": "Thanks. I am happy now.",
+          "ar": "شكراً. أنا مبسوط دلوقتي."
+        }
+      ],
+      "activities": [
+        {
+          "activityId": "w1u7.s2.a1",
+          "activityType": "pick",
+          "skill": "listening",
+          "objectiveId": "obj.a1.feelings",
+          "prompt": "هو حاسس بإيه في الأول؟",
+          "correctAnswers": [
+            "tired"
+          ],
+          "acceptedVariants": [
+            "tired"
+          ],
+          "hints": [],
+          "feedback": {
+            "correct": "صح: tired.",
+            "wrongCategory": {
+              "meaning": "هو قال: I am tired."
+            }
+          },
+          "errorCategories": [
+            "meaning"
+          ],
+          "masteryTargets": [],
+          "options": [
+            "tired",
+            "happy",
+            "hot"
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "input",
+      "title": "المدخل",
+      "intro": "خمس جمل بكلمات النهارده.",
+      "items": [
+        {
+          "en": "The weather is bad today.",
+          "ar": "الجو وحش النهارده.",
+          "word": "bad"
+        },
+        {
+          "en": "I am happy today.",
+          "ar": "أنا مبسوط النهارده.",
+          "word": "happy"
+        },
+        {
+          "en": "He is very tired now.",
+          "ar": "هو تعبان أوي دلوقتي.",
+          "word": "tired"
+        },
+        {
+          "en": "The tea is too hot.",
+          "ar": "الشاي سخن أوي.",
+          "word": "hot"
+        },
+        {
+          "en": "The water is cold.",
+          "ar": "المية باردة.",
+          "word": "cold"
+        }
+      ]
+    },
+    {
+      "stage": "noticing",
+      "title": "لاحظ",
+      "notes": [
+        {
+          "id": "note.feel",
+          "title": "I am + إحساس",
+          "rule": "الإحساس بياخد am / is / are + الصفة: I am tired. He is happy. ومش بنقول I tired.",
+          "pair": [
+            {
+              "en": "I am tired.",
+              "ar": "أنا تعبان."
+            },
+            {
+              "en": "They are happy.",
+              "ar": "هما مبسوطين."
+            }
+          ],
+          "arabic": "«أنا تعبان» في المصري من غير فعل، وفي الإنجليزي لازم am.",
+          "error": "الغلط الشائع: I tired — الصح I am tired."
+        },
+        {
+          "id": "note.how",
+          "title": "How are you?",
+          "rule": "السؤال عن الحال: How are you? والرد I am fine / tired / happy. والسؤال المحدد: Are you tired?",
+          "pair": [
+            {
+              "en": "How are you?",
+              "ar": "إزيك؟"
+            },
+            {
+              "en": "Are you cold?",
+              "ar": "إنت بردان؟"
+            }
+          ],
+          "arabic": "«إزيك» = How are you، والرد بيبدأ بـ I am.",
+          "error": "الغلط الشائع: How you are? — الصح How are you?"
+        }
+      ]
+    },
+    {
+      "stage": "guided",
+      "title": "تمرين موجّه",
+      "activities": [
+        {
+          "activityId": "w1u7.s4.a1",
+          "activityType": "build",
+          "skill": "grammar",
+          "objectiveId": "obj.a1.feelings",
+          "prompt": "ركّب الجملة: أنا تعبان.",
+          "correctAnswers": [
+            "I am tired"
+          ],
+          "acceptedVariants": [
+            "I am tired.",
+            "i am tired",
+            "I'm tired"
+          ],
+          "hints": [
+            "I + am + tired"
+          ],
+          "feedback": {
+            "correct": "صح: I am tired.",
+            "wrongCategory": {
+              "agreement": "الإحساس محتاج am."
+            }
+          },
+          "errorCategories": [
+            "agreement",
+            "word-order"
+          ],
+          "masteryTargets": [
+            "obj.a1.feelings"
+          ],
+          "tiles": [
+            "I",
+            "am",
+            "tired",
+            "is",
+            "happy"
+          ]
+        },
+        {
+          "activityId": "w1u7.s4.a2",
+          "activityType": "type_sentence",
+          "skill": "grammar",
+          "objectiveId": "obj.a1.askhow",
+          "prompt": "اكتب بالإنجليزي: إزيك؟",
+          "correctAnswers": [
+            "How are you"
+          ],
+          "acceptedVariants": [
+            "How are you?",
+            "how are you"
+          ],
+          "hints": [
+            "How + are + you?"
+          ],
+          "feedback": {
+            "correct": "صح: How are you?",
+            "wrongCategory": {
+              "word-order": "الترتيب: How are you?"
+            }
+          },
+          "errorCategories": [
+            "word-order"
+          ],
+          "masteryTargets": [
+            "obj.a1.askhow"
+          ]
+        },
+        {
+          "activityId": "w1u7.s4.a3",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.a1.weather",
+          "prompt": "بارد",
+          "correctAnswers": [
+            "cold"
+          ],
+          "acceptedVariants": [
+            "cold"
+          ],
+          "hints": [
+            "أربع حروف"
+          ],
+          "feedback": {
+            "correct": "cold = بارد.",
+            "wrongCategory": {
+              "spelling": "cold: c-o-l-d."
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.a1.weather"
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "retrieval2",
+      "title": "استرجاع نشط",
+      "intro": "من غير اختيارات.",
+      "activities": [
+        {
+          "activityId": "w1u7.s5.a1",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.a1.weather",
+          "prompt": "سخن",
+          "correctAnswers": [
+            "hot"
+          ],
+          "acceptedVariants": [
+            "hot"
+          ],
+          "hints": [
+            "تلات حروف"
+          ],
+          "feedback": {
+            "correct": "hot = سخن.",
+            "wrongCategory": {
+              "spelling": "hot: h-o-t."
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.a1.weather"
+          ]
+        },
+        {
+          "activityId": "w1u7.s5.a2",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.a1.weather",
+          "prompt": "وحش",
+          "correctAnswers": [
+            "bad"
+          ],
+          "acceptedVariants": [
+            "bad"
+          ],
+          "hints": [
+            "تلات حروف"
+          ],
+          "feedback": {
+            "correct": "bad = وحش.",
+            "wrongCategory": {
+              "spelling": "bad: b-a-d."
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.a1.weather"
+          ]
+        },
+        {
+          "activityId": "w1u7.s5.a3",
+          "activityType": "type_sentence",
+          "skill": "grammar",
+          "objectiveId": "obj.a1.feelings",
+          "prompt": "اكتب بالإنجليزي: هو تعبان.",
+          "correctAnswers": [
+            "He is tired"
+          ],
+          "acceptedVariants": [
+            "He is tired.",
+            "he is tired",
+            "He's tired"
+          ],
+          "hints": [
+            "He + is + tired"
+          ],
+          "feedback": {
+            "correct": "صح: He is tired.",
+            "wrongCategory": {
+              "agreement": "he بياخد is."
+            }
+          },
+          "errorCategories": [
+            "agreement",
+            "word-order"
+          ],
+          "masteryTargets": [
+            "obj.a1.feelings"
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "discuss",
+      "title": "مناقشة",
+      "intro": "قولها بصوت عالي، وبعدين اكتبها.",
+      "prompts": [
+        {
+          "q": "How are you today?",
+          "ar": "إزيك النهارده؟",
+          "starters": [
+            "I am",
+            "I am not"
+          ]
+        },
+        {
+          "q": "Is it hot or cold in your city today?",
+          "ar": "الجو سخن ولا بارد في مدينتك؟",
+          "starters": [
+            "It is"
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "independent",
+      "title": "استخدم لوحدك",
+      "prompt": "اكتب 3 جمل: إنت حاسس بإيه، الجو عامل إيه، وإيه اللي محتاجه.",
+      "model": "I am tired today. The weather is hot. I need cold water.",
+      "rubric": {
+        "objectiveId": "obj.a1.feelings",
+        "minWords": 10,
+        "maxWords": 40,
+        "requiredPhrases": [
+          "i am"
+        ],
+        "linkers": [
+          "i am",
+          "is",
+          "and",
+          "but"
+        ],
+        "structures": [
+          {
+            "re": "i\\s+am",
+            "label": "I am"
+          },
+          {
+            "re": "is\\s+\\w+",
+            "label": "is + صفة"
+          }
+        ]
+      },
+      "checklist": [
+        "قلت حاسس بإيه",
+        "وصفت الجو",
+        "قلت محتاج إيه",
+        "كل جملة بحرف كبير ونقطة"
+      ],
+      "minWords": 10,
+      "timeWords": [
+        "i am",
+        "is"
+      ]
+    },
+    {
+      "stage": "mastery",
+      "title": "اختبار الإتقان",
+      "passMark": 4,
+      "intro": "خمسة أسئلة، محتاج 4.",
+      "activities": [
+        {
+          "activityId": "w1u7.s8.a1",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.a1.weather",
+          "prompt": "مبسوط",
+          "correctAnswers": [
+            "happy"
+          ],
+          "acceptedVariants": [
+            "happy"
+          ],
+          "hints": [
+            "بتبدأ بـ h"
+          ],
+          "feedback": {
+            "correct": "happy = مبسوط.",
+            "wrongCategory": {
+              "spelling": "happy: h-a-p-p-y."
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.a1.weather"
+          ]
+        },
+        {
+          "activityId": "w1u7.s8.a2",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.a1.weather",
+          "prompt": "تعبان",
+          "correctAnswers": [
+            "tired"
+          ],
+          "acceptedVariants": [
+            "tired"
+          ],
+          "hints": [
+            "بتبدأ بـ t"
+          ],
+          "feedback": {
+            "correct": "tired = تعبان.",
+            "wrongCategory": {
+              "spelling": "tired: t-i-r-e-d."
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.a1.weather"
+          ]
+        },
+        {
+          "activityId": "w1u7.s8.a3",
+          "activityType": "type_sentence",
+          "skill": "grammar",
+          "objectiveId": "obj.a1.feelings",
+          "prompt": "اكتب بالإنجليزي: أنا مش مبسوط.",
+          "correctAnswers": [
+            "I am not happy"
+          ],
+          "acceptedVariants": [
+            "I am not happy.",
+            "i am not happy",
+            "I'm not happy"
+          ],
+          "hints": [
+            "I + am + not + happy"
+          ],
+          "feedback": {
+            "correct": "صح: I am not happy.",
+            "wrongCategory": {
+              "word-order": "النفي: I am not + الصفة."
+            }
+          },
+          "errorCategories": [
+            "word-order"
+          ],
+          "masteryTargets": [
+            "obj.a1.feelings"
+          ]
+        },
+        {
+          "activityId": "w1u7.s8.a4",
+          "activityType": "transform",
+          "skill": "grammar",
+          "objectiveId": "obj.a1.askhow",
+          "prompt": "كمّل: ___ you tired?",
+          "correctAnswers": [
+            "Are"
+          ],
+          "acceptedVariants": [
+            "Are"
+          ],
+          "hints": [
+            "السؤال بيبدأ بالفعل"
+          ],
+          "feedback": {
+            "correct": "صح: Are you tired?",
+            "wrongCategory": {
+              "word-order": "السؤال: Are + you + tired?"
+            }
+          },
+          "errorCategories": [
+            "word-order",
+            "verb-form"
+          ],
+          "masteryTargets": [
+            "obj.a1.askhow"
+          ]
+        },
+        {
+          "activityId": "w1u7.s8.a5",
+          "activityType": "pick",
+          "skill": "listening",
+          "objectiveId": "obj.a1.feelings",
+          "prompt": "إيه الصح؟",
+          "correctAnswers": [
+            "He is very tired today."
+          ],
+          "acceptedVariants": [
+            "He is very tired today."
+          ],
+          "hints": [],
+          "feedback": {
+            "correct": "صح: he + is.",
+            "wrongCategory": {
+              "agreement": "he بياخد is."
+            }
+          },
+          "errorCategories": [
+            "agreement"
+          ],
+          "masteryTargets": [],
+          "options": [
+            "He is very tired today.",
+            "He very tired today.",
+            "He are very tired today."
+          ]
+        }
+      ]
+    }
+  ],
+  "review": {
+    "wordIds": [
+      "bad",
+      "happy",
+      "tired",
+      "hot",
+      "cold"
+    ],
+    "objectiveOffsets": {
+      "obj.a1.feelings": [
+        1,
+        3,
+        7
+      ],
+      "obj.a1.weather": [
+        1,
+        3,
+        7
+      ],
+      "obj.a1.askhow": [
+        1,
+        3,
+        7
+      ]
+    }
+  }
+}
