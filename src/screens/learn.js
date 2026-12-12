@@ -1,0 +1,85 @@
+import { el, fmt } from '../ui.js';
+import { tasksFor, isDone, dayDone } from '../plan.js';
+
+export function learnScreen(ctx, params) {
+  const weekNo = params && params[0] ? Number(params[0]) : null;
+  if (weekNo) return dayList(ctx, ctx.course.weeks[weekNo - 1]);
+
+  const host = el('div', { class: 'stack' });
+  host.appendChild(el('div', { class: 'stack' }, [
+    el('p', { class: 'screen-title', text: 'الخطة' }),
+    el('p', { class: 'screen-sub', text: `${fmt.n(ctx.course.weekCount)} أسبوع · ${fmt.n(ctx.course.wordCount)} كلمة · ${fmt.n(Object.keys(ctx.course.lessons).length)} درس` })
+  ]));
+
+  ctx.course.weeks.forEach((week) => {
+    const done = week.days.reduce((sum, day) => sum + dayDone(ctx.state, day, ctx.course).done, 0);
+    const total = week.days.reduce((sum, day) => sum + tasksFor(day, ctx.course).length, 0);
+    host.appendChild(el('button', { class: 'card card-tight', style: 'text-align:right; width:100%', onclick: () => ctx.go(`#/learn/${week.n}`) }, [
+      el('div', { class: 'row-between' }, [
+        el('div', { class: 'stack' }, [
+          el('p', { class: 'card-title', text: `الأسبوع ${fmt.n(week.n)} · ${week.title}` }),
+          el('p', { class: 'card-sub', text: week.theme })
+        ]),
+        el('span', { class: 'pill' + (done === total ? ' good' : ''), text: `${fmt.n(done)} / ${fmt.n(total)}` })
+      ]),
+      el('div', { class: 'meter', style: 'margin-top: var(--s3)' }, [el('i', { style: `width: ${fmt.pct(done, total)}%` })])
+    ]));
+  });
+  return host;
+}
+
+function dayList(ctx, week) {
+  const host = el('div', { class: 'stack' });
+  host.appendChild(el('button', { class: 'btn btn-ghost', style: 'justify-content:flex-start', onclick: () => ctx.go('#/learn') }, ['→ كل الأسابيع']));
+  host.appendChild(el('div', { class: 'stack' }, [
+    el('p', { class: 'screen-title', text: `الأسبوع ${fmt.n(week.n)}` }),
+    el('p', { class: 'screen-sub', text: week.title })
+  ]));
+  week.days.forEach((day) => {
+    const { done, total } = dayDone(ctx.state, day, ctx.course);
+    const words = day.words.map((id) => ctx.course.words[id]).filter(Boolean);
+    host.appendChild(el('button', {
+      class: 'card card-tight',
+      style: 'text-align:right; width:100%',
+      onclick: () => ctx.go(`#/day/${day.week}d${day.n}`)
+    }, [
+      el('div', { class: 'row-between' }, [
+        el('div', { class: 'stack' }, [
+          el('p', { class: 'card-title', text: `اليوم ${fmt.n(day.global)}` }),
+          el('p', { class: 'card-sub', text: `${words.map((w) => w.en).slice(0, 4).join(' · ')}${words.length > 4 ? ' …' : ''}` })
+        ]),
+        el('span', { class: 'pill' + (done === total ? ' good' : ''), text: `${fmt.n(done)} / ${fmt.n(total)}` })
+      ])
+    ]));
+  });
+  return host;
+}
+
+export function dayScreen(ctx, params) {
+  const m = /^w(\d+)d(\d+)$/.exec(params[0] || '');
+  if (!m) return learnScreen(ctx, null);
+  const week = ctx.course.weeks[Number(m[1]) - 1];
+  const day = week.days[Number(m[2]) - 1];
+  const host = el('div', { class: 'stack' });
+  host.appendChild(el('button', { class: 'btn btn-ghost', style: 'justify-content:flex-start', onclick: () => ctx.go(`#/learn/${week.n}`) }, ['→ الأسبوع']));
+  host.appendChild(el('div', { class: 'stack' }, [
+    el('p', { class: 'screen-title', text: `اليوم ${fmt.n(day.global)}: ${week.title}` }),
+    el('p', { class: 'screen-sub', text: 'اعمل المهام بالترتيب. النقاط بتتاخد مرة واحدة بس.' })
+  ]));
+  const card = el('div', { class: 'card' });
+  const rows = el('div', { class: 'rows' });
+  tasksFor(day, ctx.course).forEach((task, i) => {
+    const done = isDone(ctx.state, day, task.id);
+    rows.appendChild(el('button', {
+      class: 'rowitem',
+      onclick: () => ctx.go(`#/session/${task.kind}/${day.week}d${day.n}`)
+    }, [
+      el('span', { class: 'rowitem-n' + (done ? ' done' : ''), text: done ? '✓' : fmt.n(i + 1) }),
+      el('span', { class: 'rowitem-main' }, [el('b', { text: task.title }), el('small', { text: task.sub })]),
+      el('span', { class: 'pill', text: done ? 'خلصت' : 'ابدأ' })
+    ]));
+  });
+  card.appendChild(rows);
+  host.appendChild(card);
+  return host;
+}

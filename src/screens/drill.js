@@ -1,0 +1,61 @@
+import { el, fmt } from '../ui.js';
+import { isDue, status } from '../srs.js';
+import { currentDay } from '../plan.js';
+
+export function drillScreen(ctx) {
+  const { state, course } = ctx;
+  const due = Object.values(state.srs).filter((r) => isDue(r)).length;
+  const day = currentDay(state, course);
+  const weak = Object.entries(state.srs)
+    .filter(([, r]) => status(r) === 'weak')
+    .map(([id]) => course.words[id])
+    .filter(Boolean)
+    .slice(0, 6);
+
+  const host = el('div', { class: 'stack' });
+  host.appendChild(el('div', { class: 'stack' }, [
+    el('p', { class: 'screen-title', text: 'اتمرن' }),
+    el('p', { class: 'screen-sub', text: 'المراجعة والتمارين اللي مش مربوطة بيوم معيّن.' })
+  ]));
+
+  host.appendChild(el('div', { class: 'card stack' }, [
+    el('div', { class: 'row-between' }, [
+      el('div', { class: 'stack' }, [
+        el('p', { class: 'card-title', text: 'مراجعة الكلمات' }),
+        el('p', { class: 'card-sub', text: due ? `${fmt.n(due)} كلمة وصل معادها` : 'مفيش كلمة مستنية دلوقتي' })
+      ]),
+      el('span', { class: 'pill' + (due ? ' good' : ''), text: fmt.n(due) })
+    ]),
+    el('button', { class: 'btn btn-primary btn-block', disabled: !due, onclick: () => ctx.go('#/session/review') }, ['ابدأ المراجعة'])
+  ]));
+
+  host.appendChild(el('div', { class: 'card stack' }, [
+    el('p', { class: 'card-title', text: 'تمارين سريعة' }),
+    el('div', { class: 'stack' }, [
+      el('button', { class: 'btn btn-block', onclick: () => ctx.go(`#/session/exercise/${day.week}d${day.n}`) }, ['تمرين كلمات اليوم']),
+      el('button', { class: 'btn btn-block', onclick: () => ctx.go(`#/session/listen/${day.week}d${day.n}`) }, ['استماع وإملاء']),
+      el('button', { class: 'btn btn-block', onclick: () => ctx.go(`#/session/speak/${day.week}d${day.n}`) }, ['نطق: اسمع وكرر'])
+    ])
+  ]));
+
+  if (weak.length) {
+    host.appendChild(el('div', { class: 'card stack' }, [
+      el('p', { class: 'card-title', text: 'كلمات ضعيفة عندك' }),
+      el('div', { class: 'rows' }, weak.map((w) => el('div', { class: 'rowitem' }, [
+        el('span', { class: 'rowitem-main' }, [el('b', { dir: 'ltr', text: w.en }), el('small', { text: w.ar })]),
+        el('span', { class: 'pill', text: 'راجعها' })
+      ])))
+    ]));
+  }
+
+  const mistakes = (state.mistakes || []).slice(0, 6);
+  if (mistakes.length) {
+    host.appendChild(el('div', { class: 'card stack' }, [
+      el('p', { class: 'card-title', text: 'بنك غلطاتك' }),
+      el('div', { class: 'rows' }, mistakes.map((m) => el('div', { class: 'rowitem' }, [
+        el('span', { class: 'rowitem-main' }, [el('b', { dir: 'ltr', text: m.en || m.w }), el('small', { text: m.ar || '' })])
+      ])))
+    ]));
+  }
+  return host;
+}

@@ -1,0 +1,101 @@
+import { el } from '../ui.js';
+import { tasksFor, isDone, dayDone, currentDay } from '../plan.js';
+import { isDue } from '../srs.js';
+import { fmt } from '../ui.js';
+
+export function todayScreen(ctx) {
+  const { state, course } = ctx;
+  const day = currentDay(state, course);
+  const week = course.weeks[day.week - 1];
+  const due = Object.values(state.srs).filter((r) => isDue(r)).length;
+  const { done, total } = dayDone(state, day, course);
+  const goal = state.goal || 15;
+  const xpToday = state.days[new Date().toISOString().slice(0, 10)] || 0;
+  const streak = streakOf(state.days);
+
+  const startTask = tasksFor(day, course).find((t) => !isDone(state, day, t.id)) || tasksFor(day, course)[0];
+
+  return [
+    el('div', { class: 'card' }, [
+      el('div', { class: 'row-between' }, [
+        el('div', { class: 'stack' }, [
+          el('p', { class: 'screen-title', text: `اليوم ${fmt.n(day.global)} من ${fmt.n(course.days.length)}` }),
+          el('p', { class: 'screen-sub', text: `الأسبوع ${fmt.n(day.week)} · ${week.title}` })
+        ]),
+        el('div', { class: 'pill' + (xpToday >= goal ? ' good' : ''), text: xpToday >= goal ? 'وصلت هدف النهارده' : `هدفك ${fmt.n(goal)} نقطة` })
+      ]),
+      el('div', { class: 'meter', style: 'margin-top: var(--s3)' }, [
+        el('i', { style: `width: ${fmt.pct(done, total)}%` })
+      ]),
+      el('p', { class: 'card-sub', style: 'margin-top: var(--s2)', text: `${fmt.n(done)} من ${fmt.n(total)} مهام خلصتها النهارده` }),
+      el('div', { class: 'row', style: 'margin-top: var(--s4); gap: var(--s2)' }, [
+        el('button', {
+          class: 'btn btn-primary btn-block',
+          onclick: () => ctx.go(`#/session/${startTask.kind}/${day.week}d${day.n}`)
+        }, [isDone(state, day, startTask.id) ? 'راجع تاني' : 'ابدأ النهارده']),
+        el('button', { class: 'btn', onclick: () => ctx.go('#/learn') }, ['الخطة'])
+      ])
+    ]),
+
+    el('div', { class: 'stat-grid' }, [
+      el('div', { class: 'stat' }, [el('b', { text: fmt.n(streak) }), el('small', { text: 'يوم ورا يوم' })]),
+      el('div', { class: 'stat' }, [el('b', { text: fmt.n(state.xp) }), el('small', { text: 'نقطة' })]),
+      el('div', { class: 'stat' }, [el('b', { text: fmt.n(due) }), el('small', { text: 'مستنية مراجعة' })])
+    ]),
+
+    due > 0 ? el('div', { class: 'card' }, [
+      el('div', { class: 'row-between' }, [
+        el('div', { class: 'stack' }, [
+          el('p', { class: 'card-title', text: 'مراجعة مستنية' }),
+          el('p', { class: 'card-sub', text: `${fmt.n(due)} كلمة وصل معادها. المراجعة هي اللي بتخلي الكلمة تثبت.` })
+        ]),
+        el('button', { class: 'btn btn-primary', onclick: () => ctx.go('#/session/review') }, ['راجع'])
+      ])
+    ]) : null,
+
+    el('div', { class: 'card' }, [
+      el('div', { class: 'section-h', style: 'margin-bottom: var(--s2)' }, [
+        el('h2', { text: 'مهام النهارده' }),
+        el('button', { text: 'الخطة كلها', onclick: () => ctx.go('#/learn') })
+      ]),
+      el('div', { class: 'rows' }, tasksFor(day, course).map((task, i) => el('button', {
+        class: 'rowitem',
+        onclick: () => ctx.go(`#/session/${task.kind}/${day.week}d${day.n}`)
+      }, [
+        el('span', { class: 'rowitem-n' + (isDone(state, day, task.id) ? ' done' : ''), text: isDone(state, day, task.id) ? '✓' : fmt.n(i + 1) }),
+        el('span', { class: 'rowitem-main' }, [
+          el('b', { text: task.title }),
+          el('small', { text: task.sub })
+        ]),
+        el('span', { class: 'pill', text: isDone(state, day, task.id) ? 'خلصت' : 'ابدأ' })
+      ])))
+    ]),
+
+    el('div', { class: 'card card-tight' }, [
+      el('div', { class: 'row-between' }, [
+        el('div', { class: 'stack' }, [
+          el('p', { class: 'card-title', text: 'دفتر جملّي' }),
+          el('p', { class: 'card-sub', text: notebookSub(state) })
+        ]),
+        el('button', { class: 'btn', onclick: () => ctx.go('#/notebook') }, ['افتح'])
+      ])
+    ])
+  ];
+}
+
+function notebookSub(state) {
+  const cards = state.notebook || [];
+  const due = cards.filter((c) => (c.dueAt || 0) <= Date.now()).length;
+  if (!cards.length) return 'اكتب أول جملة بكلامك إنت';
+  return due ? `${fmt.n(due)} جملة مستنية مراجعة من ${fmt.n(cards.length)}` : `${fmt.n(cards.length)} جملة محفوظة`;
+}
+
+export function streakOf(days) {
+  let n = 0;
+  const d = new Date();
+  for (;;) {
+    const key = d.toISOString().slice(0, 10);
+    if ((days[key] || 0) > 0) { n++; d.setDate(d.getDate() - 1); } else break;
+  }
+  return n;
+}

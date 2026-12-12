@@ -1,0 +1,311 @@
+/* One session engine for every task type: it owns the step counter, the answer feedback
+   and the points, so no screen has to reinvent them. */
+import { el, clear, toast, fmt } from '../ui.js';
+import { grade, newRecord, isDue } from '../srs.js';
+import { markDone } from '../plan.js';
+import * as audio from '../audio.js';
+
+const GRADES = [
+  { id: 'again', label: 'مش فاهم', hint: 'هترجع بكرة' },
+  { id: 'hard', label: 'صعب', hint: 'قريب' },
+  { id: 'good', label: 'تمام', hint: 'بعد شوية' },
+  { id: 'easy', label: 'سهل', hint: 'بعيد' }
+];
+
+export function sessionScreen(ctx, params) {
+  const [kind, dayParam] = params;
+  const host = el('div', { class: 'session' });
+  const day = resolveDay(ctx, dayParam);
+  const voice = ctx.state.voice || 'f';
+
+  const finish = (taskId, points) => {
+    if (day && taskId && markDone(ctx.state, day, taskId, points)) {
+      ctx.state.xp = (ctx.state.xp || 0) + points;
+      const key = new Date().toISOString().slice(0, 10);
+      ctx.state.days[key] = (ctx.state.days[key] || 0) + points;
+    }
+    ctx.save();
+    summary(points);
+  };
+
+  function summary(points) {
+    clear(host);
+    host.appendChild(el('div', { class: 'card', style: 'text-align:center' }, [
+      el('p', { class: 'screen-title', text: 'خلصت المهمة' }),
+      el('p', { class: 'screen-sub', text: `خدت ${fmt.n(points)} نقطة` }),
+      el('div', { class: 'stack', style: 'margin-top: var(--s4)' }, [
+        el('button', { class: 'btn btn-primary btn-block', onclick: () => ctx.go('#/today') }, ['رجوع للنهارده']),
+        el('button', { class: 'btn btn-block', onclick: () => ctx.go('#/learn') }, ['الخطة'])
+      ])
+    ]));
+  }
+
+  const back = el('button', { class: 'btn btn-ghost', onclick: () => ctx.go('#/today') }, ['→ رجوع']);
+  const bar = el('div', { class: 'meter' }, [el('i', { style: 'width: 0%' })]);
+  const count = el('p', { class: 'screen-sub' });
+
+  function frame(title) {
+    clear(host);
+    host.appendChild(el('div', { class: 'row-between' }, [back, el('p', { class: 'card-title', text: title })]));
+    host.appendChild(el('div', { class: 'stack', style: 'gap: var(--s2)' }, [bar, count]));
+  }
+  const setProgress = (i, total) => {
+    bar.firstChild.style.width = `${fmt.pct(i, total)}%`;
+    count.textContent = `${fmt.n(Math.min(i + 1, total))} من ${fmt.n(total)}`;
+  };
+
+  if (kind === 'words' || kind === 'review') {
+    const words = kind === 'review'
+      ? Object.entries(ctx.state.srs).filter(([, r]) => isDue(r)).map(([id]) => ctx.course.words[id]).filter(Boolean).slice(0, 20)
+      : (day ? day.words.map((id) => ctx.course.words[id]).filter(Boolean) : []);
+
+    if (!words.length) {
+      clear(host);
+      host.appendChild(el('div', { class: 'card' }, [
+        el('p', { class: 'card-title', text: 'مفيش كلمات مستنية مراجعة' }),
+        el('p', { class: 'card-sub', text: 'كمّل مهام النهارده الأول، وبعدها المراجعة هتبقى ليها حاجة.' }),
+        el('button', { class: 'btn btn-primary btn-block', style: 'margin-top: var(--s4)', onclick: () => ctx.go('#/today') }, ['رجوع'])
+      ]));
+      return host;
+    }
+
+    let i = 0;
+    const card = el('div', { class: 'word-card' });
+    const actions = el('div', { class: 'stack' });
+
+    function show() {
+      const w = words[i];
+      frame(kind === 'review' ? 'مراجعة' : 'كلمات اليوم');
+      setProgress(i, words.length);
+      clear(card);
+      card.appendChild(el('p', { class: 'word-en', text: w.en }));
+      card.appendChild(el('p', { class: 'word-hint', text: 'دوس على الكارت تشوف المعنى' }));
+      card.onclick = () => reveal();
+      clear(actions);
+      actions.appendChild(el('button', { class: 'btn btn-block', onclick: () => reveal() }, ['شوف المعنى']));
+      host.appendChild(card);
+      host.appendChild(actions);
+    }
+
+    function reveal() {
+      const w = words[i];
+      clear(card);
+      card.onclick = null;
+      card.appendChild(el('p', { class: 'word-en', text: w.en }));
+      card.appendChild(el('p', { class: 'word-ar', text: w.ar }));
+      card.appendChild(el('p', { class: 'word-ex', text: w.ex }));
+      clear(actions);
+      actions.appendChild(el('div', { class: 'row', style: 'justify-content:center; gap: var(--s2)' }, [
+        el('button', { class: 'btn', onclick: (e) => { e.stopPropagation(); audio.play(w.en, { voice }); } }, ['الكلمة 🔊']),
+        el('button', { class: 'btn', onclick: (e) => { e.stopPropagation(); audio.play(w.ex, { voice }); } }, ['الجملة 🔊'])
+      ]));
+      const grades = el('div', { class: 'grade-grid', style: 'margin-top: var(--s2)' });
+      GRADES.forEach((g) => {
+        grades.appendChild(el('button', {
+          class: 'btn' + (g.id === 'good' ? ' btn-primary' : ''),
+          title: g.hint,
+          onclick: () => {
+            const rec = ctx.state.srs[w.id] || newRecord();
+            ctx.state.srs[w.id] = grade(rec, g.id);
+            i += 1;
+            if (i >= words.length) finish(kind === 'review' ? null : 'words', 10);
+            else show();
+          }
+        }, [g.label]));
+      });
+      actions.appendChild(grades);
+    }
+    show();
+    return host;
+  }
+
+  if (kind === 'exercise' || kind === 'grammar') {
+    const lesson = day && day.lesson;
+    let questions = [];
+    if (kind === 'grammar') {
+      questions = (lesson ? lesson.exercises : []).map((ex) => ({ prompt: ex.sentence, options: ex.options, answer: ex.answer, ltr: true }));
+    } else if (day) {
+      questions = day.words.map((id) => ctx.course.words[id]).filter(Boolean).map((w) => {
+        const pool = day.words.map((id) => ctx.course.words[id]).filter((o) => o && o.id !== w.id);
+        const distractors = shuffle(pool).slice(0, 2).map((o) => o.en);
+        return { prompt: `إيه الكلمة الإنجليزي لـ: ${w.ar}`, options: shuffle([w.en, ...distractors]), answer: w.en, word: w };
+      });
+    }
+
+    if (!questions.length) {
+      clear(host);
+      host.appendChild(el('div', { class: 'card' }, [el('p', { class: 'card-sub', text: 'مفيش أسئلة في اليوم ده.' })]));
+      return host;
+    }
+
+    let i = 0;
+    let answered = false;
+    const body = el('div', { class: 'stack' });
+
+    function show() {
+      const q = questions[i];
+      answered = false;
+      frame(kind === 'grammar' ? 'تمارين الدرس' : 'تمرين الكلمات');
+      setProgress(i, questions.length);
+      clear(body);
+      body.appendChild(el('p', { class: 'card-title', dir: q.ltr ? 'ltr' : 'auto', text: q.prompt }));
+      const grid = el('div', { class: 'answer-grid', style: 'margin-top: var(--s3)' });
+      const next = el('button', {
+        class: 'btn btn-primary btn-block is-hidden',
+        onclick: () => {
+          i += 1;
+          if (i >= questions.length) finish(kind === 'grammar' ? 'grammar' : 'exercise', 10);
+          else show();
+        }
+      }, ['التالي']);
+      q.options.forEach((option) => {
+        grid.appendChild(el('button', {
+          class: 'answer',
+          onclick: (e) => {
+            if (answered) return;
+            answered = true;
+            const ok = option === q.answer;
+            e.currentTarget.classList.add(ok ? 'ok' : 'no');
+            if (!ok) {
+              [...grid.children].forEach((b) => { if (b.textContent === q.answer) b.classList.add('ok'); });
+              if (q.word) recordMistake(ctx, q.word, 'meaning');
+            }
+            if (q.word) {
+              const rec = ctx.state.srs[q.word.id] || newRecord();
+              ctx.state.srs[q.word.id] = grade(rec, ok ? 'good' : 'again');
+            }
+            next.classList.remove('is-hidden');
+            next.textContent = i + 1 >= questions.length ? 'خلصت' : 'التالي';
+          }
+        }, [option]));
+      });
+      body.appendChild(grid);
+      body.appendChild(next);
+      host.appendChild(body);
+    }
+    show();
+    return host;
+  }
+
+  if (kind === 'listen') {
+    const words = day ? day.words.map((id) => ctx.course.words[id]).filter(Boolean).slice(0, 4) : [];
+    let i = 0;
+    const body = el('div', { class: 'stack' });
+    function show() {
+      if (i >= words.length) { finish('listen', 10); return; }
+      const w = words[i];
+      frame('استماع وإملاء');
+      setProgress(i, words.length);
+      clear(body);
+      const input = el('input', { class: 'nb-textarea', style: 'min-height:0;height:56px', dir: 'ltr', placeholder: 'اكتب الجملة اللي سمعتها' });
+      body.appendChild(el('p', { class: 'card-sub', text: 'اسمع الجملة واكتبها. الإملاء بيثبت الكلمة أكتر من أي حاجة.' }));
+      body.appendChild(el('button', { class: 'btn btn-block', onclick: () => audio.play(w.ex, { voice }) }, ['اسمع الجملة 🔊']));
+      body.appendChild(input);
+      body.appendChild(el('button', {
+        class: 'btn btn-primary btn-block',
+        onclick: () => {
+          const heard = normText(input.value);
+          const target = normText(w.ex);
+          const ok = heard && (heard === target || similarity(heard, target) > 0.82);
+          toast(ok ? 'صح، تمام' : `الجملة كانت: ${w.ex}`, 3200);
+          const rec = ctx.state.srs[w.id] || newRecord();
+          ctx.state.srs[w.id] = grade(rec, ok ? 'good' : 'again');
+          i += 1;
+          show();
+        }
+      }, ['تحقق']));
+      host.appendChild(body);
+    }
+    show();
+    return host;
+  }
+
+  if (kind === 'lesson') {
+    const lesson = day && day.lesson;
+    frame('الدرس');
+    count.textContent = '';
+    if (!lesson) {
+      host.appendChild(el('p', { class: 'card-sub', text: 'اليوم ده مفيهوش درس جديد.' }));
+      return host;
+    }
+    const body = el('div', { class: 'card stack' });
+    body.appendChild(el('p', { class: 'card-title', text: lesson.title }));
+    lesson.body.forEach((part) => {
+      if (part.kind === 'example') {
+        body.appendChild(el('div', { class: 'stack', style: 'gap:2px; padding: var(--s2) 0' }, [
+          el('p', { dir: 'ltr', style: 'font-weight:600', text: part.en }),
+          el('p', { class: 'card-sub', text: part.ar || '' }),
+          el('button', { class: 'btn btn-ghost', style: 'justify-content:flex-start', onclick: () => audio.play(part.en, { voice }) }, ['اسمع 🔊'])
+        ]));
+      } else if (part.kind === 'tip') {
+        body.appendChild(el('p', { class: 'pill', text: part.text }));
+      } else {
+        body.appendChild(el('p', { class: 'card-sub', style: 'color: var(--ink)', text: part.text }));
+      }
+    });
+    body.appendChild(el('button', {
+      class: 'btn btn-primary btn-block',
+      style: 'margin-top: var(--s3)',
+      onclick: () => {
+        if (markDone(ctx.state, day, 'lesson', 8)) { ctx.state.xp += 8; ctx.save(); }
+        ctx.go(`#/session/grammar/${day.week}d${day.n}`);
+      }
+    }, ['فهمت، جرّب التمارين']));
+    host.appendChild(body);
+    return host;
+  }
+
+  if (kind === 'speak') {
+    const words = day ? day.words.map((id) => ctx.course.words[id]).filter(Boolean).slice(0, 4) : [];
+    frame('نطق وكلام');
+    count.textContent = '';
+    host.appendChild(el('p', { class: 'card-sub', text: 'اسمع الجملة، قولها بصوت عالي 3 مرات، وبعدين علّم إنك خلصت.' }));
+    words.forEach((w) => {
+      host.appendChild(el('div', { class: 'card stack' }, [
+        el('p', { dir: 'ltr', style: 'font-weight:600', text: w.ex }),
+        el('button', { class: 'btn', onclick: () => audio.play(w.ex, { voice }) }, ['اسمع 🔊']),
+        el('button', { class: 'btn', onclick: () => audio.play(w.ex, { voice, rate: 0.7 }) }, ['ببطء 🐢'])
+      ]));
+    });
+    host.appendChild(el('button', { class: 'btn btn-primary btn-block', onclick: () => finish('speak', 8) }, ['قلتها 3 مرات']));
+    return host;
+  }
+
+  clear(host);
+  host.appendChild(el('p', { class: 'card-sub', text: 'نوع المهمة ده لسه مش مبني.' }));
+  return host;
+}
+
+function resolveDay(ctx, param) {
+  if (!param || param === 'review') return null;
+  const m = /^w(\d+)d(\d+)$/.exec(param);
+  if (!m) return null;
+  const week = ctx.course.weeks[Number(m[1]) - 1];
+  return week ? week.days[Number(m[2]) - 1] : null;
+}
+
+function recordMistake(ctx, word, kind) {
+  const list = ctx.state.mistakes || (ctx.state.mistakes = []);
+  list.unshift({ w: word.id, en: word.en, ar: word.ar, kind, at: Date.now() });
+  if (list.length > 200) list.length = 200;
+}
+
+const normText = (s) => String(s || '').toLowerCase().replace(/[^a-z' ]/g, ' ').replace(/\s+/g, ' ').trim();
+
+function similarity(a, b) {
+  if (!a.length || !b.length) return 0;
+  const longer = a.length > b.length ? a : b;
+  const shorter = a.length > b.length ? b : a;
+  let matches = 0;
+  for (let i = 0; i < shorter.length; i++) if (longer.includes(shorter[i])) matches++;
+  return matches / longer.length;
+}
+
+function shuffle(list) {
+  const out = list.slice();
+  for (let i = out.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [out[i], out[j]] = [out[j], out[i]];
+  }
+  return out;
+}

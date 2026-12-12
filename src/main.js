@@ -1,0 +1,143 @@
+/* Boot, route and frame. Every screen is a function that returns nodes; this file owns
+   the header, the tab bar and the hash router, and nothing else. */
+import { load, save } from './store.js';
+import { buildCourse } from './data.js';
+import { el, clear, fmt } from './ui.js';
+import { loadIndex } from './audio.js';
+import { todayScreen, streakOf } from './screens/today.js';
+import { learnScreen, dayScreen } from './screens/learn.js';
+import { drillScreen } from './screens/drill.js';
+import { progressScreen } from './screens/progress.js';
+import { accountScreen } from './screens/account.js';
+import { notebookScreen } from './screens/notebook.js';
+import { sessionScreen } from './screens/session.js';
+
+const TABS = [
+  { id: 'today', svg: "<svg viewBox='0 0 24 24' width='20' height='20' fill='none' stroke='currentColor' stroke-width='1.8' stroke-linecap='round'><circle cx='12' cy='12' r='4'/><path d='M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M19 5l-1.5 1.5M6.5 17.5L5 19'/></svg>", label: 'النهارده', icon: '☀️', route: '#/today' },
+  { id: 'learn', svg: "<svg viewBox='0 0 24 24' width='20' height='20' fill='none' stroke='currentColor' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'><path d='M4 5.5A1.5 1.5 0 0 1 5.5 4H11v16H5.5A1.5 1.5 0 0 1 4 18.5z'/><path d='M20 5.5A1.5 1.5 0 0 0 18.5 4H13v16h5.5a1.5 1.5 0 0 0 1.5-1.5z'/></svg>", label: 'اتعلم', icon: '📚', route: '#/learn' },
+  { id: 'drill', svg: "<svg viewBox='0 0 24 24' width='20' height='20' fill='none' stroke='currentColor' stroke-width='1.8'><circle cx='12' cy='12' r='9'/><circle cx='12' cy='12' r='4.5'/><circle cx='12' cy='12' r='1'/></svg>", label: 'اتمرن', icon: '🎯', route: '#/drill' },
+  { id: 'progress', svg: "<svg viewBox='0 0 24 24' width='20' height='20' fill='none' stroke='currentColor' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'><path d='M4 19h16'/><path d='M7 16V9M12 16V5M17 16v-5'/></svg>", label: 'تقدمي', icon: '📈', route: '#/progress' },
+  { id: 'account', svg: "<svg viewBox='0 0 24 24' width='20' height='20' fill='none' stroke='currentColor' stroke-width='1.8' stroke-linecap='round'><circle cx='12' cy='12' r='3'/><path d='M19.4 15a1.7 1.7 0 0 0 .3 1.9l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.9-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1A1.7 1.7 0 0 0 9 19.4a1.7 1.7 0 0 0-1.9.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.9 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1A1.7 1.7 0 0 0 4.6 9a1.7 1.7 0 0 0-.3-1.9l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.9.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.9-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.9V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z'/></svg>", label: 'حسابي', icon: '⚙️', route: '#/account' }
+];
+
+const root = document.getElementById('app');
+let state = null;
+let course = null;
+
+const ctx = {
+  get state() { return state; },
+  get course() { return course; },
+  save: () => save(state),
+  go: (route) => { if (location.hash === route) render(); else location.hash = route; },
+  render: () => render(),
+  applyTheme: () => { document.documentElement.dataset.theme = state.theme === 'dark' ? 'dark' : 'light'; }
+};
+
+function parse() {
+  const raw = (location.hash || '#/today').replace(/^#\/?/, '');
+  const [head, ...rest] = raw.split('/').filter(Boolean);
+  return { head: head || 'today', rest };
+}
+
+function screenFor({ head, rest }) {
+  switch (head) {
+    case 'learn': return learnScreen(ctx, rest);
+    case 'day': return dayScreen(ctx, rest);
+    case 'drill': return drillScreen(ctx);
+    case 'progress': return progressScreen(ctx);
+    case 'account': return accountScreen(ctx);
+    case 'notebook': return notebookScreen(ctx);
+    case 'session': return sessionScreen(ctx, rest);
+    default: return todayScreen(ctx);
+  }
+}
+
+function tabFor(head) {
+  if (head === 'day' || head === 'learn') return 'learn';
+  if (head === 'session') return 'today';
+  return TABS.some((t) => t.id === head) ? head : 'today';
+}
+
+function header(activeTab) {
+  const streak = streakOf(state.days);
+  const xpToday = state.days[new Date().toISOString().slice(0, 10)] || 0;
+  const titles = {
+    today: ['النهارده', 'خطتك لليوم'],
+    learn: ['اتعلم', 'المنهج كله'],
+    drill: ['اتمرن', 'مراجعة وتمارين'],
+    progress: ['تقدمي', 'اللي اتحسن'],
+    account: ['حسابي', 'الإعدادات']
+  };
+  const [title, sub] = titles[activeTab] || titles.today;
+  return el('header', { class: 'top' }, [
+    el('div', { class: 'top-title' }, [
+      el('b', { text: title }),
+      el('small', { text: sub })
+    ]),
+    el('div', { class: 'chips' }, [
+      el('span', { class: 'chip' }, [el('b', { text: fmt.n(streak) }), ' يوم']),
+      el('span', { class: 'chip' }, [el('b', { text: fmt.n(xpToday) }), ' نقطة النهارده'])
+    ])
+  ]);
+}
+
+function tabs(active) {
+  return el('nav', { class: 'tabs', role: 'tablist' }, TABS.map((tab) => el('button', {
+    class: 'tab' + (tab.id === active ? ' on' : ''),
+    role: 'tab',
+    'aria-selected': tab.id === active ? 'true' : 'false',
+    onclick: () => ctx.go(tab.route)
+  }, [
+    el('span', { class: 'tab-i', 'aria-hidden': 'true', html: tab.svg }),
+    el('span', { text: tab.label })
+  ])));
+}
+
+function render() {
+  const route = parse();
+  const active = tabFor(route.head);
+  clear(root);
+  root.appendChild(header(active));
+  const main = el('main', { class: 'main' });
+  try {
+    [].concat(screenFor(route)).forEach((node) => node && main.appendChild(node));
+  } catch (err) {
+    console.error(err);
+    main.appendChild(el('div', { class: 'card' }, [
+      el('p', { class: 'card-title', text: 'حصلت مشكلة في الشاشة دي' }),
+      el('p', { class: 'card-sub', text: String(err && err.message || err) })
+    ]));
+  }
+  root.appendChild(main);
+  root.appendChild(tabs(active));
+  window.scrollTo({ top: 0 });
+}
+
+async function boot() {
+  try {
+    const res = await fetch('content/weeks.json');
+    course = buildCourse(await res.json());
+  } catch (err) {
+    root.appendChild(el('div', { class: 'main' }, [el('div', { class: 'card' }, [
+      el('p', { class: 'card-title', text: 'المنهج مش محمّل' }),
+      el('p', { class: 'card-sub', text: 'افتح التطبيق تاني، ولو المشكلة فضلت قولّي.' })
+    ])]));
+    return;
+  }
+  state = load();
+  if (!state.voice) state.voice = 'f';
+  if (!state.goal) state.goal = 15;
+  ctx.applyTheme();
+  loadIndex();
+  if (!location.hash) location.replace('#/today');
+  window.addEventListener('hashchange', render);
+  render();
+}
+
+boot();
+
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('sw.js').catch(() => {});
+  });
+}

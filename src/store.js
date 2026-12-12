@@ -77,13 +77,14 @@ export function migrate(oldProg, oldSrs, oldMis, oldLog, oldReal, now = Date.now
       const dueAt = oldDueToDate(r.d);
       const prev = srs[id];
       if (prev && prev.dueAt > dueAt) continue; /* the newest schedule wins */
+      /* the scheduler's own field names, so a migrated word is a normal word */
       srs[id] = {
-        ease: Number(r.e) || 250,
-        interval: Number(r.i) || 0,
-        reps: Number(r.r) || 0,
-        lapses: Number(r.l) || 0,
-        dueAt,
-        due: Math.floor(dueAt / 86400000)
+        e: Number(r.e) || 250,
+        i: Number(r.i) || 0,
+        r: Number(r.r) || 0,
+        l: Number(r.l) || 0,
+        d: Math.floor(dueAt / 86400000),
+        dueAt
       };
     }
   }
@@ -100,9 +101,15 @@ export function hasOldData() {
   return OLD.srs.some((k) => read(k, null)) || !!read(OLD.prog, null);
 }
 
+function isEmpty(state) {
+  return !state || (!state.migratedAt && !state.xp && !Object.keys(state.srs || {}).length
+    && !Object.keys(state.progress?.done || {}).length);
+}
+
 export function load() {
   const saved = read(STATE_KEY, null);
-  if (saved && saved.v === 1) return saved;
+  /* a blank state written before the old data was seen must not block the migration */
+  if (saved && saved.v === 1 && !(isEmpty(saved) && hasOldData())) return saved;
   if (hasOldData()) {
     const migrated = migrate(
       read(OLD.prog, {}), null, read(OLD.mis, {}), read(OLD.log, {}), read(OLD.real, {})
