@@ -3,6 +3,7 @@
    mastery, mistakes he cleared, conversations he ran, and checkpoint scores. Nothing is
    awarded for opening a screen. */
 import { status } from './srs.js';
+import { skillStats, lastDays } from './stats.js';
 
 const SKILL_OF = { words: 'vocab', exercise: 'vocab', grammar: 'grammar', lesson: 'grammar', listen: 'listening', speak: 'speaking', reading: 'reading', writing: 'writing', order: 'grammar', weekreview: 'vocab' };
 
@@ -163,4 +164,66 @@ export function achievements(state) {
 
 export function skillName(skill) {
   return { vocab: 'المفردات', grammar: 'القواعد', listening: 'الاستماع', speaking: 'الكلام', reading: 'القراءة', writing: 'الكتابة' }[skill] || skill;
+}
+
+/* ---------------- the weekly report ---------------- */
+/* The same prose the old app wrote, from the same counters: this week against last week,
+   the strongest and weakest skill, and the mistake that repeats. */
+export function weeklyReport(state) {
+  const week = lastDays(state, 7);
+  const prev = lastDaysRange(state, 7, 13);
+  const skills = skillStats(state).filter((s) => s.n >= 4);
+  const best = [...skills].sort((a, b) => b.acc - a.acc)[0] || null;
+  const worst = [...skills].sort((a, b) => a.acc - b.acc)[0] || null;
+  const lines = [];
+  if (!week.n) {
+    lines.push('الأسبوع ده مفيش مهام متسجلة. ابدأ بمهمة واحدة النهارده وخلاص.');
+  } else {
+    lines.push(`الأسبوع ده خلصت ${week.n} مهمة في ${Math.round(week.t)} دقيقة، وراجعت ${week.v} كلمة.`);
+    if (best && best.acc >= 0.7) lines.push(`أحسن مهارة عندك دلوقتي: ${skillName(best.skill)} (${Math.round(best.acc * 100)}% صح).`);
+    if (worst && best && worst.skill !== best.skill) lines.push(`أضعف مهارة: ${skillName(worst.skill)} (${Math.round(worst.acc * 100)}% صح)، دي أولوية الأسبوع الجاي.`);
+    if (week.x > prev.x && prev.x > 0) lines.push(`ده أفضل من الأسبوع اللي فات (${week.x} نقطة مقابل ${prev.x}).`);
+  }
+  return { week, prev, best, worst, lines };
+}
+
+export function lastDaysRange(state, from, to) {
+  const out = { active: 0, v: 0, x: 0, n: 0, t: 0, l: 0, s: 0, m: 0 };
+  const log = state.log || {};
+  for (let i = from; i <= to; i += 1) {
+    const key = dateKeyOf(Date.now() - i * 86400000);
+    const row = log[key];
+    if (!row) continue;
+    out.active += 1;
+    Object.keys(out).forEach((k) => { if (k !== 'active') out[k] += Number(row[k]) || 0; });
+  }
+  return out;
+}
+
+function dateKeyOf(now) {
+  const d = new Date(now);
+  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+}
+
+/* XP level: one level every 200 points, and the progress toward the next */
+export function appLevel(state) {
+  const xp = Number(state.xp) || 0;
+  const size = 200;
+  return { level: Math.floor(xp / size) + 1, into: xp % size, size };
+}
+
+export function totalMinutes(state) {
+  return Object.values(state.log || {}).reduce((sum, row) => sum + (Number(row && row.t) || 0), 0);
+}
+
+/* the 28-day grid, newest last */
+export function grid28(state) {
+  const out = [];
+  const log = state.log || {};
+  for (let i = 27; i >= 0; i -= 1) {
+    const key = dateKeyOf(Date.now() - i * 86400000);
+    const row = log[key];
+    out.push({ key, on: !!row, xp: row ? Number(row.x) || 0 : 0 });
+  }
+  return out;
 }

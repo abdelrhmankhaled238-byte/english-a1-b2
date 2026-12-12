@@ -1,12 +1,37 @@
 /* اللي وصلت ليه: abilities and achievements, with the numbers that are still missing shown,
    so it reads as a list of next steps rather than a wall of locked badges. */
 import { el, fmt, ratio } from '../ui.js';
-import { abilities, achievements, ABILITY_AR, skillName, bestStreak } from '../milestones.js';
+import { abilities, achievements, ABILITY_AR, skillName, bestStreak, weeklyReport, appLevel, totalMinutes, grid28 } from '../milestones.js';
 
 export function milestonesScreen(ctx) {
   const state = ctx.state;
   const host = el('div', { class: 'stack' });
   host.appendChild(el('button', { class: 'btn btn-ghost', style: 'justify-content:flex-start', onclick: () => ctx.go('#/progress') }, ['→ تقدمي']));
+
+  const report = weeklyReport(state);
+  const level = appLevel(state);
+  const grid = grid28(state);
+  const minutes = totalMinutes(state);
+
+  host.appendChild(el('div', { class: 'card stack' }, [
+    el('div', { class: 'row-between' }, [
+      el('p', { class: 'card-title', text: 'تقرير الأسبوع' }),
+      el('span', { class: 'pill', text: `مستوى ${fmt.n(level.level)}` })
+    ]),
+    ...report.lines.map((line) => el('p', { class: 'card-sub', text: line })),
+    el('div', { class: 'row-between' }, [
+      el('span', { class: 'card-sub', text: `الطريق للمستوى ${fmt.n(level.level + 1)}` }),
+      el('span', { class: 'pill' }, [ratio(level.into, level.size)])
+    ]),
+    el('div', { class: 'meter' }, [el('i', { style: `width: ${fmt.pct(level.into, level.size)}%` })]),
+    el('p', { class: 'card-sub', text: `إجمالي ${fmt.n(minutes)} دقيقة مهام من أول ما بدأت.` })
+  ]));
+
+  host.appendChild(el('div', { class: 'card stack' }, [
+    el('p', { class: 'card-title', text: 'آخر 28 يوم' }),
+    el('div', { class: 'grid28' }, grid.map((d) => el('i', { class: d.on ? 'on' : '', title: `${d.key}: ${d.xp}` }))),
+    el('p', { class: 'card-sub', text: `${fmt.n(grid.filter((d) => d.on).length)} يوم فيهم نشاط من 28.` })
+  ]));
 
   const ach = achievements(state);
   const got = ach.filter((a) => a.got).length;

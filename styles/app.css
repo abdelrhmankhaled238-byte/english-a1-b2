@@ -166,3 +166,8 @@ button { font: inherit; color: inherit; cursor: pointer; }
 /* bidi: an isolated number or ratio keeps its own order inside Arabic text */
 bdi { unicode-bidi: isolate; }
 bdi.num { white-space: nowrap; }
+
+/* 28-day activity grid: one cell per day, filled when there was work */
+.grid28 { display: grid; grid-template-columns: repeat(14, 1fr); gap: 4px; }
+.grid28 > i { display: block; aspect-ratio: 1; border-radius: 4px; background: var(--surface-2); }
+.grid28 > i.on { background: var(--accent); }
