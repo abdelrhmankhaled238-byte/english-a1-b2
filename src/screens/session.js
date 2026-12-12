@@ -265,6 +265,11 @@ export function sessionScreen(ctx, params) {
             if (!ok) {
               [...grid.children].forEach((b) => { if (b.textContent === q.answer) b.classList.add('ok'); });
               if (q.word) recordMistake(ctx, q.word, 'meaning');
+              else if (kind === 'grammar') {
+                /* a grammar error was thrown away before this: bank the sentence, the right
+                   answer, the options and what he picked, so it can be asked again */
+                recordGrammarMistake(ctx, { q: q.prompt, answer: q.answer, options: q.options, chosen: option });
+              }
             }
             if (q.word) {
               const rec = ctx.state.srs[q.word.id] || newRecord();
@@ -322,6 +327,84 @@ export function sessionScreen(ctx, params) {
       host.appendChild(body);
     }
     show();
+    return host;
+  }
+
+  if (kind === 'mistakes') {
+    /* his own mistakes, asked again. A right answer clears the entry; the ending card says
+       how many he cleared out of how many he sat down with. */
+    const bank = (ctx.state.mistakes || []).filter((m) => m && typeof m === 'object');
+    const items = bank.slice(0, 12);
+    if (!items.length) {
+      clear(host);
+      host.appendChild(back);
+      host.appendChild(el('div', { class: 'card stack' }, [
+        el('p', { class: 'card-title', text: 'بنك غلطاتك فاضي' }),
+        el('p', { class: 'card-sub', text: 'كل غلطة في التمارين بتتسجل هنا، وترجعلك تصلّحها.' }),
+        el('button', { class: 'btn btn-primary btn-block', onclick: () => ctx.go('#/drill') }, ['→ اتمرن'])
+      ]));
+      return host;
+    }
+    let i = 0;
+    let fixed = 0;
+    const body = el('div', { class: 'stack' });
+    const drawMistake = () => {
+      frame('غلطاتك');
+      setProgress(i, items.length);
+      host.appendChild(body);
+      clear(body);
+      if (i >= items.length) {
+        body.appendChild(el('div', { class: 'card stack' }, [
+          el('p', { class: 'card-title', text: 'خلصت مراجعة غلطاتك' }),
+          el('p', { class: 'card-sub', text: `صلّحت ${fmt.n(fixed)} من ${fmt.n(items.length)}. اللي صلّحته خرج من البنك، واللي لسه هيرجعلك تاني.` }),
+          el('button', { class: 'btn btn-primary btn-block', onclick: () => ctx.go('#/drill') }, ['→ اتمرن'])
+        ]));
+        ctx.save();
+        return;
+      }
+      const m = items[i];
+      const isGrammar = m.kind === 'grammar' && m.q;
+      const prompt = isGrammar ? m.q : `إيه الكلمة الإنجليزي لـ: ${m.ar || ''}`;
+      const answer = isGrammar ? m.answer : m.en;
+      const options = isGrammar && Array.isArray(m.options) && m.options.length >= 2
+        ? shuffle(m.options.slice(0, 3))
+        : shuffle([answer, ...shuffle((ctx.course.words ? Object.values(ctx.course.words) : []).filter((w) => w && w.en && w.en !== answer)).slice(0, 2).map((w) => w.en)]);
+      body.appendChild(el('p', { class: 'card-title', dir: isGrammar ? 'ltr' : 'auto', text: prompt }));
+      if (m.chosen) {
+        body.appendChild(el('p', { class: 'card-sub', text: `إجابتك قبل كده: ${m.chosen}` }));
+      }
+      const grid = el('div', { class: 'answer-grid', style: 'margin-top: var(--s3)' });
+      let done = false;
+      options.forEach((option) => {
+        grid.appendChild(el('button', {
+          class: 'answer',
+          onclick: (e) => {
+            if (done) return;
+            done = true;
+            const ok = option === answer;
+            e.currentTarget.classList.add(ok ? 'ok' : 'no');
+            if (!ok) [...grid.children].forEach((b) => { if (b.textContent === answer) b.classList.add('ok'); });
+            if (ok) {
+              fixed += 1;
+              const list = ctx.state.mistakes || [];
+              const at = list.indexOf(m);
+              if (at >= 0) list.splice(at, 1);
+              if (m.w && ctx.state.srs[m.w]) {
+                ctx.state.srs[m.w] = grade(ctx.state.srs[m.w], 'good');
+              }
+              ctx.save();
+            }
+            body.appendChild(el('p', { class: ok ? 'pill good' : 'pill', text: ok ? 'صح، خرجت من البنك' : `لسه غلط. الصح: ${answer}` }));
+            body.appendChild(el('button', {
+              class: 'btn btn-primary btn-block',
+              onclick: () => { i += 1; drawMistake(); }
+            }, [i + 1 >= items.length ? 'شوف النتيجة' : 'التالي']));
+          }
+        }, [option]));
+      });
+      body.appendChild(grid);
+    };
+    drawMistake();
     return host;
   }
 
@@ -548,10 +631,18 @@ function resolveDay(ctx, param) {
   return ctx.course.days.find((d) => d.words.length) || null;
 }
 
+function recordGrammarMistake(ctx, row) {
+  const list = ctx.state.mistakes || (ctx.state.mistakes = []);
+  list.unshift({ kind: 'grammar', q: row.q, answer: row.answer, options: row.options, chosen: row.chosen, at: Date.now() });
+  if (list.length > 200) list.length = 200;
+  ctx.save();
+}
+
 function recordMistake(ctx, word, kind) {
   const list = ctx.state.mistakes || (ctx.state.mistakes = []);
   list.unshift({ w: word.id, en: word.en, ar: word.ar, kind, at: Date.now() });
   if (list.length > 200) list.length = 200;
+  ctx.save();
 }
 
 const normText = (s) => String(s || '').toLowerCase().replace(/[^a-z' ]/g, ' ').replace(/\s+/g, ' ').trim();

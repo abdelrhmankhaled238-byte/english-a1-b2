@@ -97,17 +97,27 @@ export function drillScreen(ctx) {
   const mistakes = (state.mistakes || [])
     .map((m) => {
       if (!m || typeof m !== 'object') return null;
-      const en = typeof m.en === 'string' ? m.en : typeof m.w === 'string' ? m.w : typeof m.q === 'string' ? m.q : '';
+      const en = typeof m.en === 'string' ? m.en : typeof m.q === 'string' ? m.q : typeof m.w === 'string' ? m.w : '';
       const ar = typeof m.ar === 'string' ? m.ar : '';
       return en ? { en, ar } : null;
     })
     .filter(Boolean)
     .slice(0, 6);
   if (mistakes.length) {
-    host.appendChild(el('div', { class: 'card stack' }, [
-      el('p', { class: 'card-title', text: 'بنك غلطاتك' }),
-      el('div', { class: 'rows' }, mistakes.map((m) => el('div', { class: 'rowitem' }, [
-        el('span', { class: 'rowitem-main' }, [el('b', { dir: 'ltr', text: m.en }), el('small', { text: m.ar })])
+    host.appendChild(el('button', {
+      class: 'card stack',
+      style: 'text-align:right; width:100%',
+      onclick: () => ctx.go('#/session/mistakes')
+    }, [
+      el('div', { class: 'row-between' }, [
+        el('div', { class: 'stack' }, [
+          el('p', { class: 'card-title', text: 'بنك غلطاتك' }),
+          el('p', { class: 'card-sub', text: `${fmt.n((state.mistakes || []).length)} غلطة مستنية. جاوبها صح وتخرج من البنك.` })
+        ]),
+        el('span', { class: 'pill', text: 'صلّحها' })
+      ]),
+      el('div', { class: 'rows' }, mistakes.slice(0, 4).map((m) => el('div', { class: 'rowitem' }, [
+        el('span', { class: 'rowitem-main' }, [el('b', { dir: 'ltr', text: m.en }), el('small', { text: m.ar || 'جملة ناقصة' })])
       ])))
     ]));
   }
