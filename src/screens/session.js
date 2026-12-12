@@ -1,6 +1,6 @@
 /* One session engine for every task type: it owns the step counter, the answer feedback
    and the points, so no screen has to reinvent them. */
-import { el, clear, toast, fmt, icon } from '../ui.js';
+import { el, clear, toast, fmt, icon, ratio, num } from '../ui.js';
 import { grade, newRecord, isDue } from '../srs.js';
 import { markDone, advanceIfDone, currentDay } from '../plan.js';
 import * as audio from '../audio.js';
@@ -54,7 +54,10 @@ export function sessionScreen(ctx, params) {
   }
   const setProgress = (i, total) => {
     bar.firstChild.style.width = `${fmt.pct(i, total)}%`;
-    count.textContent = `${fmt.n(Math.min(i + 1, total))} من ${fmt.n(total)}`;
+    clear(count);
+    count.appendChild(num(Math.min(i + 1, total)));
+    count.appendChild(document.createTextNode(' من '));
+    count.appendChild(num(total));
   };
 
   if (kind === 'review') {
@@ -397,7 +400,7 @@ export function sessionScreen(ctx, params) {
         feedback.appendChild(el('div', { class: 'card stack' }, [
           el('div', { class: 'row-between' }, [
             el('p', { class: 'card-title', text: b.label }),
-            el('span', { class: 'pill' + (b.tone === 'good' ? ' good' : ''), text: `${fmt.n(graded.value)} / 100` })
+            el('span', { class: 'pill' + (b.tone === 'good' ? ' good' : '') }, [ratio(graded.value, 100)])
           ]),
           el('p', { class: 'card-sub', dir: 'ltr', text: `سمعت: ${result.transcript}` }),
           graded.missed.length

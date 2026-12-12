@@ -162,3 +162,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 
 /* reading */
 .reading-text { font-size: var(--fs-body); line-height: 1.8; }
+
+/* bidi: an isolated number or ratio keeps its own order inside Arabic text */
+bdi { unicode-bidi: isolate; }
+bdi.num { white-space: nowrap; }

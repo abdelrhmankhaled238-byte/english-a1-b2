@@ -1,4 +1,4 @@
-import { el, fmt, icon } from '../ui.js';
+import { el, fmt, icon, ratio, num } from '../ui.js';
 import { tasksFor, isDone, dayDone, wordsInSchedule } from '../plan.js';
 
 export function learnScreen(ctx, params) {
@@ -21,7 +21,7 @@ export function learnScreen(ctx, params) {
           el('p', { class: 'card-sub', text: week.theme }),
           el('p', { class: 'card-sub', text: wordsInSchedule(ctx.state, ctx.course, week) ? `${fmt.n(wordsInSchedule(ctx.state, ctx.course, week))} كلمة من الأسبوع ده في جدول مراجعتك` : 'لسه مفيش كلمات من الأسبوع ده في المراجعة' })
         ]),
-        el('span', { class: 'pill' + (done === total ? ' good' : ''), text: `${fmt.n(done)} / ${fmt.n(total)}` })
+        el('span', { class: 'pill' + (done === total ? ' good' : '') }, [ratio(done, total)])
       ]),
       el('div', { class: 'meter', style: 'margin-top: var(--s3)' }, [el('i', { style: `width: ${fmt.pct(done, total)}%` })])
     ]));
@@ -49,7 +49,7 @@ function dayList(ctx, week) {
           el('p', { class: 'card-title', text: `اليوم ${fmt.n(day.global)}` }),
           el('p', { class: 'card-sub', text: `${words.map((w) => w.en).slice(0, 4).join(' · ')}${words.length > 4 ? ' …' : ''}` })
         ]),
-        el('span', { class: 'pill' + (done === total ? ' good' : ''), text: `${fmt.n(done)} من ${fmt.n(total)}` })
+        el('span', { class: 'pill' + (done === total ? ' good' : '') }, [num(done), ' من ', num(total)])
       ])
     ]));
   });

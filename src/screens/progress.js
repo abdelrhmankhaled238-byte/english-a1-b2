@@ -1,4 +1,4 @@
-import { el, fmt } from '../ui.js';
+import { el, fmt, ratio } from '../ui.js';
 import { status, isDue } from '../srs.js';
 import { streakOf } from './today.js';
 
@@ -57,7 +57,7 @@ function bar(label, value, total, color) {
   return el('div', { class: 'stack', style: 'gap: var(--s1)' }, [
     el('div', { class: 'row-between' }, [
       el('span', { class: 'card-sub', text: label }),
-      el('span', { class: 'pill', text: `${fmt.n(value)} / ${fmt.n(total)}` })
+      el('span', { class: 'pill' }, [ratio(value, total)])
     ]),
     el('div', { class: 'meter' }, [el('i', { style: `width: ${fmt.pct(value, total)}%; background: ${color}` })])
   ]);

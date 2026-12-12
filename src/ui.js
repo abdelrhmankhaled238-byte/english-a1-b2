@@ -43,6 +43,18 @@ export const fmt = {
   pct: (part, whole) => (whole ? Math.round((part / whole) * 100) : 0)
 };
 
+/* A ratio has to be one left-to-right run. Inside Arabic text "1 / 32" mirrors to "32 / 1"
+   because the slash is neutral, so the pair is isolated and forced LTR. */
+export function ratio(a, b) {
+  return el('bdi', { dir: 'ltr', class: 'num', text: `${fmt.n(a)} / ${fmt.n(b)}` });
+}
+
+/* Plain numbers get isolated too, so they can never swap places with the Arabic word
+   between them; their Arabic reading order (first number on the right) stays as it is. */
+export function num(value) {
+  return el('bdi', { class: 'num', text: fmt.n(value) });
+}
+
 /* Icons are inline SVG on purpose: emoji glyphs are missing on some Android builds and
    ship as empty boxes, and an empty box on the mic button reads as a broken app. */
 const PATHS = {
