@@ -8,8 +8,10 @@ export function drillScreen(ctx) {
   const day = currentDay(state, course) && currentDay(state, course).words.length
     ? currentDay(state, course)
     : (course.days.find((d) => d.words.length) || course.days[0]);
+  /* the old app kept his own weak-word list in b2prog.v1.wk; those words are weak here too */
+  const legacyWeak = new Set(Array.isArray(state.weeks) ? state.weeks : []);
   const weak = Object.entries(state.srs)
-    .filter(([, r]) => status(r) === 'weak')
+    .filter(([id, r]) => status(r) === 'weak' || legacyWeak.has(id))
     .map(([id]) => course.words[id])
     .filter(Boolean)
     .slice(0, 6);

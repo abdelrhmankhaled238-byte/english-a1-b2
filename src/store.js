@@ -37,7 +37,8 @@ export function blankState() {
     mistakes: [],
     log: {},
     real: {},
-    notebook: []
+    notebook: [],
+    level: ''
   };
 }
 
@@ -97,6 +98,18 @@ export function migrate(oldProg, oldSrs, oldMis, oldLog, oldReal, now = Date.now
   state.mistakes = mis.filter((m) => m && typeof m === 'object').map((m) => ({ ...m }));
   state.log = oldLog && typeof oldLog === 'object' ? { ...oldLog } : {};
   state.real = oldReal && typeof oldReal === 'object' ? { ...oldReal } : {};
+  /* the placement estimate the old app stored, so he is not asked to place again */
+  if (typeof prog.lvl === 'string' && prog.lvl) state.level = prog.lvl;
+  /* b2diary.v1 is his own Arabic/English diary: it belongs in the notebook from the first
+     load, not only after he finds the recovery button */
+  const diary = read('b2diary.v1', null);
+  if (Array.isArray(diary) && diary.length) {
+    state.notebook = diary
+      .map((entry, i) => (typeof entry === 'string'
+        ? { id: 'old' + i, en: entry, at: Date.now(), dueAt: Date.now(), interval: 1 }
+        : { id: 'old' + i, en: entry.en || entry.text || '', at: entry.at || Date.now(), dueAt: Date.now(), interval: 1 }))
+      .filter((c) => c.en);
+  }
   return state;
 }
 

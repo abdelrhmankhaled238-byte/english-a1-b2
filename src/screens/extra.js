@@ -139,10 +139,13 @@ export function levelScreen(ctx) {
     el('p', { class: 'card-sub', text: `${fmt.n((ctx.placement || []).length || 12)} سؤال من أول المنهج لآخره. النتيجة بتقولك تبدأ من فين، وتقدمك الحالي مش بيتغير لوحده.` })
   ]));
 
-  if (state.levelTest) {
+  if (state.level || state.levelTest) {
+    const last = state.levelTest;
     host.appendChild(el('div', { class: 'card stack' }, [
-      el('p', { class: 'card-title', text: `آخر نتيجة: ${state.levelTest.level}` }),
-      el('p', { class: 'card-sub', text: `${fmt.n(state.levelTest.score)} من ${fmt.n(state.levelTest.total)} · ${new Date(state.levelTest.at).toLocaleDateString('en-GB')}` })
+      el('p', { class: 'card-title', text: `تقديرك الحالي: ${(last && last.level) || state.level}` }),
+      last
+        ? el('p', { class: 'card-sub', text: `${fmt.n(last.score)} من ${fmt.n(last.total)} · ${new Date(last.at).toLocaleDateString('en-GB')}` })
+        : el('p', { class: 'card-sub', text: 'ده تقديرك من النسخة القديمة. اعمل الاختبار تاني لو عايز تحدّثه.' })
     ]));
   }
 
