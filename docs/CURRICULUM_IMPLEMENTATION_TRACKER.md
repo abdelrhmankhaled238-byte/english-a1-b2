@@ -161,9 +161,13 @@ Ordered by the audit's severity, not by ease:
 - [ ] `docs/PERFORMANCE_REPORT.md` with before/after numbers once Phase 4 lands.
 - [ ] `docs/FINAL_VALIDATION_REPORT.md` — only when there is real evidence. No proficiency claims
       without learner data.
-- [ ] `docs/ASSESSMENT_FRAMEWORK.md`, `docs/ADAPTIVE_LEARNING_DESIGN.md`,
-      `docs/CONTENT_QUALITY_STANDARD.md` — not yet written; they are referenced by the spec and must
-      be written when Phase 4 starts.
+- [x] `docs/ASSESSMENT_FRAMEWORK.md` written and checked against the code: what is measured at word,
+      activity, objective, unit and week level; how typed answers are classified; the mastery pass
+      mark as it actually stands (4 of 5 in 62 units, 5 of 6 in three, 6 of 7 in one); how assisted
+      answers behave; the four rubric criteria and what they cannot judge; the weekly test's four
+      produced items and the 80% unlock; the spaced-repetition rules; and an explicit list of what
+      the app does not claim (no level, no proficiency estimate, no score from speech).
+- [ ] `docs/ADAPTIVE_LEARNING_DESIGN.md`, `docs/CONTENT_QUALITY_STANDARD.md` — not yet written.
 
 ---
 
