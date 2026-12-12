@@ -223,6 +223,9 @@ bdi.num { white-space: nowrap; }
 .unit-line-main { min-width: 0; flex: 1; }
 .unit-en { font-size: var(--fs-body); font-weight: 600; direction: ltr; text-align: left; }
 .unit-note { border-color: var(--accent-wash); }
+.unit-note .pill { white-space: normal; text-align: right; line-height: 1.5; padding: var(--s2) var(--s3); }
+.unit-note .row-between { flex-wrap: wrap; gap: var(--s1); }
+.unit-note .row-between p { min-width: 0; overflow-wrap: anywhere; }
 .unit-input { min-height: 56px; height: 56px; font-size: 16px; }
 .unit-tray { display: flex; flex-wrap: wrap; gap: var(--s2); margin-top: var(--s3); }
 .unit-tile {
