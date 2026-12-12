@@ -5,20 +5,20 @@ import { el, clear, toast, fmt, icon } from '../ui.js';
 import { grade, newRecord } from '../srs.js';
 import { markDone } from '../plan.js';
 import * as audio from '../audio.js';
+import { clipFor } from '../audio.js';
 import { listen, score as scoreSpeech, band, supported as micSupported } from '../speech.js';
 
 const voice = (ctx) => ctx.state.voice || 'f';
 
 /* ---------------- difficult sounds ---------------- */
-const PAIRS = [
-  { id: 'pb', label: 'p / b', a: 'pen', b: 'ben' },
-  { id: 'pb2', label: 'p / b', a: 'cap', b: 'cab' },
-  { id: 'vf', label: 'v / f', a: 'van', b: 'fan' },
-  { id: 'vf2', label: 'v / f', a: 'save', b: 'safe' },
-  { id: 'th', label: 'th', a: 'thin', b: 'tin' },
-  { id: 'th2', label: 'th', a: 'three', b: 'tree' },
-  { id: 'sh', label: 'ship / sheep', a: 'ship', b: 'sheep' },
-  { id: 'sh2', label: 'ship / sheep', a: 'sit', b: 'seat' }
+/* Built from words that are already in the shipped recordings, so every sound he hears is
+   the same voice as the lessons. Textbook minimal pairs would need new audio in another
+   voice, and a drill that switches voice teaches the wrong accent. */
+const CONTRASTS = [
+  { id: 'pb', left: { sound: 'p', words: ['please', 'sleep', 'happy'] }, right: { sound: 'b', words: ['big', 'bad', 'brother'] } },
+  { id: 'vf', left: { sound: 'v', words: ['live', 'never', 'vegetable'] }, right: { sound: 'f', words: ['friend', 'father', 'family'] } },
+  { id: 'ths', left: { sound: 'th', words: ['thanks', 'mother', 'brother'] }, right: { sound: 's', words: ['sorry', 'sister', 'study'] } },
+  { id: 'shs', left: { sound: 'sh', words: ['shop', 'shirt', 'finish'] }, right: { sound: 's', words: ['sleep', 'sorry', 'sister'] } }
 ];
 
 export function soundsScreen(ctx) {
@@ -26,53 +26,75 @@ export function soundsScreen(ctx) {
   host.appendChild(el('button', { class: 'btn btn-ghost', style: 'justify-content:flex-start', onclick: () => ctx.go('#/drill') }, ['→ اتمرن']));
   host.appendChild(el('div', { class: 'stack' }, [
     el('p', { class: 'screen-title', text: 'أصوات صعبة' }),
-    el('p', { class: 'card-sub', text: 'الأصوات اللي المصريين بيتلخبطوا فيها. هتسمع كلمة، اختار اللي سمعته.' })
+    el('p', { class: 'card-sub', text: 'الأصوات اللي المصريين بيتلخبطوا فيها، بكلمات من المنهج وبنفس الصوت اللي بتسمعه في الدروس.' })
   ]));
 
-  let i = 0;
-  let right = 0;
-  const card = el('div', { class: 'card stack' });
-  host.appendChild(card);
+  const findWord = (en) => Object.values(ctx.course.words).find((w) => w.en.toLowerCase() === en) || null;
 
-  const show = () => {
-    clear(card);
-    if (i >= PAIRS.length) {
-      card.appendChild(el('p', { class: 'card-title', text: `خلصت: ${fmt.n(right)} من ${fmt.n(PAIRS.length)}` }));
-      card.appendChild(el('p', { class: 'card-sub', text: right >= 6 ? 'أذنك مظبوطة. كررها كل أسبوع.' : 'الأصوات دي محتاجة تدريب، راجعها بكرة.' }));
-      card.appendChild(el('button', { class: 'btn btn-primary btn-block', onclick: () => { i = 0; right = 0; show(); } }, ['تاني']));
-      return;
-    }
-    const pair = PAIRS[i];
-    const target = Math.random() < 0.5 ? pair.a : pair.b;
-    card.appendChild(el('p', { class: 'screen-sub', text: `${fmt.n(i + 1)} من ${fmt.n(PAIRS.length)} · صوت ${pair.label}` }));
-    card.appendChild(el('button', { class: 'btn btn-primary btn-block', onclick: () => audio.play(target, { voice: voice(ctx) }) }, [icon('speaker'), ' اسمع الكلمة']));
-    const grid = el('div', { class: 'answer-grid', style: 'margin-top: var(--s2)' });
-    [pair.a, pair.b].forEach((option) => {
-      grid.appendChild(el('button', {
-        class: 'answer',
-        onclick: (e) => {
-          const ok = option === target;
-          if (ok) right += 1;
-          e.currentTarget.classList.add(ok ? 'ok' : 'no');
-          toast(ok ? 'صح' : `كانت: ${target}`, 2200);
-          setTimeout(() => { i += 1; show(); }, 900);
-        }
-      }, [option]));
+  CONTRASTS.forEach((contrast) => {
+    const card = el('div', { class: 'card stack' });
+    card.appendChild(el('p', { class: 'card-title', text: `${contrast.left.sound} / ${contrast.right.sound}` }));
+    [contrast.left, contrast.right].forEach((side) => {
+      const row = el('div', { class: 'stack', style: 'gap: 2px' });
+      row.appendChild(el('p', { class: 'pill', text: `صوت ${side.sound}` }));
+      side.words.forEach((en) => {
+        const word = findWord(en);
+        row.appendChild(el('div', { class: 'rowitem' }, [
+          el('span', { class: 'rowitem-main' }, [el('b', { dir: 'ltr', text: en }), el('small', { text: word ? word.ar : '' })]),
+          el('button', { class: 'icon-btn', onclick: () => audio.play(en, { voice: voice(ctx) }) }, [icon('speaker')])
+        ]));
+      });
+      card.appendChild(row);
     });
-    card.appendChild(grid);
-    if (micSupported()) {
-      card.appendChild(el('button', {
-        class: 'btn btn-block',
-        onclick: async () => {
-          const res = await listen({ timeout: 8000 });
-          if (!res.ok) { toast('مسمعتش، جرّب تاني أو اسمع وقارن', 2600); return; }
-          const scored = scoreSpeech(res.transcript, target);
-          toast(`${band(scored.value).label} · ${fmt.n(scored.value)} / 100`, 3000);
-        }
-      }, [icon('mic'), ' قولها وقارن']));
-    }
-  };
-  show();
+
+    const test = el('div', { class: 'stack', style: 'gap: var(--s2); margin-top: var(--s2)' });
+    const start = el('button', { class: 'btn btn-primary btn-block' }, [icon('play'), ' اختبرني']);
+    test.appendChild(start);
+    card.appendChild(test);
+
+    start.addEventListener('click', () => {
+      clear(test);
+      const options = [...contrast.left.words.slice(0, 2), ...contrast.right.words.slice(0, 2)];
+      const target = options[Math.floor(Math.random() * options.length)];
+      test.appendChild(el('p', { class: 'card-sub', text: 'اسمع الكلمة واختار اللي سمعته' }));
+      test.appendChild(el('button', { class: 'btn btn-block', onclick: () => audio.play(target, { voice: voice(ctx) }) }, [icon('speaker'), ' اسمع']));
+      const grid = el('div', { class: 'answer-grid' });
+      let done = false;
+      options.forEach((option) => {
+        grid.appendChild(el('button', {
+          class: 'answer',
+          onclick: (e) => {
+            if (done) return;
+            done = true;
+            const ok = option === target;
+            e.currentTarget.classList.add(ok ? 'ok' : 'no');
+            if (!ok) [...grid.children].forEach((b) => { if (b.textContent === target) b.classList.add('ok'); });
+            const w = findWord(target);
+            if (w) {
+              const rec = ctx.state.srs[w.id] || newRecord();
+              ctx.state.srs[w.id] = grade(rec, ok ? 'good' : 'again');
+              ctx.save();
+            }
+            toast(ok ? 'صح' : `كانت: ${target}`, 2200);
+            test.appendChild(el('button', { class: 'btn btn-block', onclick: () => start.click() }, ['جرب كلمة تانية']));
+          }
+        }, [option]));
+      });
+      test.appendChild(grid);
+      if (micSupported()) {
+        test.appendChild(el('button', {
+          class: 'btn btn-block',
+          onclick: async () => {
+            const res = await listen({ timeout: 8000 });
+            if (!res.ok) { toast('مسمعتش، جرّب تاني أو اسمع وقارن', 2600); return; }
+            const scored = scoreSpeech(res.transcript, target);
+            toast(`${band(scored.value).label} · ${fmt.n(scored.value)} / 100`, 3000);
+          }
+        }, [icon('mic'), ' قولها وقارن']));
+      }
+    });
+    host.appendChild(card);
+  });
   return host;
 }
 
@@ -210,7 +232,9 @@ export function realScreen(ctx) {
       ]),
       el('p', { class: 'card-sub', text: item.ar }),
       el('div', { class: 'row', style: 'gap: var(--s2)' }, [
-        el('button', { class: 'btn', onclick: () => audio.play(item.real, { voice: voice(ctx) }) }, [icon('speaker'), ' اسمع']),
+        /* a play button only where the phrase is actually in the shipped recordings: one card
+           in a different voice would teach the wrong accent */
+        ...(clipFor(item.real, voice(ctx)) ? [el('button', { class: 'btn', onclick: () => audio.play(item.real, { voice: voice(ctx) }) }, [icon('speaker'), ' اسمع'])] : []),
         el('button', {
           class: 'btn' + (inSrs ? '' : ' btn-primary'),
           disabled: inSrs,
