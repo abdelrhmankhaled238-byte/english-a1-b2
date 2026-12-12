@@ -1,608 +1,670 @@
 {
-  "unitId": "w4u5",
-  "contentVersion": 1,
-  "reviewStatus": "needs-human-review",
-  "level": "A2",
-  "week": 4,
-  "day": 5,
-  "title": "السفر والتسوق · يوم 5",
-  "communicativeObjective": "تستخدم المضارع المستمر (Present Continuous) في الكلام عن الماضي البسيط، المضارع المستمر، سفر وشراء",
-  "learningObjectives": [
-    {
-      "id": "obj.w4.g1",
-      "ar": "الماضي البسيط (Past Simple)",
-      "skill": "grammar"
-    },
-    {
-      "id": "obj.w4.g2",
-      "ar": "المضارع المستمر (Present Continuous)",
-      "skill": "grammar"
-    },
-    {
-      "id": "obj.w4.words5",
-      "ar": "كلمات اليوم 5 في الأسبوع 4",
-      "skill": "vocab"
-    },
-    {
-      "id": "obj.w4.write",
-      "ar": "كتابة فقرة قصيرة على هدف الأسبوع",
-      "skill": "writing"
-    }
-  ],
-  "prerequisiteIds": [
-    "obj.w4.g1"
-  ],
-  "targetVocabularyIds": [
-    "cost",
-    "discount",
-    "yesterday",
-    "last week",
-    "ago",
-    "weather"
-  ],
-  "targetGrammarIds": [
-    "obj.w4.g2"
-  ],
-  "skillTargets": {
-    "vocab": 4,
-    "grammar": 3,
-    "listening": 1,
-    "speaking": 1,
-    "writing": 1
+ "unitId": "w4u5",
+ "contentVersion": 1,
+ "reviewStatus": "needs-human-review",
+ "level": "A2",
+ "week": 4,
+ "day": 5,
+ "title": "السفر والتسوق · يوم 5",
+ "communicativeObjective": "تستخدم المضارع المستمر (Present Continuous) في الكلام عن الماضي البسيط، المضارع المستمر، سفر وشراء",
+ "learningObjectives": [
+  {
+   "id": "obj.w4.g1",
+   "ar": "الماضي البسيط (Past Simple)",
+   "skill": "grammar"
   },
-  "estimatedMinutes": 15,
-  "stages": [
-    {
-      "stage": "retrieval",
-      "title": "استرجاع",
-      "activities": [
-        {
-          "activityId": "w4u5.s1.a1",
-          "activityType": "type_word",
-          "skill": "vocab",
-          "objectiveId": "obj.w4.words5",
-          "prompt": "يدفع",
-          "correctAnswers": [
-            "pay"
-          ],
-          "acceptedVariants": [
-            "pay",
-            "pay"
-          ],
-          "hints": [
-            "من كلمات امبارح: بتبدأ بـ p"
-          ],
-          "feedback": {
-            "correct": "pay = يدفع.",
-            "wrongCategory": {
-              "spelling": "الإملاء: pay"
-            }
-          },
-          "errorCategories": [
-            "spelling",
-            "meaning"
-          ],
-          "masteryTargets": []
-        },
-        {
-          "activityId": "w4u5.s1.a2",
-          "activityType": "type_word",
-          "skill": "vocab",
-          "objectiveId": "obj.w4.words5",
-          "prompt": "فكة / يغيّر",
-          "correctAnswers": [
-            "change"
-          ],
-          "acceptedVariants": [
-            "change",
-            "change"
-          ],
-          "hints": [
-            "من كلمات امبارح: بتبدأ بـ c"
-          ],
-          "feedback": {
-            "correct": "change = فكة / يغيّر.",
-            "wrongCategory": {
-              "spelling": "الإملاء: change"
-            }
-          },
-          "errorCategories": [
-            "spelling",
-            "meaning"
-          ],
-          "masteryTargets": []
-        }
-      ]
-    },
-    {
-      "stage": "input",
-      "title": "المدخل",
-      "intro": "جمل النهارده بصوتها. اسمع كل واحدة واقرا معناها.",
-      "items": [
-        {
-          "en": "How much does it cost?",
-          "ar": "يكلّف",
-          "word": "cost"
-        },
-        {
-          "en": "There is a ten percent discount.",
-          "ar": "خصم",
-          "word": "discount"
-        },
-        {
-          "en": "Yesterday I went to the market.",
-          "ar": "إمبارح",
-          "word": "yesterday"
-        },
-        {
-          "en": "I visited my uncle last week.",
-          "ar": "الأسبوع اللي فات",
-          "word": "last week"
-        },
-        {
-          "en": "I met him two days ago.",
-          "ar": "من (مدة)",
-          "word": "ago"
-        },
-        {
-          "en": "The weather was great.",
-          "ar": "الجو",
-          "word": "weather"
-        }
-      ]
-    },
-    {
-      "stage": "noticing",
-      "title": "لاحظ",
-      "notes": [
-        {
-          "id": "note.w4.past",
-          "title": "الماضي البسيط",
-          "rule": "الفعل المنتظم بياخد -ed (visit → visited)، وغير المنتظم بيتغير (go → went, buy → bought). والنفي والسؤال بـ did: I didn't go / Did you go?",
-          "pair": [
-            {
-              "en": "Yesterday I went to the market.",
-              "ar": "امبارح رحت السوق."
-            },
-            {
-              "en": "We didn't buy anything.",
-              "ar": "احنا مشترينش حاجة."
-            }
-          ],
-          "arabic": "«رحت» فعل ماضي في المصري؛ في الإنجليزي الفعل بيتغير شكله أو بنستخدم did.",
-          "error": "الغلط الشائع: I didn't went — الصح I didn't go."
-        },
-        {
-          "id": "note.w4.cont",
-          "title": "المضارع المستمر",
-          "rule": "am / is / are + الفعل + ing لحاجة بتحصل دلوقتي: I am waiting. We are staying at a hotel.",
-          "pair": [
-            {
-              "en": "We are staying at a small hotel.",
-              "ar": "احنا قاعدين في فندق صغير."
-            },
-            {
-              "en": "She is buying a ticket now.",
-              "ar": "هي بتشتري تذكرة دلوقتي."
-            }
-          ],
-          "arabic": "«قاعد في» أو «بيشتري دلوقتي» = am/is/are + ing.",
-          "error": "الغلط الشائع: I waiting — الصح I am waiting."
-        }
-      ]
-    },
-    {
-      "stage": "guided",
-      "title": "تمرين موجّه",
-      "activities": [
-        {
-          "activityId": "w4u5.s4.a1",
-          "activityType": "transform",
-          "skill": "grammar",
-          "objectiveId": "obj.w4.g2",
-          "prompt": "اكتب بالإنجليزي: إحنا مشترينش حاجة.",
-          "correctAnswers": [
-            "We didn't buy anything"
-          ],
-          "acceptedVariants": [
-            "We didn't buy anything"
-          ],
-          "hints": [
-            "didn't + الفعل"
-          ],
-          "feedback": {
-            "correct": "صح: We didn't buy anything.",
-            "wrongCategory": {
-              "verb-form": "النفي: didn't buy."
-            }
-          },
-          "errorCategories": [
-            "verb-form",
-            "word-order"
-          ],
-          "masteryTargets": [
-            "obj.w4.g2"
-          ]
-        },
-        {
-          "activityId": "w4u5.s4.a2",
-          "activityType": "build",
-          "skill": "grammar",
-          "objectiveId": "obj.w4.g2",
-          "prompt": "ركّب الجملة: I met him two days ago.",
-          "tiles": [
-            "I",
-            "met",
-            "him",
-            "two",
-            "days",
-            "ago",
-            "sell",
-            "trip"
-          ],
-          "correctAnswers": [
-            "I met him two days ago"
-          ],
-          "acceptedVariants": [
-            "I met him two days ago.",
-            "i met him two days ago"
-          ],
-          "hints": [
-            "اقرا كلمات اليوم وابدأ بالفاعل"
-          ],
-          "feedback": {
-            "correct": "صح.",
-            "wrongCategory": {
-              "word-order": "الترتيب: الفاعل، بعدين الفعل، بعدين الباقي."
-            }
-          },
-          "errorCategories": [
-            "word-order"
-          ],
-          "masteryTargets": []
-        }
-      ]
-    },
-    {
-      "stage": "retrieval2",
-      "title": "استرجاع نشط",
-      "intro": "من غير اختيارات. اكتب من دماغك.",
-      "activities": [
-        {
-          "activityId": "w4u5.s5.a1",
-          "activityType": "type_word",
-          "skill": "vocab",
-          "objectiveId": "obj.w4.words5",
-          "prompt": "يكلّف",
-          "correctAnswers": [
-            "cost"
-          ],
-          "acceptedVariants": [
-            "cost",
-            "cost"
-          ],
-          "hints": [
-            "بتبدأ بـ c"
-          ],
-          "feedback": {
-            "correct": "cost = يكلّف.",
-            "wrongCategory": {
-              "spelling": "الإملاء: cost"
-            }
-          },
-          "errorCategories": [
-            "spelling",
-            "meaning"
-          ],
-          "masteryTargets": [
-            "obj.w4.words5"
-          ]
-        },
-        {
-          "activityId": "w4u5.s5.a2",
-          "activityType": "type_word",
-          "skill": "vocab",
-          "objectiveId": "obj.w4.words5",
-          "prompt": "خصم",
-          "correctAnswers": [
-            "discount"
-          ],
-          "acceptedVariants": [
-            "discount",
-            "discount"
-          ],
-          "hints": [
-            "بتبدأ بـ d"
-          ],
-          "feedback": {
-            "correct": "discount = خصم.",
-            "wrongCategory": {
-              "spelling": "الإملاء: discount"
-            }
-          },
-          "errorCategories": [
-            "spelling",
-            "meaning"
-          ],
-          "masteryTargets": [
-            "obj.w4.words5"
-          ]
-        },
-        {
-          "activityId": "w4u5.s5.a3",
-          "activityType": "type_word",
-          "skill": "vocab",
-          "objectiveId": "obj.w4.words5",
-          "prompt": "إمبارح",
-          "correctAnswers": [
-            "yesterday"
-          ],
-          "acceptedVariants": [
-            "yesterday",
-            "yesterday"
-          ],
-          "hints": [
-            "بتبدأ بـ y"
-          ],
-          "feedback": {
-            "correct": "yesterday = إمبارح.",
-            "wrongCategory": {
-              "spelling": "الإملاء: yesterday"
-            }
-          },
-          "errorCategories": [
-            "spelling",
-            "meaning"
-          ],
-          "masteryTargets": [
-            "obj.w4.words5"
-          ]
-        }
-      ]
-    },
-    {
-      "stage": "discuss",
-      "title": "مناقشة",
-      "intro": "قولها بصوت عالي، وبعدين اكتبها. مفيش درجة هنا.",
-      "prompts": [
-        {
-          "q": "Where did you go last weekend?",
-          "ar": "رحت فين الأسبوع اللي فات؟",
-          "starters": [
-            "I went",
-            "I didn't go"
-          ]
-        },
-        {
-          "q": "What are you doing these days?",
-          "ar": "بتعمل إيه الأيام دي؟",
-          "starters": [
-            "I am",
-            "I'm not"
-          ]
-        }
-      ]
-    },
-    {
-      "stage": "independent",
-      "title": "استخدم لوحدك",
-      "prompt": "اكتب 4 جمل: إنت دلوقتي بتعمل إيه، وبتشتري إيه، وبتستنى إيه.",
-      "model": "I am sitting in a cafe now. I am drinking tea and waiting for my friend. I am buying a ticket online. We are going to the cinema.",
-      "rubric": {
-        "minWords": 22,
-        "maxWords": 65,
-        "requiredPhrases": [
-          "i am"
-        ],
-        "linkers": [
-          "and",
-          "now",
-          "because"
-        ],
-        "structures": [
-          {
-            "re": "\\b(am|is|are)\\s+\\w+ing\\b",
-            "label": "مستمر"
-          }
-        ],
-        "objectiveId": "obj.w4.write"
-      },
-      "checklist": [
-        "كتبت العدد المطلوب من الجمل",
-        "استخدمت قاعدة الأسبوع",
-        "استخدمت رابطين على الأقل",
-        "كل جملة بحرف كبير ونقطة"
-      ],
-      "minWords": 22,
-      "timeWords": [
-        "and",
-        "now",
-        "because"
-      ]
-    },
-    {
-      "stage": "mastery",
-      "title": "اختبار الإتقان",
-      "passMark": 4,
-      "intro": "خمسة أسئلة على حاجة جديدة. محتاج 4 من 5.",
-      "activities": [
-        {
-          "activityId": "w4u5.s8.a1",
-          "activityType": "type_word",
-          "skill": "vocab",
-          "objectiveId": "obj.w4.words5",
-          "prompt": "من (مدة)",
-          "correctAnswers": [
-            "ago"
-          ],
-          "acceptedVariants": [
-            "ago",
-            "ago"
-          ],
-          "hints": [
-            "عدد الحروف: 3"
-          ],
-          "feedback": {
-            "correct": "ago = من (مدة).",
-            "wrongCategory": {
-              "spelling": "الإملاء: ago"
-            }
-          },
-          "errorCategories": [
-            "spelling",
-            "meaning"
-          ],
-          "masteryTargets": [
-            "obj.w4.words5"
-          ]
-        },
-        {
-          "activityId": "w4u5.s8.a2",
-          "activityType": "type_word",
-          "skill": "vocab",
-          "objectiveId": "obj.w4.words5",
-          "prompt": "الجو",
-          "correctAnswers": [
-            "weather"
-          ],
-          "acceptedVariants": [
-            "weather",
-            "weather"
-          ],
-          "hints": [
-            "عدد الحروف: 7"
-          ],
-          "feedback": {
-            "correct": "weather = الجو.",
-            "wrongCategory": {
-              "spelling": "الإملاء: weather"
-            }
-          },
-          "errorCategories": [
-            "spelling",
-            "meaning"
-          ],
-          "masteryTargets": [
-            "obj.w4.words5"
-          ]
-        },
-        {
-          "activityId": "w4u5.s8.a3",
-          "activityType": "transform",
-          "skill": "grammar",
-          "objectiveId": "obj.w4.g2",
-          "prompt": "كمّل: She ___ (buy) a ticket yesterday.",
-          "correctAnswers": [
-            "bought"
-          ],
-          "acceptedVariants": [
-            "bought"
-          ],
-          "hints": [
-            "buy في الماضي = bought"
-          ],
-          "feedback": {
-            "correct": "صح: bought.",
-            "wrongCategory": {
-              "verb-form": "buy بتبقى bought."
-            }
-          },
-          "errorCategories": [
-            "verb-form",
-            "spelling"
-          ],
-          "masteryTargets": [
-            "obj.w4.g2"
-          ]
-        },
-        {
-          "activityId": "w4u5.s8.a4",
-          "activityType": "pick",
-          "skill": "grammar",
-          "objectiveId": "obj.w4.g2",
-          "prompt": "إيه الصح؟",
-          "options": [
-            "We visited Cairo last week.",
-            "We visit Cairo last week.",
-            "We did visited Cairo last week."
-          ],
-          "correctAnswers": [
-            "We visited Cairo last week."
-          ],
-          "hints": [],
-          "feedback": {
-            "correct": "صح.",
-            "wrongCategory": {
-              "verb-form": "الماضي: visited."
-            }
-          },
-          "errorCategories": [
-            "verb-form"
-          ],
-          "masteryTargets": []
-        },
-        {
-          "activityId": "w4u5.s8.a5",
-          "activityType": "build",
-          "skill": "grammar",
-          "objectiveId": "obj.w4.g2",
-          "prompt": "ركّب الجملة: The weather was great.",
-          "tiles": [
-            "The",
-            "weather",
-            "was",
-            "great",
-            "pay",
-            "cost"
-          ],
-          "correctAnswers": [
-            "The weather was great"
-          ],
-          "acceptedVariants": [
-            "The weather was great."
-          ],
-          "hints": [
-            "ابدأ بالفاعل"
-          ],
-          "feedback": {
-            "correct": "صح.",
-            "wrongCategory": {
-              "word-order": "الترتيب: الفاعل ثم الفعل ثم الباقي."
-            }
-          },
-          "errorCategories": [
-            "word-order"
-          ],
-          "masteryTargets": []
-        }
-      ]
-    }
-  ],
-  "review": {
-    "wordIds": [
-      "cost",
-      "discount",
-      "yesterday",
-      "last week",
-      "ago",
-      "weather"
-    ],
-    "objectiveOffsets": {
-      "obj.w4.g2": [
-        1,
-        3,
-        7
-      ],
-      "obj.w4.write": [
-        2,
-        7,
-        14
-      ],
-      "obj.w4.words5": [
-        1,
-        3,
-        7
-      ]
-    }
+  {
+   "id": "obj.w4.g2",
+   "ar": "المضارع المستمر (Present Continuous)",
+   "skill": "grammar"
+  },
+  {
+   "id": "obj.w4.words5",
+   "ar": "كلمات اليوم 5 في الأسبوع 4",
+   "skill": "vocab"
+  },
+  {
+   "id": "obj.w4.write",
+   "ar": "كتابة فقرة قصيرة على هدف الأسبوع",
+   "skill": "writing"
   }
+ ],
+ "prerequisiteIds": [
+  "obj.w4.g1"
+ ],
+ "targetVocabularyIds": [
+  "cost",
+  "discount",
+  "yesterday",
+  "last week",
+  "ago",
+  "weather"
+ ],
+ "targetGrammarIds": [
+  "obj.w4.g2"
+ ],
+ "skillTargets": {
+  "vocab": 4,
+  "grammar": 3,
+  "listening": 1,
+  "speaking": 1,
+  "writing": 1
+ },
+ "estimatedMinutes": 15,
+ "stages": [
+  {
+   "stage": "situation",
+   "title": "الموقف",
+   "scene": "بتسأل عن الخصم والجو",
+   "lines": [
+    {
+     "en": "How much does this coat cost?",
+     "ar": "البالطو ده بكام؟"
+    },
+    {
+     "en": "Three hundred. There is a ten percent discount this week.",
+     "ar": "تلاتمية. فيه خصم عشرة في المية الأسبوع ده."
+    },
+    {
+     "en": "I bought a jacket last week at the full price.",
+     "ar": "أنا اشتريت جاكيت الأسبوع اللي فات بالسعر الكامل."
+    },
+    {
+     "en": "The weather changed two days ago, so the prices went down.",
+     "ar": "الجو اتغير من يومين، فالأسعار نزلت."
+    },
+    {
+     "en": "Did you buy anything yesterday?",
+     "ar": "اشتريت حاجة امبارح؟"
+    },
+    {
+     "en": "Yesterday I bought shoes, and today I need a coat.",
+     "ar": "امبارح اشتريت جزمة، والنهارده محتاج بالطو."
+    }
+   ],
+   "activities": [
+    {
+     "activityId": "w4u5.s2.a1",
+     "activityType": "pick",
+     "skill": "listening",
+     "objectiveId": "obj.w4.words5",
+     "prompt": "الخصم كام في المية؟",
+     "options": [
+      "ten percent",
+      "three percent",
+      "fifty percent"
+     ],
+     "correctAnswers": [
+      "ten percent"
+     ],
+     "acceptedVariants": [],
+     "hints": [
+      "الجملة التانية فيها النسبة."
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "اسمعه تاني، الإجابة في المحادثة."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": []
+    }
+   ]
+  },
+  {
+   "stage": "retrieval",
+   "title": "استرجاع",
+   "activities": [
+    {
+     "activityId": "w4u5.s1.a1",
+     "activityType": "type_word",
+     "skill": "vocab",
+     "objectiveId": "obj.w4.words5",
+     "prompt": "يدفع",
+     "correctAnswers": [
+      "pay"
+     ],
+     "acceptedVariants": [
+      "pay",
+      "pay"
+     ],
+     "hints": [
+      "من كلمات امبارح: بتبدأ بـ p"
+     ],
+     "feedback": {
+      "correct": "pay = يدفع.",
+      "wrongCategory": {
+       "spelling": "الإملاء: pay"
+      }
+     },
+     "errorCategories": [
+      "spelling",
+      "meaning"
+     ],
+     "masteryTargets": []
+    },
+    {
+     "activityId": "w4u5.s1.a2",
+     "activityType": "type_word",
+     "skill": "vocab",
+     "objectiveId": "obj.w4.words5",
+     "prompt": "فكة / يغيّر",
+     "correctAnswers": [
+      "change"
+     ],
+     "acceptedVariants": [
+      "change",
+      "change"
+     ],
+     "hints": [
+      "من كلمات امبارح: بتبدأ بـ c"
+     ],
+     "feedback": {
+      "correct": "change = فكة / يغيّر.",
+      "wrongCategory": {
+       "spelling": "الإملاء: change"
+      }
+     },
+     "errorCategories": [
+      "spelling",
+      "meaning"
+     ],
+     "masteryTargets": []
+    }
+   ]
+  },
+  {
+   "stage": "input",
+   "title": "المدخل",
+   "intro": "جمل النهارده بصوتها. اسمع كل واحدة واقرا معناها.",
+   "items": [
+    {
+     "en": "How much does it cost?",
+     "ar": "يكلّف",
+     "word": "cost"
+    },
+    {
+     "en": "There is a ten percent discount.",
+     "ar": "خصم",
+     "word": "discount"
+    },
+    {
+     "en": "Yesterday I went to the market.",
+     "ar": "إمبارح",
+     "word": "yesterday"
+    },
+    {
+     "en": "I visited my uncle last week.",
+     "ar": "الأسبوع اللي فات",
+     "word": "last week"
+    },
+    {
+     "en": "I met him two days ago.",
+     "ar": "من (مدة)",
+     "word": "ago"
+    },
+    {
+     "en": "The weather was great.",
+     "ar": "الجو",
+     "word": "weather"
+    }
+   ]
+  },
+  {
+   "stage": "noticing",
+   "title": "لاحظ",
+   "notes": [
+    {
+     "id": "note.w4.past",
+     "title": "الماضي البسيط",
+     "rule": "الفعل المنتظم بياخد -ed (visit → visited)، وغير المنتظم بيتغير (go → went, buy → bought). والنفي والسؤال بـ did: I didn't go / Did you go?",
+     "pair": [
+      {
+       "en": "Yesterday I went to the market.",
+       "ar": "امبارح رحت السوق."
+      },
+      {
+       "en": "We didn't buy anything.",
+       "ar": "احنا مشترينش حاجة."
+      }
+     ],
+     "arabic": "«رحت» فعل ماضي في المصري؛ في الإنجليزي الفعل بيتغير شكله أو بنستخدم did.",
+     "error": "الغلط الشائع: I didn't went — الصح I didn't go."
+    },
+    {
+     "id": "note.w4.cont",
+     "title": "المضارع المستمر",
+     "rule": "am / is / are + الفعل + ing لحاجة بتحصل دلوقتي: I am waiting. We are staying at a hotel.",
+     "pair": [
+      {
+       "en": "We are staying at a small hotel.",
+       "ar": "احنا قاعدين في فندق صغير."
+      },
+      {
+       "en": "She is buying a ticket now.",
+       "ar": "هي بتشتري تذكرة دلوقتي."
+      }
+     ],
+     "arabic": "«قاعد في» أو «بيشتري دلوقتي» = am/is/are + ing.",
+     "error": "الغلط الشائع: I waiting — الصح I am waiting."
+    }
+   ]
+  },
+  {
+   "stage": "guided",
+   "title": "تمرين موجّه",
+   "activities": [
+    {
+     "activityId": "w4u5.s4.a1",
+     "activityType": "transform",
+     "skill": "grammar",
+     "objectiveId": "obj.w4.g2",
+     "prompt": "اكتب بالإنجليزي: إحنا مشترينش حاجة.",
+     "correctAnswers": [
+      "We didn't buy anything"
+     ],
+     "acceptedVariants": [
+      "We didn't buy anything"
+     ],
+     "hints": [
+      "didn't + الفعل"
+     ],
+     "feedback": {
+      "correct": "صح: We didn't buy anything.",
+      "wrongCategory": {
+       "verb-form": "النفي: didn't buy."
+      }
+     },
+     "errorCategories": [
+      "verb-form",
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.w4.g2"
+     ]
+    },
+    {
+     "activityId": "w4u5.s4.a2",
+     "activityType": "build",
+     "skill": "grammar",
+     "objectiveId": "obj.w4.g2",
+     "prompt": "ركّب الجملة: I met him two days ago.",
+     "tiles": [
+      "I",
+      "met",
+      "him",
+      "two",
+      "days",
+      "ago",
+      "sell",
+      "trip"
+     ],
+     "correctAnswers": [
+      "I met him two days ago"
+     ],
+     "acceptedVariants": [
+      "I met him two days ago.",
+      "i met him two days ago"
+     ],
+     "hints": [
+      "اقرا كلمات اليوم وابدأ بالفاعل"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "الترتيب: الفاعل، بعدين الفعل، بعدين الباقي."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": []
+    }
+   ]
+  },
+  {
+   "stage": "retrieval2",
+   "title": "استرجاع نشط",
+   "intro": "من غير اختيارات. اكتب من دماغك.",
+   "activities": [
+    {
+     "activityId": "w4u5.s5.a1",
+     "activityType": "type_word",
+     "skill": "vocab",
+     "objectiveId": "obj.w4.words5",
+     "prompt": "يكلّف",
+     "correctAnswers": [
+      "cost"
+     ],
+     "acceptedVariants": [
+      "cost",
+      "cost"
+     ],
+     "hints": [
+      "بتبدأ بـ c"
+     ],
+     "feedback": {
+      "correct": "cost = يكلّف.",
+      "wrongCategory": {
+       "spelling": "الإملاء: cost"
+      }
+     },
+     "errorCategories": [
+      "spelling",
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.w4.words5"
+     ]
+    },
+    {
+     "activityId": "w4u5.s5.a2",
+     "activityType": "type_word",
+     "skill": "vocab",
+     "objectiveId": "obj.w4.words5",
+     "prompt": "خصم",
+     "correctAnswers": [
+      "discount"
+     ],
+     "acceptedVariants": [
+      "discount",
+      "discount"
+     ],
+     "hints": [
+      "بتبدأ بـ d"
+     ],
+     "feedback": {
+      "correct": "discount = خصم.",
+      "wrongCategory": {
+       "spelling": "الإملاء: discount"
+      }
+     },
+     "errorCategories": [
+      "spelling",
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.w4.words5"
+     ]
+    },
+    {
+     "activityId": "w4u5.s5.a3",
+     "activityType": "type_word",
+     "skill": "vocab",
+     "objectiveId": "obj.w4.words5",
+     "prompt": "إمبارح",
+     "correctAnswers": [
+      "yesterday"
+     ],
+     "acceptedVariants": [
+      "yesterday",
+      "yesterday"
+     ],
+     "hints": [
+      "بتبدأ بـ y"
+     ],
+     "feedback": {
+      "correct": "yesterday = إمبارح.",
+      "wrongCategory": {
+       "spelling": "الإملاء: yesterday"
+      }
+     },
+     "errorCategories": [
+      "spelling",
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.w4.words5"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "discuss",
+   "title": "مناقشة",
+   "intro": "قولها بصوت عالي، وبعدين اكتبها. مفيش درجة هنا.",
+   "prompts": [
+    {
+     "q": "Where did you go last weekend?",
+     "ar": "رحت فين الأسبوع اللي فات؟",
+     "starters": [
+      "I went",
+      "I didn't go"
+     ]
+    },
+    {
+     "q": "What are you doing these days?",
+     "ar": "بتعمل إيه الأيام دي؟",
+     "starters": [
+      "I am",
+      "I'm not"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "independent",
+   "title": "استخدم لوحدك",
+   "prompt": "اكتب 4 جمل: إنت دلوقتي بتعمل إيه، وبتشتري إيه، وبتستنى إيه.",
+   "model": "I am sitting in a cafe now. I am drinking tea and waiting for my friend. I am buying a ticket online. We are going to the cinema.",
+   "rubric": {
+    "minWords": 22,
+    "maxWords": 65,
+    "requiredPhrases": [
+     "i am"
+    ],
+    "linkers": [
+     "and",
+     "now",
+     "because"
+    ],
+    "structures": [
+     {
+      "re": "\\b(am|is|are)\\s+\\w+ing\\b",
+      "label": "مستمر"
+     }
+    ],
+    "objectiveId": "obj.w4.write"
+   },
+   "checklist": [
+    "كتبت العدد المطلوب من الجمل",
+    "استخدمت قاعدة الأسبوع",
+    "استخدمت رابطين على الأقل",
+    "كل جملة بحرف كبير ونقطة"
+   ],
+   "minWords": 22,
+   "timeWords": [
+    "and",
+    "now",
+    "because"
+   ]
+  },
+  {
+   "stage": "mastery",
+   "title": "اختبار الإتقان",
+   "passMark": 4,
+   "intro": "خمسة أسئلة على حاجة جديدة. محتاج 4 من 5.",
+   "activities": [
+    {
+     "activityId": "w4u5.s8.a1",
+     "activityType": "type_word",
+     "skill": "vocab",
+     "objectiveId": "obj.w4.words5",
+     "prompt": "من (مدة)",
+     "correctAnswers": [
+      "ago"
+     ],
+     "acceptedVariants": [
+      "ago",
+      "ago"
+     ],
+     "hints": [
+      "عدد الحروف: 3"
+     ],
+     "feedback": {
+      "correct": "ago = من (مدة).",
+      "wrongCategory": {
+       "spelling": "الإملاء: ago"
+      }
+     },
+     "errorCategories": [
+      "spelling",
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.w4.words5"
+     ]
+    },
+    {
+     "activityId": "w4u5.s8.a2",
+     "activityType": "type_word",
+     "skill": "vocab",
+     "objectiveId": "obj.w4.words5",
+     "prompt": "الجو",
+     "correctAnswers": [
+      "weather"
+     ],
+     "acceptedVariants": [
+      "weather",
+      "weather"
+     ],
+     "hints": [
+      "عدد الحروف: 7"
+     ],
+     "feedback": {
+      "correct": "weather = الجو.",
+      "wrongCategory": {
+       "spelling": "الإملاء: weather"
+      }
+     },
+     "errorCategories": [
+      "spelling",
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.w4.words5"
+     ]
+    },
+    {
+     "activityId": "w4u5.s8.a3",
+     "activityType": "transform",
+     "skill": "grammar",
+     "objectiveId": "obj.w4.g2",
+     "prompt": "كمّل: She ___ (buy) a ticket yesterday.",
+     "correctAnswers": [
+      "bought"
+     ],
+     "acceptedVariants": [
+      "bought"
+     ],
+     "hints": [
+      "buy في الماضي = bought"
+     ],
+     "feedback": {
+      "correct": "صح: bought.",
+      "wrongCategory": {
+       "verb-form": "buy بتبقى bought."
+      }
+     },
+     "errorCategories": [
+      "verb-form",
+      "spelling"
+     ],
+     "masteryTargets": [
+      "obj.w4.g2"
+     ]
+    },
+    {
+     "activityId": "w4u5.s8.a4",
+     "activityType": "pick",
+     "skill": "grammar",
+     "objectiveId": "obj.w4.g2",
+     "prompt": "إيه الصح؟",
+     "options": [
+      "We visited Cairo last week.",
+      "We visit Cairo last week.",
+      "We did visited Cairo last week."
+     ],
+     "correctAnswers": [
+      "We visited Cairo last week."
+     ],
+     "hints": [],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "verb-form": "الماضي: visited."
+      }
+     },
+     "errorCategories": [
+      "verb-form"
+     ],
+     "masteryTargets": []
+    },
+    {
+     "activityId": "w4u5.s8.a5",
+     "activityType": "build",
+     "skill": "grammar",
+     "objectiveId": "obj.w4.g2",
+     "prompt": "ركّب الجملة: The weather was great.",
+     "tiles": [
+      "The",
+      "weather",
+      "was",
+      "great",
+      "pay",
+      "cost"
+     ],
+     "correctAnswers": [
+      "The weather was great"
+     ],
+     "acceptedVariants": [
+      "The weather was great."
+     ],
+     "hints": [
+      "ابدأ بالفاعل"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "الترتيب: الفاعل ثم الفعل ثم الباقي."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": []
+    }
+   ]
+  }
+ ],
+ "review": {
+  "wordIds": [
+   "cost",
+   "discount",
+   "yesterday",
+   "last week",
+   "ago",
+   "weather"
+  ],
+  "objectiveOffsets": {
+   "obj.w4.g2": [
+    1,
+    3,
+    7
+   ],
+   "obj.w4.write": [
+    2,
+    7,
+    14
+   ],
+   "obj.w4.words5": [
+    1,
+    3,
+    7
+   ]
+  }
+ }
 }
