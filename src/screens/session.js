@@ -57,7 +57,7 @@ export function sessionScreen(ctx, params) {
 
   if (kind === 'words' || kind === 'review') {
     const words = kind === 'review'
-      ? Object.entries(ctx.state.srs).filter(([, r]) => isDue(r)).map(([id]) => ctx.course.words[id]).filter(Boolean).slice(0, 20)
+      ? Object.entries(ctx.state.srs).filter(([, r]) => isDue(r)).map(([id]) => ctx.course.words[id] || (ctx.state.realDeck || {})[id]).filter(Boolean).slice(0, 20)
       : (day ? day.words.map((id) => ctx.course.words[id]).filter(Boolean) : []);
 
     if (!words.length) {

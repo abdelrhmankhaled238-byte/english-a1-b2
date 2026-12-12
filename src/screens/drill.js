@@ -47,7 +47,10 @@ export function drillScreen(ctx) {
     el('p', { class: 'card-sub', text: 'نص الأسبوع وأسئلته، مهمة كتابة بنموذج، وترتيب جمل من كلماتك.' }),
     el('button', { class: 'btn btn-block', onclick: () => ctx.go(`#/reading/w${day.week}`) }, ['قراءة النص']),
     el('button', { class: 'btn btn-block', onclick: () => ctx.go(`#/writing/w${day.week}`) }, ['مهمة كتابة']),
-    el('button', { class: 'btn btn-block', onclick: () => ctx.go(`#/order/w${day.week}`) }, ['رتّب الجملة'])
+    el('button', { class: 'btn btn-block', onclick: () => ctx.go(`#/order/w${day.week}`) }, ['رتّب الجملة']),
+    el('button', { class: 'btn btn-block', onclick: () => ctx.go('#/sounds') }, ['أصوات صعبة: p/b · v/f · th · ship/sheep']),
+    el('button', { class: 'btn btn-block', onclick: () => ctx.go('#/real') }, ['إنجليزي حقيقي: الكتاب مقابل الواقع']),
+    el('button', { class: 'btn btn-block', onclick: () => ctx.go('#/level') }, ['اختبار المستوى'])
   ]));
 
   host.appendChild(el('div', { class: 'card stack' }, [
