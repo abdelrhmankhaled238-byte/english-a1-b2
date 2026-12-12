@@ -1,8 +1,9 @@
 /* Shipped neural audio first, the device voice only as a fallback.
    A clip's file name is the FNV-1a hash of the normalised text, which is how the
    shipped index is keyed. */
-const BASE = new URL('assets/a/', document.baseURI).href;
-const INDEX_URL = BASE + 'index.json';
+/* resolved lazily so the modules can be imported and tested outside a browser */
+const base = () => new URL('assets/a/', document.baseURI).href;
+const indexUrl = () => base() + 'index.json';
 
 let index = null;
 let loading = null;
@@ -28,7 +29,7 @@ export function fnv(text) {
 export function loadIndex() {
   if (index) return Promise.resolve(index);
   if (!loading) {
-    loading = fetch(INDEX_URL)
+    loading = fetch(indexUrl())
       .then((r) => (r.ok ? r.json() : null))
       .then((data) => { index = data; return data; })
       .catch(() => { index = null; return null; });
@@ -43,7 +44,7 @@ export function voiceIds() {
 export function clipFor(text, voice = 'f') {
   if (!index || !index.files || !index.files[voice]) return null;
   const hash = fnv(norm(text));
-  return index.files[voice].includes(hash) ? `${BASE}${voice}/${hash}.mp3` : null;
+  return index.files[voice].includes(hash) ? `${base()}${voice}/${hash}.mp3` : null;
 }
 
 let current = null;

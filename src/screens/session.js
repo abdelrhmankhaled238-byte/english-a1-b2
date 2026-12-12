@@ -4,6 +4,7 @@ import { el, clear, toast, fmt } from '../ui.js';
 import { grade, newRecord, isDue } from '../srs.js';
 import { markDone } from '../plan.js';
 import * as audio from '../audio.js';
+import { listen, score as scoreSpeech, band, supported as micSupported } from '../speech.js';
 
 const GRADES = [
   { id: 'again', label: 'مش فاهم', hint: 'هترجع بكرة' },
@@ -257,17 +258,70 @@ export function sessionScreen(ctx, params) {
 
   if (kind === 'speak') {
     const words = day ? day.words.map((id) => ctx.course.words[id]).filter(Boolean).slice(0, 4) : [];
-    frame('نطق وكلام');
-    count.textContent = '';
-    host.appendChild(el('p', { class: 'card-sub', text: 'اسمع الجملة، قولها بصوت عالي 3 مرات، وبعدين علّم إنك خلصت.' }));
-    words.forEach((w) => {
-      host.appendChild(el('div', { class: 'card stack' }, [
-        el('p', { dir: 'ltr', style: 'font-weight:600', text: w.ex }),
-        el('button', { class: 'btn', onclick: () => audio.play(w.ex, { voice }) }, ['اسمع 🔊']),
-        el('button', { class: 'btn', onclick: () => audio.play(w.ex, { voice, rate: 0.7 }) }, ['ببطء 🐢'])
+    let i = 0;
+    const body = el('div', { class: 'stack' });
+    const weak = ctx.state.voiceWeak || (ctx.state.voiceWeak = {});
+
+    const show = () => {
+      if (i >= words.length) { finish('speak', 8); return; }
+      const w = words[i];
+      frame('نطق وكلام');
+      setProgress(i, words.length);
+      clear(body);
+      body.appendChild(el('p', { class: 'card-sub', text: 'اسمع الجملة، وبعدين دوس المايك وقولها.' }));
+      body.appendChild(el('div', { class: 'card stack' }, [
+        el('p', { dir: 'ltr', style: 'font-weight:600; font-size: var(--fs-h)', text: w.ex }),
+        el('p', { class: 'card-sub', text: w.ar }),
+        el('div', { class: 'row', style: 'gap: var(--s2)' }, [
+          el('button', { class: 'btn', onclick: () => audio.play(w.ex, { voice }) }, ['اسمع 🔊']),
+          el('button', { class: 'btn', onclick: () => audio.play(w.ex, { voice, rate: 0.7 }) }, ['ببطء 🐢'])
+        ])
       ]));
-    });
-    host.appendChild(el('button', { class: 'btn btn-primary btn-block', onclick: () => finish('speak', 8) }, ['قلتها 3 مرات']));
+
+      const feedback = el('div', { class: 'stack' });
+      const mic = el('button', { class: 'btn btn-primary btn-block' }, ['🎤 قولها']);
+      const skip = el('button', { class: 'btn btn-block' }, ['عدّيها']);
+
+      mic.addEventListener('click', async () => {
+        clear(feedback);
+        mic.disabled = true;
+        mic.textContent = 'بسمعك…';
+        const result = await listen({ timeout: 9000 });
+        mic.disabled = false;
+        mic.textContent = '🎤 قولها تاني';
+        if (!result.ok) {
+          feedback.appendChild(el('div', { class: 'card' }, [
+            el('p', { class: 'card-title', text: result.reason === 'unsupported' ? 'المايك مش متاح في المتصفح ده' : 'مسمعتش حاجة واضحة' }),
+            el('p', { class: 'card-sub', text: 'اسمع الجملة وقارن بنفسك: قولها 3 مرات وبعدين عدّي. التقييم الصوتي محتاج نت، ولو النت مقطوع التطبيق بيقولك بصراحة بدل ما يديك درجة غلط.' })
+          ]));
+          return;
+        }
+        const graded = scoreSpeech(result.transcript, w.ex);
+        const b = band(graded.value);
+        if (graded.value < 70) weak[w.id] = { score: graded.value, at: Date.now() };
+        else delete weak[w.id];
+        const rec = ctx.state.srs[w.id] || newRecord();
+        ctx.state.srs[w.id] = grade(rec, graded.value >= 80 ? 'good' : graded.value >= 55 ? 'hard' : 'again');
+        feedback.appendChild(el('div', { class: 'card stack' }, [
+          el('div', { class: 'row-between' }, [
+            el('p', { class: 'card-title', text: b.label }),
+            el('span', { class: 'pill' + (b.tone === 'good' ? ' good' : ''), text: `${fmt.n(graded.value)} / 100` })
+          ]),
+          el('p', { class: 'card-sub', dir: 'ltr', text: `سمعت: ${result.transcript}` }),
+          graded.missed.length
+            ? el('p', { class: 'card-sub', text: `كلمات محتاجة شغل: ${graded.missed.join(' · ')}` })
+            : el('p', { class: 'card-sub', text: 'كل كلمة وصلت.' })
+        ]));
+        feedback.appendChild(el('button', { class: 'btn btn-primary btn-block', onclick: () => { i += 1; ctx.save(); show(); } }, ['التالي']));
+      });
+
+      skip.addEventListener('click', () => { i += 1; ctx.save(); show(); });
+      body.appendChild(mic);
+      body.appendChild(skip);
+      body.appendChild(feedback);
+      host.appendChild(body);
+    };
+    show();
     return host;
   }
 

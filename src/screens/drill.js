@@ -54,6 +54,23 @@ export function drillScreen(ctx) {
     ]));
   }
 
+  const voiceWeak = Object.entries(state.voiceWeak || {})
+    .map(([id, info]) => ({ word: course.words[id], score: info.score }))
+    .filter((x) => x.word)
+    .sort((a, b) => a.score - b.score)
+    .slice(0, 6);
+  if (voiceWeak.length) {
+    host.appendChild(el('div', { class: 'card stack' }, [
+      el('p', { class: 'card-title', text: 'نطقك محتاج شغل في' }),
+      el('p', { class: 'card-sub', text: 'الكلمات دي المايك سمعها غلط. افتح مهمة النطق وقولها تاني.' }),
+      el('div', { class: 'rows' }, voiceWeak.map((x) => el('div', { class: 'rowitem' }, [
+        el('span', { class: 'rowitem-main' }, [el('b', { dir: 'ltr', text: x.word.en }), el('small', { text: x.word.ar })]),
+        el('span', { class: 'pill', text: `${fmt.n(x.score)} / 100` })
+      ]))),
+      el('button', { class: 'btn btn-primary btn-block', onclick: () => ctx.go(`#/session/speak/w${day.week}d${day.n}`) }, ['عيد النطق'])
+    ]));
+  }
+
   const mistakes = (state.mistakes || []).slice(0, 6);
   if (mistakes.length) {
     host.appendChild(el('div', { class: 'card stack' }, [
