@@ -57,7 +57,74 @@ export function sessionScreen(ctx, params) {
     count.textContent = `${fmt.n(Math.min(i + 1, total))} من ${fmt.n(total)}`;
   };
 
-  if (kind === 'words' || kind === 'review') {
+  if (kind === 'review') {
+    /* Review asks him to recognise the word, not to rate his own memory: he sees the English
+       word and picks the Arabic meaning, and the schedule is graded from his answer. */
+    const due = Object.entries(ctx.state.srs).filter(([, rec]) => isDue(rec)).map(([id]) => ctx.course.words[id] || (ctx.state.realDeck || {})[id]).filter(Boolean).slice(0, 20);
+    if (!due.length) {
+      toast('مفيش كلمات مستنية مراجعة دلوقتي. كمّل مهام النهارده وهتلاقيها بكرة.');
+      ctx.go('#/drill');
+      return host;
+    }
+    const pool = Object.values(ctx.course.words).filter((w) => w.ar);
+    let i = 0;
+    let correct = 0;
+    const body = el('div', { class: 'stack' });
+    const show = () => {
+      if (i >= due.length) {
+        const points = correct * 2;
+        if (points) {
+          ctx.state.xp = (ctx.state.xp || 0) + points;
+          const key = new Date().toISOString().slice(0, 10);
+          ctx.state.days[key] = (ctx.state.days[key] || 0) + points;
+        }
+        ctx.save();
+        clear(host);
+        host.appendChild(el('div', { class: 'card', style: 'text-align:center' }, [
+          el('p', { class: 'screen-title', text: 'خلصت المراجعة' }),
+          el('p', { class: 'screen-sub', text: `عرفت ${fmt.n(correct)} من ${fmt.n(due.length)} · خدت ${fmt.n(points)} نقطة` }),
+          el('button', { class: 'btn btn-primary btn-block', style: 'margin-top: var(--s4)', onclick: () => ctx.go('#/drill') }, ['رجوع لاتمرن'])
+        ]));
+        return;
+      }
+      const w = due[i];
+      frame('مراجعة');
+      setProgress(i, due.length);
+      clear(body);
+      body.appendChild(el('div', { class: 'word-card' }, [
+        el('p', { class: 'word-en', text: w.en }),
+        el('button', { class: 'btn', onclick: () => audio.play(w.en, { voice }) }, [icon('speaker'), ' اسمع'])
+      ]));
+      body.appendChild(el('p', { class: 'card-sub', text: 'إيه معنى الكلمة دي؟' }));
+      const others = shuffle(pool.filter((o) => o.ar !== w.ar)).slice(0, 2).map((o) => o.ar);
+      const options = shuffle([w.ar, ...others]);
+      const grid = el('div', { class: 'answer-grid' });
+      let done = false;
+      options.forEach((option) => {
+        grid.appendChild(el('button', {
+          class: 'answer',
+          onclick: (e) => {
+            if (done) return;
+            done = true;
+            const ok = option === w.ar;
+            if (ok) correct += 1;
+            e.currentTarget.classList.add(ok ? 'ok' : 'no');
+            if (!ok) [...grid.children].forEach((b) => { if (b.textContent === w.ar) b.classList.add('ok'); });
+            const rec = ctx.state.srs[w.id] || newRecord();
+            ctx.state.srs[w.id] = grade(rec, ok ? 'good' : 'again');
+            ctx.save();
+            setTimeout(() => { i += 1; show(); }, ok ? 550 : 1500);
+          }
+        }, [option]));
+      });
+      body.appendChild(grid);
+      host.appendChild(body);
+    };
+    show();
+    return host;
+  }
+
+  if (kind === 'words') {
     const words = kind === 'review'
       ? Object.entries(ctx.state.srs).filter(([, r]) => isDue(r)).map(([id]) => ctx.course.words[id] || (ctx.state.realDeck || {})[id]).filter(Boolean).slice(0, 20)
       : (day ? day.words.map((id) => ctx.course.words[id]).filter(Boolean) : []);
