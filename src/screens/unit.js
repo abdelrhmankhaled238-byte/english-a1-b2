@@ -407,7 +407,8 @@ export function unitScreen(ctx, params) {
       next();
     };
 
-    if (activity.activityType === 'pick' || activity.activityType === 'listen_pick') {
+    if ((activity.activityType === 'pick' || activity.activityType === 'listen_pick')
+      && Array.isArray(activity.options) && activity.options.length) {
       if (activity.activityType === 'listen_pick') {
         slot.appendChild(el('button', { class: 'btn btn-block', onclick: () => play(activity.audio) }, [icon('speaker'), ' اسمع الجملة']));
         slot.appendChild(el('button', { class: 'btn btn-block', onclick: () => play(activity.audio, { rate: 0.7 }) }, [icon('slow'), ' أبطأ']));

@@ -5,7 +5,11 @@ import { tasksFor, isDone, dayDone, wordsInSchedule, currentDay } from '../plan.
 
 /* Units rebuilt to the new standard (docs/LESSON_DESIGN_STANDARD.md), listed on their week. */
 const UNITS = {
-  1: [{ id: 'w1u1', title: 'أول لقاء: سلّم وعرّف نفسك', sub: '14 دقيقة · سلام وأدب و This is · بكتابة وكلام' }, { id: 'w1u4', title: 'اعرف نفسك وعرّف غيرك', sub: '14 دقيقة · a/an والجمع و this/these · بكتابة وكلام' }],
+  1: [{ id: 'w1u1', title: 'أول لقاء: سلّم وعرّف نفسك', sub: '14 دقيقة · سلام وأدب و This is · بكتابة وكلام' },
+      { id: 'w1u2', title: 'عيلتي وأصحابي', sub: '14 دقيقة · my/your و is/are · عيلة وأصحاب' },
+      { id: 'w1u3', title: 'ناس وأرقام: كام واحد؟', sub: '14 دقيقة · How many والجمع · أرقام وناس' },
+      { id: 'w1u4', title: 'اعرف نفسك وعرّف غيرك', sub: '14 دقيقة · a/an والجمع و this/these · بكتابة وكلام' },
+      { id: 'w1u5', title: 'يومي: بعمل إيه كل يوم', sub: '14 دقيقة · المضارع البسيط · أفعال اليوم' }],
   10: [{ id: 'w10u1', title: 'قرار مهني: تاخد المخاطرة ولا لأ؟', sub: '22 دقيقة · نص B2 كامل + مناقشة + كتابة بتقييم' }],
   11: [{ id: 'w11u1', title: 'خبر علمي: نصدّق إيه؟', sub: '20 دقيقة · نص B2 + أسئلة استنتاج + تقييم دراسة' }],
   12: [{ id: 'w12u1', title: 'مقابلة شغل: تتكلم عن نفسك بثقة', sub: '20 دقيقة · نص B2 + تأكيد وتعابير مركبة + عرض خبرة' }]

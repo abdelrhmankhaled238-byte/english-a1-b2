@@ -1,0 +1,622 @@
+{
+  "unitId": "w1u3",
+  "contentVersion": 1,
+  "reviewStatus": "needs-human-review",
+  "level": "A1",
+  "week": 1,
+  "day": 3,
+  "title": "ناس وأرقام: كام واحد؟",
+  "communicativeObjective": "تسأل عن العدد وتقول عندك كام، وتفرّق بين المفرد والجمع في الكلام عن الناس",
+  "learningObjectives": [
+    {
+      "id": "obj.a1.howmany",
+      "ar": "السؤال عن العدد: How many …?",
+      "skill": "grammar"
+    },
+    {
+      "id": "obj.a1.plural2",
+      "ar": "جمع الأسماء في جملة كاملة",
+      "skill": "grammar"
+    },
+    {
+      "id": "obj.a1.people",
+      "ar": "كلمات الناس والأرقام",
+      "skill": "vocab"
+    }
+  ],
+  "prerequisiteIds": [
+    "obj.a1.isare"
+  ],
+  "targetVocabularyIds": [
+    "family",
+    "child",
+    "man",
+    "woman",
+    "ten",
+    "twenty"
+  ],
+  "targetGrammarIds": [
+    "obj.a1.howmany",
+    "obj.a1.plural2"
+  ],
+  "skillTargets": {
+    "vocab": 4,
+    "grammar": 2,
+    "listening": 1,
+    "speaking": 1,
+    "writing": 1
+  },
+  "estimatedMinutes": 14,
+  "stages": [
+    {
+      "stage": "situation",
+      "title": "الموقف",
+      "scene": "بتسأل عن عدد الناس في الفصل",
+      "lines": [
+        {
+          "en": "How many students are in your class?",
+          "ar": "كام طالب في فصلك؟"
+        },
+        {
+          "en": "Twenty students. Ten men and ten women.",
+          "ar": "عشرين طالب. عشرة رجالة وعشرة ستات."
+        },
+        {
+          "en": "Is there a child in the class?",
+          "ar": "فيه طفل في الفصل؟"
+        },
+        {
+          "en": "No, there isn't. This class is for adults.",
+          "ar": "لأ. الفصل ده للكبار."
+        },
+        {
+          "en": "How many people are in your family?",
+          "ar": "كام واحد في عيلتك؟"
+        },
+        {
+          "en": "Five people.",
+          "ar": "خمسة."
+        }
+      ],
+      "activities": [
+        {
+          "activityId": "w1u3.s2.a1",
+          "activityType": "pick",
+          "skill": "listening",
+          "objectiveId": "obj.a1.howmany",
+          "prompt": "كام طالب في الفصل؟",
+          "correctAnswers": [
+            "Twenty"
+          ],
+          "acceptedVariants": [
+            "Twenty"
+          ],
+          "hints": [],
+          "feedback": {
+            "correct": "صح: twenty.",
+            "wrongCategory": {
+              "meaning": "هو قال: Twenty students."
+            }
+          },
+          "errorCategories": [
+            "meaning"
+          ],
+          "masteryTargets": [],
+          "options": [
+            "Twenty",
+            "Ten",
+            "Five"
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "input",
+      "title": "المدخل",
+      "intro": "ست جمل بكلمات النهارده.",
+      "items": [
+        {
+          "en": "My family is big.",
+          "ar": "عيلتي كبيرة.",
+          "word": "family"
+        },
+        {
+          "en": "The child is happy.",
+          "ar": "الطفل مبسوط.",
+          "word": "child"
+        },
+        {
+          "en": "That man is my father.",
+          "ar": "الراجل ده أبويا.",
+          "word": "man"
+        },
+        {
+          "en": "This woman is my mother.",
+          "ar": "الست دي أمي.",
+          "word": "woman"
+        },
+        {
+          "en": "I have ten books.",
+          "ar": "عندي عشرة كتب.",
+          "word": "ten"
+        },
+        {
+          "en": "She is twenty years old.",
+          "ar": "عندها عشرين سنة.",
+          "word": "twenty"
+        }
+      ]
+    },
+    {
+      "stage": "noticing",
+      "title": "لاحظ",
+      "notes": [
+        {
+          "id": "note.howmany",
+          "title": "How many …?",
+          "rule": "لما تسأل عن العدد: How many + اسم جمع + are …? زي How many students are here?",
+          "pair": [
+            {
+              "en": "How many people are in your family?",
+              "ar": "كام واحد في عيلتك؟"
+            },
+            {
+              "en": "How many children are here?",
+              "ar": "كام طفل هنا؟"
+            }
+          ],
+          "arabic": "«كام» في المصري = How many، والاسم بعدها بيبقى جمع.",
+          "error": "الغلط الشائع: How many student — الصح students."
+        },
+        {
+          "id": "note.people",
+          "title": "man / woman / child",
+          "rule": "الجمع شاذ: man → men، woman → women، child → children. و people جمع person.",
+          "pair": [
+            {
+              "en": "two men",
+              "ar": "راجلين"
+            },
+            {
+              "en": "three children",
+              "ar": "تلات أطفال"
+            }
+          ],
+          "arabic": "«راجلين» و«ستات» و«أطفال» — الجمع هنا بيتغير جوه الكلمة.",
+          "error": "الغلط الشائع: mans و womans و childs."
+        }
+      ]
+    },
+    {
+      "stage": "guided",
+      "title": "تمرين موجّه",
+      "activities": [
+        {
+          "activityId": "w1u3.s4.a1",
+          "activityType": "transform",
+          "skill": "grammar",
+          "objectiveId": "obj.a1.howmany",
+          "prompt": "كمّل: How many ___ (student) are here?",
+          "correctAnswers": [
+            "students"
+          ],
+          "acceptedVariants": [
+            "students"
+          ],
+          "hints": [
+            "الاسم بعد How many بيبقى جمع"
+          ],
+          "feedback": {
+            "correct": "صح: students.",
+            "wrongCategory": {
+              "plural": "بعد How many بنجمع: students."
+            }
+          },
+          "errorCategories": [
+            "plural",
+            "spelling"
+          ],
+          "masteryTargets": [
+            "obj.a1.howmany"
+          ]
+        },
+        {
+          "activityId": "w1u3.s4.a2",
+          "activityType": "type_sentence",
+          "skill": "grammar",
+          "objectiveId": "obj.a1.howmany",
+          "prompt": "اكتب بالإنجليزي: كام واحد في عيلتك؟",
+          "correctAnswers": [
+            "How many people are in your family"
+          ],
+          "acceptedVariants": [
+            "How many people are in your family?",
+            "how many people are in your family"
+          ],
+          "hints": [
+            "How many + people + are …?"
+          ],
+          "feedback": {
+            "correct": "صح: How many people are in your family?",
+            "wrongCategory": {
+              "word-order": "الترتيب: How many people are in your family?"
+            }
+          },
+          "errorCategories": [
+            "word-order"
+          ],
+          "masteryTargets": [
+            "obj.a1.howmany"
+          ]
+        },
+        {
+          "activityId": "w1u3.s4.a3",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.a1.people",
+          "prompt": "ست / امرأة",
+          "correctAnswers": [
+            "woman"
+          ],
+          "acceptedVariants": [
+            "woman"
+          ],
+          "hints": [
+            "بتبدأ بـ w"
+          ],
+          "feedback": {
+            "correct": "woman = ست.",
+            "wrongCategory": {
+              "spelling": "woman: w-o-m-a-n."
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.a1.people"
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "retrieval2",
+      "title": "استرجاع نشط",
+      "intro": "من غير اختيارات.",
+      "activities": [
+        {
+          "activityId": "w1u3.s5.a1",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.a1.people",
+          "prompt": "راجل",
+          "correctAnswers": [
+            "man"
+          ],
+          "acceptedVariants": [
+            "man"
+          ],
+          "hints": [
+            "تلات حروف"
+          ],
+          "feedback": {
+            "correct": "man = راجل.",
+            "wrongCategory": {
+              "spelling": "man: m-a-n."
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.a1.people"
+          ]
+        },
+        {
+          "activityId": "w1u3.s5.a2",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.a1.people",
+          "prompt": "طفل",
+          "correctAnswers": [
+            "child"
+          ],
+          "acceptedVariants": [
+            "child"
+          ],
+          "hints": [
+            "بتبدأ بـ ch"
+          ],
+          "feedback": {
+            "correct": "child = طفل.",
+            "wrongCategory": {
+              "spelling": "child: c-h-i-l-d."
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.a1.people"
+          ]
+        },
+        {
+          "activityId": "w1u3.s5.a3",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.a1.people",
+          "prompt": "عيلة",
+          "correctAnswers": [
+            "family"
+          ],
+          "acceptedVariants": [
+            "family"
+          ],
+          "hints": [
+            "بتبدأ بـ f"
+          ],
+          "feedback": {
+            "correct": "family = عيلة.",
+            "wrongCategory": {
+              "spelling": "family: f-a-m-i-l-y."
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.a1.people"
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "discuss",
+      "title": "مناقشة",
+      "intro": "قولها بصوت عالي، وبعدين اكتبها.",
+      "prompts": [
+        {
+          "q": "How many people are in your family?",
+          "ar": "كام واحد في عيلتك؟",
+          "starters": [
+            "There are",
+            "We are"
+          ]
+        },
+        {
+          "q": "How many students are in your English class?",
+          "ar": "كام طالب في فصل الإنجليزي بتاعك؟",
+          "starters": [
+            "There are",
+            "I think"
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "independent",
+      "title": "استخدم لوحدك",
+      "prompt": "اكتب 3 جمل: كام واحد في عيلتك، كام ولد وكام بنت، وكام واحد في فصلك.",
+      "model": "There are five people in my family. We are two men and three women. There are twenty students in my class.",
+      "rubric": {
+        "objectiveId": "obj.a1.howmany",
+        "minWords": 12,
+        "maxWords": 45,
+        "requiredPhrases": [
+          "there are"
+        ],
+        "linkers": [
+          "there are",
+          "we are",
+          "how many"
+        ],
+        "structures": [
+          {
+            "re": "there\\s+are",
+            "label": "There are"
+          },
+          {
+            "re": "how\\s+many",
+            "label": "How many"
+          }
+        ]
+      },
+      "checklist": [
+        "قلت عدد عيلتك",
+        "استخدمت There are",
+        "ذكرت رقم من النهارده",
+        "كل جملة بحرف كبير ونقطة"
+      ],
+      "minWords": 12,
+      "timeWords": [
+        "there are",
+        "how many"
+      ]
+    },
+    {
+      "stage": "mastery",
+      "title": "اختبار الإتقان",
+      "passMark": 4,
+      "intro": "خمسة أسئلة، محتاج 4.",
+      "activities": [
+        {
+          "activityId": "w1u3.s8.a1",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.a1.people",
+          "prompt": "عشرة",
+          "correctAnswers": [
+            "ten"
+          ],
+          "acceptedVariants": [
+            "ten"
+          ],
+          "hints": [
+            "تلات حروف"
+          ],
+          "feedback": {
+            "correct": "ten = عشرة.",
+            "wrongCategory": {
+              "spelling": "ten: t-e-n."
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.a1.people"
+          ]
+        },
+        {
+          "activityId": "w1u3.s8.a2",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.a1.people",
+          "prompt": "عشرين",
+          "correctAnswers": [
+            "twenty"
+          ],
+          "acceptedVariants": [
+            "twenty"
+          ],
+          "hints": [
+            "tw + enty"
+          ],
+          "feedback": {
+            "correct": "twenty = عشرين.",
+            "wrongCategory": {
+              "spelling": "twenty: t-w-e-n-t-y."
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.a1.people"
+          ]
+        },
+        {
+          "activityId": "w1u3.s8.a3",
+          "activityType": "transform",
+          "skill": "grammar",
+          "objectiveId": "obj.a1.plural2",
+          "prompt": "كمّل: Two ___ (child) are here.",
+          "correctAnswers": [
+            "children"
+          ],
+          "acceptedVariants": [
+            "children"
+          ],
+          "hints": [
+            "جمع شاذ"
+          ],
+          "feedback": {
+            "correct": "صح: children.",
+            "wrongCategory": {
+              "plural": "child جمعها children."
+            }
+          },
+          "errorCategories": [
+            "plural",
+            "spelling"
+          ],
+          "masteryTargets": [
+            "obj.a1.plural2"
+          ]
+        },
+        {
+          "activityId": "w1u3.s8.a4",
+          "activityType": "type_sentence",
+          "skill": "grammar",
+          "objectiveId": "obj.a1.howmany",
+          "prompt": "اكتب بالإنجليزي: كام طفل هنا؟",
+          "correctAnswers": [
+            "How many children are here"
+          ],
+          "acceptedVariants": [
+            "How many children are here?",
+            "how many children are here"
+          ],
+          "hints": [
+            "How many + children + are here?"
+          ],
+          "feedback": {
+            "correct": "صح: How many children are here?",
+            "wrongCategory": {
+              "plural": "بعد How many بنجمع: children."
+            }
+          },
+          "errorCategories": [
+            "plural",
+            "word-order"
+          ],
+          "masteryTargets": [
+            "obj.a1.howmany"
+          ]
+        },
+        {
+          "activityId": "w1u3.s8.a5",
+          "activityType": "pick",
+          "skill": "listening",
+          "objectiveId": "obj.a1.plural2",
+          "prompt": "إيه الصح؟",
+          "correctAnswers": [
+            "There are three women here."
+          ],
+          "acceptedVariants": [
+            "There are three women here."
+          ],
+          "hints": [],
+          "feedback": {
+            "correct": "صح: women جمع woman، والفعل are.",
+            "wrongCategory": {
+              "plural": "women جمع woman."
+            }
+          },
+          "errorCategories": [
+            "plural"
+          ],
+          "masteryTargets": [],
+          "options": [
+            "There are three women here.",
+            "There are three womans here.",
+            "There is three women here."
+          ]
+        }
+      ]
+    }
+  ],
+  "review": {
+    "wordIds": [
+      "family",
+      "child",
+      "man",
+      "woman",
+      "ten",
+      "twenty"
+    ],
+    "objectiveOffsets": {
+      "obj.a1.howmany": [
+        1,
+        3,
+        7
+      ],
+      "obj.a1.plural2": [
+        1,
+        3,
+        7
+      ],
+      "obj.a1.people": [
+        1,
+        3,
+        7
+      ]
+    }
+  }
+}

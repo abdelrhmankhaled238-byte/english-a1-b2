@@ -1,0 +1,639 @@
+{
+  "unitId": "w1u2",
+  "contentVersion": 1,
+  "reviewStatus": "needs-human-review",
+  "level": "A1",
+  "week": 1,
+  "day": 2,
+  "title": "عيلتي وأصحابي",
+  "communicativeObjective": "تعرّف بأفراد عيلتك وأصحابك وتقول مين معاك",
+  "learningObjectives": [
+    {
+      "id": "obj.a1.my",
+      "ar": "my / your مع أفراد العيلة",
+      "skill": "grammar"
+    },
+    {
+      "id": "obj.a1.isare",
+      "ar": "is للمفرد و are للجمع",
+      "skill": "grammar"
+    },
+    {
+      "id": "obj.a1.family",
+      "ar": "كلمات العيلة والأصحاب",
+      "skill": "vocab"
+    }
+  ],
+  "prerequisiteIds": [
+    "obj.a1.thisis"
+  ],
+  "targetVocabularyIds": [
+    "friend",
+    "name",
+    "mother",
+    "father",
+    "brother",
+    "sister"
+  ],
+  "targetGrammarIds": [
+    "obj.a1.my",
+    "obj.a1.isare"
+  ],
+  "skillTargets": {
+    "vocab": 4,
+    "grammar": 2,
+    "listening": 1,
+    "speaking": 1,
+    "writing": 1
+  },
+  "estimatedMinutes": 14,
+  "stages": [
+    {
+      "stage": "situation",
+      "title": "الموقف",
+      "scene": "بتوري صور عيلتك لصاحبك",
+      "lines": [
+        {
+          "en": "Who is this?",
+          "ar": "مين ده؟"
+        },
+        {
+          "en": "This is my mother. Her name is Mona.",
+          "ar": "دي أمي. اسمها منى."
+        },
+        {
+          "en": "And these are my brothers.",
+          "ar": "ودول إخواتي."
+        },
+        {
+          "en": "Is this your sister?",
+          "ar": "دي أختك؟"
+        },
+        {
+          "en": "Yes, she is. Her name is Hana.",
+          "ar": "أيوه. اسمها هانا."
+        },
+        {
+          "en": "My father is a teacher.",
+          "ar": "أبويا مدرّس."
+        }
+      ],
+      "activities": [
+        {
+          "activityId": "w1u2.s2.a1",
+          "activityType": "pick",
+          "skill": "listening",
+          "objectiveId": "obj.a1.family",
+          "prompt": "مين اسم أم صاحبك؟",
+          "correctAnswers": [
+            "Mona"
+          ],
+          "acceptedVariants": [
+            "Mona"
+          ],
+          "hints": [],
+          "feedback": {
+            "correct": "صح، اسمها منى.",
+            "wrongCategory": {
+              "meaning": "هو قال: Her name is Mona."
+            }
+          },
+          "errorCategories": [
+            "meaning"
+          ],
+          "masteryTargets": [],
+          "options": [
+            "Mona",
+            "Hana",
+            "Sara"
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "input",
+      "title": "المدخل",
+      "intro": "ست جمل بكلمات النهارده، كل واحدة بصوتها.",
+      "items": [
+        {
+          "en": "This is my friend.",
+          "ar": "ده صاحبي.",
+          "word": "friend"
+        },
+        {
+          "en": "My name is Omar.",
+          "ar": "اسمي عمر.",
+          "word": "name"
+        },
+        {
+          "en": "My mother is a doctor.",
+          "ar": "أمي دكتورة.",
+          "word": "mother"
+        },
+        {
+          "en": "My father works in a school.",
+          "ar": "أبويا بيشتغل في مدرسة.",
+          "word": "father"
+        },
+        {
+          "en": "I have one brother.",
+          "ar": "عندي أخ واحد.",
+          "word": "brother"
+        },
+        {
+          "en": "My sister is fifteen.",
+          "ar": "أختي عندها خمستاشر.",
+          "word": "sister"
+        }
+      ]
+    },
+    {
+      "stage": "noticing",
+      "title": "لاحظ",
+      "notes": [
+        {
+          "id": "note.my",
+          "title": "my و your",
+          "rule": "my = بتاعي، your = بتاعك. بتيجي قبل الاسم مباشرة: my mother, your friend.",
+          "pair": [
+            {
+              "en": "my sister",
+              "ar": "أختي"
+            },
+            {
+              "en": "your brother",
+              "ar": "أخوك"
+            }
+          ],
+          "arabic": "«أخويا» في المصري بيتبدل فيها الحرف؛ في الإنجليزي كلمة my بتتغير بس.",
+          "error": "الغلط الشائع: sister my — الصح my sister."
+        },
+        {
+          "id": "note.isare",
+          "title": "is ولا are",
+          "rule": "واحد = is، وأكتر من واحد = are. This is my brother. / These are my brothers.",
+          "pair": [
+            {
+              "en": "She is my sister.",
+              "ar": "دي أختي."
+            },
+            {
+              "en": "They are my friends.",
+              "ar": "دول صحابي."
+            }
+          ],
+          "arabic": "«دول» في المصري للجمع، وفي الإنجليزي الجمع بيغيّر الفعل لـ are.",
+          "error": "الغلط الشائع: My brothers is here — الصح are."
+        }
+      ]
+    },
+    {
+      "stage": "guided",
+      "title": "تمرين موجّه",
+      "activities": [
+        {
+          "activityId": "w1u2.s4.a1",
+          "activityType": "build",
+          "skill": "grammar",
+          "objectiveId": "obj.a1.my",
+          "prompt": "ركّب الجملة: دي أمي.",
+          "correctAnswers": [
+            "This is my mother"
+          ],
+          "acceptedVariants": [
+            "This is my mother.",
+            "this is my mother"
+          ],
+          "hints": [
+            "This + is + my + mother"
+          ],
+          "feedback": {
+            "correct": "صح: This is my mother.",
+            "wrongCategory": {
+              "agreement": "This معاها is."
+            }
+          },
+          "errorCategories": [
+            "agreement",
+            "word-order"
+          ],
+          "masteryTargets": [
+            "obj.a1.my"
+          ],
+          "tiles": [
+            "This",
+            "is",
+            "my",
+            "mother",
+            "are",
+            "your"
+          ]
+        },
+        {
+          "activityId": "w1u2.s4.a2",
+          "activityType": "type_sentence",
+          "skill": "grammar",
+          "objectiveId": "obj.a1.isare",
+          "prompt": "اكتب بالإنجليزي: دول إخواتي.",
+          "correctAnswers": [
+            "These are my brothers"
+          ],
+          "acceptedVariants": [
+            "These are my brothers.",
+            "these are my brothers"
+          ],
+          "hints": [
+            "These + are + my + brothers"
+          ],
+          "feedback": {
+            "correct": "صح: These are my brothers.",
+            "wrongCategory": {
+              "agreement": "الجمع بياخد are."
+            }
+          },
+          "errorCategories": [
+            "agreement",
+            "plural"
+          ],
+          "masteryTargets": [
+            "obj.a1.isare"
+          ]
+        },
+        {
+          "activityId": "w1u2.s4.a3",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.a1.family",
+          "prompt": "أخت",
+          "correctAnswers": [
+            "sister"
+          ],
+          "acceptedVariants": [
+            "sister"
+          ],
+          "hints": [
+            "بتبدأ بـ s"
+          ],
+          "feedback": {
+            "correct": "sister = أخت.",
+            "wrongCategory": {
+              "spelling": "sister: s-i-s-t-e-r."
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": []
+        }
+      ]
+    },
+    {
+      "stage": "retrieval2",
+      "title": "استرجاع نشط",
+      "intro": "من غير اختيارات.",
+      "activities": [
+        {
+          "activityId": "w1u2.s5.a1",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.a1.family",
+          "prompt": "أخ",
+          "correctAnswers": [
+            "brother"
+          ],
+          "acceptedVariants": [
+            "brother"
+          ],
+          "hints": [
+            "بتبدأ بـ b"
+          ],
+          "feedback": {
+            "correct": "brother = أخ.",
+            "wrongCategory": {
+              "spelling": "brother: b-r-o-t-h-e-r."
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.a1.family"
+          ]
+        },
+        {
+          "activityId": "w1u2.s5.a2",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.a1.family",
+          "prompt": "أب",
+          "correctAnswers": [
+            "father"
+          ],
+          "acceptedVariants": [
+            "father"
+          ],
+          "hints": [
+            "بتبدأ بـ f"
+          ],
+          "feedback": {
+            "correct": "father = أب.",
+            "wrongCategory": {
+              "spelling": "father: f-a-t-h-e-r."
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.a1.family"
+          ]
+        },
+        {
+          "activityId": "w1u2.s5.a3",
+          "activityType": "type_sentence",
+          "skill": "grammar",
+          "objectiveId": "obj.a1.my",
+          "prompt": "اكتب بالإنجليزي: ده صاحبي.",
+          "correctAnswers": [
+            "This is my friend"
+          ],
+          "acceptedVariants": [
+            "This is my friend.",
+            "this is my friend"
+          ],
+          "hints": [
+            "This + is + my + friend"
+          ],
+          "feedback": {
+            "correct": "صح: This is my friend.",
+            "wrongCategory": {
+              "word-order": "الترتيب: This is my friend."
+            }
+          },
+          "errorCategories": [
+            "word-order",
+            "agreement"
+          ],
+          "masteryTargets": [
+            "obj.a1.my"
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "discuss",
+      "title": "مناقشة",
+      "intro": "قولها بصوت عالي، وبعدين اكتبها.",
+      "prompts": [
+        {
+          "q": "Who is in your family?",
+          "ar": "مين في عيلتك؟",
+          "starters": [
+            "This is my",
+            "I have"
+          ]
+        },
+        {
+          "q": "What is your friend's name?",
+          "ar": "اسم صاحبك إيه؟",
+          "starters": [
+            "My friend's name is"
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "independent",
+      "title": "استخدم لوحدك",
+      "prompt": "اكتب 3 جمل: عرّف نفسك، عرّف واحد من عيلتك، وقول اسم صاحبك.",
+      "model": "My name is Omar. This is my mother. My friend's name is Sara.",
+      "rubric": {
+        "objectiveId": "obj.a1.my",
+        "minWords": 10,
+        "maxWords": 40,
+        "requiredPhrases": [
+          "my"
+        ],
+        "linkers": [
+          "this is",
+          "my",
+          "i have"
+        ],
+        "structures": [
+          {
+            "re": "this\\s+is",
+            "label": "This is"
+          },
+          {
+            "re": "my\\s+\\w+",
+            "label": "my + اسم"
+          }
+        ]
+      },
+      "checklist": [
+        "عرّفت نفسك",
+        "عرّفت واحد من عيلتك بـ This is",
+        "كتبت اسم صاحبك",
+        "كل جملة بحرف كبير ونقطة"
+      ],
+      "minWords": 10,
+      "timeWords": [
+        "my",
+        "this"
+      ]
+    },
+    {
+      "stage": "mastery",
+      "title": "اختبار الإتقان",
+      "passMark": 4,
+      "intro": "خمسة أسئلة، محتاج 4.",
+      "activities": [
+        {
+          "activityId": "w1u2.s8.a1",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.a1.family",
+          "prompt": "اسم",
+          "correctAnswers": [
+            "name"
+          ],
+          "acceptedVariants": [
+            "name"
+          ],
+          "hints": [
+            "بتبدأ بـ n"
+          ],
+          "feedback": {
+            "correct": "name = اسم.",
+            "wrongCategory": {
+              "spelling": "name: n-a-m-e."
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.a1.family"
+          ]
+        },
+        {
+          "activityId": "w1u2.s8.a2",
+          "activityType": "build",
+          "skill": "grammar",
+          "objectiveId": "obj.a1.isare",
+          "prompt": "ركّب الجملة: دول صحابي.",
+          "correctAnswers": [
+            "These are my friends"
+          ],
+          "acceptedVariants": [
+            "These are my friends.",
+            "these are my friends"
+          ],
+          "hints": [
+            "These + are + my + friends"
+          ],
+          "feedback": {
+            "correct": "صح: These are my friends.",
+            "wrongCategory": {
+              "agreement": "الجمع بياخد are."
+            }
+          },
+          "errorCategories": [
+            "agreement",
+            "plural"
+          ],
+          "masteryTargets": [
+            "obj.a1.isare"
+          ],
+          "tiles": [
+            "These",
+            "are",
+            "my",
+            "friends",
+            "This",
+            "is"
+          ]
+        },
+        {
+          "activityId": "w1u2.s8.a3",
+          "activityType": "type_sentence",
+          "skill": "grammar",
+          "objectiveId": "obj.a1.my",
+          "prompt": "اكتب بالإنجليزي: أبويا مدرّس.",
+          "correctAnswers": [
+            "My father is a teacher"
+          ],
+          "acceptedVariants": [
+            "My father is a teacher.",
+            "my father is a teacher"
+          ],
+          "hints": [
+            "My + father + is + a teacher"
+          ],
+          "feedback": {
+            "correct": "صح: My father is a teacher.",
+            "wrongCategory": {
+              "article": "محتاج a قبل teacher."
+            }
+          },
+          "errorCategories": [
+            "article",
+            "word-order"
+          ],
+          "masteryTargets": [
+            "obj.a1.my"
+          ]
+        },
+        {
+          "activityId": "w1u2.s8.a4",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.a1.family",
+          "prompt": "صاحب",
+          "correctAnswers": [
+            "friend"
+          ],
+          "acceptedVariants": [
+            "friend"
+          ],
+          "hints": [
+            "بتبدأ بـ f"
+          ],
+          "feedback": {
+            "correct": "friend = صاحب.",
+            "wrongCategory": {
+              "spelling": "friend فيها ie."
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.a1.family"
+          ]
+        },
+        {
+          "activityId": "w1u2.s8.a5",
+          "activityType": "pick",
+          "skill": "listening",
+          "objectiveId": "obj.a1.isare",
+          "prompt": "إيه الصح؟",
+          "correctAnswers": [
+            "My brothers are students."
+          ],
+          "acceptedVariants": [
+            "My brothers are students."
+          ],
+          "hints": [],
+          "feedback": {
+            "correct": "صح: الجمع are.",
+            "wrongCategory": {
+              "agreement": "brothers جمع، فالفعل are."
+            }
+          },
+          "errorCategories": [
+            "agreement"
+          ],
+          "masteryTargets": [],
+          "options": [
+            "My brothers are students.",
+            "My brothers is students.",
+            "My brother are students."
+          ]
+        }
+      ]
+    }
+  ],
+  "review": {
+    "wordIds": [
+      "friend",
+      "name",
+      "mother",
+      "father",
+      "brother",
+      "sister"
+    ],
+    "objectiveOffsets": {
+      "obj.a1.my": [
+        1,
+        3,
+        7
+      ],
+      "obj.a1.isare": [
+        1,
+        3,
+        7
+      ],
+      "obj.a1.family": [
+        1,
+        3,
+        7
+      ]
+    }
+  }
+}

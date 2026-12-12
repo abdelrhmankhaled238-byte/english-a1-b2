@@ -1,0 +1,631 @@
+{
+  "unitId": "w1u5",
+  "contentVersion": 1,
+  "reviewStatus": "needs-human-review",
+  "level": "A1",
+  "week": 1,
+  "day": 5,
+  "title": "يومي: بعمل إيه كل يوم",
+  "communicativeObjective": "تحكي عن يومك بأفعال بسيطة، وتسأل حد عن يومه",
+  "learningObjectives": [
+    {
+      "id": "obj.a1.present",
+      "ar": "المضارع البسيط مع I و we",
+      "skill": "grammar"
+    },
+    {
+      "id": "obj.a1.dailyverbs",
+      "ar": "أفعال اليوم: go / come / eat / drink / sleep / work",
+      "skill": "vocab"
+    },
+    {
+      "id": "obj.a1.timephrase",
+      "ar": "in the morning / at night",
+      "skill": "grammar"
+    }
+  ],
+  "prerequisiteIds": [
+    "obj.a1.isare"
+  ],
+  "targetVocabularyIds": [
+    "go",
+    "come",
+    "eat",
+    "drink",
+    "sleep",
+    "work"
+  ],
+  "targetGrammarIds": [
+    "obj.a1.present"
+  ],
+  "skillTargets": {
+    "vocab": 4,
+    "grammar": 2,
+    "listening": 1,
+    "speaking": 1,
+    "writing": 1
+  },
+  "estimatedMinutes": 14,
+  "stages": [
+    {
+      "stage": "situation",
+      "title": "الموقف",
+      "scene": "بتتكلم عن يومك مع صاحبك",
+      "lines": [
+        {
+          "en": "What time do you get up?",
+          "ar": "بتصحى الساعة كام؟"
+        },
+        {
+          "en": "I get up at seven. I eat breakfast and drink tea.",
+          "ar": "بصحى سبعة. بفطر وأشرب شاي."
+        },
+        {
+          "en": "I go to work at eight.",
+          "ar": "بروح الشغل ثمانية."
+        },
+        {
+          "en": "Do you work at night?",
+          "ar": "بتشتغل بالليل؟"
+        },
+        {
+          "en": "No, I don't. I sleep early.",
+          "ar": "لأ. بنام بدري."
+        },
+        {
+          "en": "Come to my house tomorrow.",
+          "ar": "تعالى بيتي بكرة."
+        }
+      ],
+      "activities": [
+        {
+          "activityId": "w1u5.s2.a1",
+          "activityType": "pick",
+          "skill": "listening",
+          "objectiveId": "obj.a1.dailyverbs",
+          "prompt": "بيشرب إيه في الفطار؟",
+          "correctAnswers": [
+            "tea"
+          ],
+          "acceptedVariants": [
+            "tea"
+          ],
+          "hints": [],
+          "feedback": {
+            "correct": "صح: tea.",
+            "wrongCategory": {
+              "meaning": "هو قال: drink tea."
+            }
+          },
+          "errorCategories": [
+            "meaning"
+          ],
+          "masteryTargets": [],
+          "options": [
+            "tea",
+            "water",
+            "coffee"
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "input",
+      "title": "المدخل",
+      "intro": "ست جمل بكلمات النهارده.",
+      "items": [
+        {
+          "en": "I go to work by bus.",
+          "ar": "بروح الشغل بالأتوبيس.",
+          "word": "go"
+        },
+        {
+          "en": "Please come to my house.",
+          "ar": "تعالى بيتي.",
+          "word": "come"
+        },
+        {
+          "en": "We eat dinner at eight.",
+          "ar": "بنتعشى الساعة تمانية.",
+          "word": "eat"
+        },
+        {
+          "en": "I drink water every day.",
+          "ar": "بشرب مية كل يوم.",
+          "word": "drink"
+        },
+        {
+          "en": "The baby sleeps all night.",
+          "ar": "الطفل بينام الليل كله.",
+          "word": "sleep"
+        },
+        {
+          "en": "My father works hard.",
+          "ar": "أبويا بيشتغل كتير.",
+          "word": "work"
+        }
+      ]
+    },
+    {
+      "stage": "noticing",
+      "title": "لاحظ",
+      "notes": [
+        {
+          "id": "note.present",
+          "title": "I + فعل عادي",
+          "rule": "مع I و we و they الفعل بيبقى زي ما هو: I go, we eat. مع he و she بنزود s: he goes, she eats.",
+          "pair": [
+            {
+              "en": "I go to work.",
+              "ar": "بروح الشغل."
+            },
+            {
+              "en": "She goes to work.",
+              "ar": "هي بتروح الشغل."
+            }
+          ],
+          "arabic": "في المصري الفعل واحد مع كل الضمائر؛ في الإنجليزي he/she بياخدوا s.",
+          "error": "الغلط الشائع: I goes — الصح I go."
+        },
+        {
+          "id": "note.time",
+          "title": "in the morning / at night",
+          "rule": "in the morning / in the afternoon / in the evening، لكن at night. و at + الساعة: at seven.",
+          "pair": [
+            {
+              "en": "I drink tea in the morning.",
+              "ar": "بشرب شاي الصبح."
+            },
+            {
+              "en": "I sleep at night.",
+              "ar": "بنام بالليل."
+            }
+          ],
+          "arabic": "«الصبح» و«بالليل» في المصري واحد؛ في الإنجليزي in و at بيختلفوا.",
+          "error": "الغلط الشائع: in the night — الصح at night."
+        }
+      ]
+    },
+    {
+      "stage": "guided",
+      "title": "تمرين موجّه",
+      "activities": [
+        {
+          "activityId": "w1u5.s4.a1",
+          "activityType": "build",
+          "skill": "grammar",
+          "objectiveId": "obj.a1.present",
+          "prompt": "ركّب الجملة: بشرب شاي الصبح.",
+          "correctAnswers": [
+            "I drink tea in the morning"
+          ],
+          "acceptedVariants": [
+            "I drink tea in the morning.",
+            "i drink tea in the morning"
+          ],
+          "hints": [
+            "I + drink + tea + in the morning"
+          ],
+          "feedback": {
+            "correct": "صح: I drink tea in the morning.",
+            "wrongCategory": {
+              "word-order": "الترتيب: I drink tea in the morning."
+            }
+          },
+          "errorCategories": [
+            "word-order"
+          ],
+          "masteryTargets": [
+            "obj.a1.present"
+          ],
+          "tiles": [
+            "I",
+            "drink",
+            "tea",
+            "in the morning",
+            "eats",
+            "at"
+          ]
+        },
+        {
+          "activityId": "w1u5.s4.a2",
+          "activityType": "type_sentence",
+          "skill": "grammar",
+          "objectiveId": "obj.a1.present",
+          "prompt": "اكتب بالإنجليزي: بروح الشغل بالأتوبيس.",
+          "correctAnswers": [
+            "I go to work by bus"
+          ],
+          "acceptedVariants": [
+            "I go to work by bus.",
+            "i go to work by bus"
+          ],
+          "hints": [
+            "I + go + to work + by bus"
+          ],
+          "feedback": {
+            "correct": "صح: I go to work by bus.",
+            "wrongCategory": {
+              "word-order": "الترتيب: I go to work by bus."
+            }
+          },
+          "errorCategories": [
+            "word-order"
+          ],
+          "masteryTargets": [
+            "obj.a1.present"
+          ]
+        },
+        {
+          "activityId": "w1u5.s4.a3",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.a1.dailyverbs",
+          "prompt": "ياكل",
+          "correctAnswers": [
+            "eat"
+          ],
+          "acceptedVariants": [
+            "eat"
+          ],
+          "hints": [
+            "تلات حروف"
+          ],
+          "feedback": {
+            "correct": "eat = ياكل.",
+            "wrongCategory": {
+              "spelling": "eat: e-a-t."
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.a1.dailyverbs"
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "retrieval2",
+      "title": "استرجاع نشط",
+      "intro": "من غير اختيارات.",
+      "activities": [
+        {
+          "activityId": "w1u5.s5.a1",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.a1.dailyverbs",
+          "prompt": "يشرب",
+          "correctAnswers": [
+            "drink"
+          ],
+          "acceptedVariants": [
+            "drink"
+          ],
+          "hints": [
+            "بتبدأ بـ d"
+          ],
+          "feedback": {
+            "correct": "drink = يشرب.",
+            "wrongCategory": {
+              "spelling": "drink: d-r-i-n-k."
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.a1.dailyverbs"
+          ]
+        },
+        {
+          "activityId": "w1u5.s5.a2",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.a1.dailyverbs",
+          "prompt": "ينام",
+          "correctAnswers": [
+            "sleep"
+          ],
+          "acceptedVariants": [
+            "sleep"
+          ],
+          "hints": [
+            "بتبدأ بـ s"
+          ],
+          "feedback": {
+            "correct": "sleep = ينام.",
+            "wrongCategory": {
+              "spelling": "sleep: s-l-e-e-p."
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.a1.dailyverbs"
+          ]
+        },
+        {
+          "activityId": "w1u5.s5.a3",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.a1.dailyverbs",
+          "prompt": "يشتغل",
+          "correctAnswers": [
+            "work"
+          ],
+          "acceptedVariants": [
+            "work"
+          ],
+          "hints": [
+            "أربع حروف"
+          ],
+          "feedback": {
+            "correct": "work = يشتغل.",
+            "wrongCategory": {
+              "spelling": "work: w-o-r-k."
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.a1.dailyverbs"
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "discuss",
+      "title": "مناقشة",
+      "intro": "قولها بصوت عالي، وبعدين اكتبها.",
+      "prompts": [
+        {
+          "q": "What time do you get up?",
+          "ar": "بتصحى الساعة كام؟",
+          "starters": [
+            "I get up at",
+            "I drink",
+            "I go"
+          ]
+        },
+        {
+          "q": "What do you eat and drink in the morning?",
+          "ar": "بتاكل وتشرب إيه الصبح؟",
+          "starters": [
+            "I eat",
+            "I drink"
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "independent",
+      "title": "استخدم لوحدك",
+      "prompt": "اكتب 3 جمل عن يومك: تصحى إمتى، بتاكل وتشرب إيه، وبتروح فين.",
+      "model": "I get up at seven. I eat bread and drink tea in the morning. I go to work by bus.",
+      "rubric": {
+        "objectiveId": "obj.a1.present",
+        "minWords": 12,
+        "maxWords": 45,
+        "requiredPhrases": [
+          "i "
+        ],
+        "linkers": [
+          "in the morning",
+          "at night",
+          "at seven",
+          "and"
+        ],
+        "structures": [
+          {
+            "re": "^i\\s+\\w+",
+            "label": "I + فعل"
+          },
+          {
+            "re": "in the morning|at night",
+            "label": "تعبير وقت"
+          }
+        ]
+      },
+      "checklist": [
+        "قلت بتصحى إمتى",
+        "قلت بتاكل وتشرب إيه",
+        "قلت بتروح فين",
+        "كل جملة بحرف كبير ونقطة"
+      ],
+      "minWords": 12,
+      "timeWords": [
+        "in the morning",
+        "at night"
+      ]
+    },
+    {
+      "stage": "mastery",
+      "title": "اختبار الإتقان",
+      "passMark": 4,
+      "intro": "خمسة أسئلة، محتاج 4.",
+      "activities": [
+        {
+          "activityId": "w1u5.s8.a1",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.a1.dailyverbs",
+          "prompt": "يجي",
+          "correctAnswers": [
+            "come"
+          ],
+          "acceptedVariants": [
+            "come"
+          ],
+          "hints": [
+            "أربع حروف"
+          ],
+          "feedback": {
+            "correct": "come = يجي.",
+            "wrongCategory": {
+              "spelling": "come: c-o-m-e."
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.a1.dailyverbs"
+          ]
+        },
+        {
+          "activityId": "w1u5.s8.a2",
+          "activityType": "type_sentence",
+          "skill": "grammar",
+          "objectiveId": "obj.a1.present",
+          "prompt": "اكتب بالإنجليزي: بنتعشى الساعة تمانية.",
+          "correctAnswers": [
+            "We eat dinner at eight"
+          ],
+          "acceptedVariants": [
+            "We eat dinner at eight.",
+            "we eat dinner at eight"
+          ],
+          "hints": [
+            "We + eat + dinner + at eight"
+          ],
+          "feedback": {
+            "correct": "صح: We eat dinner at eight.",
+            "wrongCategory": {
+              "word-order": "الترتيب: We eat dinner at eight."
+            }
+          },
+          "errorCategories": [
+            "word-order"
+          ],
+          "masteryTargets": [
+            "obj.a1.present"
+          ]
+        },
+        {
+          "activityId": "w1u5.s8.a3",
+          "activityType": "transform",
+          "skill": "grammar",
+          "objectiveId": "obj.a1.present",
+          "prompt": "كمّل: She ___ (go) to work at eight.",
+          "correctAnswers": [
+            "goes"
+          ],
+          "acceptedVariants": [
+            "goes"
+          ],
+          "hints": [
+            "مع she بنزود es"
+          ],
+          "feedback": {
+            "correct": "صح: goes.",
+            "wrongCategory": {
+              "verb-form": "مع she الفعل بياخد es: goes."
+            }
+          },
+          "errorCategories": [
+            "verb-form",
+            "spelling"
+          ],
+          "masteryTargets": [
+            "obj.a1.present"
+          ]
+        },
+        {
+          "activityId": "w1u5.s8.a4",
+          "activityType": "type_sentence",
+          "skill": "grammar",
+          "objectiveId": "obj.a1.timephrase",
+          "prompt": "اكتب بالإنجليزي: بنام بالليل.",
+          "correctAnswers": [
+            "I sleep at night"
+          ],
+          "acceptedVariants": [
+            "I sleep at night.",
+            "i sleep at night"
+          ],
+          "hints": [
+            "at night مش in the night"
+          ],
+          "feedback": {
+            "correct": "صح: I sleep at night.",
+            "wrongCategory": {
+              "preposition": "بنقول at night."
+            }
+          },
+          "errorCategories": [
+            "preposition",
+            "word-order"
+          ],
+          "masteryTargets": [
+            "obj.a1.timephrase"
+          ]
+        },
+        {
+          "activityId": "w1u5.s8.a5",
+          "activityType": "pick",
+          "skill": "listening",
+          "objectiveId": "obj.a1.present",
+          "prompt": "إيه الصح؟",
+          "correctAnswers": [
+            "My father works hard."
+          ],
+          "acceptedVariants": [
+            "My father works hard."
+          ],
+          "hints": [],
+          "feedback": {
+            "correct": "صح: works مع he.",
+            "wrongCategory": {
+              "verb-form": "he/she/it بياخدوا s."
+            }
+          },
+          "errorCategories": [
+            "verb-form"
+          ],
+          "masteryTargets": [],
+          "options": [
+            "My father works hard.",
+            "My father work hard.",
+            "My father working hard."
+          ]
+        }
+      ]
+    }
+  ],
+  "review": {
+    "wordIds": [
+      "go",
+      "come",
+      "eat",
+      "drink",
+      "sleep",
+      "work"
+    ],
+    "objectiveOffsets": {
+      "obj.a1.present": [
+        1,
+        3,
+        7
+      ],
+      "obj.a1.dailyverbs": [
+        1,
+        3,
+        7
+      ],
+      "obj.a1.timephrase": [
+        1,
+        3,
+        7
+      ]
+    }
+  }
+}

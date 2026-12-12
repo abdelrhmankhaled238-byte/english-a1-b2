@@ -8,7 +8,10 @@ import { challenges, recommendations } from '../challenges.js';
    above the ordinary task list, so it is part of his flow instead of something he has to find. */
 const DAY_UNITS = {
   'w1d1': { id: 'w1u1', title: 'أول لقاء: سلّم وعرّف نفسك', minutes: 14 },
+  'w1d2': { id: 'w1u2', title: 'عيلتي وأصحابي', minutes: 14 },
+  'w1d3': { id: 'w1u3', title: 'ناس وأرقام: كام واحد؟', minutes: 14 },
   'w1d4': { id: 'w1u4', title: 'اعرف نفسك وعرّف غيرك', minutes: 14 },
+  'w1d5': { id: 'w1u5', title: 'يومي: بعمل إيه كل يوم', minutes: 14 },
   'w10d1': { id: 'w10u1', title: 'قرار مهني: تاخد المخاطرة ولا لأ؟', minutes: 22 },
   'w11d1': { id: 'w11u1', title: 'خبر علمي: نصدّق إيه؟', minutes: 20 },
   'w12d1': { id: 'w12u1', title: 'مقابلة شغل: تتكلم عن نفسك بثقة', minutes: 20 }
@@ -75,7 +78,7 @@ export function todayScreen(ctx) {
   const unitCard = unitToday ? el('div', { class: 'card stack' }, [
     el('div', { class: 'row-between' }, [
       el('div', { class: 'stack' }, [
-        el('p', { class: 'card-title', text: `وحدة اليوم · ${unitToday.title}` }),
+        el('p', { class: 'card-title', text: `وحدة يوم ${fmt.n(day.global)} · ${unitToday.title}` }),
         el('p', { class: 'card-sub', text: `${fmt.n(unitToday.minutes)} دقيقة · شرح، تدريب، كتابة، واختبار إتقان` })
       ]),
       el('span', { class: 'pill good', text: 'جديد' })
