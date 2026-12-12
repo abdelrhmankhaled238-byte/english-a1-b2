@@ -30,6 +30,7 @@ export function sessionScreen(ctx, params) {
       ctx.state.days[key] = (ctx.state.days[key] || 0) + points;
     }
     const advanced = advanceIfDone(ctx.state, ctx.course);
+    clearAt();
     ctx.save();
     summary(points, advanced);
   };
@@ -56,6 +57,12 @@ export function sessionScreen(ctx, params) {
     host.appendChild(el('div', { class: 'row-between' }, [back, el('p', { class: 'card-title', text: title })]));
     host.appendChild(el('div', { class: 'stack', style: 'gap: var(--s2)' }, [bar, count]));
   }
+  /* a reload must not throw away his place: the index lives in sessionStorage per session */
+  const RESUME_KEY = `sess:${kind}:${dayParam || ''}`;
+  const resumeAt = () => { try { return Math.max(0, Number(sessionStorage.getItem(RESUME_KEY)) || 0); } catch { return 0; } };
+  const saveAt = (n) => { try { sessionStorage.setItem(RESUME_KEY, String(n)); } catch {} };
+  const clearAt = () => { try { sessionStorage.removeItem(RESUME_KEY); } catch {} };
+
   const setProgress = (i, total) => {
     bar.firstChild.style.width = `${fmt.pct(i, total)}%`;
     clear(count);
@@ -84,7 +91,7 @@ export function sessionScreen(ctx, params) {
       return host;
     }
     const pool = Object.values(ctx.course.words).filter((w) => w.ar);
-    let i = 0;
+    let i = resumeAt();
     let correct = 0;
     const body = el('div', { class: 'stack' });
     const show = () => {
@@ -130,7 +137,7 @@ export function sessionScreen(ctx, params) {
             const rec = ctx.state.srs[w.id] || newRecord();
             ctx.state.srs[w.id] = grade(rec, ok ? 'good' : 'again');
             ctx.save();
-            setTimeout(() => { i += 1; show(); }, ok ? 550 : 1500);
+            setTimeout(() => { i += 1; saveAt(i); show(); }, ok ? 550 : 1500);
           }
         }, [option]));
       });
@@ -154,7 +161,7 @@ export function sessionScreen(ctx, params) {
       return host;
     }
 
-    let i = 0;
+    let i = resumeAt();
     const card = el('div', { class: 'word-card' });
     const actions = el('div', { class: 'stack' });
 
@@ -195,7 +202,7 @@ export function sessionScreen(ctx, params) {
             recordAnswer(ctx.state, 'vocab', g.id !== 'again');
             logDay(ctx.state, { v: 1 });
             ctx.save();
-            i += 1;
+            i += 1; saveAt(i);
             if (i >= words.length) finish(kind === 'review' ? null : 'words', 10);
             else show();
           }
@@ -241,7 +248,7 @@ export function sessionScreen(ctx, params) {
       }
     }
 
-    let i = 0;
+    let i = resumeAt();
     let answered = false;
     const body = el('div', { class: 'stack' });
 
@@ -256,7 +263,7 @@ export function sessionScreen(ctx, params) {
       const next = el('button', {
         class: 'btn btn-primary btn-block is-hidden',
         onclick: () => {
-          i += 1;
+          i += 1; saveAt(i);
           if (i >= questions.length) finish(kind === 'grammar' ? 'grammar' : 'exercise', 10);
           else show();
         }
@@ -354,7 +361,7 @@ export function sessionScreen(ctx, params) {
       ]));
       return host;
     }
-    let i = 0;
+    let i = resumeAt();
     let fixed = 0;
     const body = el('div', { class: 'stack' });
     const drawMistake = () => {
@@ -409,7 +416,7 @@ export function sessionScreen(ctx, params) {
             body.appendChild(el('p', { class: ok ? 'pill good' : 'pill', text: ok ? 'صح، خرجت من البنك' : `لسه غلط. الصح: ${answer}` }));
             body.appendChild(el('button', {
               class: 'btn btn-primary btn-block',
-              onclick: () => { i += 1; drawMistake(); }
+              onclick: () => { i += 1; saveAt(i); drawMistake(); }
             }, [i + 1 >= items.length ? 'شوف النتيجة' : 'التالي']));
           }
         }, [option]));
@@ -434,7 +441,7 @@ export function sessionScreen(ctx, params) {
       return host;
     }
     const list = weekWords.slice(0, 12);
-    let i = 0;
+    let i = resumeAt();
     let hits = 0;
     const body = el('div', { class: 'stack' });
     function showWeek() {
@@ -476,12 +483,12 @@ export function sessionScreen(ctx, params) {
             recordAnswer(ctx.state, 'vocab', ok);
             logDay(ctx.state, { v: 1 });
             ctx.save();
-            setTimeout(() => { i += 1; showWeek(); }, ok ? 450 : 900);
+            setTimeout(() => { i += 1; saveAt(i); showWeek(); }, ok ? 450 : 900);
           }
         }, [option]));
       });
       body.appendChild(grid);
-      body.appendChild(el('button', { class: 'btn btn-ghost btn-block', onclick: () => { i += 1; showWeek(); } }, ['تخطي']));
+      body.appendChild(el('button', { class: 'btn btn-ghost btn-block', onclick: () => { i += 1; saveAt(i); showWeek(); } }, ['تخطي']));
     }
     showWeek();
     host.appendChild(body);
@@ -490,7 +497,7 @@ export function sessionScreen(ctx, params) {
 
   if (kind === 'listen') {
     const words = day ? day.words.map((id) => ctx.course.words[id]).filter(Boolean).slice(0, 4) : [];
-    let i = 0;
+    let i = resumeAt();
     const body = el('div', { class: 'stack' });
     function show() {
       if (i >= words.length) { finish('listen', 10); return; }
@@ -500,7 +507,13 @@ export function sessionScreen(ctx, params) {
       clear(body);
       const input = el('input', { class: 'nb-textarea', style: 'min-height:0;height:56px', dir: 'ltr', placeholder: 'اكتب الجملة اللي سمعتها' });
       body.appendChild(el('p', { class: 'card-sub', text: 'اسمع الجملة واكتبها. الإملاء بيثبت الكلمة أكتر من أي حاجة.' }));
-      body.appendChild(el('button', { class: 'btn btn-block', onclick: () => audio.play(w.ex, { voice }) }, [icon('speaker'), ' اسمع الجملة']));
+      const reveal = el('p', { class: 'card-sub', dir: 'ltr', style: 'display: none', text: w.ex });
+      body.appendChild(el('div', { class: 'row', style: 'gap: var(--s2)' }, [
+        el('button', { class: 'btn', onclick: () => audio.play(w.ex, { voice }) }, [icon('speaker'), ' اسمع الجملة']),
+        el('button', { class: 'btn', onclick: () => audio.play(w.ex, { voice, rate: 0.7 }) }, [icon('slow'), ' ببطء']),
+        el('button', { class: 'btn btn-ghost', onclick: () => { reveal.style.display = reveal.style.display === 'none' ? 'block' : 'none'; } }, ['شوف الجملة'])
+      ]));
+      body.appendChild(reveal);
       body.appendChild(input);
       body.appendChild(el('button', {
         class: 'btn btn-primary btn-block',
@@ -514,7 +527,7 @@ export function sessionScreen(ctx, params) {
           recordAnswer(ctx.state, 'listening', ok);
           logDay(ctx.state, { v: 1 });
           ctx.save();
-          i += 1;
+          i += 1; saveAt(i);
           show();
         }
       }, ['تحقق']));
@@ -560,13 +573,36 @@ export function sessionScreen(ctx, params) {
   }
 
   if (kind === 'speak') {
+    /* the week's own speaking prompts from weeks.json, which were parsed and never shown */
+    const weekPrompts = day ? (ctx.course.weeks[day.week - 1].speak || []) : [];
     const words = day ? day.words.map((id) => ctx.course.words[id]).filter(Boolean).slice(0, 4) : [];
-    let i = 0;
+    let i = resumeAt();
     const body = el('div', { class: 'stack' });
     const weak = ctx.state.voiceWeak || (ctx.state.voiceWeak = {});
+    let promptsShown = false;
 
     const show = () => {
-      if (i >= words.length) { finish('speak', 8); return; }
+      if (i >= words.length) {
+        /* the week's own prompts: say them out loud, then the task is done */
+        if (!promptsShown && weekPrompts.length) {
+          promptsShown = true;
+          frame('نطق وكلام');
+          count.textContent = '';
+          clear(body);
+          host.appendChild(body);
+          body.appendChild(el('p', { class: 'card-sub', text: 'آخر حاجة: الجمل بتاعة الأسبوع ده. قولها بصوت عالي من غير ما تقرا من الشاشة.' }));
+          weekPrompts.forEach((line) => {
+            body.appendChild(el('div', { class: 'card row-between' }, [
+              el('p', { dir: 'ltr', style: 'font-weight: 600', text: line }),
+              el('button', { class: 'btn', onclick: () => audio.play(line, { voice }) }, [icon('speaker'), ' اسمع'])
+            ]));
+          });
+          body.appendChild(el('button', { class: 'btn btn-primary btn-block', onclick: () => finish('speak', 8) }, ['خلصت، قولتها']));
+          return;
+        }
+        finish('speak', 8);
+        return;
+      }
       const w = words[i];
       frame('نطق وكلام');
       setProgress(i, words.length);
@@ -615,10 +651,10 @@ export function sessionScreen(ctx, params) {
             ? el('p', { class: 'card-sub', text: `كلمات محتاجة شغل: ${graded.missed.join(' · ')}` })
             : el('p', { class: 'card-sub', text: 'كل كلمة وصلت.' })
         ]));
-        feedback.appendChild(el('button', { class: 'btn btn-primary btn-block', onclick: () => { i += 1; ctx.save(); show(); } }, ['التالي']));
+        feedback.appendChild(el('button', { class: 'btn btn-primary btn-block', onclick: () => { i += 1; saveAt(i); ctx.save(); show(); } }, ['التالي']));
       });
 
-      skip.addEventListener('click', () => { i += 1; ctx.save(); show(); });
+      skip.addEventListener('click', () => { i += 1; saveAt(i); ctx.save(); show(); });
       body.appendChild(mic);
       body.appendChild(skip);
       body.appendChild(feedback);

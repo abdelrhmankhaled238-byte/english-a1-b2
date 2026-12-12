@@ -84,7 +84,7 @@ export function clozeScreen(ctx) {
           e.currentTarget.classList.add(ok ? 'ok' : 'no');
           if (!ok) [...grid.children].forEach((b) => { if (b.textContent === w.en) b.classList.add('ok'); });
           gradeWord(ctx, w, ok);
-          body.appendChild(el('p', { class: ok ? 'pill good' : 'pill', text: ok ? 'صح' : `الصح: ${w.en}` }));
+          body.appendChild(el('p', { class: ok ? 'pill good' : 'pill', style: 'width: fit-content', text: ok ? 'صح' : `الصح: ${w.en}` }));
           body.appendChild(el('button', { class: 'btn btn-ghost', onclick: () => audio.play(w.ex, { voice: voice(ctx) }) }, [icon('speaker'), ' اسمع الجملة كاملة']));
           body.appendChild(el('button', { class: 'btn btn-primary btn-block', onclick: () => { i += 1; draw(); } }, [i + 1 >= items.length ? 'شوف النتيجة' : 'التالي']));
         }
@@ -213,7 +213,7 @@ export function builderScreen(ctx) {
       const ok = built.toLowerCase() === w.en.toLowerCase();
       gradeWord(ctx, w, ok);
       draw();
-      body.appendChild(el('p', { class: ok ? 'pill good' : 'pill', text: ok ? 'صح' : `الصح: ${w.en}` }));
+      body.appendChild(el('p', { class: ok ? 'pill good' : 'pill', style: 'width: fit-content', text: ok ? 'صح' : `الصح: ${w.en}` }));
       body.appendChild(el('button', {
         class: 'btn btn-primary btn-block',
         onclick: () => { i += 1; built = ''; tiles = []; draw(); }

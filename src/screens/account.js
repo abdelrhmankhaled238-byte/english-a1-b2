@@ -1,5 +1,5 @@
-import { el, toast, fmt } from '../ui.js';
-import { recoverOldData } from '../store.js';
+import { el, clear, toast, fmt } from '../ui.js';
+import { recoverOldData, blankState } from '../store.js';
 import { applyLegacy } from '../plan.js';
 import { voiceIds, loadIndex } from '../audio.js';
 
@@ -141,8 +141,40 @@ export function accountScreen(ctx) {
   host.appendChild(el('div', { class: 'card stack' }, [
     el('p', { class: 'card-title', text: 'عن التطبيق' }),
     el('p', { class: 'card-sub', text: 'منهج 12 أسبوع، 480 كلمة، 24 درس، وكل الأصوات شغالة من غير نت.' }),
-    el('p', { class: 'card-sub', text: 'التقدم محفوظ على الجهاز ده. مفيش حساب ولا سيرفر، ومفيش حاجة بتتبعت.' })
+    el('p', { class: 'card-sub', text: 'التقدم محفوظ على الجهاز ده. مفيش حساب ولا سيرفر، ومفيش حاجة بتتبعت.' }),
+    el('p', { class: 'card-title', text: 'إيه اللي شغال وإيه اللي لأ' }),
+    el('p', { class: 'card-sub', text: 'شغال من غير نت: الكلمات والدروس والتمارين والاستماع والترنيمة والقصص والاختبارات والأصوات المسجلة.' }),
+    el('p', { class: 'card-sub', text: 'محتاج نت: تقييم النطق بالمايك، وأي كلمة بتتقال بصوت الجهاز لأن مفيش لها تسجيل.' }),
+    el('p', { class: 'card-sub', text: 'مش موجود: تصحيح الكتابة بالقواعد (التصحيح هنا ميكانيكي)، ومفيش مدرّس ولا ذكاء اصطناعي بيرد عليك.' })
   ]));
+
+  const danger = el('div', { class: 'stack' });
+  let confirmStep = 0;
+  const drawDanger = () => {
+    clear(danger);
+    if (confirmStep === 0) {
+      danger.appendChild(el('button', { class: 'btn btn-block', onclick: () => { confirmStep = 1; drawDanger(); } }, ['صفّر تقدمي']));
+      return;
+    }
+    danger.appendChild(el('p', { class: 'card-sub', text: 'ده هيمسح كل حاجة على الجهاز: النقط، جدول المراجعة، الدفتر، اليوميات، والمهام اللي خلصتها. مفيش رجوع بعد التأكيد، إلا لو عندك نسخة احتياطية.' }));
+    danger.appendChild(el('button', {
+      class: 'btn btn-primary btn-block',
+      onclick: () => {
+        const fresh = blankState();
+        Object.keys(ctx.state).forEach((key) => delete ctx.state[key]);
+        Object.assign(ctx.state, fresh);
+        ctx.save();
+        toast('التقدم اتمسح. ابدأ من جديد.');
+        ctx.go('#/today');
+      }
+    }, ['أيوه، امسح كل حاجة']));
+    danger.appendChild(el('button', { class: 'btn btn-block', onclick: () => { confirmStep = 0; drawDanger(); } }, ['لأ، رجعني']));
+  };
+  host.appendChild(el('div', { class: 'card stack' }, [
+    el('p', { class: 'card-title', text: 'مسح التقدم' }),
+    danger
+  ]));
+  drawDanger();
 
   return host;
 }

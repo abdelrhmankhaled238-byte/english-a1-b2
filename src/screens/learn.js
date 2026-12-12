@@ -143,6 +143,21 @@ export function dayScreen(ctx, params) {
     el('p', { class: 'screen-title', text: `اليوم ${fmt.n(day.global)}: ${week.title}` }),
     el('p', { class: 'screen-sub', text: 'اعمل المهام بالترتيب. النقاط بتتاخد مرة واحدة بس.' })
   ]));
+  /* move between days without going back to the week first */
+  const prevDay = day.n > 1 ? week.days[day.n - 2] : null;
+  const nextDay = day.n < week.days.length ? week.days[day.n] : null;
+  host.appendChild(el('div', { class: 'row', style: 'gap: var(--s2)' }, [
+    el('button', {
+      class: 'btn',
+      disabled: !prevDay,
+      onclick: () => prevDay && ctx.go(`#/day/w${prevDay.week}d${prevDay.n}`)
+    }, ['→ اليوم اللي قبله']),
+    el('button', {
+      class: 'btn',
+      disabled: !nextDay,
+      onclick: () => nextDay && ctx.go(`#/day/w${nextDay.week}d${nextDay.n}`)
+    }, ['اليوم اللي بعده ←'])
+  ]));
   const card = el('div', { class: 'card' });
   const rows = el('div', { class: 'rows' });
   tasksFor(day, ctx.course, ctx.state.onb).forEach((task, i) => {

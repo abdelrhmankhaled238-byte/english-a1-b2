@@ -126,7 +126,7 @@ export function weekTestScreen(ctx, params) {
           if (ok) correct += 1;
           e.currentTarget.classList.add(ok ? 'ok' : 'no');
           if (!ok) [...grid.children].forEach((b) => { if (b.textContent === q.answer) b.classList.add('ok'); });
-          feedback.appendChild(el('p', { class: ok ? 'pill good' : 'pill', text: ok ? 'صح' : `لأ، الصح: ${q.answer}` }));
+          feedback.appendChild(el('p', { class: ok ? 'pill good' : 'pill', style: 'width: fit-content', text: ok ? 'صح' : `لأ، الصح: ${q.answer}` }));
           feedback.appendChild(el('button', {
             class: 'btn btn-primary btn-block',
             onclick: () => { index += 1; draw(); }
