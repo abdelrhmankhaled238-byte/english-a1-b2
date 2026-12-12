@@ -2,7 +2,7 @@
    and the points, so no screen has to reinvent them. */
 import { el, clear, toast, fmt, icon } from '../ui.js';
 import { grade, newRecord, isDue } from '../srs.js';
-import { markDone } from '../plan.js';
+import { markDone, advanceIfDone } from '../plan.js';
 import * as audio from '../audio.js';
 import { listen, score as scoreSpeech, band, supported as micSupported } from '../speech.js';
 
@@ -25,15 +25,17 @@ export function sessionScreen(ctx, params) {
       const key = new Date().toISOString().slice(0, 10);
       ctx.state.days[key] = (ctx.state.days[key] || 0) + points;
     }
+    const advanced = advanceIfDone(ctx.state, ctx.course);
     ctx.save();
-    summary(points);
+    summary(points, advanced);
   };
 
-  function summary(points) {
+  function summary(points, advanced) {
     clear(host);
     host.appendChild(el('div', { class: 'card', style: 'text-align:center' }, [
       el('p', { class: 'screen-title', text: 'خلصت المهمة' }),
       el('p', { class: 'screen-sub', text: `خدت ${fmt.n(points)} نقطة` }),
+      advanced ? el('p', { class: 'card-sub', text: 'خلصت مهام اليوم كله، وبكرة بقى يوم جديد في خطتك.' }) : null,
       el('div', { class: 'stack', style: 'margin-top: var(--s4)' }, [
         el('button', { class: 'btn btn-primary btn-block', onclick: () => ctx.go('#/today') }, ['رجوع للنهارده']),
         el('button', { class: 'btn btn-block', onclick: () => ctx.go('#/learn') }, ['الخطة'])
@@ -122,7 +124,7 @@ export function sessionScreen(ctx, params) {
     const lesson = day && day.lesson;
     let questions = [];
     if (kind === 'grammar') {
-      questions = (lesson ? lesson.exercises : []).map((ex) => ({ prompt: ex.sentence, options: ex.options, answer: ex.answer, ltr: true }));
+      questions = (lesson ? lesson.exercises : []).map((ex) => ({ prompt: ex.sentence, options: shuffle(ex.options), answer: ex.answer, ltr: true }));
     } else if (day) {
       questions = day.words.map((id) => ctx.course.words[id]).filter(Boolean).map((w) => {
         const pool = day.words.map((id) => ctx.course.words[id]).filter((o) => o && o.id !== w.id);

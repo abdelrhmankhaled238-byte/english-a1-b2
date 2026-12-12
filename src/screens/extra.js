@@ -10,6 +10,15 @@ import { listen, score as scoreSpeech, band, supported as micSupported } from '.
 
 const voice = (ctx) => ctx.state.voice || 'f';
 
+function shuffle(list) {
+  const out = (list || []).slice();
+  for (let i = out.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [out[i], out[j]] = [out[j], out[i]];
+  }
+  return out;
+}
+
 /* ---------------- difficult sounds ---------------- */
 /* Built from words that are already in the shipped recordings, so every sound he hears is
    the same voice as the lessons. Textbook minimal pairs would need new audio in another
@@ -189,7 +198,7 @@ export function levelScreen(ctx) {
     card.appendChild(el('p', { class: 'card-title', dir: 'ltr', text: q.sentence }));
     const grid = el('div', { class: 'answer-grid' });
     let done = false;
-    q.options.forEach((option) => {
+    shuffle(q.options).forEach((option) => {
       grid.appendChild(el('button', {
         class: 'answer',
         onclick: (e) => {

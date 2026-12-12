@@ -98,6 +98,21 @@ export function wordsInSchedule(state, course, week) {
   return Object.keys(state.srs || {}).filter((id) => ids.has(id)).length;
 }
 
+/* Finishing every task of the day is what moves him to the next day. Without this the
+   course never progresses, which is the difference between a course and a demo. */
+export function advanceIfDone(state, course) {
+  const day = currentDay(state, course);
+  if (!day) return false;
+  const list = tasksFor(day, course);
+  if (!list.length || !list.every((task) => isDone(state, day, task.id))) return false;
+  if (day.global >= course.days.length) {
+    state.finishedAt = state.finishedAt || Date.now();
+    return false;
+  }
+  state.pos = { day: day.global + 1, task: 0 };
+  return true;
+}
+
 export function currentDay(state, course) {
   const index = Math.min(course.days.length - 1, Math.max(0, (state.pos.day || 1) - 1));
   return course.days[index];

@@ -7,6 +7,15 @@ import * as audio from '../audio.js';
 
 const voice = (ctx) => ctx.state.voice || 'f';
 
+function shuffle(list) {
+  const out = (list || []).slice();
+  for (let i = out.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [out[i], out[j]] = [out[j], out[i]];
+  }
+  return out;
+}
+
 function questions(raw) {
   if (!raw) return [];
   const list = Array.isArray(raw) ? raw : String(raw).split('\n').filter(Boolean);
@@ -68,7 +77,7 @@ export function readingScreen(ctx, params) {
     ]);
     const grid = el('div', { class: 'answer-grid' });
     let done = false;
-    item.options.forEach((option) => {
+    shuffle(item.options).forEach((option) => {
       grid.appendChild(el('button', {
         class: 'answer',
         onclick: (e) => {
