@@ -164,8 +164,12 @@ Ordered by the audit's severity, not by ease:
       weeks 1/4/9/10/12, the four session kinds plus review and mistakes, drill, progress, account,
       notebook, words, level, real, stories/scenes/songs, reading, writing, order, sounds, week tests
       1 and 12, the three checkpoints, scenarios, missions and onboarding.
-- [ ] A migrated-state run: the sweep seeds a fresh state. A sweep against a state that came from the
-      old app keys is still open.
+- [x] Migrated-state run shipped as `tools/check-migration.py`: it seeds the old app's keys
+      (`b2prog.v1` with points, day points, finished-task masks, position and week list; `b2srs.v1`-`v4`
+      with four word records; `b2mis.v1` with one mistake row), reloads, and checks the result. Last
+      run: 130 points kept, 2 day entries, 7 finished-task marks, position day 2, all 4 word records
+      merged newest-due-wins, the mistake row normalized to `{kind,q,answer,options,chosen,n,at}`,
+      the old keys left in place, and اليوم / تقدمي / اتمرن / اتعلم / a unit / حسابي all drew.
 
 ## Phase 7 — Evaluation  `[ ]`
 
