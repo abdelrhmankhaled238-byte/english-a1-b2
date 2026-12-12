@@ -53,6 +53,7 @@ export function drillScreen(ctx) {
     el('button', { class: 'btn btn-block', onclick: () => ctx.go('#/sounds') }, ['أصوات صعبة: p/b · v/f · th · ship/sheep']),
     el('button', { class: 'btn btn-block', onclick: () => ctx.go('#/real') }, ['إنجليزي حقيقي: الكتاب مقابل الواقع']),
     el('button', { class: 'btn btn-block', onclick: () => ctx.go('#/level') }, ['اختبار المستوى']),
+    el('button', { class: 'btn btn-block', onclick: () => ctx.go('#/words') }, ['كل الكلمات (480)']),
     el('button', { class: 'btn btn-block', onclick: () => ctx.go('#/stories') }, ['قصص (A1 لـ B2)']),
     el('button', { class: 'btn btn-block', onclick: () => ctx.go('#/scenes') }, ['مشاهد قصيرة']),
     el('button', { class: 'btn btn-block', onclick: () => ctx.go('#/songs') }, ['أغاني المنهج'])

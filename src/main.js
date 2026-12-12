@@ -16,6 +16,7 @@ import { chantScreen } from './screens/chant.js';
 import { readingScreen, writingScreen, orderScreen } from './screens/tasks.js';
 import { soundsScreen, levelScreen, realScreen } from './screens/extra.js';
 import { storiesScreen } from './screens/stories.js';
+import { wordsScreen } from './screens/words.js';
 
 const TABS = [
   { id: 'today', svg: "<svg viewBox='0 0 24 24' width='20' height='20' fill='none' stroke='currentColor' stroke-width='1.8' stroke-linecap='round'><circle cx='12' cy='12' r='4'/><path d='M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M19 5l-1.5 1.5M6.5 17.5L5 19'/></svg>", label: 'النهارده', icon: '☀️', route: '#/today' },
@@ -63,13 +64,14 @@ function screenFor({ head, rest }) {
     case 'stories': return storiesScreen(ctx, ['stories', ...rest]);
     case 'scenes': return storiesScreen(ctx, ['scenes', ...rest]);
     case 'songs': return storiesScreen(ctx, ['songs', ...rest]);
+    case 'words': return wordsScreen(ctx);
     default: return todayScreen(ctx);
   }
 }
 
 function tabFor(head) {
   if (head === 'day' || head === 'learn') return 'learn';
-  if (['session', 'chant', 'reading', 'writing', 'order', 'sounds', 'level', 'real', 'stories', 'scenes', 'songs'].includes(head)) return 'drill';
+  if (['session', 'chant', 'reading', 'writing', 'order', 'sounds', 'level', 'real', 'stories', 'scenes', 'songs', 'words'].includes(head)) return 'drill';
   return TABS.some((t) => t.id === head) ? head : 'today';
 }
 
