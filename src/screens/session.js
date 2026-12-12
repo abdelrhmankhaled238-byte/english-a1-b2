@@ -331,7 +331,7 @@ export function sessionScreen(ctx, params) {
       style: 'margin-top: var(--s3)',
       onclick: () => {
         if (markDone(ctx.state, day, 'lesson', 8)) { ctx.state.xp += 8; ctx.save(); }
-        ctx.go(`#/session/grammar/${day.week}d${day.n}`);
+        ctx.go(`#/session/grammar/w${day.week}d${day.n}`);
       }
     }, ['فهمت، جرّب التمارين']));
     host.appendChild(body);

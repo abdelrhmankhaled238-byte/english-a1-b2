@@ -38,9 +38,9 @@ export function drillScreen(ctx) {
   host.appendChild(el('div', { class: 'card stack' }, [
     el('p', { class: 'card-title', text: 'تمارين سريعة' }),
     el('div', { class: 'stack' }, [
-      el('button', { class: 'btn btn-block', onclick: () => ctx.go(`#/session/exercise/${day.week}d${day.n}`) }, ['تمرين كلمات اليوم']),
-      el('button', { class: 'btn btn-block', onclick: () => ctx.go(`#/session/listen/${day.week}d${day.n}`) }, ['استماع وإملاء']),
-      el('button', { class: 'btn btn-block', onclick: () => ctx.go(`#/session/speak/${day.week}d${day.n}`) }, ['نطق: اسمع وكرر'])
+      el('button', { class: 'btn btn-block', onclick: () => ctx.go(`#/session/exercise/w${day.week}d${day.n}`) }, ['تمرين كلمات اليوم']),
+      el('button', { class: 'btn btn-block', onclick: () => ctx.go(`#/session/listen/w${day.week}d${day.n}`) }, ['استماع وإملاء']),
+      el('button', { class: 'btn btn-block', onclick: () => ctx.go(`#/session/speak/w${day.week}d${day.n}`) }, ['نطق: اسمع وكرر'])
     ])
   ]));
 
@@ -88,7 +88,7 @@ export function drillScreen(ctx) {
         el('span', { class: 'rowitem-main' }, [el('b', { dir: 'ltr', text: x.word.en }), el('small', { text: x.word.ar })]),
         el('span', { class: 'pill', text: `${fmt.n(x.score)} / 100` })
       ]))),
-      el('button', { class: 'btn btn-primary btn-block', onclick: () => ctx.go(`#/session/speak/w${day.week}d${day.n}`) }, ['عيد النطق'])
+      el('button', { class: 'btn btn-primary btn-block', onclick: () => ctx.go(`#/session/speak/ww${day.week}d${day.n}`) }, ['عيد النطق'])
     ]));
   }
 

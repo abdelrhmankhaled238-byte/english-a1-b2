@@ -52,7 +52,7 @@ export function todayScreen(ctx) {
       el('div', { class: 'row', style: 'margin-top: var(--s4); gap: var(--s2)' }, [
         el('button', {
           class: 'btn btn-primary btn-block',
-          onclick: () => ctx.go(`#/session/${startTask.kind}/${day.week}d${day.n}`)
+          onclick: () => ctx.go(`#/session/${startTask.kind}/w${day.week}d${day.n}`)
         }, [isDone(state, day, startTask.id) ? 'راجع تاني' : 'ابدأ النهارده']),
         el('button', { class: 'btn', onclick: () => ctx.go('#/learn') }, ['الخطة'])
       ])
@@ -81,7 +81,7 @@ export function todayScreen(ctx) {
       ]),
       el('div', { class: 'rows' }, tasksFor(day, course).map((task, i) => el('button', {
         class: 'rowitem',
-        onclick: () => ctx.go(`#/session/${task.kind}/${day.week}d${day.n}`)
+        onclick: () => ctx.go(`#/session/${task.kind}/w${day.week}d${day.n}`)
       }, [
         el('span', { class: 'rowitem-n' + (isDone(state, day, task.id) ? ' done' : ''), }, isDone(state, day, task.id) ? [icon('check', 16)] : [fmt.n(i + 1)]),,
         el('span', { class: 'rowitem-main' }, [

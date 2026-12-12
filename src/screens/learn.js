@@ -42,7 +42,7 @@ function dayList(ctx, week) {
     host.appendChild(el('button', {
       class: 'card card-tight',
       style: 'text-align:right; width:100%',
-      onclick: () => ctx.go(`#/day/${day.week}d${day.n}`)
+      onclick: () => ctx.go(`#/day/w${day.week}d${day.n}`)
     }, [
       el('div', { class: 'row-between' }, [
         el('div', { class: 'stack' }, [
@@ -73,7 +73,7 @@ export function dayScreen(ctx, params) {
     const done = isDone(ctx.state, day, task.id);
     rows.appendChild(el('button', {
       class: 'rowitem',
-      onclick: () => ctx.go(`#/session/${task.kind}/${day.week}d${day.n}`)
+      onclick: () => ctx.go(`#/session/${task.kind}/w${day.week}d${day.n}`)
     }, [
       el('span', { class: 'rowitem-n' + (done ? ' done' : ''), }, done ? [icon('check', 16)] : [fmt.n(i + 1)]),,
       el('span', { class: 'rowitem-main' }, [el('b', { text: task.title }), el('small', { text: task.sub })]),
