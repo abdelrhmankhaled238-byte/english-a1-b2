@@ -112,6 +112,8 @@ function render() {
   }
   root.appendChild(main);
   root.appendChild(tabs(active));
+  /* a toast belongs to the screen that raised it */
+  document.querySelectorAll('.toast').forEach((n) => n.remove());
   window.scrollTo({ top: 0 });
 }
 

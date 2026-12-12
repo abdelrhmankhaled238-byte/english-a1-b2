@@ -1,4 +1,4 @@
-import { el } from '../ui.js';
+import { el, icon } from '../ui.js';
 import { tasksFor, isDone, dayDone, currentDay } from '../plan.js';
 import { isDue } from '../srs.js';
 import { fmt } from '../ui.js';
@@ -62,7 +62,7 @@ export function todayScreen(ctx) {
         class: 'rowitem',
         onclick: () => ctx.go(`#/session/${task.kind}/${day.week}d${day.n}`)
       }, [
-        el('span', { class: 'rowitem-n' + (isDone(state, day, task.id) ? ' done' : ''), text: isDone(state, day, task.id) ? '✓' : fmt.n(i + 1) }),
+        el('span', { class: 'rowitem-n' + (isDone(state, day, task.id) ? ' done' : ''), }, isDone(state, day, task.id) ? [icon('check', 16)] : [fmt.n(i + 1)]),,
         el('span', { class: 'rowitem-main' }, [
           el('b', { text: task.title }),
           el('small', { text: task.sub })

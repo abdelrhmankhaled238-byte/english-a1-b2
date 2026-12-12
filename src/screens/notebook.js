@@ -1,5 +1,5 @@
 /* دفتر جملّي: his own sentence a day, reviewed on its own schedule. */
-import { el, clear, toast, fmt } from '../ui.js';
+import { el, clear, toast, fmt, icon } from '../ui.js';
 import * as audio from '../audio.js';
 
 const PROMPTS = [
@@ -72,7 +72,7 @@ export function notebookScreen(ctx) {
           el('p', { text: card.en }),
           el('small', { text: `${new Date(card.at).toLocaleDateString('en-GB')} · ترجع كل ${fmt.n(card.interval || 1)} يوم` })
         ]),
-        el('button', { class: 'icon-btn', onclick: () => audio.play(card.en, { voice: ctx.state.voice || 'f' }) }, ['🔊']),
+        el('button', { class: 'icon-btn', onclick: () => audio.play(card.en, { voice: ctx.state.voice || 'f' }) }, [icon('speaker')]),
         el('button', {
           class: 'icon-btn',
           onclick: () => {
@@ -80,7 +80,7 @@ export function notebookScreen(ctx) {
             ctx.save();
             render();
           }
-        }, ['✕'])
+        }, [icon('close')])
       ]);
       listCard.appendChild(item);
     });
@@ -109,7 +109,7 @@ export function notebookScreen(ctx) {
       view.appendChild(el('p', { class: 'screen-sub', text: `${fmt.n(i + 1)} من ${fmt.n(queue.length)}` }));
       view.appendChild(el('div', { class: 'word-card' }, [
         el('p', { class: 'word-ex', text: card.en }),
-        el('button', { class: 'btn', onclick: () => audio.play(card.en, { voice: ctx.state.voice || 'f' }) }, ['اسمع 🔊'])
+        el('button', { class: 'btn', onclick: () => audio.play(card.en, { voice: ctx.state.voice || 'f' }) }, [icon('speaker'), ' اسمع'])
       ]));
       const grade = (ok) => {
         card.interval = ok ? Math.max(1, Math.round((card.interval || 1) * 2.5)) : 1;

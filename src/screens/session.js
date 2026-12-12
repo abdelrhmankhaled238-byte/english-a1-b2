@@ -1,6 +1,6 @@
 /* One session engine for every task type: it owns the step counter, the answer feedback
    and the points, so no screen has to reinvent them. */
-import { el, clear, toast, fmt } from '../ui.js';
+import { el, clear, toast, fmt, icon } from '../ui.js';
 import { grade, newRecord, isDue } from '../srs.js';
 import { markDone } from '../plan.js';
 import * as audio from '../audio.js';
@@ -97,8 +97,8 @@ export function sessionScreen(ctx, params) {
       card.appendChild(el('p', { class: 'word-ex', text: w.ex }));
       clear(actions);
       actions.appendChild(el('div', { class: 'row', style: 'justify-content:center; gap: var(--s2)' }, [
-        el('button', { class: 'btn', onclick: (e) => { e.stopPropagation(); audio.play(w.en, { voice }); } }, ['الكلمة 🔊']),
-        el('button', { class: 'btn', onclick: (e) => { e.stopPropagation(); audio.play(w.ex, { voice }); } }, ['الجملة 🔊'])
+        el('button', { class: 'btn', onclick: (e) => { e.stopPropagation(); audio.play(w.en, { voice }); } }, [icon('speaker'), ' الكلمة']),
+        el('button', { class: 'btn', onclick: (e) => { e.stopPropagation(); audio.play(w.ex, { voice }); } }, [icon('speaker'), ' الجملة'])
       ]));
       const grades = el('div', { class: 'grade-grid', style: 'margin-top: var(--s2)' });
       GRADES.forEach((g) => {
@@ -200,7 +200,7 @@ export function sessionScreen(ctx, params) {
       clear(body);
       const input = el('input', { class: 'nb-textarea', style: 'min-height:0;height:56px', dir: 'ltr', placeholder: 'اكتب الجملة اللي سمعتها' });
       body.appendChild(el('p', { class: 'card-sub', text: 'اسمع الجملة واكتبها. الإملاء بيثبت الكلمة أكتر من أي حاجة.' }));
-      body.appendChild(el('button', { class: 'btn btn-block', onclick: () => audio.play(w.ex, { voice }) }, ['اسمع الجملة 🔊']));
+      body.appendChild(el('button', { class: 'btn btn-block', onclick: () => audio.play(w.ex, { voice }) }, [icon('speaker'), ' اسمع الجملة']));
       body.appendChild(input);
       body.appendChild(el('button', {
         class: 'btn btn-primary btn-block',
@@ -236,7 +236,7 @@ export function sessionScreen(ctx, params) {
         body.appendChild(el('div', { class: 'stack', style: 'gap:2px; padding: var(--s2) 0' }, [
           el('p', { dir: 'ltr', style: 'font-weight:600', text: part.en }),
           el('p', { class: 'card-sub', text: part.ar || '' }),
-          el('button', { class: 'btn btn-ghost', style: 'justify-content:flex-start', onclick: () => audio.play(part.en, { voice }) }, ['اسمع 🔊'])
+          el('button', { class: 'btn btn-ghost', style: 'justify-content:flex-start', onclick: () => audio.play(part.en, { voice }) }, [icon('speaker'), ' اسمع'])
         ]));
       } else if (part.kind === 'tip') {
         body.appendChild(el('p', { class: 'pill', text: part.text }));
@@ -273,13 +273,13 @@ export function sessionScreen(ctx, params) {
         el('p', { dir: 'ltr', style: 'font-weight:600; font-size: var(--fs-h)', text: w.ex }),
         el('p', { class: 'card-sub', text: w.ar }),
         el('div', { class: 'row', style: 'gap: var(--s2)' }, [
-          el('button', { class: 'btn', onclick: () => audio.play(w.ex, { voice }) }, ['اسمع 🔊']),
-          el('button', { class: 'btn', onclick: () => audio.play(w.ex, { voice, rate: 0.7 }) }, ['ببطء 🐢'])
+          el('button', { class: 'btn', onclick: () => audio.play(w.ex, { voice }) }, [icon('speaker'), ' اسمع']),
+          el('button', { class: 'btn', onclick: () => audio.play(w.ex, { voice, rate: 0.7 }) }, [icon('slow'), ' أبطأ'])
         ])
       ]));
 
       const feedback = el('div', { class: 'stack' });
-      const mic = el('button', { class: 'btn btn-primary btn-block' }, ['🎤 قولها']);
+      const mic = el('button', { class: 'btn btn-primary btn-block' }, [icon('mic'), ' قولها']);
       const skip = el('button', { class: 'btn btn-block' }, ['عدّيها']);
 
       mic.addEventListener('click', async () => {
@@ -288,7 +288,7 @@ export function sessionScreen(ctx, params) {
         mic.textContent = 'بسمعك…';
         const result = await listen({ timeout: 9000 });
         mic.disabled = false;
-        mic.textContent = '🎤 قولها تاني';
+        mic.replaceChildren(icon('mic'), document.createTextNode(' قولها تاني'));
         if (!result.ok) {
           feedback.appendChild(el('div', { class: 'card' }, [
             el('p', { class: 'card-title', text: result.reason === 'unsupported' ? 'المايك مش متاح في المتصفح ده' : 'مسمعتش حاجة واضحة' }),

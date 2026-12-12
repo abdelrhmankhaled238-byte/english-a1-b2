@@ -1,6 +1,6 @@
 /* ترنيمة الأسبوع: the week's own words over an original beat, with the animation landing
    on the syllable. Everything here is generated or ours; nothing is licensed. */
-import { el, clear, toast, fmt } from '../ui.js';
+import { el, clear, toast, fmt, icon } from '../ui.js';
 import { Chant } from '../chant.js';
 
 export function chantScreen(ctx, params) {
@@ -34,8 +34,8 @@ export function chantScreen(ctx, params) {
   stage.appendChild(beatBar);
   host.appendChild(stage);
 
-  const playBtn = el('button', { class: 'btn btn-primary btn-block' }, ['شغّل الترنيمة 🔊']);
-  const stopBtn = el('button', { class: 'btn btn-block is-hidden' }, ['وقّف']);
+  const playBtn = el('button', { class: 'btn btn-primary btn-block' }, [icon('play'), ' شغّل الترنيمة']);
+  const stopBtn = el('button', { class: 'btn btn-block is-hidden' }, [icon('stop'), ' وقّف']);
   host.appendChild(el('div', { class: 'stack' }, [playBtn, stopBtn]));
 
   host.appendChild(el('div', { class: 'card' }, [

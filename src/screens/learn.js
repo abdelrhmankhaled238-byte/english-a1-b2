@@ -1,4 +1,4 @@
-import { el, fmt } from '../ui.js';
+import { el, fmt, icon } from '../ui.js';
 import { tasksFor, isDone, dayDone } from '../plan.js';
 
 export function learnScreen(ctx, params) {
@@ -74,7 +74,7 @@ export function dayScreen(ctx, params) {
       class: 'rowitem',
       onclick: () => ctx.go(`#/session/${task.kind}/${day.week}d${day.n}`)
     }, [
-      el('span', { class: 'rowitem-n' + (done ? ' done' : ''), text: done ? '✓' : fmt.n(i + 1) }),
+      el('span', { class: 'rowitem-n' + (done ? ' done' : ''), }, done ? [icon('check', 16)] : [fmt.n(i + 1)]),,
       el('span', { class: 'rowitem-main' }, [el('b', { text: task.title }), el('small', { text: task.sub })]),
       el('span', { class: 'pill', text: done ? 'خلصت' : 'ابدأ' })
     ]));

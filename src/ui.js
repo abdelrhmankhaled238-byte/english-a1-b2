@@ -42,3 +42,31 @@ export const fmt = {
   n: (value) => new Intl.NumberFormat('en-US').format(Math.round(Number(value) || 0)),
   pct: (part, whole) => (whole ? Math.round((part / whole) * 100) : 0)
 };
+
+/* Icons are inline SVG on purpose: emoji glyphs are missing on some Android builds and
+   ship as empty boxes, and an empty box on the mic button reads as a broken app. */
+const PATHS = {
+  speaker: "<path d='M4 9.5h3l4.5-3.5v12L7 14.5H4z'/><path d='M16 9a4 4 0 0 1 0 6'/><path d='M18.5 6.5a7.5 7.5 0 0 1 0 11'/>",
+  mic: "<rect x='9' y='3' width='6' height='11' rx='3'/><path d='M5.5 11.5a6.5 6.5 0 0 0 13 0'/><path d='M12 18v3'/><path d='M9 21h6'/>",
+  slow: "<path d='M4 9.5h3l4.5-3.5v12L7 14.5H4z'/><path d='M16 10.5a3 3 0 0 1 0 4'/>",
+  close: "<path d='M6 6l12 12M18 6L6 18'/>",
+  check: "<path d='M4.5 12.5l5 5 10-11'/>",
+  play: "<path d='M8 5.5v13l10-6.5z'/>",
+  stop: "<rect x='6' y='6' width='12' height='12' rx='2'/>"
+};
+
+export function icon(name, size = 18) {
+  const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+  svg.setAttribute('viewBox', '0 0 24 24');
+  svg.setAttribute('width', String(size));
+  svg.setAttribute('height', String(size));
+  svg.setAttribute('fill', 'none');
+  svg.setAttribute('stroke', 'currentColor');
+  svg.setAttribute('stroke-width', '1.8');
+  svg.setAttribute('stroke-linecap', 'round');
+  svg.setAttribute('stroke-linejoin', 'round');
+  svg.setAttribute('aria-hidden', 'true');
+  svg.style.flex = '0 0 auto';
+  svg.innerHTML = PATHS[name] || '';
+  return svg;
+}
