@@ -64,7 +64,10 @@ const PATHS = {
   close: "<path d='M6 6l12 12M18 6L6 18'/>",
   check: "<path d='M4.5 12.5l5 5 10-11'/>",
   play: "<path d='M8 5.5v13l10-6.5z'/>",
-  stop: "<rect x='6' y='6' width='12' height='12' rx='2'/>"
+  stop: "<rect x='6' y='6' width='12' height='12' rx='2'/>",
+  calendar: "<rect x='3.5' y='5' width='17' height='15.5' rx='3'/><path d='M8 3v4M16 3v4M3.5 10h17'/>",
+  book: "<path d='M4 5.5A1.5 1.5 0 0 1 5.5 4H11v16H5.5A1.5 1.5 0 0 1 4 18.5z'/><path d='M20 5.5A1.5 1.5 0 0 0 18.5 4H13v16h5.5a1.5 1.5 0 0 0 1.5-1.5z'/>",
+  chart: "<path d='M4 19h16'/><path d='M7 16V9M12 16V5M17 16v-5'/>"
 };
 
 export function icon(name, size = 18) {

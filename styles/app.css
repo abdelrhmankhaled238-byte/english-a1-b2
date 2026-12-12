@@ -177,3 +177,41 @@ bdi.num { white-space: nowrap; }
 
 /* the day he is on, in the week's day list */
 .card-on { border: 1.5px solid var(--accent); }
+
+/* welcome: the app's face. One hero, four facts, one action, nothing else. */
+.app-welcome { padding-bottom: 0; }
+.wl {
+  min-height: 100vh;
+  display: flex; flex-direction: column; gap: var(--s5);
+  padding: calc(var(--s5) + env(safe-area-inset-top)) var(--s5) calc(var(--s7) + env(safe-area-inset-bottom));
+  background: linear-gradient(180deg, var(--accent-wash) 0%, var(--bg) 42%);
+}
+.wl-back {
+  align-self: flex-start; min-height: var(--tap); padding: 0 var(--s2) 0 0;
+  border: 0; background: none; color: var(--accent);
+  font-size: var(--fs-small); font-weight: 700;
+}
+.wl-hero { display: grid; gap: var(--s3); justify-items: start; padding-top: var(--s3); }
+.wl-mark {
+  width: 58px; height: 58px; display: grid; place-items: center;
+  border-radius: var(--r-lg); background: var(--surface); border: 1px solid var(--line);
+  color: var(--accent); box-shadow: var(--shadow-1);
+}
+.wl-name { font-size: 36px; line-height: 1.1; font-weight: 800; letter-spacing: -.5px; }
+.wl-tag { color: var(--ink-2); font-size: var(--fs-body); max-width: 24ch; }
+.wl-tiles {
+  background: var(--surface); border: 1px solid var(--line);
+  border-radius: var(--r-lg); box-shadow: var(--shadow-1); padding: 0 var(--s4);
+}
+.wl-tile { display: flex; align-items: center; gap: var(--s3); padding: var(--s3) 0; border-bottom: 1px solid var(--line); }
+.wl-tile:last-child { border-bottom: 0; }
+.wl-ico {
+  flex: 0 0 36px; width: 36px; height: 36px; display: grid; place-items: center;
+  border-radius: var(--r-sm); background: var(--accent-wash); color: var(--accent);
+}
+.wl-tile-main { min-width: 0; }
+.wl-tile-main b { display: block; font-size: var(--fs-body); font-weight: 700; line-height: var(--lh-tight); }
+.wl-tile-main small { display: block; color: var(--ink-2); font-size: var(--fs-small); }
+.wl-body { margin: auto 0; display: flex; flex-direction: column; gap: var(--s5); }
+.wl-note { color: var(--ink-2); font-size: var(--fs-small); }
+.wl-actions { display: grid; gap: var(--s2); }

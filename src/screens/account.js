@@ -17,6 +17,14 @@ export function accountScreen(ctx) {
   const whenAr = { morning: 'الصبح', noon: 'وسط اليوم', night: 'بالليل' };
   const goalAr = (goalList.find((g) => g.id === onb.goal) || {}).ar || 'مش محدد';
   const weakAr = (onb.weak || []).map((w) => skillAr[w]).filter(Boolean).join('، ') || 'مش محددة';
+
+  /* the front page lives behind this row: it is how he shows the app to someone new */
+  host.appendChild(el('div', { class: 'card stack' }, [
+    el('p', { class: 'card-title', text: 'صفحة التطبيق' }),
+    el('p', { class: 'card-sub', text: 'الصفحة اللي بتشرح التطبيق لأي حد داخل جديد. افتحها وورّيها.' }),
+    el('button', { class: 'btn btn-block', onclick: () => ctx.go('#/welcome') }, ['افتح صفحة التطبيق'])
+  ]));
+
   host.appendChild(el('div', { class: 'card stack' }, [
     el('p', { class: 'card-title', text: 'إعدادات التعلم' }),
     el('div', { class: 'row-between' }, [el('span', { class: 'card-sub', text: 'الهدف' }), el('b', { text: goalAr })]),
@@ -145,7 +153,8 @@ export function accountScreen(ctx) {
     el('p', { class: 'card-title', text: 'إيه اللي شغال وإيه اللي لأ' }),
     el('p', { class: 'card-sub', text: 'شغال من غير نت: الكلمات والدروس والتمارين والاستماع والترنيمة والقصص والاختبارات والأصوات المسجلة.' }),
     el('p', { class: 'card-sub', text: 'محتاج نت: تقييم النطق بالمايك، وأي كلمة بتتقال بصوت الجهاز لأن مفيش لها تسجيل.' }),
-    el('p', { class: 'card-sub', text: 'مش موجود: تصحيح الكتابة بالقواعد (التصحيح هنا ميكانيكي)، ومفيش مدرّس ولا ذكاء اصطناعي بيرد عليك.' })
+    el('p', { class: 'card-sub', text: 'مش موجود: تصحيح الكتابة بالقواعد (التصحيح هنا ميكانيكي)، ومفيش مدرّس ولا ذكاء اصطناعي بيرد عليك.' }),
+    el('button', { class: 'btn btn-block', onclick: () => ctx.go('#/welcome') }, ['افتح صفحة التطبيق'])
   ]));
 
   const danger = el('div', { class: 'stack' });

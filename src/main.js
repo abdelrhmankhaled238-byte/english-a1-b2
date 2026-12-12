@@ -26,6 +26,7 @@ import { clozeScreen, matchScreen, builderScreen } from './screens/drills.js';
 import { lessonsScreen } from './screens/lessons.js';
 import { diaryScreen } from './screens/diary.js';
 import { immersionScreen } from './screens/immersion.js';
+import { welcomeScreen, startRoute } from './screens/welcome.js';
 
 const TABS = [
   { id: 'today', svg: "<svg viewBox='0 0 24 24' width='20' height='20' fill='none' stroke='currentColor' stroke-width='1.8' stroke-linecap='round'><circle cx='12' cy='12' r='4'/><path d='M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M19 5l-1.5 1.5M6.5 17.5L5 19'/></svg>", label: 'النهارده', icon: '☀️', route: '#/today' },
@@ -88,6 +89,7 @@ function screenFor({ head, rest }) {
     case 'lessons': return lessonsScreen(ctx);
     case 'diary': return diaryScreen(ctx);
     case 'immersion': return immersionScreen(ctx);
+    case 'welcome': return welcomeScreen(ctx);
     default: return todayScreen(ctx);
   }
 }
@@ -104,6 +106,7 @@ function tabFor(head) {
   if (head === 'lessons') return 'learn';
   if (head === 'diary') return 'drill';
   if (head === 'immersion') return 'drill';
+  if (head === 'welcome') return 'account';
   return TABS.some((t) => t.id === head) ? head : 'today';
 }
 
@@ -146,6 +149,24 @@ function render() {
   const route = parse();
   const active = tabFor(route.head);
   clear(root);
+  /* the front page is the app's face, not a tab: it stands alone, full screen */
+  if (route.head === 'welcome') {
+    root.classList.add('app-welcome');
+    try {
+      const node = screenFor(route);
+      if (node) root.appendChild(node);
+    } catch (err) {
+      console.error(err);
+      root.appendChild(el('div', { class: 'main' }, [el('div', { class: 'card' }, [
+        el('p', { class: 'card-title', text: 'حصلت مشكلة في الشاشة دي' }),
+        el('p', { class: 'card-sub', text: String(err && err.message || err) })
+      ])]));
+    }
+    document.querySelectorAll('.toast').forEach((n) => n.remove());
+    window.scrollTo({ top: 0 });
+    return;
+  }
+  root.classList.remove('app-welcome');
   root.appendChild(header(active));
   const main = el('main', { class: 'main' });
   try {
@@ -185,7 +206,7 @@ async function boot() {
     .then((r) => (r.ok ? r.json() : null))
     .then((data) => { if (data) { ctx.extra = data; if (Array.isArray(data.PLACEMENT)) ctx.placement = data.PLACEMENT; render(); } })
     .catch(() => {});
-  if (!location.hash) location.replace('#/today');
+  if (!location.hash) location.replace(startRoute(state));
   window.addEventListener('hashchange', render);
   render();
 }
