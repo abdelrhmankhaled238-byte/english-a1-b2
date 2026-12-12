@@ -11,6 +11,7 @@ import { progressScreen } from './screens/progress.js';
 import { accountScreen } from './screens/account.js';
 import { notebookScreen } from './screens/notebook.js';
 import { sessionScreen } from './screens/session.js';
+import { chantScreen } from './screens/chant.js';
 
 const TABS = [
   { id: 'today', svg: "<svg viewBox='0 0 24 24' width='20' height='20' fill='none' stroke='currentColor' stroke-width='1.8' stroke-linecap='round'><circle cx='12' cy='12' r='4'/><path d='M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M19 5l-1.5 1.5M6.5 17.5L5 19'/></svg>", label: 'النهارده', icon: '☀️', route: '#/today' },
@@ -48,13 +49,14 @@ function screenFor({ head, rest }) {
     case 'account': return accountScreen(ctx);
     case 'notebook': return notebookScreen(ctx);
     case 'session': return sessionScreen(ctx, rest);
+    case 'chant': return chantScreen(ctx, rest);
     default: return todayScreen(ctx);
   }
 }
 
 function tabFor(head) {
   if (head === 'day' || head === 'learn') return 'learn';
-  if (head === 'session') return 'today';
+  if (head === 'session' || head === 'chant') return 'drill';
   return TABS.some((t) => t.id === head) ? head : 'today';
 }
 

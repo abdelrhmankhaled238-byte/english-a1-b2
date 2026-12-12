@@ -146,3 +146,16 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .section-h h2 { font-size: var(--fs-h); font-weight: 700; }
 .section-h button { border: 0; background: none; color: var(--accent); font-size: var(--fs-small); font-weight: 700; }
 .is-hidden { display: none; }
+
+/* chant */
+.chant-row { display: flex; gap: var(--s2); overflow-x: auto; padding-bottom: var(--s1); scrollbar-width: none; }
+.chant-row::-webkit-scrollbar { display: none; }
+.chant-chip {
+  flex: 0 0 auto; min-width: 92px; padding: var(--s3) var(--s2);
+  border-radius: var(--r-md); background: var(--surface-2);
+  text-align: center; transition: transform .12s ease, background .12s ease;
+}
+.chant-chip b { display: block; font-size: var(--fs-body); }
+.chant-chip small { display: block; color: var(--ink-2); font-size: var(--fs-micro); }
+.chant-chip.on { background: var(--accent); transform: translateY(-4px) scale(1.04); }
+.chant-chip.on b, .chant-chip.on small { color: var(--accent-ink); }

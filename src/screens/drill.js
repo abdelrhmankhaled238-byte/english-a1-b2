@@ -38,6 +38,12 @@ export function drillScreen(ctx) {
     ])
   ]));
 
+  host.appendChild(el('div', { class: 'card stack' }, [
+    el('p', { class: 'card-title', text: 'ترنيمة الأسبوع' }),
+    el('p', { class: 'card-sub', text: 'كلمات الأسبوع على إيقاع، تقولها معاها وتثبت من غير مجهود.' }),
+    el('button', { class: 'btn btn-block', onclick: () => ctx.go(`#/chant/w${day.week}`) }, ['افتح الترنيمة'])
+  ]));
+
   if (weak.length) {
     host.appendChild(el('div', { class: 'card stack' }, [
       el('p', { class: 'card-title', text: 'كلمات ضعيفة عندك' }),
