@@ -13,3 +13,19 @@ Goal: a clean, readable app on the same URL, keeping everything that worked, wit
 2. Shell and screens: today, learn, drill, progress, account, plus the word session and the notebook. Verified at 390x844.
 3. Original audio: chants and rhymes built from the week's words, in-app animation over the audio, plus the missing lesson sentences. No third-party music or footage.
 4. Migration on the real device, offline verification, then move main.
+
+## Status, 12 Dec 2026, phase 1 finished
+Built and tested, no UI yet:
+- `content/weeks.json` extracted from the old bundle; `content/audio-index.json` copied; the 1,964 mp3s are in `assets/a/{f,m}/` (12MB).
+- `src/data.js` builds the course model: 12 weeks, 84 days, 480 word slots, 24 lessons on days 1 and 4 of each week. Six words are taught twice in the course and get their own id on the second pass (`word#w7`) so each keeps its own example; the first occurrence keeps the plain id, which is what the old schedule keys used.
+- `src/srs.js` keeps the old record shape (e, i, r, l, d) and the old grading maths.
+- `src/store.js` migrates b2prog.v1 + b2srs.v1..v4 + b2mis.v1 + b2log.v1 + b2real.v1 into one `b2state.v1`, leaving the old keys on disk. Newest due date wins when a word appears in two schedule keys.
+- `styles/tokens.css` type scale, 4px spacing rhythm, light and dark, 44px tap target token.
+- Tests: `node scripts/test-migration.mjs` (17 checks) and `node scripts/test-data.mjs` (14 checks) both pass.
+
+Known content facts to design around:
+- Every exercise has exactly three choices, not four.
+- Lesson example sentences have no shipped audio (14 of 100); words, word examples and speaking lines are fully covered in both voices.
+- The old app's task ids are shaped like `ex{n}.{a}.{l}` and `rd{n}.{a}`, not day/task pairs, so old completed-task keys are carried but not re-pointed at new screens. Points, streak days, schedule and position are the things that visibly survive.
+
+Next: `index.html` + `src/main.js` + `styles/app.css` for the shell (five tabs, today screen, word session, notebook screen), then screenshots at 390x844, then audio/animation, then branch deploy.
