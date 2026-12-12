@@ -15,10 +15,12 @@ const STAGES = {
   retrieval: { no: 1, label: 'استرجاع' },
   situation: { no: 2, label: 'الموقف' },
   input: { no: 3, label: 'المدخل' },
+  reading: { no: 3, label: 'قراءة' },
   noticing: { no: 4, label: 'لاحظ' },
   guided: { no: 5, label: 'تمرين موجّه' },
   retrieval2: { no: 6, label: 'استرجاع نشط' },
   independent: { no: 7, label: 'استخدم لوحدك' },
+  discuss: { no: 7, label: 'مناقشة' },
   feedback: { no: 8, label: 'تصحيح' },
   mastery: { no: 9, label: 'اختبار الإتقان' },
   review: { no: 10, label: 'المراجعة' }
@@ -95,6 +97,8 @@ function buildSteps(unit) {
       return;
     }
     if (stage.stage === 'input') { push({ type: 'input' }); return; }
+    if (stage.stage === 'reading') { push({ type: 'reading' }); return; }
+    if (stage.stage === 'discuss') { push({ type: 'discuss' }); return; }
     if (stage.stage === 'noticing') { push({ type: 'notes' }); return; }
     if (stage.stage === 'independent') { push({ type: 'write' }); return; }
     if (stage.stage === 'mastery') {
@@ -143,8 +147,8 @@ export function unitScreen(ctx, params) {
   function frame() {
     clear(host);
     host.appendChild(el('div', { class: 'row-between' }, [
-      el('button', { class: 'btn btn-ghost', onclick: () => ctx.go('#/learn/1') }, ['→ رجوع']),
-      el('p', { class: 'card-title', text: unit ? unit.title : 'الوحدة' })
+      el('button', { class: 'btn btn-ghost unit-back', onclick: () => ctx.go('#/learn/1') }, ['→ رجوع']),
+      el('p', { class: 'card-title unit-head', text: unit ? unit.title : 'الوحدة' })
     ]));
     host.appendChild(el('div', { class: 'stack', style: 'gap: var(--s2)' }, [bar, barLabel]));
     host.appendChild(body);
@@ -172,6 +176,8 @@ export function unitScreen(ctx, params) {
     if (!step) { finishUnit(); return; }
     if (step.type === 'dialogue') return drawDialogue(step);
     if (step.type === 'input') return drawInput(step);
+    if (step.type === 'reading') return drawReading(step);
+    if (step.type === 'discuss') return drawDiscuss(step);
     if (step.type === 'notes') return drawNotes(step);
     if (step.type === 'write') return drawWrite(step);
     if (step.type === 'masteryIntro') return drawMasteryIntro(step);
@@ -225,6 +231,112 @@ export function unitScreen(ctx, params) {
       });
       body.appendChild(extra);
     }
+    body.appendChild(el('button', { class: 'btn btn-primary btn-block', onclick: next }, ['كمّل']));
+  }
+
+  /* stage 3 for B2 units: a real text, questions for gist, detail and inference. The text is not
+     translated by default; a glossary is available on demand, because guessing from context is the
+     skill being trained. */
+  function drawReading(step) {
+    const stage = step.stage;
+    const text = String(stage.text || '');
+    const tokens = (text.match(/[A-Za-z']+/g) || []).length;
+    body.appendChild(el('div', { class: 'row-between' }, [
+      el('p', { class: 'card-title', text: stage.title || 'اقرا' }),
+      el('span', { class: 'pill', text: `${fmt.n(tokens)} كلمة` })
+    ]));
+    const card = el('div', { class: 'card stack unit-reading' });
+    text.split(/\n\s*\n/).filter(Boolean).forEach((para) => {
+      card.appendChild(el('p', { class: 'unit-para', text: para.trim() }));
+    });
+    body.appendChild(card);
+
+    if (Array.isArray(stage.glossary) && stage.glossary.length) {
+      const gloss = el('div', { class: 'card stack is-hidden' });
+      stage.glossary.forEach((row) => {
+        gloss.appendChild(el('div', { class: 'row-between' }, [
+          el('span', { dir: 'ltr', style: 'font-weight: 600', text: row.en }),
+          el('span', { class: 'card-sub', text: row.ar })
+        ]));
+      });
+      body.appendChild(gloss);
+      body.appendChild(el('button', {
+        class: 'btn btn-block',
+        onclick: (e) => {
+          const hidden = gloss.classList.toggle('is-hidden');
+          e.currentTarget.textContent = hidden ? 'افتح المفردات الصعبة' : 'اقفل المفردات';
+        }
+      }, ['افتح المفردات الصعبة']));
+    }
+
+    const answers = {};
+    const questions = stage.questions || [];
+    const list = el('div', { class: 'stack' });
+    questions.forEach((q, qi) => {
+      const item = el('div', { class: 'card stack' });
+      item.appendChild(el('p', { class: 'card-title', text: q.q }));
+      if (q.kind) item.appendChild(el('span', { class: 'pill', text: q.kind === 'infer' ? 'استنتاج' : q.kind === 'gist' ? 'الفكرة العامة' : 'تفصيلة' }));
+      const grid = el('div', { class: 'answer-grid' });
+      let done = false;
+      (q.options || []).forEach((option) => {
+        grid.appendChild(el('button', {
+          class: 'answer unit-opt-ltr', dir: 'ltr',
+          onclick: (e) => {
+            if (done) return;
+            done = true;
+            const ok = (q.correctAnswers || []).some((a) => normAnswer(a) === normAnswer(option));
+            answers[qi] = ok;
+            e.currentTarget.classList.add(ok ? 'ok' : 'no');
+            if (!ok) [...grid.children].forEach((b) => { if (normAnswer(b.textContent) === normAnswer(q.correctAnswers[0])) b.classList.add('ok'); });
+            item.appendChild(el('p', { class: ok ? 'pill good' : 'pill', text: ok ? 'صح' : (q.explain || `الصح: ${q.correctAnswers[0]}`) }));
+            recordAnswer(state, 'reading', ok);
+            logDay(state, { n: 0 });
+            if (!ok) wrong.push({ activity: { prompt: q.q, correctAnswers: q.correctAnswers, feedback: { wrongCategory: { meaning: q.explain || '' } }, skill: 'reading' }, category: 'meaning', typed: option });
+            ctx.save();
+          }
+        }, [option]));
+      });
+      item.appendChild(grid);
+      list.appendChild(item);
+    });
+    body.appendChild(list);
+    body.appendChild(el('button', { class: 'btn btn-primary btn-block', onclick: next }, ['كمّل']));
+  }
+
+  /* stage 7 for B2 units: say what you think. Nothing is scored here, because there is no model
+     that can judge an argument offline, and a fake score would be worse than none. */
+  function drawDiscuss(step) {
+    const stage = step.stage;
+    body.appendChild(el('p', { class: 'card-title', text: stage.title || 'قول رأيك' }));
+    if (stage.intro) body.appendChild(el('p', { class: 'card-sub', text: stage.intro }));
+    (stage.prompts || []).forEach((prompt) => {
+      const card = el('div', { class: 'card stack' });
+      card.appendChild(el('p', { class: 'unit-en', dir: 'ltr', text: prompt.q }));
+      if (prompt.ar) card.appendChild(el('p', { class: 'card-sub', text: prompt.ar }));
+      if (Array.isArray(prompt.starters) && prompt.starters.length) {
+        card.appendChild(el('div', { class: 'unit-tray' }, prompt.starters.map((s) => el('span', { class: 'pill', dir: 'ltr', text: s }))));
+      }
+      body.appendChild(card);
+    });
+    const area = el('textarea', { class: 'nb-textarea', dir: 'ltr', placeholder: 'Write your answer in 2-3 sentences…' });
+    body.appendChild(el('p', { class: 'card-sub', text: 'اكتب أفكارك بإنجليزي الأول، وبعدها قولها بصوت عالي.' }));
+    body.appendChild(area);
+    const note = el('div', { class: 'stack' });
+    body.appendChild(note);
+    body.appendChild(el('button', {
+      class: 'btn btn-block',
+      onclick: () => {
+        const text = String(area.value || '').trim();
+        if (!text) { toast('اكتب جملة واحدة على الأقل.'); return; }
+        if (!Array.isArray(state.notebook)) state.notebook = [];
+        state.notebook.unshift({ id: `discuss-${unitId}-${Date.now()}`, en: text, at: Date.now(), dueAt: Date.now(), interval: 1 });
+        state.unitRuns[unitId] = runRow();
+        ctx.save();
+        toast('اتسجل في الدفتر.');
+        clear(note);
+        note.appendChild(el('p', { class: 'pill good', text: 'اتسجل في الدفتر — تقدر ترجعله وتصلحه وقت ما تحب.' }));
+      }
+    }, ['سجّل في الدفتر']));
     body.appendChild(el('button', { class: 'btn btn-primary btn-block', onclick: next }, ['كمّل']));
   }
 
@@ -468,9 +580,20 @@ export function unitScreen(ctx, params) {
       onclick: () => {
         const text = String(area.value || '').trim();
         clear(notes);
-        const found = checkWriting(text, stage);
+        const found = stage.rubric ? assessRubric(text, stage.rubric) : checkWriting(text, stage);
         if (!text) { notes.appendChild(el('p', { class: 'pill', text: 'لسه مفيش كتابة. اكتب جملة واحدة على الأقل.' })); return; }
-        found.forEach((line) => notes.appendChild(el('p', { class: 'pill' + (line.ok ? ' good' : ''), text: `${line.ok ? '✓' : '·'} ${line.text}` })));
+        found.forEach((line) => notes.appendChild(el('p', { class: 'pill' + (line.ok ? ' good' : ''), text: `${line.ok ? '✓' : '·'} ${line.label}${line.note ? ' — ' + line.note : ''}` })));
+        if (stage.rubric) {
+          const core = found.filter((f) => ['task', 'organisation', 'range'].includes(f.id));
+          if (core.every((f) => f.ok) && stage.rubric.objectiveId) {
+            const row = (state.mastery[stage.rubric.objectiveId]) || { recognition: null, production: null, retention: null };
+            row.production = 'pass';
+            row.at = Date.now();
+            row.unitId = unitId;
+            state.mastery[stage.rubric.objectiveId] = row;
+          }
+          notes.appendChild(el('p', { class: 'card-sub', text: 'ده فحص ميكانيكي للمعايير (طول، تنظيم، تراكيب، سلامة شكل). جودة الحجة نفسها محتاجة قاري بشري.' }));
+        }
         if (text) {
           const entry = { id: `unit-${unitId}-${Date.now()}`, en: text, at: Date.now(), dueAt: Date.now(), interval: 1 };
           if (!Array.isArray(state.notebook)) state.notebook = [];
@@ -696,6 +819,54 @@ export function unitScreen(ctx, params) {
     });
 
   return host;
+}
+
+/* A rubric that can be checked without a model: task response (length and the required moves),
+   organisation (paragraphing and linking), range (does the target structure actually appear) and
+   mechanical accuracy. It says what it cannot judge. */
+export function assessRubric(text, rubric) {
+  const raw = String(text || '').trim();
+  const words = raw.match(/[A-Za-z']+/g) || [];
+  const lower = raw.toLowerCase();
+  const paragraphs = raw.split(/\n\s*\n/).filter((p) => p.trim());
+  const sentences = raw.split(/[.!?]+/).map((s) => s.trim()).filter(Boolean);
+  const minW = Number(rubric.minWords) || 80;
+  const maxW = Number(rubric.maxWords) || 160;
+  const required = (rubric.requiredPhrases || []).map((p) => ({ p, hit: lower.includes(String(p).toLowerCase()) }));
+  const linkers = (rubric.linkers || []).filter((l) => lower.includes(String(l).toLowerCase()));
+  const structures = (rubric.structures || []).map((s) => ({ s, hit: new RegExp(s.re, 'i').test(raw) }));
+  const out = [];
+
+  const missing = required.filter((r) => !r.hit).map((r) => r.p);
+  out.push({
+    id: 'task',
+    label: `المهمة: ${words.length} كلمة`,
+    ok: words.length >= minW && words.length <= maxW && missing.length === 0,
+    note: words.length < minW ? `محتاج ${minW}-${maxW} كلمة` : words.length > maxW ? `طويل عن ${maxW} كلمة` : missing.length ? `ناقص: ${missing.join('، ')}` : 'الطول والعناصر المطلوبة موجودين'
+  });
+
+  out.push({
+    id: 'organisation',
+    label: 'التنظيم والربط',
+    ok: (paragraphs.length >= 2 || sentences.length >= 4) && linkers.length >= 2,
+    note: linkers.length >= 2 ? `روابط استخدمتها: ${linkers.slice(0, 4).join('، ')}` : 'استخدم رابطين على الأقل من: ' + (rubric.linkers || []).slice(0, 6).join('، ')
+  });
+
+  const used = structures.filter((s) => s.hit).map((s) => s.s);
+  out.push({
+    id: 'range',
+    label: 'التراكيب المستهدفة',
+    ok: used.length >= 1,
+    note: used.length ? `استخدمت: ${used.map((s) => s.label || s.re).join('، ')}` : 'محتاج تركيب واحد على الأقل من: ' + structures.map((s) => s.label || s.re).join('، ')
+  });
+
+  out.push({
+    id: 'accuracy',
+    label: 'سلامة الشكل',
+    ok: /^[A-Z]/.test(raw) && /[.!?]\s*$/.test(raw) && !/\s{2,}/.test(raw),
+    note: 'حرف كبير في البداية، علامة في الآخر، ومن غير مسافات مكررة'
+  });
+  return out;
 }
 
 /* Mechanical writing notes only: things that can be checked without a model of the learner.

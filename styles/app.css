@@ -241,3 +241,7 @@ bdi.num { white-space: nowrap; }
 .unit-opt-ltr { text-align: left; }
 /* a check result is a sentence, not a label: it has to wrap inside the screen */
 .unit-notes .pill { white-space: normal; text-align: right; line-height: 1.5; padding: var(--s2) var(--s3); }
+.unit-back { flex: 0 0 auto; padding: 0 var(--s2); }
+.unit-head { flex: 1; min-width: 0; font-size: var(--fs-h); text-align: left; }
+.unit-reading .unit-para { font-size: var(--fs-body); line-height: 1.75; direction: ltr; text-align: left; }
+.unit-reading .unit-para + .unit-para { margin-top: var(--s3); }

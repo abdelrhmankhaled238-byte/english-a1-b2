@@ -1,0 +1,386 @@
+{
+  "unitId": "w10u1",
+  "contentVersion": 1,
+  "reviewStatus": "needs-human-review",
+  "level": "B2",
+  "week": 10,
+  "day": 1,
+  "title": "قرار مهني: تاخد المخاطرة ولا لأ؟",
+  "communicativeObjective": "تناقش قرار شغل، تدّي رأي وتدعمه بسببين ومثال، وتتكلم عن قرارات فاتت ونتايجها",
+  "learningObjectives": [
+    { "id": "obj.b2.third-conditional", "ar": "الشرط الثالث: If I had known, I would have…", "skill": "grammar" },
+    { "id": "obj.b2.wish-past", "ar": "wish + past perfect للندم على حاجة فاتت", "skill": "grammar" },
+    { "id": "obj.b2.past-perfect", "ar": "الماضي التام للترتيب بين حدثين", "skill": "grammar" },
+    { "id": "obj.b2.opinion", "ar": "تدي رأي وتدعمه بسببين ومثال بربط واضح", "skill": "writing" }
+  ],
+  "prerequisiteIds": ["obj.w1.be"],
+  "targetVocabularyIds": ["career", "promotion", "workload", "resign", "opportunity", "risk", "benefit", "disadvantage", "in my opinion", "on the other hand", "regret", "wish"],
+  "targetGrammarIds": ["obj.b2.third-conditional", "obj.b2.wish-past", "obj.b2.past-perfect"],
+  "skillTargets": { "vocab": 4, "grammar": 4, "reading": 3, "listening": 2, "writing": 1 },
+  "estimatedMinutes": 22,
+  "stages": [
+    {
+      "stage": "retrieval",
+      "title": "استرجاع",
+      "activities": [
+        {
+          "activityId": "w10u1.s1.a1",
+          "activityType": "type_sentence",
+          "skill": "grammar",
+          "objectiveId": "obj.b2.past-perfect",
+          "prompt": "اكتب بالإنجليزي: لما وصلت، كانوا خلصوا الاجتماع.",
+          "gloss": "استخدم had + التصريف التالت",
+          "correctAnswers": ["When I arrived, they had finished the meeting"],
+          "acceptedVariants": ["When I arrived they had finished the meeting", "when i arrived, they had finished the meeting", "When I arrived, they had already finished the meeting"],
+          "hints": ["الحدث اللي خلص الأول بياخد had + past participle"],
+          "feedback": {
+            "correct": "صح: had finished لأن الاجتماع خلص قبل وصولك.",
+            "wrongCategory": {
+              "verb-form": "الحدث الأسبق بياخد had + التصريف التالت: had finished.",
+              "word-order": "الترتيب: When I arrived, they had finished…"
+            }
+          },
+          "errorCategories": ["verb-form", "word-order", "spelling"],
+          "masteryTargets": ["obj.b2.past-perfect"]
+        },
+        {
+          "activityId": "w10u1.s1.a2",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.b2.opinion",
+          "prompt": "ترقية",
+          "correctAnswers": ["promotion"],
+          "acceptedVariants": ["promotion"],
+          "hints": ["بتبدأ بـ p"],
+          "feedback": { "correct": "promotion = ترقية.", "wrongCategory": { "spelling": "promotion: pro + motion." } },
+          "errorCategories": ["spelling", "meaning"],
+          "masteryTargets": []
+        }
+      ]
+    },
+    {
+      "stage": "reading",
+      "title": "قراءة",
+      "title_en": "Should you take the risk?",
+      "text": "Two years ago, Nour was an accountant at a large company. She had worked there for nine years and had received two promotions, and on paper her career looked settled. In practice, she had been thinking about leaving for months. Her workload had doubled after a colleague resigned, and although the salary was good, she had stopped learning anything new.\n\nThen a small firm offered her a job. The role was broader, the salary was lower, and the company had existed for only three years. Her friends were divided. One argued that a stable job in a weak economy is worth more than an interesting one; another said that staying too long in a job you no longer learn from is the bigger risk. Nour herself kept returning to the same thought: if she had moved five years earlier, she would have had more time to recover from a mistake.\n\nShe took the job. Eighteen months later she manages a team of six, earns more than she did before, and works longer hours than she expected. She does not regret the decision, but she is careful when she describes it. If the company had failed in its first year, she says, the story would sound like a warning rather than advice.",
+      "glossary": [
+        { "en": "settled", "ar": "مستقر" },
+        { "en": "workload", "ar": "حجم الشغل" },
+        { "en": "resigned", "ar": "استقال" },
+        { "en": "broader role", "ar": "دور أوسع" },
+        { "en": "recover from", "ar": "يتعافى من" }
+      ],
+      "questions": [
+        {
+          "id": "w10u1.s2.q1",
+          "kind": "gist",
+          "q": "إيه الفكرة الأساسية في النص؟",
+          "options": ["Taking a calculated risk can pay off, but the result is not proof that it was the right choice.", "Stable jobs are always better than new ones.", "Nour regrets leaving her old company."],
+          "correctAnswers": ["Taking a calculated risk can pay off, but the result is not proof that it was the right choice."],
+          "explain": "النص بيقول إنها مش نادمة، بس بتتحفظ في وصف القرار لأن النتيجة كانت ممكن تبقى عكس كده."
+        },
+        {
+          "id": "w10u1.s2.q2",
+          "kind": "detail",
+          "q": "ليه حجم شغلها زاد في الشركة القديمة؟",
+          "options": ["Because a colleague resigned.", "Because she got a promotion.", "Because the company grew quickly."],
+          "correctAnswers": ["Because a colleague resigned."],
+          "explain": "مكتوب: workload had doubled after a colleague resigned."
+        },
+        {
+          "id": "w10u1.s2.q3",
+          "kind": "infer",
+          "q": "ليه هي حذرة وهي بتحكي القصة؟",
+          "options": ["Because the outcome depended partly on luck, not only on the decision.", "Because she is unhappy in the new job.", "Because her friends were right."],
+          "correctAnswers": ["Because the outcome depended partly on luck, not only on the decision."],
+          "explain": "هي بتقول: لو الشركة كانت فشلت، القصة كانت هتبقى تحذير مش نصيحة — يعني النتيجة مش دليل على صحة القرار."
+        },
+        {
+          "id": "w10u1.s2.q4",
+          "kind": "detail",
+          "q": "إيه اللي اختلف في شغلها الجديد حسب النص؟",
+          "options": ["The role is broader, the salary was lower at first, and the hours are longer than expected.", "The salary was higher from day one and the hours are shorter.", "The company is older and bigger than her old one."],
+          "correctAnswers": ["The role is broader, the salary was lower at first, and the hours are longer than expected."],
+          "explain": "broader role, lower salary, longer hours than she expected — التلاتة موجودين في النص."
+        }
+      ]
+    },
+    {
+      "stage": "noticing",
+      "title": "لاحظ",
+      "notes": [
+        {
+          "id": "note.third",
+          "title": "الشرط الثالث: حاجة ما حصلتش",
+          "rule": "If + had + التصريف التالت، كان هيحصل كذا: would have + التصريف التالت. بنستخدمه لحاجة فاتت ومحصلتش، أو تخيّل نتيجة مختلفة.",
+          "pair": [
+            { "en": "If she had moved earlier, she would have had more time.", "ar": "لو كانت اتنقلت بدري، كان عندها وقت أكتر." },
+            { "en": "If the company had failed, the story would sound like a warning.", "ar": "لو الشركة كانت فشلت، القصة كانت هتبقى تحذير." }
+          ],
+          "arabic": "في المصري بنقول «لو كان… كان…». في الإنجليزي الجزء الأول had + التصريف التالت، والتاني would have + التصريف التالت.",
+          "error": "الغلط الشائع: If she would have moved… — الصح: If she had moved…"
+        },
+        {
+          "id": "note.wish",
+          "title": "wish + الماضي التام = ندم",
+          "rule": "wish + had + التصريف التالت للندم على حاجة فاتت. wish + past simple لحاجة مش حاصلة دلوقتي.",
+          "pair": [
+            { "en": "I wish I had studied harder.", "ar": "ياريتني كنت ذاكرت أكتر." },
+            { "en": "I wish I spoke French.", "ar": "ياريتني بتكلم فرنساوي." }
+          ],
+          "arabic": "«ياريتني كنت» = wish I had. «ياريتني» لحاجة في الحاضر = wish I + past simple.",
+          "error": "الغلط الشائع: I wish I studied harder (للماضي) — الصح: I wish I had studied harder."
+        },
+        {
+          "id": "note.pastperfect",
+          "title": "الماضي التام: مين حصل الأول",
+          "rule": "had + التصريف التالت للحدث الأسبق. مفيد لما ترتيب حدثين مش واضح من السياق.",
+          "pair": [
+            { "en": "She had worked there for nine years before she left.", "ar": "كانت شغالة هناك تسع سنين قبل ما تسيب." },
+            { "en": "Her workload had doubled before the offer arrived.", "ar": "حجم شغلها كان اتضاعف قبل ما العرض يوصل." }
+          ],
+          "arabic": "المصري بيعتمد على «كان» والسياق؛ الإنجليزي بيحدد الترتيب بالفعل.",
+          "error": "الغلط الشائع: She worked there for nine years before she had left."
+        }
+      ]
+    },
+    {
+      "stage": "guided",
+      "title": "تمرين موجّه",
+      "activities": [
+        {
+          "activityId": "w10u1.s4.a1",
+          "activityType": "transform",
+          "skill": "grammar",
+          "objectiveId": "obj.b2.third-conditional",
+          "prompt": "كمّل بالشرط الثالث: If I ___ (know) about the deadline, I would have started earlier.",
+          "model": "had known",
+          "correctAnswers": ["had known"],
+          "acceptedVariants": ["had known"],
+          "hints": ["الجزء الأول: had + التصريف التالت من know"],
+          "feedback": { "correct": "صح: had known.", "wrongCategory": { "verb-form": "الشرط الثالث بياخد had + التصريف التالت: had known، مش knew." } },
+          "errorCategories": ["verb-form", "spelling"],
+          "masteryTargets": ["obj.b2.third-conditional"]
+        },
+        {
+          "activityId": "w10u1.s4.a2",
+          "activityType": "type_sentence",
+          "skill": "grammar",
+          "objectiveId": "obj.b2.wish-past",
+          "prompt": "اكتب بالإنجليزي: ياريتني كنت قبلت العرض.",
+          "correctAnswers": ["I wish I had accepted the offer"],
+          "acceptedVariants": ["I wish I had accepted the offer.", "I wish I'd accepted the offer", "i wish i had accepted the offer"],
+          "hints": ["wish + had + التصريف التالت من accept"],
+          "feedback": { "correct": "صح: I wish I had accepted the offer.", "wrongCategory": { "verb-form": "الندم على الماضي: wish + had + التصريف التالت." } },
+          "errorCategories": ["verb-form", "word-order", "spelling"],
+          "masteryTargets": ["obj.b2.wish-past"]
+        },
+        {
+          "activityId": "w10u1.s4.a3",
+          "activityType": "type_sentence",
+          "skill": "grammar",
+          "objectiveId": "obj.b2.past-perfect",
+          "prompt": "اكتب بالإنجليزي: هي كانت اشتغلت هناك تسع سنين قبل ما تسيب.",
+          "correctAnswers": ["She had worked there for nine years before she left"],
+          "acceptedVariants": ["She had worked there for nine years before she left.", "she had worked there for nine years before she left"],
+          "hints": ["الحدث الأسبق: had worked. اللي بعده: left."],
+          "feedback": { "correct": "صح: had worked… before she left.", "wrongCategory": { "verb-form": "الأسبق بياخد had + التصريف التالت، والتاني ماضي بسيط." } },
+          "errorCategories": ["verb-form", "word-order"],
+          "masteryTargets": ["obj.b2.past-perfect"]
+        },
+        {
+          "activityId": "w10u1.s4.a4",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.b2.opinion",
+          "prompt": "عيب / ناحية سلبية",
+          "correctAnswers": ["disadvantage"],
+          "acceptedVariants": ["disadvantage", "a disadvantage"],
+          "hints": ["dis + advantage"],
+          "feedback": { "correct": "disadvantage = عيب.", "wrongCategory": { "spelling": "disadvantage: dis + advantage." } },
+          "errorCategories": ["spelling", "meaning"],
+          "masteryTargets": []
+        }
+      ]
+    },
+    {
+      "stage": "retrieval2",
+      "title": "استرجاع نشط",
+      "intro": "من غير اختيارات. اكتب من دماغك.",
+      "activities": [
+        {
+          "activityId": "w10u1.s5.a1",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.b2.opinion",
+          "prompt": "مخاطرة",
+          "correctAnswers": ["risk"],
+          "acceptedVariants": ["risk", "a risk"],
+          "hints": ["أربع حروف"],
+          "feedback": { "correct": "risk = مخاطرة.", "wrongCategory": { "spelling": "risk: r-i-s-k." } },
+          "errorCategories": ["spelling", "meaning"],
+          "masteryTargets": []
+        },
+        {
+          "activityId": "w10u1.s5.a2",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.b2.opinion",
+          "prompt": "فرصة",
+          "correctAnswers": ["opportunity"],
+          "acceptedVariants": ["opportunity", "an opportunity"],
+          "hints": ["بتبدأ بـ opp"],
+          "feedback": { "correct": "opportunity = فرصة.", "wrongCategory": { "spelling": "opportunity فيها p مرتين و t مرتين." } },
+          "errorCategories": ["spelling", "meaning"],
+          "masteryTargets": []
+        },
+        {
+          "activityId": "w10u1.s5.a3",
+          "activityType": "type_sentence",
+          "skill": "grammar",
+          "objectiveId": "obj.b2.third-conditional",
+          "prompt": "اكتب بالإنجليزي: لو كنت عرفت، كنت قلتلك.",
+          "correctAnswers": ["If I had known, I would have told you"],
+          "acceptedVariants": ["If I had known I would have told you", "if i had known, i would have told you", "If I'd known, I'd have told you"],
+          "hints": ["الجزء الأول had known، والتاني would have told"],
+          "feedback": { "correct": "صح: If I had known, I would have told you.", "wrongCategory": { "verb-form": "الشرط الثالث: had + التصريف التالت، وبعده would have + التصريف التالت." } },
+          "errorCategories": ["verb-form", "word-order"],
+          "masteryTargets": ["obj.b2.third-conditional"]
+        }
+      ]
+    },
+    {
+      "stage": "discuss",
+      "title": "مناقشة",
+      "intro": "دي أسئلة رأي. اكتب إجابتك بإنجليزي، وبعدها قولها بصوت عالي. مفيش درجة هنا، لأن الحكم على الحجة محتاج قاري بشري.",
+      "prompts": [
+        { "q": "Would you leave a stable job for a more interesting one with a lower salary?", "ar": "تسيب شغل مستقر لوظيفة أشوق براتب أقل؟", "starters": ["In my opinion,", "The main reason is", "For example,"] },
+        { "q": "Is staying too long in a job you no longer learn from a bigger risk than moving?", "ar": "القعاد في شغل مش بتتعلم منه أكتر خطورة من إنك تتحرك؟", "starters": ["As far as I am concerned,", "On the other hand,", "It depends on"] },
+        { "q": "What would you have done differently in a decision you made in the last two years?", "ar": "إيه اللي كنت هتعمله غير كده في قرار خدته في آخر سنتين؟", "starters": ["If I had known,", "I wish I had", "I regret"] }
+      ]
+    },
+    {
+      "stage": "independent",
+      "title": "استخدم لوحدك",
+      "prompt": "اكتب فقرة 90-130 كلمة: رأيك في قرار نور، بسببين، ومثال. استخدم If I had… مرة، وربط على الأقل مرتين (however / on the other hand / therefore / although).",
+      "model": "In my opinion, Nour made the right decision. The main reason is that a job you no longer learn from slowly reduces your value in the market. However, the salary mattered: she had a cushion because she had saved for a year. Therefore, the risk was calculated rather than reckless. If she had stayed two more years, she would have found it harder to move. Although the hours are longer now, she manages a team and earns more than before.",
+      "rubric": {
+        "objectiveId": "obj.b2.opinion",
+        "minWords": 90,
+        "maxWords": 130,
+        "requiredPhrases": ["in my opinion"],
+        "linkers": ["however", "on the other hand", "therefore", "although", "despite", "in addition", "as a result"],
+        "structures": [
+          { "re": "if\\s+[a-z']+\\s+had\\s+\\w+", "label": "الشرط الثالث" },
+          { "re": "would\\s+have\\s+\\w+", "label": "would have" },
+          { "re": "wish\\s+(i|she|he|they)\\s+had", "label": "wish + had" }
+        ]
+      },
+      "checklist": [
+        "قلت رأيي في أول سطرين",
+        "كتبت سببين على الأقل",
+        "استخدمت مثال أو تفصيلة",
+        "استخدمت if I had أو wish I had",
+        "استخدمت رابطين على الأقل",
+        "الفقرة بين 90 و130 كلمة"
+      ],
+      "minWords": 90,
+      "timeWords": ["however", "therefore", "although", "on the other hand"]
+    },
+    {
+      "stage": "mastery",
+      "title": "اختبار الإتقان",
+      "passMark": 5,
+      "intro": "ستة أسئلة على حاجة جديدة مش من الأمثلة اللي شفتها. محتاج 5 من 6.",
+      "activities": [
+        {
+          "activityId": "w10u1.s8.a1",
+          "activityType": "type_sentence",
+          "skill": "grammar",
+          "objectiveId": "obj.b2.third-conditional",
+          "prompt": "اكتب بالإنجليزي: لو الشركة كانت فشلت، كان خسر شغله.",
+          "correctAnswers": ["If the company had failed, he would have lost his job"],
+          "acceptedVariants": ["If the company had failed he would have lost his job", "if the company had failed, he would have lost his job", "If the company'd failed, he'd have lost his job"],
+          "hints": ["had failed + would have lost"],
+          "feedback": { "correct": "صح: If the company had failed, he would have lost his job.", "wrongCategory": { "verb-form": "الشرط الثالث: had + التصريف التالت في الأول، و would have + التصريف التالت في التاني." } },
+          "errorCategories": ["verb-form", "word-order"],
+          "masteryTargets": ["obj.b2.third-conditional"]
+        },
+        {
+          "activityId": "w10u1.s8.a2",
+          "activityType": "type_sentence",
+          "skill": "grammar",
+          "objectiveId": "obj.b2.wish-past",
+          "prompt": "اكتب بالإنجليزي: ياريتني كنت سألت عن حجم الشغل.",
+          "correctAnswers": ["I wish I had asked about the workload"],
+          "acceptedVariants": ["I wish I had asked about the workload.", "I wish I'd asked about the workload", "i wish i had asked about the workload"],
+          "hints": ["wish + had + asked"],
+          "feedback": { "correct": "صح: I wish I had asked about the workload.", "wrongCategory": { "verb-form": "الندم على الماضي: wish + had + التصريف التالت." } },
+          "errorCategories": ["verb-form", "word-order", "spelling"],
+          "masteryTargets": ["obj.b2.wish-past"]
+        },
+        {
+          "activityId": "w10u1.s8.a3",
+          "activityType": "type_sentence",
+          "skill": "grammar",
+          "objectiveId": "obj.b2.past-perfect",
+          "prompt": "اكتب بالإنجليزي: لما وصل العرض، كانت هي استقالت خلاص.",
+          "correctAnswers": ["When the offer arrived, she had already resigned"],
+          "acceptedVariants": ["When the offer arrived, she had already resigned.", "When the offer arrived she had already resigned", "when the offer arrived, she had already resigned"],
+          "hints": ["الحدث الأسبق: had already resigned"],
+          "feedback": { "correct": "صح: had already resigned.", "wrongCategory": { "verb-form": "الحدث اللي حصل الأول بياخد had + التصريف التالت." } },
+          "errorCategories": ["verb-form", "word-order"],
+          "masteryTargets": ["obj.b2.past-perfect"]
+        },
+        {
+          "activityId": "w10u1.s8.a4",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.b2.opinion",
+          "prompt": "ميزة / فايدة",
+          "correctAnswers": ["benefit"],
+          "acceptedVariants": ["benefit", "a benefit"],
+          "hints": ["بتبدأ بـ b"],
+          "feedback": { "correct": "benefit = ميزة.", "wrongCategory": { "spelling": "benefit: b-e-n-e-f-i-t." } },
+          "errorCategories": ["spelling", "meaning"],
+          "masteryTargets": []
+        },
+        {
+          "activityId": "w10u1.s8.a5",
+          "activityType": "transform",
+          "skill": "grammar",
+          "objectiveId": "obj.b2.third-conditional",
+          "prompt": "حوّل للشرط الثالث: She did not move, so she did not grow. (Start with: If she had moved…)",
+          "correctAnswers": ["If she had moved, she would have grown"],
+          "acceptedVariants": ["If she had moved, she would have grown.", "If she had moved she would have grown", "if she had moved, she would have grown"],
+          "hints": ["did not move → had not moved → الجزء التاني would have grown"],
+          "feedback": { "correct": "صح: If she had moved, she would have grown.", "wrongCategory": { "verb-form": "التحويل للشرط الثالث بيغيّر الفعلين: had moved و would have grown." } },
+          "errorCategories": ["verb-form", "word-order"],
+          "masteryTargets": ["obj.b2.third-conditional"]
+        },
+        {
+          "activityId": "w10u1.s8.a6",
+          "activityType": "pick",
+          "skill": "reading",
+          "objectiveId": "obj.b2.opinion",
+          "prompt": "إيه أقوى صياغة لرأي في مناقشة شغل؟",
+          "options": ["As far as I am concerned, the salary matters less than the learning.", "I think maybe it is good or not good.", "Salary bad, learning good."],
+          "correctAnswers": ["As far as I am concerned, the salary matters less than the learning."],
+          "hints": ["المطلوب رأي واضح ومسبب، مش جملة مبهمة ولا كلمتين"],
+          "feedback": { "correct": "صح: صياغة واضحة ومحددة.", "wrongCategory": { "register": "في المناقشة محتاج جملة كاملة وفيها موقف واضح: As far as I am concerned…" } },
+          "errorCategories": ["register", "meaning"],
+          "masteryTargets": []
+        }
+      ]
+    }
+  ],
+  "review": {
+    "wordIds": ["career", "promotion", "workload", "resign", "opportunity", "risk"],
+    "objectiveOffsets": {
+      "obj.b2.third-conditional": [1, 3, 7],
+      "obj.b2.wish-past": [1, 3, 7],
+      "obj.b2.past-perfect": [1, 3, 7],
+      "obj.b2.opinion": [2, 7, 14]
+    }
+  }
+}
