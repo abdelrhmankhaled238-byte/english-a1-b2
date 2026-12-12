@@ -98,7 +98,7 @@ export function accountScreen(ctx) {
   host.appendChild(el('div', { class: 'card stack' }, [
     el('p', { class: 'card-title', text: 'عن التطبيق' }),
     el('p', { class: 'card-sub', text: 'منهج 12 أسبوع، 480 كلمة، 24 درس، وكل الأصوات شغالة من غير نت.' }),
-    el('p', { class: 'card-sub', text: `التقدم محفوظ على الجهاز ده. آخر نسخة من التطبيق: ${new Date().toLocaleDateString('en-GB')}` })
+    el('p', { class: 'card-sub', text: 'التقدم محفوظ على الجهاز ده. مفيش حساب ولا سيرفر، ومفيش حاجة بتتبعت.' })
   ]));
 
   return host;

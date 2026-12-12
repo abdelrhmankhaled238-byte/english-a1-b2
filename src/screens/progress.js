@@ -33,7 +33,7 @@ export function progressScreen(ctx) {
   host.appendChild(el('div', { class: 'card stack' }, [
     el('div', { class: 'row-between' }, [
       el('p', { class: 'card-title', text: 'آخر 14 يوم' }),
-      el('span', { class: 'pill', text: `${fmt.n(days.reduce((s, d) => s + d.xp, 0))} نقطة` })
+      el('span', { class: 'pill', text: days.some((d) => d.xp) ? `${fmt.n(days.reduce((s, d) => s + d.xp, 0))} نقطة` : 'لسه مفيش نشاط' })
     ]),
     el('div', { class: 'chart' }, days.map((d) => el('i', {
       class: d.xp ? '' : 'zero',
@@ -44,10 +44,10 @@ export function progressScreen(ctx) {
 
   host.appendChild(el('div', { class: 'card stack' }, [
     el('p', { class: 'card-title', text: 'حالة كلماتك' }),
-    bar('متقنة', mastered, seen, 'var(--good)'),
-    bar('ضعيفة', weak, seen, 'var(--warn)'),
-    bar('مستنية مراجعة', due, seen, 'var(--accent)'),
-    el('p', { class: 'card-sub', text: `من ${fmt.n(course.wordCount)} كلمة في المنهج، دخل ${fmt.n(seen)} في جدول المراجعة بتاعك.` })
+    seen ? bar('متقنة', mastered, seen, 'var(--good)') : el('p', { class: 'card-sub', text: 'لسه مفيش كلمات دخلت جدول المراجعة. خلّص مهمة كلمات اليوم وهتلاقي أرقامك هنا.' }),
+    seen ? bar('ضعيفة', weak, seen, 'var(--warn)') : null,
+    seen ? bar('مستنية مراجعة', due, seen, 'var(--accent)') : null,
+    el('p', { class: 'card-sub', text: seen ? `من ${fmt.n(course.wordCount)} كلمة في المنهج، دخل ${fmt.n(seen)} في جدول المراجعة بتاعك.` : `${fmt.n(course.wordCount)} كلمة مستنياك في المنهج.` })
   ]));
 
   return host;
