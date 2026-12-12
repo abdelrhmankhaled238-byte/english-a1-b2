@@ -172,7 +172,13 @@ Ordered by the audit's severity, not by ease:
       skill), how the day's plan is cut by priority and reordered, the hint ladder and the second
       question bank, and an explicit list of what does not adapt on purpose (syllabus order,
       difficulty inside a unit, nothing decided by a model at runtime).
-- [ ] `docs/CONTENT_QUALITY_STANDARD.md` — not yet written.
+- [x] `docs/CONTENT_QUALITY_STANDARD.md` written: the ten stages, the mechanical rules the checker
+      enforces, the editorial rules with their reasons, what each CEFR level may contain, the review
+      checklist for a new batch, and a counted list of what differs between units. It records one
+      real gap honestly: only 15 of the 66 units open on a scripted scene (week 1 and the first day
+      of each later week); days 2-7 of weeks 2-9 open on the recorded input instead. Authoring the 51
+      missing dialogues is open work, and generating them from the day's word list was rejected
+      because it produces unrelated sentences labelled as a conversation.
 
 ---
 
