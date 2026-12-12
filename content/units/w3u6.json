@@ -1,0 +1,605 @@
+{
+  "unitId": "w3u6",
+  "contentVersion": 1,
+  "reviewStatus": "needs-human-review",
+  "level": "A1",
+  "week": 3,
+  "day": 6,
+  "title": "البيت والمدينة · يوم 6",
+  "communicativeObjective": "تستخدم حروف الجر in / on / at وكلمات الاستفهام في الكلام عن can، there is / are، حروف الجر، كلمات الاستفهام",
+  "learningObjectives": [
+    {
+      "id": "obj.w3.g1",
+      "ar": "can / can't و there is / there are",
+      "skill": "grammar"
+    },
+    {
+      "id": "obj.w3.g2",
+      "ar": "حروف الجر in / on / at وكلمات الاستفهام",
+      "skill": "grammar"
+    },
+    {
+      "id": "obj.w3.words6",
+      "ar": "كلمات اليوم 6 في الأسبوع 3",
+      "skill": "vocab"
+    },
+    {
+      "id": "obj.w3.write",
+      "ar": "كتابة فقرة قصيرة على هدف الأسبوع",
+      "skill": "writing"
+    }
+  ],
+  "prerequisiteIds": [
+    "obj.w3.g1"
+  ],
+  "targetVocabularyIds": [
+    "when",
+    "what",
+    "who",
+    "why",
+    "how"
+  ],
+  "targetGrammarIds": [
+    "obj.w3.g2"
+  ],
+  "skillTargets": {
+    "vocab": 4,
+    "grammar": 3,
+    "listening": 1,
+    "speaking": 1,
+    "writing": 1
+  },
+  "estimatedMinutes": 15,
+  "stages": [
+    {
+      "stage": "retrieval",
+      "title": "استرجاع",
+      "activities": [
+        {
+          "activityId": "w3u6.s1.a1",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w3.words6",
+          "prompt": "بين",
+          "correctAnswers": [
+            "between"
+          ],
+          "acceptedVariants": [
+            "between",
+            "between"
+          ],
+          "hints": [
+            "من كلمات امبارح: بتبدأ بـ b"
+          ],
+          "feedback": {
+            "correct": "between = بين.",
+            "wrongCategory": {
+              "spelling": "الإملاء: between"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": []
+        },
+        {
+          "activityId": "w3u6.s1.a2",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w3.words6",
+          "prompt": "قدّام",
+          "correctAnswers": [
+            "in front of"
+          ],
+          "acceptedVariants": [
+            "in front of",
+            "in front of"
+          ],
+          "hints": [
+            "من كلمات امبارح: بتبدأ بـ i"
+          ],
+          "feedback": {
+            "correct": "in front of = قدّام.",
+            "wrongCategory": {
+              "spelling": "الإملاء: in front of"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": []
+        }
+      ]
+    },
+    {
+      "stage": "input",
+      "title": "المدخل",
+      "intro": "جمل النهارده بصوتها. اسمع كل واحدة واقرا معناها.",
+      "items": [
+        {
+          "en": "When does the bank open?",
+          "ar": "إمتى",
+          "word": "when"
+        },
+        {
+          "en": "What is your phone number?",
+          "ar": "إيه",
+          "word": "what"
+        },
+        {
+          "en": "Who is that man?",
+          "ar": "مين",
+          "word": "who"
+        },
+        {
+          "en": "Why are you late?",
+          "ar": "ليه",
+          "word": "why"
+        },
+        {
+          "en": "How do you go to work?",
+          "ar": "إزاي",
+          "word": "how"
+        }
+      ]
+    },
+    {
+      "stage": "noticing",
+      "title": "لاحظ",
+      "notes": [
+        {
+          "id": "note.w3.can",
+          "title": "can / can't و there is / are",
+          "rule": "can + الفعل للمقدرة (I can swim)، و can't للنفي. و there is للمفرد و there are للجمع.",
+          "pair": [
+            {
+              "en": "Can you help me?",
+              "ar": "تقدر تساعدني؟"
+            },
+            {
+              "en": "There are two banks here.",
+              "ar": "فيه بنكين هنا."
+            }
+          ],
+          "arabic": "«أقدر» = can، و«فيه» = there is / there are حسب العدد.",
+          "error": "الغلط الشائع: There is two banks — الصح There are."
+        },
+        {
+          "id": "note.w3.prep",
+          "title": "in / on / at والاستفهام",
+          "rule": "in للداخل، on للسطح، at للمكان المحدد. والسؤال: Where is …? / What is …? / Who is …?",
+          "pair": [
+            {
+              "en": "The keys are on the table.",
+              "ar": "المفاتيح على الترابيزة."
+            },
+            {
+              "en": "Where is the pharmacy?",
+              "ar": "الصيدلية فين؟"
+            }
+          ],
+          "arabic": "«فين» = Where، و«إيه» = What، و«مين» = Who.",
+          "error": "الغلط الشائع: in the table — الصح on the table."
+        }
+      ]
+    },
+    {
+      "stage": "guided",
+      "title": "تمرين موجّه",
+      "activities": [
+        {
+          "activityId": "w3u6.s4.a1",
+          "activityType": "transform",
+          "skill": "grammar",
+          "objectiveId": "obj.w3.g2",
+          "prompt": "اكتب بالإنجليزي: تقدر تساعدني؟",
+          "correctAnswers": [
+            "Can you help me"
+          ],
+          "acceptedVariants": [
+            "Can you help me"
+          ],
+          "hints": [
+            "Can + you + الفعل"
+          ],
+          "feedback": {
+            "correct": "صح: Can you help me?",
+            "wrongCategory": {
+              "word-order": "السؤال: Can you help me?"
+            }
+          },
+          "errorCategories": [
+            "word-order"
+          ],
+          "masteryTargets": [
+            "obj.w3.g2"
+          ]
+        },
+        {
+          "activityId": "w3u6.s4.a2",
+          "activityType": "build",
+          "skill": "grammar",
+          "objectiveId": "obj.w3.g2",
+          "prompt": "ركّب الجملة: When does the bank open?",
+          "tiles": [
+            "When",
+            "does",
+            "the",
+            "bank",
+            "open",
+            "chair",
+            "what"
+          ],
+          "correctAnswers": [
+            "When does the bank open?"
+          ],
+          "acceptedVariants": [
+            "When does the bank open?",
+            "when does the bank open?"
+          ],
+          "hints": [
+            "اقرا كلمات اليوم وابدأ بالفاعل"
+          ],
+          "feedback": {
+            "correct": "صح.",
+            "wrongCategory": {
+              "word-order": "الترتيب: الفاعل، بعدين الفعل، بعدين الباقي."
+            }
+          },
+          "errorCategories": [
+            "word-order"
+          ],
+          "masteryTargets": []
+        }
+      ]
+    },
+    {
+      "stage": "retrieval2",
+      "title": "استرجاع نشط",
+      "intro": "من غير اختيارات. اكتب من دماغك.",
+      "activities": [
+        {
+          "activityId": "w3u6.s5.a1",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w3.words6",
+          "prompt": "إمتى",
+          "correctAnswers": [
+            "when"
+          ],
+          "acceptedVariants": [
+            "when",
+            "when"
+          ],
+          "hints": [
+            "بتبدأ بـ w"
+          ],
+          "feedback": {
+            "correct": "when = إمتى.",
+            "wrongCategory": {
+              "spelling": "الإملاء: when"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.w3.words6"
+          ]
+        },
+        {
+          "activityId": "w3u6.s5.a2",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w3.words6",
+          "prompt": "إيه",
+          "correctAnswers": [
+            "what"
+          ],
+          "acceptedVariants": [
+            "what",
+            "what"
+          ],
+          "hints": [
+            "بتبدأ بـ w"
+          ],
+          "feedback": {
+            "correct": "what = إيه.",
+            "wrongCategory": {
+              "spelling": "الإملاء: what"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.w3.words6"
+          ]
+        },
+        {
+          "activityId": "w3u6.s5.a3",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w3.words6",
+          "prompt": "مين",
+          "correctAnswers": [
+            "who"
+          ],
+          "acceptedVariants": [
+            "who",
+            "who"
+          ],
+          "hints": [
+            "بتبدأ بـ w"
+          ],
+          "feedback": {
+            "correct": "who = مين.",
+            "wrongCategory": {
+              "spelling": "الإملاء: who"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.w3.words6"
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "discuss",
+      "title": "مناقشة",
+      "intro": "قولها بصوت عالي، وبعدين اكتبها. مفيش درجة هنا.",
+      "prompts": [
+        {
+          "q": "Can you swim? Can you cook?",
+          "ar": "تعرف تعوم؟ تعرف تطبخ؟",
+          "starters": [
+            "I can",
+            "I can't"
+          ]
+        },
+        {
+          "q": "Where is the nearest pharmacy to your home?",
+          "ar": "أقرب صيدلية لبيتك فين؟",
+          "starters": [
+            "It is next to",
+            "There is a"
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "independent",
+      "title": "استخدم لوحدك",
+      "prompt": "اكتب 3-4 جمل عن البيت: فيه كام أوضة، وفين المطبخ، وتقدر تعمل إيه في البيت.",
+      "model": "There are three rooms in my flat. The kitchen is small. There is a big window in my room. I can study there.",
+      "rubric": {
+        "minWords": 18,
+        "maxWords": 60,
+        "requiredPhrases": [
+          "there"
+        ],
+        "linkers": [
+          "and",
+          "in",
+          "on"
+        ],
+        "structures": [
+          {
+            "re": "there\\s+(is|are)",
+            "label": "there is/are"
+          },
+          {
+            "re": "\\bin\\b|\\bon\\b",
+            "label": "in / on"
+          }
+        ],
+        "objectiveId": "obj.w3.write"
+      },
+      "checklist": [
+        "كتبت العدد المطلوب من الجمل",
+        "استخدمت قاعدة الأسبوع",
+        "استخدمت رابطين على الأقل",
+        "كل جملة بحرف كبير ونقطة"
+      ],
+      "minWords": 18,
+      "timeWords": [
+        "and",
+        "in",
+        "on"
+      ]
+    },
+    {
+      "stage": "mastery",
+      "title": "اختبار الإتقان",
+      "passMark": 4,
+      "intro": "خمسة أسئلة على حاجة جديدة. محتاج 4 من 5.",
+      "activities": [
+        {
+          "activityId": "w3u6.s8.a1",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w3.words6",
+          "prompt": "ليه",
+          "correctAnswers": [
+            "why"
+          ],
+          "acceptedVariants": [
+            "why",
+            "why"
+          ],
+          "hints": [
+            "عدد الحروف: 3"
+          ],
+          "feedback": {
+            "correct": "why = ليه.",
+            "wrongCategory": {
+              "spelling": "الإملاء: why"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.w3.words6"
+          ]
+        },
+        {
+          "activityId": "w3u6.s8.a2",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w3.words6",
+          "prompt": "إزاي",
+          "correctAnswers": [
+            "how"
+          ],
+          "acceptedVariants": [
+            "how",
+            "how"
+          ],
+          "hints": [
+            "عدد الحروف: 3"
+          ],
+          "feedback": {
+            "correct": "how = إزاي.",
+            "wrongCategory": {
+              "spelling": "الإملاء: how"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.w3.words6"
+          ]
+        },
+        {
+          "activityId": "w3u6.s8.a3",
+          "activityType": "transform",
+          "skill": "grammar",
+          "objectiveId": "obj.w3.g2",
+          "prompt": "اكتب بالإنجليزي: المفاتيح على الترابيزة.",
+          "correctAnswers": [
+            "The keys are on the table"
+          ],
+          "acceptedVariants": [
+            "The keys are on the table"
+          ],
+          "hints": [
+            "on للسطح"
+          ],
+          "feedback": {
+            "correct": "صح: The keys are on the table.",
+            "wrongCategory": {
+              "preposition": "on للسطح."
+            }
+          },
+          "errorCategories": [
+            "preposition",
+            "agreement"
+          ],
+          "masteryTargets": [
+            "obj.w3.g2"
+          ]
+        },
+        {
+          "activityId": "w3u6.s8.a4",
+          "activityType": "pick",
+          "skill": "grammar",
+          "objectiveId": "obj.w3.g2",
+          "prompt": "إيه السؤال الصح عن المكان؟",
+          "options": [
+            "Where is the bank?",
+            "What is the bank?",
+            "Who is the bank?"
+          ],
+          "correctAnswers": [
+            "Where is the bank?"
+          ],
+          "hints": [],
+          "feedback": {
+            "correct": "صح.",
+            "wrongCategory": {
+              "meaning": "السؤال عن المكان بـ Where."
+            }
+          },
+          "errorCategories": [
+            "meaning"
+          ],
+          "masteryTargets": []
+        },
+        {
+          "activityId": "w3u6.s8.a5",
+          "activityType": "build",
+          "skill": "grammar",
+          "objectiveId": "obj.w3.g2",
+          "prompt": "ركّب الجملة: How do you go to work?",
+          "tiles": [
+            "How",
+            "do",
+            "you",
+            "go",
+            "to",
+            "work",
+            "kitchen",
+            "when"
+          ],
+          "correctAnswers": [
+            "How do you go to work?"
+          ],
+          "acceptedVariants": [
+            "How do you go to work?"
+          ],
+          "hints": [
+            "ابدأ بالفاعل"
+          ],
+          "feedback": {
+            "correct": "صح.",
+            "wrongCategory": {
+              "word-order": "الترتيب: الفاعل ثم الفعل ثم الباقي."
+            }
+          },
+          "errorCategories": [
+            "word-order"
+          ],
+          "masteryTargets": []
+        }
+      ]
+    }
+  ],
+  "review": {
+    "wordIds": [
+      "when",
+      "what",
+      "who",
+      "why",
+      "how"
+    ],
+    "objectiveOffsets": {
+      "obj.w3.g2": [
+        1,
+        3,
+        7
+      ],
+      "obj.w3.write": [
+        2,
+        7,
+        14
+      ],
+      "obj.w3.words6": [
+        1,
+        3,
+        7
+      ]
+    }
+  }
+}

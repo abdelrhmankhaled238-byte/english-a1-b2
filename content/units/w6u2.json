@@ -1,0 +1,612 @@
+{
+  "unitId": "w6u2",
+  "contentVersion": 1,
+  "reviewStatus": "needs-human-review",
+  "level": "A2",
+  "week": 6,
+  "day": 2,
+  "title": "الشغل والدراسة والخطط · يوم 2",
+  "communicativeObjective": "تستخدم المضارع التام (Present Perfect) في الكلام عن المضارع التام، المستقبل، الشغل والدراسة",
+  "learningObjectives": [
+    {
+      "id": "obj.w6.g1",
+      "ar": "المضارع التام (Present Perfect)",
+      "skill": "grammar"
+    },
+    {
+      "id": "obj.w6.g2",
+      "ar": "المستقبل: will و going to والمضارع المستمر",
+      "skill": "grammar"
+    },
+    {
+      "id": "obj.w6.words2",
+      "ar": "كلمات اليوم 2 في الأسبوع 6",
+      "skill": "vocab"
+    },
+    {
+      "id": "obj.w6.write",
+      "ar": "كتابة فقرة قصيرة على هدف الأسبوع",
+      "skill": "writing"
+    }
+  ],
+  "prerequisiteIds": [],
+  "targetVocabularyIds": [
+    "report",
+    "email",
+    "interview",
+    "experience",
+    "apply",
+    "university"
+  ],
+  "targetGrammarIds": [
+    "obj.w6.g1"
+  ],
+  "skillTargets": {
+    "vocab": 4,
+    "grammar": 3,
+    "listening": 1,
+    "speaking": 1,
+    "writing": 1
+  },
+  "estimatedMinutes": 15,
+  "stages": [
+    {
+      "stage": "retrieval",
+      "title": "استرجاع",
+      "activities": [
+        {
+          "activityId": "w6u2.s1.a1",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w6.words2",
+          "prompt": "وظيفة",
+          "correctAnswers": [
+            "job"
+          ],
+          "acceptedVariants": [
+            "job",
+            "job"
+          ],
+          "hints": [
+            "من كلمات امبارح: بتبدأ بـ j"
+          ],
+          "feedback": {
+            "correct": "job = وظيفة.",
+            "wrongCategory": {
+              "spelling": "الإملاء: job"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": []
+        },
+        {
+          "activityId": "w6u2.s1.a2",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w6.words2",
+          "prompt": "شركة",
+          "correctAnswers": [
+            "company"
+          ],
+          "acceptedVariants": [
+            "company",
+            "company"
+          ],
+          "hints": [
+            "من كلمات امبارح: بتبدأ بـ c"
+          ],
+          "feedback": {
+            "correct": "company = شركة.",
+            "wrongCategory": {
+              "spelling": "الإملاء: company"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": []
+        }
+      ]
+    },
+    {
+      "stage": "input",
+      "title": "المدخل",
+      "intro": "جمل النهارده بصوتها. اسمع كل واحدة واقرا معناها.",
+      "items": [
+        {
+          "en": "I must finish the report today.",
+          "ar": "تقرير",
+          "word": "report"
+        },
+        {
+          "en": "I sent you an email yesterday.",
+          "ar": "إيميل",
+          "word": "email"
+        },
+        {
+          "en": "She has a job interview tomorrow.",
+          "ar": "مقابلة شغل",
+          "word": "interview"
+        },
+        {
+          "en": "He has five years of experience.",
+          "ar": "خبرة",
+          "word": "experience"
+        },
+        {
+          "en": "I applied for a job last week.",
+          "ar": "يقدّم على",
+          "word": "apply"
+        },
+        {
+          "en": "My sister studies at the university.",
+          "ar": "جامعة",
+          "word": "university"
+        }
+      ]
+    },
+    {
+      "stage": "noticing",
+      "title": "لاحظ",
+      "notes": [
+        {
+          "id": "note.w6.perfect",
+          "title": "المضارع التام",
+          "rule": "have / has + التصريف التالت لحاجة بدأت في الماضي وليها علاقة بالحاضر: I have lived here for ten years. Have you ever been to Alexandria?",
+          "pair": [
+            {
+              "en": "I have lived here for ten years.",
+              "ar": "عايش هنا عشر سنين."
+            },
+            {
+              "en": "She has finished her work.",
+              "ar": "هي خلصت شغلها."
+            }
+          ],
+          "arabic": "«عايش هنا من عشر سنين» = have lived، و«خلّص» = has finished.",
+          "error": "الغلط الشائع: I have live here — الصح have lived."
+        },
+        {
+          "id": "note.w6.future",
+          "title": "المستقبل: will و going to",
+          "rule": "will للقرار في اللحظة والتوقع، و going to للخطة اللي اتقررت قبل كده. والمضارع المستمر للمواعيد: I am meeting him at six.",
+          "pair": [
+            {
+              "en": "I am going to study English every day.",
+              "ar": "هذاكر إنجليزي كل يوم."
+            },
+            {
+              "en": "I will call you tonight.",
+              "ar": "هكلمك الليلة."
+            }
+          ],
+          "arabic": "«هعمل» في المصري = will أو going to حسب إذا كانت خطة ولا قرار لحظي.",
+          "error": "الغلط الشائع: I will going to study — اختار واحد."
+        }
+      ]
+    },
+    {
+      "stage": "guided",
+      "title": "تمرين موجّه",
+      "activities": [
+        {
+          "activityId": "w6u2.s4.a1",
+          "activityType": "transform",
+          "skill": "grammar",
+          "objectiveId": "obj.w6.g1",
+          "prompt": "اكتب بالإنجليزي: هو خلّص شغله.",
+          "correctAnswers": [
+            "He has finished his work"
+          ],
+          "acceptedVariants": [
+            "He has finished his work"
+          ],
+          "hints": [
+            "has + finished"
+          ],
+          "feedback": {
+            "correct": "صح: He has finished his work.",
+            "wrongCategory": {
+              "verb-form": "has finished."
+            }
+          },
+          "errorCategories": [
+            "verb-form",
+            "word-order"
+          ],
+          "masteryTargets": [
+            "obj.w6.g1"
+          ]
+        },
+        {
+          "activityId": "w6u2.s4.a2",
+          "activityType": "build",
+          "skill": "grammar",
+          "objectiveId": "obj.w6.g1",
+          "prompt": "ركّب الجملة: I sent you an email yesterday.",
+          "tiles": [
+            "I",
+            "sent",
+            "you",
+            "an",
+            "email",
+            "yesterday",
+            "decide",
+            "pass"
+          ],
+          "correctAnswers": [
+            "I sent you an email yesterday"
+          ],
+          "acceptedVariants": [
+            "I sent you an email yesterday.",
+            "i sent you an email yesterday"
+          ],
+          "hints": [
+            "اقرا كلمات اليوم وابدأ بالفاعل"
+          ],
+          "feedback": {
+            "correct": "صح.",
+            "wrongCategory": {
+              "word-order": "الترتيب: الفاعل، بعدين الفعل، بعدين الباقي."
+            }
+          },
+          "errorCategories": [
+            "word-order"
+          ],
+          "masteryTargets": []
+        }
+      ]
+    },
+    {
+      "stage": "retrieval2",
+      "title": "استرجاع نشط",
+      "intro": "من غير اختيارات. اكتب من دماغك.",
+      "activities": [
+        {
+          "activityId": "w6u2.s5.a1",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w6.words2",
+          "prompt": "تقرير",
+          "correctAnswers": [
+            "report"
+          ],
+          "acceptedVariants": [
+            "report",
+            "report"
+          ],
+          "hints": [
+            "بتبدأ بـ r"
+          ],
+          "feedback": {
+            "correct": "report = تقرير.",
+            "wrongCategory": {
+              "spelling": "الإملاء: report"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.w6.words2"
+          ]
+        },
+        {
+          "activityId": "w6u2.s5.a2",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w6.words2",
+          "prompt": "إيميل",
+          "correctAnswers": [
+            "email"
+          ],
+          "acceptedVariants": [
+            "email",
+            "email"
+          ],
+          "hints": [
+            "بتبدأ بـ e"
+          ],
+          "feedback": {
+            "correct": "email = إيميل.",
+            "wrongCategory": {
+              "spelling": "الإملاء: email"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.w6.words2"
+          ]
+        },
+        {
+          "activityId": "w6u2.s5.a3",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w6.words2",
+          "prompt": "مقابلة شغل",
+          "correctAnswers": [
+            "interview"
+          ],
+          "acceptedVariants": [
+            "interview",
+            "interview"
+          ],
+          "hints": [
+            "بتبدأ بـ i"
+          ],
+          "feedback": {
+            "correct": "interview = مقابلة شغل.",
+            "wrongCategory": {
+              "spelling": "الإملاء: interview"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.w6.words2"
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "discuss",
+      "title": "مناقشة",
+      "intro": "قولها بصوت عالي، وبعدين اكتبها. مفيش درجة هنا.",
+      "prompts": [
+        {
+          "q": "What are you going to do next month?",
+          "ar": "هتعمل إيه الشهر الجاي؟",
+          "starters": [
+            "I am going to",
+            "I will"
+          ]
+        },
+        {
+          "q": "Have you ever worked or studied abroad?",
+          "ar": "اشتغلت أو درست برة قبل كده؟",
+          "starters": [
+            "I have",
+            "I have never"
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "independent",
+      "title": "استخدم لوحدك",
+      "prompt": "اكتب 4 جمل عن خطتك للدراسة: إيه اللي عملته لحد دلوقتي، وإيه اللي جاي.",
+      "model": "I have studied English for three months. I have learned about four hundred words. I am going to finish the A1 level next month. I will practise speaking every week.",
+      "rubric": {
+        "minWords": 25,
+        "maxWords": 70,
+        "requiredPhrases": [
+          "have"
+        ],
+        "linkers": [
+          "and",
+          "next",
+          "every"
+        ],
+        "structures": [
+          {
+            "re": "have\\s+\\w+",
+            "label": "have + تصريف"
+          },
+          {
+            "re": "going\\s+to|will",
+            "label": "مستقبل"
+          }
+        ],
+        "objectiveId": "obj.w6.write"
+      },
+      "checklist": [
+        "كتبت العدد المطلوب من الجمل",
+        "استخدمت قاعدة الأسبوع",
+        "استخدمت رابطين على الأقل",
+        "كل جملة بحرف كبير ونقطة"
+      ],
+      "minWords": 25,
+      "timeWords": [
+        "and",
+        "next",
+        "every"
+      ]
+    },
+    {
+      "stage": "mastery",
+      "title": "اختبار الإتقان",
+      "passMark": 4,
+      "intro": "خمسة أسئلة على حاجة جديدة. محتاج 4 من 5.",
+      "activities": [
+        {
+          "activityId": "w6u2.s8.a1",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w6.words2",
+          "prompt": "يقدّم على",
+          "correctAnswers": [
+            "apply"
+          ],
+          "acceptedVariants": [
+            "apply",
+            "apply"
+          ],
+          "hints": [
+            "عدد الحروف: 5"
+          ],
+          "feedback": {
+            "correct": "apply = يقدّم على.",
+            "wrongCategory": {
+              "spelling": "الإملاء: apply"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.w6.words2"
+          ]
+        },
+        {
+          "activityId": "w6u2.s8.a2",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w6.words2",
+          "prompt": "جامعة",
+          "correctAnswers": [
+            "university"
+          ],
+          "acceptedVariants": [
+            "university",
+            "university"
+          ],
+          "hints": [
+            "عدد الحروف: 10"
+          ],
+          "feedback": {
+            "correct": "university = جامعة.",
+            "wrongCategory": {
+              "spelling": "الإملاء: university"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.w6.words2"
+          ]
+        },
+        {
+          "activityId": "w6u2.s8.a3",
+          "activityType": "transform",
+          "skill": "grammar",
+          "objectiveId": "obj.w6.g1",
+          "prompt": "اكتب بالإنجليزي: هكلمك الليلة.",
+          "correctAnswers": [
+            "I will call you tonight"
+          ],
+          "acceptedVariants": [
+            "I will call you tonight"
+          ],
+          "hints": [
+            "will + الفعل"
+          ],
+          "feedback": {
+            "correct": "صح: I will call you tonight.",
+            "wrongCategory": {
+              "verb-form": "will + call."
+            }
+          },
+          "errorCategories": [
+            "verb-form",
+            "word-order"
+          ],
+          "masteryTargets": [
+            "obj.w6.g1"
+          ]
+        },
+        {
+          "activityId": "w6u2.s8.a4",
+          "activityType": "pick",
+          "skill": "grammar",
+          "objectiveId": "obj.w6.g1",
+          "prompt": "إيه الصح للخطة؟",
+          "options": [
+            "We are going to travel in July.",
+            "We will going to travel in July.",
+            "We are go to travel in July."
+          ],
+          "correctAnswers": [
+            "We are going to travel in July."
+          ],
+          "hints": [],
+          "feedback": {
+            "correct": "صح.",
+            "wrongCategory": {
+              "verb-form": "الخطة: are going to + الفعل."
+            }
+          },
+          "errorCategories": [
+            "verb-form"
+          ],
+          "masteryTargets": []
+        },
+        {
+          "activityId": "w6u2.s8.a5",
+          "activityType": "build",
+          "skill": "grammar",
+          "objectiveId": "obj.w6.g1",
+          "prompt": "ركّب الجملة: My sister studies at the university.",
+          "tiles": [
+            "My",
+            "sister",
+            "studies",
+            "at",
+            "the",
+            "university",
+            "exam",
+            "interview"
+          ],
+          "correctAnswers": [
+            "My sister studies at the university"
+          ],
+          "acceptedVariants": [
+            "My sister studies at the university."
+          ],
+          "hints": [
+            "ابدأ بالفاعل"
+          ],
+          "feedback": {
+            "correct": "صح.",
+            "wrongCategory": {
+              "word-order": "الترتيب: الفاعل ثم الفعل ثم الباقي."
+            }
+          },
+          "errorCategories": [
+            "word-order"
+          ],
+          "masteryTargets": []
+        }
+      ]
+    }
+  ],
+  "review": {
+    "wordIds": [
+      "report",
+      "email",
+      "interview",
+      "experience",
+      "apply",
+      "university"
+    ],
+    "objectiveOffsets": {
+      "obj.w6.g1": [
+        1,
+        3,
+        7
+      ],
+      "obj.w6.write": [
+        2,
+        7,
+        14
+      ],
+      "obj.w6.words2": [
+        1,
+        3,
+        7
+      ]
+    }
+  }
+}

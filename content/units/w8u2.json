@@ -1,0 +1,611 @@
+{
+  "unitId": "w8u2",
+  "contentVersion": 1,
+  "reviewStatus": "needs-human-review",
+  "level": "B1",
+  "week": 8,
+  "day": 2,
+  "title": "الإعلام والمجتمع · يوم 2",
+  "communicativeObjective": "تستخدم المبني للمجهول (Passive Voice) في الكلام عن المبني للمجهول، الشرط الثاني، الأخبار والمجتمع",
+  "learningObjectives": [
+    {
+      "id": "obj.w8.g1",
+      "ar": "المبني للمجهول (Passive Voice)",
+      "skill": "grammar"
+    },
+    {
+      "id": "obj.w8.g2",
+      "ar": "الشرط الثاني (Second Conditional)",
+      "skill": "grammar"
+    },
+    {
+      "id": "obj.w8.words2",
+      "ar": "كلمات اليوم 2 في الأسبوع 8",
+      "skill": "vocab"
+    },
+    {
+      "id": "obj.w8.write",
+      "ar": "كتابة فقرة قصيرة على هدف الأسبوع",
+      "skill": "writing"
+    }
+  ],
+  "prerequisiteIds": [],
+  "targetVocabularyIds": [
+    "programme",
+    "series",
+    "documentary",
+    "advertisement",
+    "social media",
+    "influence"
+  ],
+  "targetGrammarIds": [
+    "obj.w8.g1"
+  ],
+  "skillTargets": {
+    "vocab": 4,
+    "grammar": 3,
+    "listening": 1,
+    "speaking": 1,
+    "writing": 1
+  },
+  "estimatedMinutes": 15,
+  "stages": [
+    {
+      "stage": "retrieval",
+      "title": "استرجاع",
+      "activities": [
+        {
+          "activityId": "w8u2.s1.a1",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w8.words2",
+          "prompt": "أخبار",
+          "correctAnswers": [
+            "news"
+          ],
+          "acceptedVariants": [
+            "news",
+            "news"
+          ],
+          "hints": [
+            "من كلمات امبارح: بتبدأ بـ n"
+          ],
+          "feedback": {
+            "correct": "news = أخبار.",
+            "wrongCategory": {
+              "spelling": "الإملاء: news"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": []
+        },
+        {
+          "activityId": "w8u2.s1.a2",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w8.words2",
+          "prompt": "جريدة",
+          "correctAnswers": [
+            "newspaper"
+          ],
+          "acceptedVariants": [
+            "newspaper",
+            "newspaper"
+          ],
+          "hints": [
+            "من كلمات امبارح: بتبدأ بـ n"
+          ],
+          "feedback": {
+            "correct": "newspaper = جريدة.",
+            "wrongCategory": {
+              "spelling": "الإملاء: newspaper"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": []
+        }
+      ]
+    },
+    {
+      "stage": "input",
+      "title": "المدخل",
+      "intro": "جمل النهارده بصوتها. اسمع كل واحدة واقرا معناها.",
+      "items": [
+        {
+          "en": "My favourite programme starts at nine.",
+          "ar": "برنامج",
+          "word": "programme"
+        },
+        {
+          "en": "We watched a new series last week.",
+          "ar": "مسلسل",
+          "word": "series"
+        },
+        {
+          "en": "The documentary is about the Nile.",
+          "ar": "فيلم وثائقي",
+          "word": "documentary"
+        },
+        {
+          "en": "I saw an advertisement for a new phone.",
+          "ar": "إعلان",
+          "word": "advertisement"
+        },
+        {
+          "en": "Many teenagers spend hours on social media.",
+          "ar": "مواقع التواصل",
+          "word": "social media"
+        },
+        {
+          "en": "Media can influence people's opinions.",
+          "ar": "تأثير / يؤثر",
+          "word": "influence"
+        }
+      ]
+    },
+    {
+      "stage": "noticing",
+      "title": "لاحظ",
+      "notes": [
+        {
+          "id": "note.w8.passive",
+          "title": "المبني للمجهول",
+          "rule": "be + التصريف التالت: The bridge was built in 2010. بنستخدمه لما الفاعل مش مهم أو مش معروف.",
+          "pair": [
+            {
+              "en": "The bridge was built in 2010.",
+              "ar": "الكوبري اتبنى سنة 2010."
+            },
+            {
+              "en": "The news was reported yesterday.",
+              "ar": "الخبر اتقال امبارح."
+            }
+          ],
+          "arabic": "«اتبنى» و«اتقال» في المصري = was / were + التصريف التالت.",
+          "error": "الغلط الشائع: The bridge built in 2010 — ناقص was."
+        },
+        {
+          "id": "note.w8.cond2",
+          "title": "الشرط الثاني",
+          "rule": "If + ماضي بسيط، والنتيجة would + الفعل: If I were you, I would study more. بنستخدمه لحاجة خيالية أو غير واقعية دلوقتي.",
+          "pair": [
+            {
+              "en": "If I were you, I would study more.",
+              "ar": "لو كنت مكانك، كنت ذاكرت أكتر."
+            },
+            {
+              "en": "What would you do if you won?",
+              "ar": "هتعمل إيه لو كسبت؟"
+            }
+          ],
+          "arabic": "«لو كنت مكانك» = If I were you.",
+          "error": "الغلط الشائع: If I was you — في النصيحة بنقول were."
+        }
+      ]
+    },
+    {
+      "stage": "guided",
+      "title": "تمرين موجّه",
+      "activities": [
+        {
+          "activityId": "w8u2.s4.a1",
+          "activityType": "transform",
+          "skill": "grammar",
+          "objectiveId": "obj.w8.g1",
+          "prompt": "اكتب بالإنجليزي: لو كنت مكانك، كنت ذاكرت أكتر.",
+          "correctAnswers": [
+            "If I were you, I would study more"
+          ],
+          "acceptedVariants": [
+            "If I were you, I would study more"
+          ],
+          "hints": [
+            "If I were you"
+          ],
+          "feedback": {
+            "correct": "صح: If I were you, I would study more.",
+            "wrongCategory": {
+              "verb-form": "الشرط التاني: were + would."
+            }
+          },
+          "errorCategories": [
+            "verb-form",
+            "word-order"
+          ],
+          "masteryTargets": [
+            "obj.w8.g1"
+          ]
+        },
+        {
+          "activityId": "w8u2.s4.a2",
+          "activityType": "build",
+          "skill": "grammar",
+          "objectiveId": "obj.w8.g1",
+          "prompt": "ركّب الجملة: We watched a new series last week.",
+          "tiles": [
+            "We",
+            "watched",
+            "a",
+            "new",
+            "series",
+            "last",
+            "week",
+            "journalist",
+            "unemployed"
+          ],
+          "correctAnswers": [
+            "We watched a new series last week"
+          ],
+          "acceptedVariants": [
+            "We watched a new series last week.",
+            "we watched a new series last week"
+          ],
+          "hints": [
+            "اقرا كلمات اليوم وابدأ بالفاعل"
+          ],
+          "feedback": {
+            "correct": "صح.",
+            "wrongCategory": {
+              "word-order": "الترتيب: الفاعل، بعدين الفعل، بعدين الباقي."
+            }
+          },
+          "errorCategories": [
+            "word-order"
+          ],
+          "masteryTargets": []
+        }
+      ]
+    },
+    {
+      "stage": "retrieval2",
+      "title": "استرجاع نشط",
+      "intro": "من غير اختيارات. اكتب من دماغك.",
+      "activities": [
+        {
+          "activityId": "w8u2.s5.a1",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w8.words2",
+          "prompt": "برنامج",
+          "correctAnswers": [
+            "programme"
+          ],
+          "acceptedVariants": [
+            "programme",
+            "programme"
+          ],
+          "hints": [
+            "بتبدأ بـ p"
+          ],
+          "feedback": {
+            "correct": "programme = برنامج.",
+            "wrongCategory": {
+              "spelling": "الإملاء: programme"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.w8.words2"
+          ]
+        },
+        {
+          "activityId": "w8u2.s5.a2",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w8.words2",
+          "prompt": "مسلسل",
+          "correctAnswers": [
+            "series"
+          ],
+          "acceptedVariants": [
+            "series",
+            "series"
+          ],
+          "hints": [
+            "بتبدأ بـ s"
+          ],
+          "feedback": {
+            "correct": "series = مسلسل.",
+            "wrongCategory": {
+              "spelling": "الإملاء: series"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.w8.words2"
+          ]
+        },
+        {
+          "activityId": "w8u2.s5.a3",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w8.words2",
+          "prompt": "فيلم وثائقي",
+          "correctAnswers": [
+            "documentary"
+          ],
+          "acceptedVariants": [
+            "documentary",
+            "documentary"
+          ],
+          "hints": [
+            "بتبدأ بـ d"
+          ],
+          "feedback": {
+            "correct": "documentary = فيلم وثائقي.",
+            "wrongCategory": {
+              "spelling": "الإملاء: documentary"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.w8.words2"
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "discuss",
+      "title": "مناقشة",
+      "intro": "قولها بصوت عالي، وبعدين اكتبها. مفيش درجة هنا.",
+      "prompts": [
+        {
+          "q": "What would you change about your city if you could?",
+          "ar": "هتغير إيه في مدينتك لو تقدر؟",
+          "starters": [
+            "If I could, I would",
+            "I think"
+          ]
+        },
+        {
+          "q": "Who is the most important person in the news for you?",
+          "ar": "مين أهم شخص في الأخبار بالنسبالك؟",
+          "starters": [
+            "The person who",
+            "I follow"
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "independent",
+      "title": "استخدم لوحدك",
+      "prompt": "اكتب 4 جمل: لو كنت مسؤول عن مدينتك، هتغير إيه وليه.",
+      "model": "If I were in charge, I would build more parks. I would also make the buses cheaper. If the streets were cleaner, people would walk more. I think these changes would help everyone.",
+      "rubric": {
+        "minWords": 25,
+        "maxWords": 75,
+        "requiredPhrases": [
+          "would"
+        ],
+        "linkers": [
+          "if",
+          "and",
+          "because"
+        ],
+        "structures": [
+          {
+            "re": "\\bwould\\b",
+            "label": "would"
+          },
+          {
+            "re": "\\bif\\b",
+            "label": "شرط"
+          }
+        ],
+        "objectiveId": "obj.w8.write"
+      },
+      "checklist": [
+        "كتبت العدد المطلوب من الجمل",
+        "استخدمت قاعدة الأسبوع",
+        "استخدمت رابطين على الأقل",
+        "كل جملة بحرف كبير ونقطة"
+      ],
+      "minWords": 25,
+      "timeWords": [
+        "if",
+        "and",
+        "because"
+      ]
+    },
+    {
+      "stage": "mastery",
+      "title": "اختبار الإتقان",
+      "passMark": 4,
+      "intro": "خمسة أسئلة على حاجة جديدة. محتاج 4 من 5.",
+      "activities": [
+        {
+          "activityId": "w8u2.s8.a1",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w8.words2",
+          "prompt": "مواقع التواصل",
+          "correctAnswers": [
+            "social media"
+          ],
+          "acceptedVariants": [
+            "social media",
+            "social media"
+          ],
+          "hints": [
+            "عدد الحروف: 12"
+          ],
+          "feedback": {
+            "correct": "social media = مواقع التواصل.",
+            "wrongCategory": {
+              "spelling": "الإملاء: social media"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.w8.words2"
+          ]
+        },
+        {
+          "activityId": "w8u2.s8.a2",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w8.words2",
+          "prompt": "تأثير / يؤثر",
+          "correctAnswers": [
+            "influence"
+          ],
+          "acceptedVariants": [
+            "influence",
+            "influence"
+          ],
+          "hints": [
+            "عدد الحروف: 9"
+          ],
+          "feedback": {
+            "correct": "influence = تأثير / يؤثر.",
+            "wrongCategory": {
+              "spelling": "الإملاء: influence"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.w8.words2"
+          ]
+        },
+        {
+          "activityId": "w8u2.s8.a3",
+          "activityType": "transform",
+          "skill": "grammar",
+          "objectiveId": "obj.w8.g1",
+          "prompt": "كمّل: If I ___ (have) more time, I would read more.",
+          "correctAnswers": [
+            "had"
+          ],
+          "acceptedVariants": [
+            "had"
+          ],
+          "hints": [
+            "if + ماضي"
+          ],
+          "feedback": {
+            "correct": "صح: had.",
+            "wrongCategory": {
+              "verb-form": "الشرط التاني: had + would."
+            }
+          },
+          "errorCategories": [
+            "verb-form"
+          ],
+          "masteryTargets": [
+            "obj.w8.g1"
+          ]
+        },
+        {
+          "activityId": "w8u2.s8.a4",
+          "activityType": "pick",
+          "skill": "grammar",
+          "objectiveId": "obj.w8.g1",
+          "prompt": "إيه الصح؟",
+          "options": [
+            "If I won the lottery, I would travel.",
+            "If I win the lottery, I would travel.",
+            "If I would win the lottery, I travel."
+          ],
+          "correctAnswers": [
+            "If I won the lottery, I would travel."
+          ],
+          "hints": [],
+          "feedback": {
+            "correct": "صح.",
+            "wrongCategory": {
+              "verb-form": "if + ماضي + would."
+            }
+          },
+          "errorCategories": [
+            "verb-form"
+          ],
+          "masteryTargets": []
+        },
+        {
+          "activityId": "w8u2.s8.a5",
+          "activityType": "build",
+          "skill": "grammar",
+          "objectiveId": "obj.w8.g1",
+          "prompt": "ركّب الجملة: Media can influence people's opinions.",
+          "tiles": [
+            "Media",
+            "can",
+            "influence",
+            "people's",
+            "opinions",
+            "report",
+            "rich"
+          ],
+          "correctAnswers": [
+            "Media can influence people's opinions"
+          ],
+          "acceptedVariants": [
+            "Media can influence people's opinions."
+          ],
+          "hints": [
+            "ابدأ بالفاعل"
+          ],
+          "feedback": {
+            "correct": "صح.",
+            "wrongCategory": {
+              "word-order": "الترتيب: الفاعل ثم الفعل ثم الباقي."
+            }
+          },
+          "errorCategories": [
+            "word-order"
+          ],
+          "masteryTargets": []
+        }
+      ]
+    }
+  ],
+  "review": {
+    "wordIds": [
+      "programme",
+      "series",
+      "documentary",
+      "advertisement",
+      "social media",
+      "influence"
+    ],
+    "objectiveOffsets": {
+      "obj.w8.g1": [
+        1,
+        3,
+        7
+      ],
+      "obj.w8.write": [
+        2,
+        7,
+        14
+      ],
+      "obj.w8.words2": [
+        1,
+        3,
+        7
+      ]
+    }
+  }
+}

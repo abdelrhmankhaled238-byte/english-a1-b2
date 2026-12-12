@@ -1,0 +1,573 @@
+{
+  "unitId": "w2u1",
+  "contentVersion": 1,
+  "reviewStatus": "needs-human-review",
+  "level": "A1",
+  "week": 2,
+  "day": 1,
+  "title": "الروتين اليومي والأكل · يوم 1",
+  "communicativeObjective": "تستخدم المضارع البسيط: الإثبات في الكلام عن المضارع البسيط، have / has، أكل وشرب وروتين",
+  "learningObjectives": [
+    {
+      "id": "obj.w2.g1",
+      "ar": "المضارع البسيط: الإثبات",
+      "skill": "grammar"
+    },
+    {
+      "id": "obj.w2.g2",
+      "ar": "المضارع البسيط: النفي والسؤال",
+      "skill": "grammar"
+    },
+    {
+      "id": "obj.w2.words1",
+      "ar": "كلمات اليوم 1 في الأسبوع 2",
+      "skill": "vocab"
+    },
+    {
+      "id": "obj.w2.write",
+      "ar": "كتابة فقرة قصيرة على هدف الأسبوع",
+      "skill": "writing"
+    }
+  ],
+  "prerequisiteIds": [],
+  "targetVocabularyIds": [
+    "wake up",
+    "breakfast",
+    "lunch",
+    "dinner",
+    "bread",
+    "rice"
+  ],
+  "targetGrammarIds": [
+    "obj.w2.g1"
+  ],
+  "skillTargets": {
+    "vocab": 4,
+    "grammar": 3,
+    "listening": 1,
+    "speaking": 1,
+    "writing": 1
+  },
+  "estimatedMinutes": 15,
+  "stages": [
+    {
+      "stage": "situation",
+      "title": "الموقف",
+      "scene": "المضارع البسيط، have / has، أكل وشرب وروتين",
+      "lines": [
+        {
+          "en": "I wake up at seven every day.",
+          "ar": ""
+        },
+        {
+          "en": "I usually have breakfast at home.",
+          "ar": ""
+        },
+        {
+          "en": "I study English in the evening.",
+          "ar": ""
+        }
+      ],
+      "activities": []
+    },
+    {
+      "stage": "input",
+      "title": "المدخل",
+      "intro": "جمل النهارده بصوتها. اسمع كل واحدة واقرا معناها.",
+      "items": [
+        {
+          "en": "I wake up at seven every day.",
+          "ar": "يصحى",
+          "word": "wake up"
+        },
+        {
+          "en": "We have breakfast at eight.",
+          "ar": "فطار",
+          "word": "breakfast"
+        },
+        {
+          "en": "She eats lunch at school.",
+          "ar": "غدا",
+          "word": "lunch"
+        },
+        {
+          "en": "My family has dinner together.",
+          "ar": "عشا",
+          "word": "dinner"
+        },
+        {
+          "en": "I buy fresh bread every morning.",
+          "ar": "عيش",
+          "word": "bread"
+        },
+        {
+          "en": "We eat rice with chicken.",
+          "ar": "رز",
+          "word": "rice"
+        }
+      ]
+    },
+    {
+      "stage": "noticing",
+      "title": "لاحظ",
+      "notes": [
+        {
+          "id": "note.w2.present",
+          "title": "المضارع البسيط: الإثبات",
+          "rule": "مع I / you / we / they الفعل زي ما هو (I eat), ومع he / she / it بنزود s أو es (she eats, he goes).",
+          "pair": [
+            {
+              "en": "I have breakfast at seven.",
+              "ar": "بفطر الساعة سبعة."
+            },
+            {
+              "en": "She has lunch at two.",
+              "ar": "هي بتتغدى الساعة اتنين."
+            }
+          ],
+          "arabic": "«بفطر» فعل واحد في المصري لكل الضمائر؛ في الإنجليزي he/she بياخدوا s.",
+          "error": "الغلط الشائع: She eat — الصح She eats."
+        },
+        {
+          "id": "note.w2.negq",
+          "title": "النفي والسؤال: don't / doesn't",
+          "rule": "النفي: I don't eat meat / she doesn't eat meat. السؤال: Do you eat meat? / Does she eat meat? والفعل بعدها بيرجع للمصدر.",
+          "pair": [
+            {
+              "en": "I don't drink coffee.",
+              "ar": "مش بشرب قهوة."
+            },
+            {
+              "en": "Does he work here?",
+              "ar": "هو بيشتغل هنا؟"
+            }
+          ],
+          "arabic": "«مش بشرب» = don't + الفعل، و«بتشرب؟» = Do you + الفعل.",
+          "error": "الغلط الشائع: She doesn't eats — الصح doesn't eat."
+        }
+      ]
+    },
+    {
+      "stage": "guided",
+      "title": "تمرين موجّه",
+      "activities": [
+        {
+          "activityId": "w2u1.s4.a1",
+          "activityType": "transform",
+          "skill": "grammar",
+          "objectiveId": "obj.w2.g1",
+          "prompt": "كمّل: She ___ (have) breakfast at seven.",
+          "correctAnswers": [
+            "has"
+          ],
+          "acceptedVariants": [
+            "has"
+          ],
+          "hints": [
+            "مع she بنزود s"
+          ],
+          "feedback": {
+            "correct": "صح: has.",
+            "wrongCategory": {
+              "verb-form": "مع she الفعل بيبقى has."
+            }
+          },
+          "errorCategories": [
+            "verb-form",
+            "spelling"
+          ],
+          "masteryTargets": [
+            "obj.w2.g1"
+          ]
+        },
+        {
+          "activityId": "w2u1.s4.a2",
+          "activityType": "build",
+          "skill": "grammar",
+          "objectiveId": "obj.w2.g1",
+          "prompt": "ركّب الجملة: I wake up at seven every day.",
+          "tiles": [
+            "I",
+            "wake",
+            "up",
+            "at",
+            "seven",
+            "every",
+            "day",
+            "vegetable",
+            "cook"
+          ],
+          "correctAnswers": [
+            "I wake up at seven every day"
+          ],
+          "acceptedVariants": [
+            "I wake up at seven every day.",
+            "i wake up at seven every day"
+          ],
+          "hints": [
+            "اقرا كلمات اليوم وابدأ بالفاعل"
+          ],
+          "feedback": {
+            "correct": "صح.",
+            "wrongCategory": {
+              "word-order": "الترتيب: الفاعل، بعدين الفعل، بعدين الباقي."
+            }
+          },
+          "errorCategories": [
+            "word-order"
+          ],
+          "masteryTargets": []
+        }
+      ]
+    },
+    {
+      "stage": "retrieval2",
+      "title": "استرجاع نشط",
+      "intro": "من غير اختيارات. اكتب من دماغك.",
+      "activities": [
+        {
+          "activityId": "w2u1.s5.a1",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w2.words1",
+          "prompt": "يصحى",
+          "correctAnswers": [
+            "wake up"
+          ],
+          "acceptedVariants": [
+            "wake up",
+            "wake up"
+          ],
+          "hints": [
+            "بتبدأ بـ w"
+          ],
+          "feedback": {
+            "correct": "wake up = يصحى.",
+            "wrongCategory": {
+              "spelling": "الإملاء: wake up"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.w2.words1"
+          ]
+        },
+        {
+          "activityId": "w2u1.s5.a2",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w2.words1",
+          "prompt": "فطار",
+          "correctAnswers": [
+            "breakfast"
+          ],
+          "acceptedVariants": [
+            "breakfast",
+            "breakfast"
+          ],
+          "hints": [
+            "بتبدأ بـ b"
+          ],
+          "feedback": {
+            "correct": "breakfast = فطار.",
+            "wrongCategory": {
+              "spelling": "الإملاء: breakfast"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.w2.words1"
+          ]
+        },
+        {
+          "activityId": "w2u1.s5.a3",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w2.words1",
+          "prompt": "غدا",
+          "correctAnswers": [
+            "lunch"
+          ],
+          "acceptedVariants": [
+            "lunch",
+            "lunch"
+          ],
+          "hints": [
+            "بتبدأ بـ l"
+          ],
+          "feedback": {
+            "correct": "lunch = غدا.",
+            "wrongCategory": {
+              "spelling": "الإملاء: lunch"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.w2.words1"
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "discuss",
+      "title": "مناقشة",
+      "intro": "قولها بصوت عالي، وبعدين اكتبها. مفيش درجة هنا.",
+      "prompts": [
+        {
+          "q": "What do you eat and drink every day?",
+          "ar": "بتاكل وتشرب إيه كل يوم؟",
+          "starters": [
+            "I usually",
+            "I don't",
+            "Every morning"
+          ]
+        },
+        {
+          "q": "What time do you have breakfast and lunch?",
+          "ar": "بتفطر وتتغدى الساعة كام؟",
+          "starters": [
+            "I have breakfast at",
+            "I have lunch at"
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "independent",
+      "title": "استخدم لوحدك",
+      "prompt": "اكتب 3-4 جمل عن روتينك في الأكل والشرب: بتفطر إمتى، بتاكل إيه، وبتحب تشرب إيه.",
+      "model": "I have breakfast at seven. I usually eat bread and eggs. I don't drink coffee. I like tea with milk.",
+      "rubric": {
+        "minWords": 18,
+        "maxWords": 60,
+        "requiredPhrases": [
+          "i "
+        ],
+        "linkers": [
+          "and",
+          "but",
+          "usually",
+          "every"
+        ],
+        "structures": [
+          {
+            "re": "^i\\s+\\w+",
+            "label": "I + فعل"
+          },
+          {
+            "re": "don't|doesn't",
+            "label": "نفي"
+          }
+        ],
+        "objectiveId": "obj.w2.write"
+      },
+      "checklist": [
+        "كتبت العدد المطلوب من الجمل",
+        "استخدمت قاعدة الأسبوع",
+        "استخدمت رابطين على الأقل",
+        "كل جملة بحرف كبير ونقطة"
+      ],
+      "minWords": 18,
+      "timeWords": [
+        "and",
+        "but",
+        "usually",
+        "every"
+      ]
+    },
+    {
+      "stage": "mastery",
+      "title": "اختبار الإتقان",
+      "passMark": 4,
+      "intro": "خمسة أسئلة على حاجة جديدة. محتاج 4 من 5.",
+      "activities": [
+        {
+          "activityId": "w2u1.s8.a1",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w2.words1",
+          "prompt": "عيش",
+          "correctAnswers": [
+            "bread"
+          ],
+          "acceptedVariants": [
+            "bread",
+            "bread"
+          ],
+          "hints": [
+            "عدد الحروف: 5"
+          ],
+          "feedback": {
+            "correct": "bread = عيش.",
+            "wrongCategory": {
+              "spelling": "الإملاء: bread"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.w2.words1"
+          ]
+        },
+        {
+          "activityId": "w2u1.s8.a2",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w2.words1",
+          "prompt": "رز",
+          "correctAnswers": [
+            "rice"
+          ],
+          "acceptedVariants": [
+            "rice",
+            "rice"
+          ],
+          "hints": [
+            "عدد الحروف: 4"
+          ],
+          "feedback": {
+            "correct": "rice = رز.",
+            "wrongCategory": {
+              "spelling": "الإملاء: rice"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.w2.words1"
+          ]
+        },
+        {
+          "activityId": "w2u1.s8.a3",
+          "activityType": "transform",
+          "skill": "grammar",
+          "objectiveId": "obj.w2.g1",
+          "prompt": "كمّل: He ___ (go) to work at eight.",
+          "correctAnswers": [
+            "goes"
+          ],
+          "acceptedVariants": [
+            "goes"
+          ],
+          "hints": [
+            "مع he بنزود es"
+          ],
+          "feedback": {
+            "correct": "صح: goes.",
+            "wrongCategory": {
+              "verb-form": "مع he الفعل بياخد es: goes."
+            }
+          },
+          "errorCategories": [
+            "verb-form",
+            "spelling"
+          ],
+          "masteryTargets": [
+            "obj.w2.g1"
+          ]
+        },
+        {
+          "activityId": "w2u1.s8.a4",
+          "activityType": "pick",
+          "skill": "grammar",
+          "objectiveId": "obj.w2.g1",
+          "prompt": "إيه الصح؟",
+          "options": [
+            "She has breakfast at seven.",
+            "She have breakfast at seven.",
+            "She haves breakfast at seven."
+          ],
+          "correctAnswers": [
+            "She has breakfast at seven."
+          ],
+          "hints": [],
+          "feedback": {
+            "correct": "صح.",
+            "wrongCategory": {
+              "verb-form": "مع she: has."
+            }
+          },
+          "errorCategories": [
+            "verb-form"
+          ],
+          "masteryTargets": []
+        },
+        {
+          "activityId": "w2u1.s8.a5",
+          "activityType": "build",
+          "skill": "grammar",
+          "objectiveId": "obj.w2.g1",
+          "prompt": "ركّب الجملة: We eat rice with chicken.",
+          "tiles": [
+            "We",
+            "eat",
+            "rice",
+            "with",
+            "chicken",
+            "read",
+            "never"
+          ],
+          "correctAnswers": [
+            "We eat rice with chicken"
+          ],
+          "acceptedVariants": [
+            "We eat rice with chicken."
+          ],
+          "hints": [
+            "ابدأ بالفاعل"
+          ],
+          "feedback": {
+            "correct": "صح.",
+            "wrongCategory": {
+              "word-order": "الترتيب: الفاعل ثم الفعل ثم الباقي."
+            }
+          },
+          "errorCategories": [
+            "word-order"
+          ],
+          "masteryTargets": []
+        }
+      ]
+    }
+  ],
+  "review": {
+    "wordIds": [
+      "wake up",
+      "breakfast",
+      "lunch",
+      "dinner",
+      "bread",
+      "rice"
+    ],
+    "objectiveOffsets": {
+      "obj.w2.g1": [
+        1,
+        3,
+        7
+      ],
+      "obj.w2.write": [
+        2,
+        7,
+        14
+      ],
+      "obj.w2.words1": [
+        1,
+        3,
+        7
+      ]
+    }
+  }
+}

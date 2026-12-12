@@ -1,0 +1,569 @@
+{
+  "unitId": "w7u1",
+  "contentVersion": 1,
+  "reviewStatus": "needs-human-review",
+  "level": "B1",
+  "week": 7,
+  "day": 1,
+  "title": "التكنولوجيا والنصايح والاحتمالات · يوم 1",
+  "communicativeObjective": "تستخدم must / have to / should / might في الكلام عن must / should / have to، الجمل الشرطية الأولى، التكنولوجيا",
+  "learningObjectives": [
+    {
+      "id": "obj.w7.g1",
+      "ar": "must / have to / should / might",
+      "skill": "grammar"
+    },
+    {
+      "id": "obj.w7.g2",
+      "ar": "الشرط الأول وجمل الوقت",
+      "skill": "grammar"
+    },
+    {
+      "id": "obj.w7.words1",
+      "ar": "كلمات اليوم 1 في الأسبوع 7",
+      "skill": "vocab"
+    },
+    {
+      "id": "obj.w7.write",
+      "ar": "كتابة فقرة قصيرة على هدف الأسبوع",
+      "skill": "writing"
+    }
+  ],
+  "prerequisiteIds": [],
+  "targetVocabularyIds": [
+    "device",
+    "screen",
+    "battery",
+    "charge",
+    "download",
+    "install"
+  ],
+  "targetGrammarIds": [
+    "obj.w7.g1"
+  ],
+  "skillTargets": {
+    "vocab": 4,
+    "grammar": 3,
+    "listening": 1,
+    "speaking": 1,
+    "writing": 1
+  },
+  "estimatedMinutes": 15,
+  "stages": [
+    {
+      "stage": "situation",
+      "title": "الموقف",
+      "scene": "must / should / have to، الجمل الشرطية الأولى، التكنولوجيا",
+      "lines": [
+        {
+          "en": "You should check your flight before you leave.",
+          "ar": ""
+        },
+        {
+          "en": "If it rains, we will stay at home.",
+          "ar": ""
+        },
+        {
+          "en": "Call me as soon as you arrive.",
+          "ar": ""
+        }
+      ],
+      "activities": []
+    },
+    {
+      "stage": "input",
+      "title": "المدخل",
+      "intro": "جمل النهارده بصوتها. اسمع كل واحدة واقرا معناها.",
+      "items": [
+        {
+          "en": "I use this device for work.",
+          "ar": "جهاز",
+          "word": "device"
+        },
+        {
+          "en": "The screen of my phone is broken.",
+          "ar": "شاشة",
+          "word": "screen"
+        },
+        {
+          "en": "My battery is almost dead.",
+          "ar": "بطارية",
+          "word": "battery"
+        },
+        {
+          "en": "I need to charge my phone.",
+          "ar": "يشحن",
+          "word": "charge"
+        },
+        {
+          "en": "You can download the app for free.",
+          "ar": "ينزّل",
+          "word": "download"
+        },
+        {
+          "en": "I installed a new program yesterday.",
+          "ar": "يثبّت",
+          "word": "install"
+        }
+      ]
+    },
+    {
+      "stage": "noticing",
+      "title": "لاحظ",
+      "notes": [
+        {
+          "id": "note.w7.modal",
+          "title": "must / have to / should / might",
+          "rule": "must و have to للضرورة، should للنصيحة، might للاحتمال. وكلهم + الفعل في المصدر.",
+          "pair": [
+            {
+              "en": "You should check your flight before you leave.",
+              "ar": "المفروض تراجع رحلتك قبل ما تمشي."
+            },
+            {
+              "en": "It might rain tonight.",
+              "ar": "ممكن تمطر الليلة."
+            }
+          ],
+          "arabic": "«المفروض» = should، و«لازم» = must / have to، و«ممكن» = might.",
+          "error": "الغلط الشائع: You should to check — الصح should check."
+        },
+        {
+          "id": "note.w7.cond1",
+          "title": "الشرط الأول وجمل الوقت",
+          "rule": "If + مضارع بسيط، والنتيجة will + الفعل: If it rains, we will stay at home. وجمل الوقت: when / as soon as / before + مضارع.",
+          "pair": [
+            {
+              "en": "If it rains, we will stay at home.",
+              "ar": "لو مطرت، هنقعد في البيت."
+            },
+            {
+              "en": "Call me as soon as you arrive.",
+              "ar": "كلمني أول ما توصل."
+            }
+          ],
+          "arabic": "«لو … هن» = if + مضارع، وبعدها will.",
+          "error": "الغلط الشائع: If it will rain — الصح If it rains."
+        }
+      ]
+    },
+    {
+      "stage": "guided",
+      "title": "تمرين موجّه",
+      "activities": [
+        {
+          "activityId": "w7u1.s4.a1",
+          "activityType": "transform",
+          "skill": "grammar",
+          "objectiveId": "obj.w7.g1",
+          "prompt": "اكتب بالإنجليزي: المفروض تراجع رحلتك قبل ما تمشي.",
+          "correctAnswers": [
+            "You should check your flight before you leave"
+          ],
+          "acceptedVariants": [
+            "You should check your flight before you leave"
+          ],
+          "hints": [
+            "should + الفعل"
+          ],
+          "feedback": {
+            "correct": "صح: You should check your flight before you leave.",
+            "wrongCategory": {
+              "verb-form": "should + check."
+            }
+          },
+          "errorCategories": [
+            "verb-form",
+            "word-order"
+          ],
+          "masteryTargets": [
+            "obj.w7.g1"
+          ]
+        },
+        {
+          "activityId": "w7u1.s4.a2",
+          "activityType": "build",
+          "skill": "grammar",
+          "objectiveId": "obj.w7.g1",
+          "prompt": "ركّب الجملة: I use this device for work.",
+          "tiles": [
+            "I",
+            "use",
+            "this",
+            "device",
+            "for",
+            "work",
+            "after",
+            "screen"
+          ],
+          "correctAnswers": [
+            "I use this device for work"
+          ],
+          "acceptedVariants": [
+            "I use this device for work.",
+            "i use this device for work"
+          ],
+          "hints": [
+            "اقرا كلمات اليوم وابدأ بالفاعل"
+          ],
+          "feedback": {
+            "correct": "صح.",
+            "wrongCategory": {
+              "word-order": "الترتيب: الفاعل، بعدين الفعل، بعدين الباقي."
+            }
+          },
+          "errorCategories": [
+            "word-order"
+          ],
+          "masteryTargets": []
+        }
+      ]
+    },
+    {
+      "stage": "retrieval2",
+      "title": "استرجاع نشط",
+      "intro": "من غير اختيارات. اكتب من دماغك.",
+      "activities": [
+        {
+          "activityId": "w7u1.s5.a1",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w7.words1",
+          "prompt": "جهاز",
+          "correctAnswers": [
+            "device"
+          ],
+          "acceptedVariants": [
+            "device",
+            "device"
+          ],
+          "hints": [
+            "بتبدأ بـ d"
+          ],
+          "feedback": {
+            "correct": "device = جهاز.",
+            "wrongCategory": {
+              "spelling": "الإملاء: device"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.w7.words1"
+          ]
+        },
+        {
+          "activityId": "w7u1.s5.a2",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w7.words1",
+          "prompt": "شاشة",
+          "correctAnswers": [
+            "screen"
+          ],
+          "acceptedVariants": [
+            "screen",
+            "screen"
+          ],
+          "hints": [
+            "بتبدأ بـ s"
+          ],
+          "feedback": {
+            "correct": "screen = شاشة.",
+            "wrongCategory": {
+              "spelling": "الإملاء: screen"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.w7.words1"
+          ]
+        },
+        {
+          "activityId": "w7u1.s5.a3",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w7.words1",
+          "prompt": "بطارية",
+          "correctAnswers": [
+            "battery"
+          ],
+          "acceptedVariants": [
+            "battery",
+            "battery"
+          ],
+          "hints": [
+            "بتبدأ بـ b"
+          ],
+          "feedback": {
+            "correct": "battery = بطارية.",
+            "wrongCategory": {
+              "spelling": "الإملاء: battery"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.w7.words1"
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "discuss",
+      "title": "مناقشة",
+      "intro": "قولها بصوت عالي، وبعدين اكتبها. مفيش درجة هنا.",
+      "prompts": [
+        {
+          "q": "What should a beginner do to learn English faster?",
+          "ar": "المبتدئ يعمل إيه عشان يتعلم إنجليزي أسرع؟",
+          "starters": [
+            "They should",
+            "I think they must"
+          ]
+        },
+        {
+          "q": "What will you do if your internet stops tonight?",
+          "ar": "هتعمل إيه لو النت قطع الليلة؟",
+          "starters": [
+            "If my internet stops",
+            "I will"
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "independent",
+      "title": "استخدم لوحدك",
+      "prompt": "اكتب 4 جمل نصيحة لصاحبك بيبدأ يتعلم إنجليزي (should / must / might).",
+      "model": "You should practise ten minutes every day. You must listen to short dialogues. You might feel slow in the first month. If you keep going, you will improve.",
+      "rubric": {
+        "minWords": 25,
+        "maxWords": 70,
+        "requiredPhrases": [
+          "should"
+        ],
+        "linkers": [
+          "and",
+          "if",
+          "but"
+        ],
+        "structures": [
+          {
+            "re": "\\b(should|must|might)\\b",
+            "label": "modal"
+          },
+          {
+            "re": "\\bif\\b",
+            "label": "شرط"
+          }
+        ],
+        "objectiveId": "obj.w7.write"
+      },
+      "checklist": [
+        "كتبت العدد المطلوب من الجمل",
+        "استخدمت قاعدة الأسبوع",
+        "استخدمت رابطين على الأقل",
+        "كل جملة بحرف كبير ونقطة"
+      ],
+      "minWords": 25,
+      "timeWords": [
+        "and",
+        "if",
+        "but"
+      ]
+    },
+    {
+      "stage": "mastery",
+      "title": "اختبار الإتقان",
+      "passMark": 4,
+      "intro": "خمسة أسئلة على حاجة جديدة. محتاج 4 من 5.",
+      "activities": [
+        {
+          "activityId": "w7u1.s8.a1",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w7.words1",
+          "prompt": "ينزّل",
+          "correctAnswers": [
+            "download"
+          ],
+          "acceptedVariants": [
+            "download",
+            "download"
+          ],
+          "hints": [
+            "عدد الحروف: 8"
+          ],
+          "feedback": {
+            "correct": "download = ينزّل.",
+            "wrongCategory": {
+              "spelling": "الإملاء: download"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.w7.words1"
+          ]
+        },
+        {
+          "activityId": "w7u1.s8.a2",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w7.words1",
+          "prompt": "يثبّت",
+          "correctAnswers": [
+            "install"
+          ],
+          "acceptedVariants": [
+            "install",
+            "install"
+          ],
+          "hints": [
+            "عدد الحروف: 7"
+          ],
+          "feedback": {
+            "correct": "install = يثبّت.",
+            "wrongCategory": {
+              "spelling": "الإملاء: install"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.w7.words1"
+          ]
+        },
+        {
+          "activityId": "w7u1.s8.a3",
+          "activityType": "transform",
+          "skill": "grammar",
+          "objectiveId": "obj.w7.g1",
+          "prompt": "كمّل: You ___ (should) to check the address.",
+          "correctAnswers": [
+            "should"
+          ],
+          "acceptedVariants": [
+            "should"
+          ],
+          "hints": [
+            "should من غير to"
+          ],
+          "feedback": {
+            "correct": "صح: should.",
+            "wrongCategory": {
+              "verb-form": "should من غير to."
+            }
+          },
+          "errorCategories": [
+            "verb-form"
+          ],
+          "masteryTargets": [
+            "obj.w7.g1"
+          ]
+        },
+        {
+          "activityId": "w7u1.s8.a4",
+          "activityType": "pick",
+          "skill": "grammar",
+          "objectiveId": "obj.w7.g1",
+          "prompt": "إيه الصح؟",
+          "options": [
+            "You should turn off your phone before the class.",
+            "You should to turn off your phone before the class.",
+            "You should turning off your phone before the class."
+          ],
+          "correctAnswers": [
+            "You should turn off your phone before the class."
+          ],
+          "hints": [],
+          "feedback": {
+            "correct": "صح.",
+            "wrongCategory": {
+              "verb-form": "should + الفعل."
+            }
+          },
+          "errorCategories": [
+            "verb-form"
+          ],
+          "masteryTargets": []
+        },
+        {
+          "activityId": "w7u1.s8.a5",
+          "activityType": "build",
+          "skill": "grammar",
+          "objectiveId": "obj.w7.g1",
+          "prompt": "ركّب الجملة: I installed a new program yesterday.",
+          "tiles": [
+            "I",
+            "installed",
+            "a",
+            "new",
+            "program",
+            "yesterday",
+            "repair",
+            "install"
+          ],
+          "correctAnswers": [
+            "I installed a new program yesterday"
+          ],
+          "acceptedVariants": [
+            "I installed a new program yesterday."
+          ],
+          "hints": [
+            "ابدأ بالفاعل"
+          ],
+          "feedback": {
+            "correct": "صح.",
+            "wrongCategory": {
+              "word-order": "الترتيب: الفاعل ثم الفعل ثم الباقي."
+            }
+          },
+          "errorCategories": [
+            "word-order"
+          ],
+          "masteryTargets": []
+        }
+      ]
+    }
+  ],
+  "review": {
+    "wordIds": [
+      "device",
+      "screen",
+      "battery",
+      "charge",
+      "download",
+      "install"
+    ],
+    "objectiveOffsets": {
+      "obj.w7.g1": [
+        1,
+        3,
+        7
+      ],
+      "obj.w7.write": [
+        2,
+        7,
+        14
+      ],
+      "obj.w7.words1": [
+        1,
+        3,
+        7
+      ]
+    }
+  }
+}

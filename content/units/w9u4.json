@@ -1,0 +1,614 @@
+{
+  "unitId": "w9u4",
+  "contentVersion": 1,
+  "reviewStatus": "needs-human-review",
+  "level": "B1",
+  "week": 9,
+  "day": 4,
+  "title": "البيئة والعلاقات والأفعال المركبة · يوم 4",
+  "communicativeObjective": "تستخدم جمل الوصل: who / which / that / where في الكلام عن الكلام المنقول، جمل الوصل (who / which / that)، phrasal verbs",
+  "learningObjectives": [
+    {
+      "id": "obj.w9.g1",
+      "ar": "الكلام المنقول (Reported Speech)",
+      "skill": "grammar"
+    },
+    {
+      "id": "obj.w9.g2",
+      "ar": "جمل الوصل: who / which / that / where",
+      "skill": "grammar"
+    },
+    {
+      "id": "obj.w9.words4",
+      "ar": "كلمات اليوم 4 في الأسبوع 9",
+      "skill": "vocab"
+    },
+    {
+      "id": "obj.w9.write",
+      "ar": "كتابة فقرة قصيرة على هدف الأسبوع",
+      "skill": "writing"
+    }
+  ],
+  "prerequisiteIds": [
+    "obj.w9.g1"
+  ],
+  "targetVocabularyIds": [
+    "forgive",
+    "get along with",
+    "look after",
+    "look for",
+    "look forward to",
+    "give up"
+  ],
+  "targetGrammarIds": [
+    "obj.w9.g2"
+  ],
+  "skillTargets": {
+    "vocab": 4,
+    "grammar": 3,
+    "listening": 1,
+    "speaking": 1,
+    "writing": 1
+  },
+  "estimatedMinutes": 15,
+  "stages": [
+    {
+      "stage": "retrieval",
+      "title": "استرجاع",
+      "activities": [
+        {
+          "activityId": "w9u4.s1.a1",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w9.words4",
+          "prompt": "علاقة",
+          "correctAnswers": [
+            "relationship"
+          ],
+          "acceptedVariants": [
+            "relationship",
+            "relationship"
+          ],
+          "hints": [
+            "من كلمات امبارح: بتبدأ بـ r"
+          ],
+          "feedback": {
+            "correct": "relationship = علاقة.",
+            "wrongCategory": {
+              "spelling": "الإملاء: relationship"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": []
+        },
+        {
+          "activityId": "w9u4.s1.a2",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w9.words4",
+          "prompt": "ثقة / يثق",
+          "correctAnswers": [
+            "trust"
+          ],
+          "acceptedVariants": [
+            "trust",
+            "trust"
+          ],
+          "hints": [
+            "من كلمات امبارح: بتبدأ بـ t"
+          ],
+          "feedback": {
+            "correct": "trust = ثقة / يثق.",
+            "wrongCategory": {
+              "spelling": "الإملاء: trust"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": []
+        }
+      ]
+    },
+    {
+      "stage": "input",
+      "title": "المدخل",
+      "intro": "جمل النهارده بصوتها. اسمع كل واحدة واقرا معناها.",
+      "items": [
+        {
+          "en": "I forgave him for his mistake.",
+          "ar": "يسامح",
+          "word": "forgive"
+        },
+        {
+          "en": "I get along with my colleagues.",
+          "ar": "يتفاهم مع",
+          "word": "get along with"
+        },
+        {
+          "en": "She looks after her grandmother.",
+          "ar": "يرعى",
+          "word": "look after"
+        },
+        {
+          "en": "I am looking for my keys.",
+          "ar": "يدوّر على",
+          "word": "look for"
+        },
+        {
+          "en": "I look forward to meeting you.",
+          "ar": "متشوق ل",
+          "word": "look forward to"
+        },
+        {
+          "en": "Never give up on your dreams.",
+          "ar": "يستسلم / يبطّل",
+          "word": "give up"
+        }
+      ]
+    },
+    {
+      "stage": "noticing",
+      "title": "لاحظ",
+      "notes": [
+        {
+          "id": "note.w9.report",
+          "title": "الكلام المنقول",
+          "rule": "لما تنقل كلام حد: she said that … والفعل بيرجع خطوة للماضي (will → would, is → was).",
+          "pair": [
+            {
+              "en": "She said that she would call me.",
+              "ar": "هي قالت إنها هتكلمني."
+            },
+            {
+              "en": "He said he was tired.",
+              "ar": "هو قال إنه كان تعبان."
+            }
+          ],
+          "arabic": "«قال إنه» = said that، والفعل بيتغير للماضي.",
+          "error": "الغلط الشائع: She said she will call — الصح would call."
+        },
+        {
+          "id": "note.w9.rel",
+          "title": "جمل الوصل: who / which / that / where",
+          "rule": "who للناس، which للأشياء، where للمكان، و that تنفع للاتنين في الكلام العادي.",
+          "pair": [
+            {
+              "en": "The man who lives next door is a doctor.",
+              "ar": "الراجل اللي ساكن جنبي دكتور."
+            },
+            {
+              "en": "The book which I read was useful.",
+              "ar": "الكتاب اللي قريته كان مفيد."
+            }
+          ],
+          "arabic": "«اللي» في المصري = who / which حسب اللي قبله.",
+          "error": "الغلط الشائع: the man which — الصح who."
+        }
+      ]
+    },
+    {
+      "stage": "guided",
+      "title": "تمرين موجّه",
+      "activities": [
+        {
+          "activityId": "w9u4.s4.a1",
+          "activityType": "transform",
+          "skill": "grammar",
+          "objectiveId": "obj.w9.g2",
+          "prompt": "اكتب بالإنجليزي: هي قالت إنها هتكلمني.",
+          "correctAnswers": [
+            "She said that she would call me"
+          ],
+          "acceptedVariants": [
+            "She said that she would call me"
+          ],
+          "hints": [
+            "said + would"
+          ],
+          "feedback": {
+            "correct": "صح: She said that she would call me.",
+            "wrongCategory": {
+              "verb-form": "المنقول: said + would."
+            }
+          },
+          "errorCategories": [
+            "verb-form",
+            "word-order"
+          ],
+          "masteryTargets": [
+            "obj.w9.g2"
+          ]
+        },
+        {
+          "activityId": "w9u4.s4.a2",
+          "activityType": "build",
+          "skill": "grammar",
+          "objectiveId": "obj.w9.g2",
+          "prompt": "ركّب الجملة: I am looking for my keys.",
+          "tiles": [
+            "I",
+            "am",
+            "looking",
+            "for",
+            "my",
+            "keys",
+            "look after",
+            "set up"
+          ],
+          "correctAnswers": [
+            "I am looking for my keys"
+          ],
+          "acceptedVariants": [
+            "I am looking for my keys.",
+            "i am looking for my keys"
+          ],
+          "hints": [
+            "اقرا كلمات اليوم وابدأ بالفاعل"
+          ],
+          "feedback": {
+            "correct": "صح.",
+            "wrongCategory": {
+              "word-order": "الترتيب: الفاعل، بعدين الفعل، بعدين الباقي."
+            }
+          },
+          "errorCategories": [
+            "word-order"
+          ],
+          "masteryTargets": []
+        }
+      ]
+    },
+    {
+      "stage": "retrieval2",
+      "title": "استرجاع نشط",
+      "intro": "من غير اختيارات. اكتب من دماغك.",
+      "activities": [
+        {
+          "activityId": "w9u4.s5.a1",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w9.words4",
+          "prompt": "يسامح",
+          "correctAnswers": [
+            "forgive"
+          ],
+          "acceptedVariants": [
+            "forgive",
+            "forgive"
+          ],
+          "hints": [
+            "بتبدأ بـ f"
+          ],
+          "feedback": {
+            "correct": "forgive = يسامح.",
+            "wrongCategory": {
+              "spelling": "الإملاء: forgive"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.w9.words4"
+          ]
+        },
+        {
+          "activityId": "w9u4.s5.a2",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w9.words4",
+          "prompt": "يتفاهم مع",
+          "correctAnswers": [
+            "get along with"
+          ],
+          "acceptedVariants": [
+            "get along with",
+            "get along with"
+          ],
+          "hints": [
+            "بتبدأ بـ g"
+          ],
+          "feedback": {
+            "correct": "get along with = يتفاهم مع.",
+            "wrongCategory": {
+              "spelling": "الإملاء: get along with"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.w9.words4"
+          ]
+        },
+        {
+          "activityId": "w9u4.s5.a3",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w9.words4",
+          "prompt": "يرعى",
+          "correctAnswers": [
+            "look after"
+          ],
+          "acceptedVariants": [
+            "look after",
+            "look after"
+          ],
+          "hints": [
+            "بتبدأ بـ l"
+          ],
+          "feedback": {
+            "correct": "look after = يرعى.",
+            "wrongCategory": {
+              "spelling": "الإملاء: look after"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.w9.words4"
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "discuss",
+      "title": "مناقشة",
+      "intro": "قولها بصوت عالي، وبعدين اكتبها. مفيش درجة هنا.",
+      "prompts": [
+        {
+          "q": "Describe a person who helped you.",
+          "ar": "وصف حد ساعدك.",
+          "starters": [
+            "The person who",
+            "He is the one who"
+          ]
+        },
+        {
+          "q": "What is the best place in your city, and why?",
+          "ar": "أحسن مكان في مدينتك إيه، وليه؟",
+          "starters": [
+            "The place where",
+            "It is the best because"
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "independent",
+      "title": "استخدم لوحدك",
+      "prompt": "اكتب 4 جمل: انقل كلام حد قاله لك، ووصف الشخص اللي قاله (who).",
+      "model": "My manager said that the meeting was cancelled. He told me that I should start early. The colleague who called me was very calm. I said that I would finish the report.",
+      "rubric": {
+        "minWords": 25,
+        "maxWords": 75,
+        "requiredPhrases": [
+          "said"
+        ],
+        "linkers": [
+          "and",
+          "but",
+          "because"
+        ],
+        "structures": [
+          {
+            "re": "\\bsaid\\b|\\btold\\b",
+            "label": "كلام منقول"
+          },
+          {
+            "re": "\\b(who|which|where)\\b",
+            "label": "وصل"
+          }
+        ],
+        "objectiveId": "obj.w9.write"
+      },
+      "checklist": [
+        "كتبت العدد المطلوب من الجمل",
+        "استخدمت قاعدة الأسبوع",
+        "استخدمت رابطين على الأقل",
+        "كل جملة بحرف كبير ونقطة"
+      ],
+      "minWords": 25,
+      "timeWords": [
+        "and",
+        "but",
+        "because"
+      ]
+    },
+    {
+      "stage": "mastery",
+      "title": "اختبار الإتقان",
+      "passMark": 4,
+      "intro": "خمسة أسئلة على حاجة جديدة. محتاج 4 من 5.",
+      "activities": [
+        {
+          "activityId": "w9u4.s8.a1",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w9.words4",
+          "prompt": "متشوق ل",
+          "correctAnswers": [
+            "look forward to"
+          ],
+          "acceptedVariants": [
+            "look forward to",
+            "look forward to"
+          ],
+          "hints": [
+            "عدد الحروف: 15"
+          ],
+          "feedback": {
+            "correct": "look forward to = متشوق ل.",
+            "wrongCategory": {
+              "spelling": "الإملاء: look forward to"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.w9.words4"
+          ]
+        },
+        {
+          "activityId": "w9u4.s8.a2",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w9.words4",
+          "prompt": "يستسلم / يبطّل",
+          "correctAnswers": [
+            "give up"
+          ],
+          "acceptedVariants": [
+            "give up",
+            "give up"
+          ],
+          "hints": [
+            "عدد الحروف: 7"
+          ],
+          "feedback": {
+            "correct": "give up = يستسلم / يبطّل.",
+            "wrongCategory": {
+              "spelling": "الإملاء: give up"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.w9.words4"
+          ]
+        },
+        {
+          "activityId": "w9u4.s8.a3",
+          "activityType": "transform",
+          "skill": "grammar",
+          "objectiveId": "obj.w9.g2",
+          "prompt": "اكتب بالإنجليزي: الكتاب اللي قريته كان مفيد.",
+          "correctAnswers": [
+            "The book which I read was useful"
+          ],
+          "acceptedVariants": [
+            "The book which I read was useful"
+          ],
+          "hints": [
+            "which للأشياء"
+          ],
+          "feedback": {
+            "correct": "صح: The book which I read was useful.",
+            "wrongCategory": {
+              "word-order": "which للأشياء."
+            }
+          },
+          "errorCategories": [
+            "word-order",
+            "verb-form"
+          ],
+          "masteryTargets": [
+            "obj.w9.g2"
+          ]
+        },
+        {
+          "activityId": "w9u4.s8.a4",
+          "activityType": "pick",
+          "skill": "grammar",
+          "objectiveId": "obj.w9.g2",
+          "prompt": "إيه الصح؟",
+          "options": [
+            "This is the place where I work.",
+            "This is the place which I work.",
+            "This is the place who I work."
+          ],
+          "correctAnswers": [
+            "This is the place where I work."
+          ],
+          "hints": [],
+          "feedback": {
+            "correct": "صح.",
+            "wrongCategory": {
+              "vocabulary": "للمكان: where."
+            }
+          },
+          "errorCategories": [
+            "vocabulary"
+          ],
+          "masteryTargets": []
+        },
+        {
+          "activityId": "w9u4.s8.a5",
+          "activityType": "build",
+          "skill": "grammar",
+          "objectiveId": "obj.w9.g2",
+          "prompt": "ركّب الجملة: Never give up on your dreams.",
+          "tiles": [
+            "Never",
+            "give",
+            "up",
+            "on",
+            "your",
+            "dreams",
+            "forest",
+            "waste"
+          ],
+          "correctAnswers": [
+            "Never give up on your dreams"
+          ],
+          "acceptedVariants": [
+            "Never give up on your dreams."
+          ],
+          "hints": [
+            "ابدأ بالفاعل"
+          ],
+          "feedback": {
+            "correct": "صح.",
+            "wrongCategory": {
+              "word-order": "الترتيب: الفاعل ثم الفعل ثم الباقي."
+            }
+          },
+          "errorCategories": [
+            "word-order"
+          ],
+          "masteryTargets": []
+        }
+      ]
+    }
+  ],
+  "review": {
+    "wordIds": [
+      "forgive",
+      "get along with",
+      "look after",
+      "look for",
+      "look forward to",
+      "give up"
+    ],
+    "objectiveOffsets": {
+      "obj.w9.g2": [
+        1,
+        3,
+        7
+      ],
+      "obj.w9.write": [
+        2,
+        7,
+        14
+      ],
+      "obj.w9.words4": [
+        1,
+        3,
+        7
+      ]
+    }
+  }
+}

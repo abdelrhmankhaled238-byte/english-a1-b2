@@ -1,0 +1,607 @@
+{
+  "unitId": "w7u6",
+  "contentVersion": 1,
+  "reviewStatus": "needs-human-review",
+  "level": "B1",
+  "week": 7,
+  "day": 6,
+  "title": "التكنولوجيا والنصايح والاحتمالات · يوم 6",
+  "communicativeObjective": "تستخدم الشرط الأول وجمل الوقت في الكلام عن must / should / have to، الجمل الشرطية الأولى، التكنولوجيا",
+  "learningObjectives": [
+    {
+      "id": "obj.w7.g1",
+      "ar": "must / have to / should / might",
+      "skill": "grammar"
+    },
+    {
+      "id": "obj.w7.g2",
+      "ar": "الشرط الأول وجمل الوقت",
+      "skill": "grammar"
+    },
+    {
+      "id": "obj.w7.words6",
+      "ar": "كلمات اليوم 6 في الأسبوع 7",
+      "skill": "vocab"
+    },
+    {
+      "id": "obj.w7.write",
+      "ar": "كتابة فقرة قصيرة على هدف الأسبوع",
+      "skill": "writing"
+    }
+  ],
+  "prerequisiteIds": [
+    "obj.w7.g1"
+  ],
+  "targetVocabularyIds": [
+    "broken",
+    "unless",
+    "as soon as",
+    "before",
+    "after"
+  ],
+  "targetGrammarIds": [
+    "obj.w7.g2"
+  ],
+  "skillTargets": {
+    "vocab": 4,
+    "grammar": 3,
+    "listening": 1,
+    "speaking": 1,
+    "writing": 1
+  },
+  "estimatedMinutes": 15,
+  "stages": [
+    {
+      "stage": "retrieval",
+      "title": "استرجاع",
+      "activities": [
+        {
+          "activityId": "w7u6.s1.a1",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w7.words6",
+          "prompt": "حل",
+          "correctAnswers": [
+            "solution"
+          ],
+          "acceptedVariants": [
+            "solution",
+            "solution"
+          ],
+          "hints": [
+            "من كلمات امبارح: بتبدأ بـ s"
+          ],
+          "feedback": {
+            "correct": "solution = حل.",
+            "wrongCategory": {
+              "spelling": "الإملاء: solution"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": []
+        },
+        {
+          "activityId": "w7u6.s1.a2",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w7.words6",
+          "prompt": "تأخير",
+          "correctAnswers": [
+            "delay"
+          ],
+          "acceptedVariants": [
+            "delay",
+            "delay"
+          ],
+          "hints": [
+            "من كلمات امبارح: بتبدأ بـ d"
+          ],
+          "feedback": {
+            "correct": "delay = تأخير.",
+            "wrongCategory": {
+              "spelling": "الإملاء: delay"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": []
+        }
+      ]
+    },
+    {
+      "stage": "input",
+      "title": "المدخل",
+      "intro": "جمل النهارده بصوتها. اسمع كل واحدة واقرا معناها.",
+      "items": [
+        {
+          "en": "The air conditioner is broken.",
+          "ar": "مكسور / عطلان",
+          "word": "broken"
+        },
+        {
+          "en": "I won't go unless you come with me.",
+          "ar": "إلا لو",
+          "word": "unless"
+        },
+        {
+          "en": "Call me as soon as you arrive.",
+          "ar": "أول ما",
+          "word": "as soon as"
+        },
+        {
+          "en": "Wash your hands before you eat.",
+          "ar": "قبل",
+          "word": "before"
+        },
+        {
+          "en": "I will call you after the meeting.",
+          "ar": "بعد",
+          "word": "after"
+        }
+      ]
+    },
+    {
+      "stage": "noticing",
+      "title": "لاحظ",
+      "notes": [
+        {
+          "id": "note.w7.modal",
+          "title": "must / have to / should / might",
+          "rule": "must و have to للضرورة، should للنصيحة، might للاحتمال. وكلهم + الفعل في المصدر.",
+          "pair": [
+            {
+              "en": "You should check your flight before you leave.",
+              "ar": "المفروض تراجع رحلتك قبل ما تمشي."
+            },
+            {
+              "en": "It might rain tonight.",
+              "ar": "ممكن تمطر الليلة."
+            }
+          ],
+          "arabic": "«المفروض» = should، و«لازم» = must / have to، و«ممكن» = might.",
+          "error": "الغلط الشائع: You should to check — الصح should check."
+        },
+        {
+          "id": "note.w7.cond1",
+          "title": "الشرط الأول وجمل الوقت",
+          "rule": "If + مضارع بسيط، والنتيجة will + الفعل: If it rains, we will stay at home. وجمل الوقت: when / as soon as / before + مضارع.",
+          "pair": [
+            {
+              "en": "If it rains, we will stay at home.",
+              "ar": "لو مطرت، هنقعد في البيت."
+            },
+            {
+              "en": "Call me as soon as you arrive.",
+              "ar": "كلمني أول ما توصل."
+            }
+          ],
+          "arabic": "«لو … هن» = if + مضارع، وبعدها will.",
+          "error": "الغلط الشائع: If it will rain — الصح If it rains."
+        }
+      ]
+    },
+    {
+      "stage": "guided",
+      "title": "تمرين موجّه",
+      "activities": [
+        {
+          "activityId": "w7u6.s4.a1",
+          "activityType": "transform",
+          "skill": "grammar",
+          "objectiveId": "obj.w7.g2",
+          "prompt": "اكتب بالإنجليزي: كلمني أول ما توصل.",
+          "correctAnswers": [
+            "Call me as soon as you arrive"
+          ],
+          "acceptedVariants": [
+            "Call me as soon as you arrive"
+          ],
+          "hints": [
+            "as soon as + مضارع"
+          ],
+          "feedback": {
+            "correct": "صح: Call me as soon as you arrive.",
+            "wrongCategory": {
+              "verb-form": "as soon as + arrive."
+            }
+          },
+          "errorCategories": [
+            "verb-form",
+            "word-order"
+          ],
+          "masteryTargets": [
+            "obj.w7.g2"
+          ]
+        },
+        {
+          "activityId": "w7u6.s4.a2",
+          "activityType": "build",
+          "skill": "grammar",
+          "objectiveId": "obj.w7.g2",
+          "prompt": "ركّب الجملة: The air conditioner is broken.",
+          "tiles": [
+            "The",
+            "air",
+            "conditioner",
+            "is",
+            "broken",
+            "delete",
+            "probably"
+          ],
+          "correctAnswers": [
+            "The air conditioner is broken"
+          ],
+          "acceptedVariants": [
+            "The air conditioner is broken.",
+            "the air conditioner is broken"
+          ],
+          "hints": [
+            "اقرا كلمات اليوم وابدأ بالفاعل"
+          ],
+          "feedback": {
+            "correct": "صح.",
+            "wrongCategory": {
+              "word-order": "الترتيب: الفاعل، بعدين الفعل، بعدين الباقي."
+            }
+          },
+          "errorCategories": [
+            "word-order"
+          ],
+          "masteryTargets": []
+        }
+      ]
+    },
+    {
+      "stage": "retrieval2",
+      "title": "استرجاع نشط",
+      "intro": "من غير اختيارات. اكتب من دماغك.",
+      "activities": [
+        {
+          "activityId": "w7u6.s5.a1",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w7.words6",
+          "prompt": "مكسور / عطلان",
+          "correctAnswers": [
+            "broken"
+          ],
+          "acceptedVariants": [
+            "broken",
+            "broken"
+          ],
+          "hints": [
+            "بتبدأ بـ b"
+          ],
+          "feedback": {
+            "correct": "broken = مكسور / عطلان.",
+            "wrongCategory": {
+              "spelling": "الإملاء: broken"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.w7.words6"
+          ]
+        },
+        {
+          "activityId": "w7u6.s5.a2",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w7.words6",
+          "prompt": "إلا لو",
+          "correctAnswers": [
+            "unless"
+          ],
+          "acceptedVariants": [
+            "unless",
+            "unless"
+          ],
+          "hints": [
+            "بتبدأ بـ u"
+          ],
+          "feedback": {
+            "correct": "unless = إلا لو.",
+            "wrongCategory": {
+              "spelling": "الإملاء: unless"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.w7.words6"
+          ]
+        },
+        {
+          "activityId": "w7u6.s5.a3",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w7.words6",
+          "prompt": "أول ما",
+          "correctAnswers": [
+            "as soon as"
+          ],
+          "acceptedVariants": [
+            "as soon as",
+            "as soon as"
+          ],
+          "hints": [
+            "بتبدأ بـ a"
+          ],
+          "feedback": {
+            "correct": "as soon as = أول ما.",
+            "wrongCategory": {
+              "spelling": "الإملاء: as soon as"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.w7.words6"
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "discuss",
+      "title": "مناقشة",
+      "intro": "قولها بصوت عالي، وبعدين اكتبها. مفيش درجة هنا.",
+      "prompts": [
+        {
+          "q": "What will you do if your internet stops tonight?",
+          "ar": "هتعمل إيه لو النت قطع الليلة؟",
+          "starters": [
+            "If my internet stops",
+            "I will"
+          ]
+        },
+        {
+          "q": "Which apps or sites might help with listening?",
+          "ar": "إيه التطبيقات اللي ممكن تساعد في الاستماع؟",
+          "starters": [
+            "They might",
+            "I use"
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "independent",
+      "title": "استخدم لوحدك",
+      "prompt": "اكتب 4 جمل: خطة للسفر لو معاك إجازة الأسبوع الجاي (will / going to / if).",
+      "model": "If I have a holiday next week, I will travel to the coast. I am going to book a small hotel. I should check the bus times before I go. If the weather is bad, I will stay one more day.",
+      "rubric": {
+        "minWords": 25,
+        "maxWords": 75,
+        "requiredPhrases": [
+          "if"
+        ],
+        "linkers": [
+          "if",
+          "and",
+          "before"
+        ],
+        "structures": [
+          {
+            "re": "\\bif\\b",
+            "label": "شرط"
+          },
+          {
+            "re": "will|going to",
+            "label": "مستقبل"
+          }
+        ],
+        "objectiveId": "obj.w7.write"
+      },
+      "checklist": [
+        "كتبت العدد المطلوب من الجمل",
+        "استخدمت قاعدة الأسبوع",
+        "استخدمت رابطين على الأقل",
+        "كل جملة بحرف كبير ونقطة"
+      ],
+      "minWords": 25,
+      "timeWords": [
+        "if",
+        "and",
+        "before"
+      ]
+    },
+    {
+      "stage": "mastery",
+      "title": "اختبار الإتقان",
+      "passMark": 4,
+      "intro": "خمسة أسئلة على حاجة جديدة. محتاج 4 من 5.",
+      "activities": [
+        {
+          "activityId": "w7u6.s8.a1",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w7.words6",
+          "prompt": "قبل",
+          "correctAnswers": [
+            "before"
+          ],
+          "acceptedVariants": [
+            "before",
+            "before"
+          ],
+          "hints": [
+            "عدد الحروف: 6"
+          ],
+          "feedback": {
+            "correct": "before = قبل.",
+            "wrongCategory": {
+              "spelling": "الإملاء: before"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.w7.words6"
+          ]
+        },
+        {
+          "activityId": "w7u6.s8.a2",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w7.words6",
+          "prompt": "بعد",
+          "correctAnswers": [
+            "after"
+          ],
+          "acceptedVariants": [
+            "after",
+            "after"
+          ],
+          "hints": [
+            "عدد الحروف: 5"
+          ],
+          "feedback": {
+            "correct": "after = بعد.",
+            "wrongCategory": {
+              "spelling": "الإملاء: after"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.w7.words6"
+          ]
+        },
+        {
+          "activityId": "w7u6.s8.a3",
+          "activityType": "transform",
+          "skill": "grammar",
+          "objectiveId": "obj.w7.g2",
+          "prompt": "اكتب بالإنجليزي: لو مطرت، هنقعد في البيت.",
+          "correctAnswers": [
+            "If it rains, we will stay at home"
+          ],
+          "acceptedVariants": [
+            "If it rains, we will stay at home"
+          ],
+          "hints": [
+            "if + مضارع + will"
+          ],
+          "feedback": {
+            "correct": "صح: If it rains, we will stay at home.",
+            "wrongCategory": {
+              "verb-form": "if + rains + will stay."
+            }
+          },
+          "errorCategories": [
+            "verb-form",
+            "word-order"
+          ],
+          "masteryTargets": [
+            "obj.w7.g2"
+          ]
+        },
+        {
+          "activityId": "w7u6.s8.a4",
+          "activityType": "pick",
+          "skill": "grammar",
+          "objectiveId": "obj.w7.g2",
+          "prompt": "إيه الصح؟",
+          "options": [
+            "If I have time, I will call you.",
+            "If I will have time, I call you.",
+            "If I have time, I call you tomorrow."
+          ],
+          "correctAnswers": [
+            "If I have time, I will call you."
+          ],
+          "hints": [],
+          "feedback": {
+            "correct": "صح.",
+            "wrongCategory": {
+              "verb-form": "if + مضارع، والنتيجة will."
+            }
+          },
+          "errorCategories": [
+            "verb-form"
+          ],
+          "masteryTargets": []
+        },
+        {
+          "activityId": "w7u6.s8.a5",
+          "activityType": "build",
+          "skill": "grammar",
+          "objectiveId": "obj.w7.g2",
+          "prompt": "ركّب الجملة: I will call you after the meeting.",
+          "tiles": [
+            "I",
+            "will",
+            "call",
+            "you",
+            "after",
+            "the",
+            "meeting",
+            "solution",
+            "repair"
+          ],
+          "correctAnswers": [
+            "I will call you after the meeting"
+          ],
+          "acceptedVariants": [
+            "I will call you after the meeting."
+          ],
+          "hints": [
+            "ابدأ بالفاعل"
+          ],
+          "feedback": {
+            "correct": "صح.",
+            "wrongCategory": {
+              "word-order": "الترتيب: الفاعل ثم الفعل ثم الباقي."
+            }
+          },
+          "errorCategories": [
+            "word-order"
+          ],
+          "masteryTargets": []
+        }
+      ]
+    }
+  ],
+  "review": {
+    "wordIds": [
+      "broken",
+      "unless",
+      "as soon as",
+      "before",
+      "after"
+    ],
+    "objectiveOffsets": {
+      "obj.w7.g2": [
+        1,
+        3,
+        7
+      ],
+      "obj.w7.write": [
+        2,
+        7,
+        14
+      ],
+      "obj.w7.words6": [
+        1,
+        3,
+        7
+      ]
+    }
+  }
+}

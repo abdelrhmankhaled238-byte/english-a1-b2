@@ -1,0 +1,570 @@
+{
+  "unitId": "w5u1",
+  "contentVersion": 1,
+  "reviewStatus": "needs-human-review",
+  "level": "A2",
+  "week": 5,
+  "day": 1,
+  "title": "الصحة والأكل والمقارنة · يوم 1",
+  "communicativeObjective": "تستخدم المقارنة: comparative و superlative في الكلام عن المقارنة والتفضيل، المعدود وغير المعدود، الصحة",
+  "learningObjectives": [
+    {
+      "id": "obj.w5.g1",
+      "ar": "المقارنة: comparative و superlative",
+      "skill": "grammar"
+    },
+    {
+      "id": "obj.w5.g2",
+      "ar": "المعدود وغير المعدود و some / any / much / many",
+      "skill": "grammar"
+    },
+    {
+      "id": "obj.w5.words1",
+      "ar": "كلمات اليوم 1 في الأسبوع 5",
+      "skill": "vocab"
+    },
+    {
+      "id": "obj.w5.write",
+      "ar": "كتابة فقرة قصيرة على هدف الأسبوع",
+      "skill": "writing"
+    }
+  ],
+  "prerequisiteIds": [],
+  "targetVocabularyIds": [
+    "healthy",
+    "sick",
+    "doctor",
+    "medicine",
+    "headache",
+    "fever"
+  ],
+  "targetGrammarIds": [
+    "obj.w5.g1"
+  ],
+  "skillTargets": {
+    "vocab": 4,
+    "grammar": 3,
+    "listening": 1,
+    "speaking": 1,
+    "writing": 1
+  },
+  "estimatedMinutes": 15,
+  "stages": [
+    {
+      "stage": "situation",
+      "title": "الموقف",
+      "scene": "المقارنة والتفضيل، المعدود وغير المعدود، الصحة",
+      "lines": [
+        {
+          "en": "Fish is cheaper than meat.",
+          "ar": ""
+        },
+        {
+          "en": "I don't have much time today.",
+          "ar": ""
+        },
+        {
+          "en": "You should drink more water.",
+          "ar": ""
+        }
+      ],
+      "activities": []
+    },
+    {
+      "stage": "input",
+      "title": "المدخل",
+      "intro": "جمل النهارده بصوتها. اسمع كل واحدة واقرا معناها.",
+      "items": [
+        {
+          "en": "Fish is a healthy food.",
+          "ar": "صحي",
+          "word": "healthy"
+        },
+        {
+          "en": "My brother is sick today.",
+          "ar": "عيان",
+          "word": "sick"
+        },
+        {
+          "en": "I have an appointment with the doctor.",
+          "ar": "دكتور",
+          "word": "doctor"
+        },
+        {
+          "en": "Take this medicine twice a day.",
+          "ar": "دوا",
+          "word": "medicine"
+        },
+        {
+          "en": "I have a terrible headache.",
+          "ar": "صداع",
+          "word": "headache"
+        },
+        {
+          "en": "The child has a high fever.",
+          "ar": "حرارة",
+          "word": "fever"
+        }
+      ]
+    },
+    {
+      "stage": "noticing",
+      "title": "لاحظ",
+      "notes": [
+        {
+          "id": "note.w5.comp",
+          "title": "المقارنة والتفضيل",
+          "rule": "الصفة القصيرة: cheaper / the cheapest، والطويلة: more expensive / the most expensive. وغير المنتظم: good → better → the best.",
+          "pair": [
+            {
+              "en": "Fish is cheaper than meat.",
+              "ar": "السمك أرخص من اللحمة."
+            },
+            {
+              "en": "This is the best restaurant here.",
+              "ar": "ده أحسن مطعم هنا."
+            }
+          ],
+          "arabic": "«أرخص من» = cheaper than، و«الأحسن» = the best.",
+          "error": "الغلط الشائع: more cheaper — الصح cheaper."
+        },
+        {
+          "id": "note.w5.count",
+          "title": "المعدود وغير المعدود",
+          "rule": "much مع غير المعدود (much water)، many مع المعدود (many books)، و some في الإثبات و any في النفي والسؤال.",
+          "pair": [
+            {
+              "en": "I don't have much time.",
+              "ar": "معنديش وقت كتير."
+            },
+            {
+              "en": "Are there any eggs?",
+              "ar": "فيه بيض؟"
+            }
+          ],
+          "arabic": "«كتير» بتتقال much أو many حسب الاسم.",
+          "error": "الغلط الشائع: much books — الصح many books."
+        }
+      ]
+    },
+    {
+      "stage": "guided",
+      "title": "تمرين موجّه",
+      "activities": [
+        {
+          "activityId": "w5u1.s4.a1",
+          "activityType": "transform",
+          "skill": "grammar",
+          "objectiveId": "obj.w5.g1",
+          "prompt": "كمّل: Fish is ___ (cheap) than meat.",
+          "correctAnswers": [
+            "cheaper"
+          ],
+          "acceptedVariants": [
+            "cheaper"
+          ],
+          "hints": [
+            "صفة قصيرة + er"
+          ],
+          "feedback": {
+            "correct": "صح: cheaper.",
+            "wrongCategory": {
+              "verb-form": "cheap بتبقى cheaper."
+            }
+          },
+          "errorCategories": [
+            "verb-form",
+            "spelling"
+          ],
+          "masteryTargets": [
+            "obj.w5.g1"
+          ]
+        },
+        {
+          "activityId": "w5u1.s4.a2",
+          "activityType": "build",
+          "skill": "grammar",
+          "objectiveId": "obj.w5.g1",
+          "prompt": "ركّب الجملة: Fish is a healthy food.",
+          "tiles": [
+            "Fish",
+            "is",
+            "a",
+            "healthy",
+            "food",
+            "a little",
+            "sleepy"
+          ],
+          "correctAnswers": [
+            "Fish is a healthy food"
+          ],
+          "acceptedVariants": [
+            "Fish is a healthy food.",
+            "fish is a healthy food"
+          ],
+          "hints": [
+            "اقرا كلمات اليوم وابدأ بالفاعل"
+          ],
+          "feedback": {
+            "correct": "صح.",
+            "wrongCategory": {
+              "word-order": "الترتيب: الفاعل، بعدين الفعل، بعدين الباقي."
+            }
+          },
+          "errorCategories": [
+            "word-order"
+          ],
+          "masteryTargets": []
+        }
+      ]
+    },
+    {
+      "stage": "retrieval2",
+      "title": "استرجاع نشط",
+      "intro": "من غير اختيارات. اكتب من دماغك.",
+      "activities": [
+        {
+          "activityId": "w5u1.s5.a1",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w5.words1",
+          "prompt": "صحي",
+          "correctAnswers": [
+            "healthy"
+          ],
+          "acceptedVariants": [
+            "healthy",
+            "healthy"
+          ],
+          "hints": [
+            "بتبدأ بـ h"
+          ],
+          "feedback": {
+            "correct": "healthy = صحي.",
+            "wrongCategory": {
+              "spelling": "الإملاء: healthy"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.w5.words1"
+          ]
+        },
+        {
+          "activityId": "w5u1.s5.a2",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w5.words1",
+          "prompt": "عيان",
+          "correctAnswers": [
+            "sick"
+          ],
+          "acceptedVariants": [
+            "sick",
+            "sick"
+          ],
+          "hints": [
+            "بتبدأ بـ s"
+          ],
+          "feedback": {
+            "correct": "sick = عيان.",
+            "wrongCategory": {
+              "spelling": "الإملاء: sick"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.w5.words1"
+          ]
+        },
+        {
+          "activityId": "w5u1.s5.a3",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w5.words1",
+          "prompt": "دكتور",
+          "correctAnswers": [
+            "doctor"
+          ],
+          "acceptedVariants": [
+            "doctor",
+            "doctor"
+          ],
+          "hints": [
+            "بتبدأ بـ d"
+          ],
+          "feedback": {
+            "correct": "doctor = دكتور.",
+            "wrongCategory": {
+              "spelling": "الإملاء: doctor"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.w5.words1"
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "discuss",
+      "title": "مناقشة",
+      "intro": "قولها بصوت عالي، وبعدين اكتبها. مفيش درجة هنا.",
+      "prompts": [
+        {
+          "q": "Is food at home cheaper than food in restaurants?",
+          "ar": "الأكل في البيت أرخص من المطاعم؟",
+          "starters": [
+            "I think",
+            "It is cheaper",
+            "On the other hand"
+          ]
+        },
+        {
+          "q": "What do you do to stay healthy?",
+          "ar": "بتعمل إيه عشان تفضل صحي؟",
+          "starters": [
+            "I try to",
+            "I don't have much"
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "independent",
+      "title": "استخدم لوحدك",
+      "prompt": "اكتب 4 جمل تقارن فيها بين أكلين أو مكانين، وتقول إيه الأحسن وليه.",
+      "model": "Fish is cheaper than meat in my city. Vegetables are healthier than fast food. The restaurant near my home is the best because it is cheap and clean. I eat there once a week.",
+      "rubric": {
+        "minWords": 25,
+        "maxWords": 70,
+        "requiredPhrases": [
+          "than"
+        ],
+        "linkers": [
+          "because",
+          "but",
+          "and"
+        ],
+        "structures": [
+          {
+            "re": "\\b\\w+er\\s+than\\b|more\\s+\\w+\\s+than",
+            "label": "مقارنة"
+          },
+          {
+            "re": "\\bthe\\s+(best|cheapest|most)\\b",
+            "label": "تفضيل"
+          }
+        ],
+        "objectiveId": "obj.w5.write"
+      },
+      "checklist": [
+        "كتبت العدد المطلوب من الجمل",
+        "استخدمت قاعدة الأسبوع",
+        "استخدمت رابطين على الأقل",
+        "كل جملة بحرف كبير ونقطة"
+      ],
+      "minWords": 25,
+      "timeWords": [
+        "because",
+        "but",
+        "and"
+      ]
+    },
+    {
+      "stage": "mastery",
+      "title": "اختبار الإتقان",
+      "passMark": 4,
+      "intro": "خمسة أسئلة على حاجة جديدة. محتاج 4 من 5.",
+      "activities": [
+        {
+          "activityId": "w5u1.s8.a1",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w5.words1",
+          "prompt": "صداع",
+          "correctAnswers": [
+            "headache"
+          ],
+          "acceptedVariants": [
+            "headache",
+            "headache"
+          ],
+          "hints": [
+            "عدد الحروف: 8"
+          ],
+          "feedback": {
+            "correct": "headache = صداع.",
+            "wrongCategory": {
+              "spelling": "الإملاء: headache"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.w5.words1"
+          ]
+        },
+        {
+          "activityId": "w5u1.s8.a2",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w5.words1",
+          "prompt": "حرارة",
+          "correctAnswers": [
+            "fever"
+          ],
+          "acceptedVariants": [
+            "fever",
+            "fever"
+          ],
+          "hints": [
+            "عدد الحروف: 5"
+          ],
+          "feedback": {
+            "correct": "fever = حرارة.",
+            "wrongCategory": {
+              "spelling": "الإملاء: fever"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.w5.words1"
+          ]
+        },
+        {
+          "activityId": "w5u1.s8.a3",
+          "activityType": "transform",
+          "skill": "grammar",
+          "objectiveId": "obj.w5.g1",
+          "prompt": "كمّل: This book is ___ (expensive) than that one.",
+          "correctAnswers": [
+            "more expensive"
+          ],
+          "acceptedVariants": [
+            "more expensive"
+          ],
+          "hints": [
+            "صفة طويلة: more"
+          ],
+          "feedback": {
+            "correct": "صح: more expensive.",
+            "wrongCategory": {
+              "verb-form": "الصفة الطويلة بتاخد more."
+            }
+          },
+          "errorCategories": [
+            "verb-form",
+            "spelling"
+          ],
+          "masteryTargets": [
+            "obj.w5.g1"
+          ]
+        },
+        {
+          "activityId": "w5u1.s8.a4",
+          "activityType": "pick",
+          "skill": "grammar",
+          "objectiveId": "obj.w5.g1",
+          "prompt": "إيه الصح؟",
+          "options": [
+            "I have many books and much water.",
+            "I have much books and many water.",
+            "I have many books and many water."
+          ],
+          "correctAnswers": [
+            "I have many books and much water."
+          ],
+          "hints": [],
+          "feedback": {
+            "correct": "صح.",
+            "wrongCategory": {
+              "vocabulary": "many للمعدود و much لغير المعدود."
+            }
+          },
+          "errorCategories": [
+            "vocabulary"
+          ],
+          "masteryTargets": []
+        },
+        {
+          "activityId": "w5u1.s8.a5",
+          "activityType": "build",
+          "skill": "grammar",
+          "objectiveId": "obj.w5.g1",
+          "prompt": "ركّب الجملة: The child has a high fever.",
+          "tiles": [
+            "The",
+            "child",
+            "has",
+            "a",
+            "high",
+            "fever",
+            "heavy",
+            "hungry"
+          ],
+          "correctAnswers": [
+            "The child has a high fever"
+          ],
+          "acceptedVariants": [
+            "The child has a high fever."
+          ],
+          "hints": [
+            "ابدأ بالفاعل"
+          ],
+          "feedback": {
+            "correct": "صح.",
+            "wrongCategory": {
+              "word-order": "الترتيب: الفاعل ثم الفعل ثم الباقي."
+            }
+          },
+          "errorCategories": [
+            "word-order"
+          ],
+          "masteryTargets": []
+        }
+      ]
+    }
+  ],
+  "review": {
+    "wordIds": [
+      "healthy",
+      "sick",
+      "doctor",
+      "medicine",
+      "headache",
+      "fever"
+    ],
+    "objectiveOffsets": {
+      "obj.w5.g1": [
+        1,
+        3,
+        7
+      ],
+      "obj.w5.write": [
+        2,
+        7,
+        14
+      ],
+      "obj.w5.words1": [
+        1,
+        3,
+        7
+      ]
+    }
+  }
+}

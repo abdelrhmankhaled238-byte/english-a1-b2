@@ -1,0 +1,607 @@
+{
+  "unitId": "w5u7",
+  "contentVersion": 1,
+  "reviewStatus": "needs-human-review",
+  "level": "A2",
+  "week": 5,
+  "day": 7,
+  "title": "الصحة والأكل والمقارنة · يوم 7",
+  "communicativeObjective": "تستخدم المعدود وغير المعدود و some / any / much / many في الكلام عن المقارنة والتفضيل، المعدود وغير المعدود، الصحة",
+  "learningObjectives": [
+    {
+      "id": "obj.w5.g1",
+      "ar": "المقارنة: comparative و superlative",
+      "skill": "grammar"
+    },
+    {
+      "id": "obj.w5.g2",
+      "ar": "المعدود وغير المعدود و some / any / much / many",
+      "skill": "grammar"
+    },
+    {
+      "id": "obj.w5.words7",
+      "ar": "كلمات اليوم 7 في الأسبوع 5",
+      "skill": "vocab"
+    },
+    {
+      "id": "obj.w5.write",
+      "ar": "كتابة فقرة قصيرة على هدف الأسبوع",
+      "skill": "writing"
+    }
+  ],
+  "prerequisiteIds": [
+    "obj.w5.g1"
+  ],
+  "targetVocabularyIds": [
+    "weak",
+    "strong",
+    "sleepy",
+    "hungry",
+    "thirsty"
+  ],
+  "targetGrammarIds": [
+    "obj.w5.g2"
+  ],
+  "skillTargets": {
+    "vocab": 4,
+    "grammar": 3,
+    "listening": 1,
+    "speaking": 1,
+    "writing": 1
+  },
+  "estimatedMinutes": 15,
+  "stages": [
+    {
+      "stage": "retrieval",
+      "title": "استرجاع",
+      "activities": [
+        {
+          "activityId": "w5u7.s1.a1",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w5.words7",
+          "prompt": "كتير زيادة",
+          "correctAnswers": [
+            "too much"
+          ],
+          "acceptedVariants": [
+            "too much",
+            "too much"
+          ],
+          "hints": [
+            "من كلمات امبارح: بتبدأ بـ t"
+          ],
+          "feedback": {
+            "correct": "too much = كتير زيادة.",
+            "wrongCategory": {
+              "spelling": "الإملاء: too much"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": []
+        },
+        {
+          "activityId": "w5u7.s1.a2",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w5.words7",
+          "prompt": "شوية (غير معدود)",
+          "correctAnswers": [
+            "a little"
+          ],
+          "acceptedVariants": [
+            "a little",
+            "a little"
+          ],
+          "hints": [
+            "من كلمات امبارح: بتبدأ بـ a"
+          ],
+          "feedback": {
+            "correct": "a little = شوية (غير معدود).",
+            "wrongCategory": {
+              "spelling": "الإملاء: a little"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": []
+        }
+      ]
+    },
+    {
+      "stage": "input",
+      "title": "المدخل",
+      "intro": "جمل النهارده بصوتها. اسمع كل واحدة واقرا معناها.",
+      "items": [
+        {
+          "en": "I feel weak after the fever.",
+          "ar": "ضعيف",
+          "word": "weak"
+        },
+        {
+          "en": "Regular exercise makes you strong.",
+          "ar": "قوي",
+          "word": "strong"
+        },
+        {
+          "en": "The medicine makes me sleepy.",
+          "ar": "نعسان",
+          "word": "sleepy"
+        },
+        {
+          "en": "I am very hungry now.",
+          "ar": "جعان",
+          "word": "hungry"
+        },
+        {
+          "en": "We were thirsty after the match.",
+          "ar": "عطشان",
+          "word": "thirsty"
+        }
+      ]
+    },
+    {
+      "stage": "noticing",
+      "title": "لاحظ",
+      "notes": [
+        {
+          "id": "note.w5.comp",
+          "title": "المقارنة والتفضيل",
+          "rule": "الصفة القصيرة: cheaper / the cheapest، والطويلة: more expensive / the most expensive. وغير المنتظم: good → better → the best.",
+          "pair": [
+            {
+              "en": "Fish is cheaper than meat.",
+              "ar": "السمك أرخص من اللحمة."
+            },
+            {
+              "en": "This is the best restaurant here.",
+              "ar": "ده أحسن مطعم هنا."
+            }
+          ],
+          "arabic": "«أرخص من» = cheaper than، و«الأحسن» = the best.",
+          "error": "الغلط الشائع: more cheaper — الصح cheaper."
+        },
+        {
+          "id": "note.w5.count",
+          "title": "المعدود وغير المعدود",
+          "rule": "much مع غير المعدود (much water)، many مع المعدود (many books)، و some في الإثبات و any في النفي والسؤال.",
+          "pair": [
+            {
+              "en": "I don't have much time.",
+              "ar": "معنديش وقت كتير."
+            },
+            {
+              "en": "Are there any eggs?",
+              "ar": "فيه بيض؟"
+            }
+          ],
+          "arabic": "«كتير» بتتقال much أو many حسب الاسم.",
+          "error": "الغلط الشائع: much books — الصح many books."
+        }
+      ]
+    },
+    {
+      "stage": "guided",
+      "title": "تمرين موجّه",
+      "activities": [
+        {
+          "activityId": "w5u7.s4.a1",
+          "activityType": "transform",
+          "skill": "grammar",
+          "objectiveId": "obj.w5.g2",
+          "prompt": "كمّل: Fish is ___ (cheap) than meat.",
+          "correctAnswers": [
+            "cheaper"
+          ],
+          "acceptedVariants": [
+            "cheaper"
+          ],
+          "hints": [
+            "صفة قصيرة + er"
+          ],
+          "feedback": {
+            "correct": "صح: cheaper.",
+            "wrongCategory": {
+              "verb-form": "cheap بتبقى cheaper."
+            }
+          },
+          "errorCategories": [
+            "verb-form",
+            "spelling"
+          ],
+          "masteryTargets": [
+            "obj.w5.g2"
+          ]
+        },
+        {
+          "activityId": "w5u7.s4.a2",
+          "activityType": "build",
+          "skill": "grammar",
+          "objectiveId": "obj.w5.g2",
+          "prompt": "ركّب الجملة: Regular exercise makes you strong.",
+          "tiles": [
+            "Regular",
+            "exercise",
+            "makes",
+            "you",
+            "strong",
+            "rest",
+            "tasty"
+          ],
+          "correctAnswers": [
+            "Regular exercise makes you strong"
+          ],
+          "acceptedVariants": [
+            "Regular exercise makes you strong.",
+            "regular exercise makes you strong"
+          ],
+          "hints": [
+            "اقرا كلمات اليوم وابدأ بالفاعل"
+          ],
+          "feedback": {
+            "correct": "صح.",
+            "wrongCategory": {
+              "word-order": "الترتيب: الفاعل، بعدين الفعل، بعدين الباقي."
+            }
+          },
+          "errorCategories": [
+            "word-order"
+          ],
+          "masteryTargets": []
+        }
+      ]
+    },
+    {
+      "stage": "retrieval2",
+      "title": "استرجاع نشط",
+      "intro": "من غير اختيارات. اكتب من دماغك.",
+      "activities": [
+        {
+          "activityId": "w5u7.s5.a1",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w5.words7",
+          "prompt": "ضعيف",
+          "correctAnswers": [
+            "weak"
+          ],
+          "acceptedVariants": [
+            "weak",
+            "weak"
+          ],
+          "hints": [
+            "بتبدأ بـ w"
+          ],
+          "feedback": {
+            "correct": "weak = ضعيف.",
+            "wrongCategory": {
+              "spelling": "الإملاء: weak"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.w5.words7"
+          ]
+        },
+        {
+          "activityId": "w5u7.s5.a2",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w5.words7",
+          "prompt": "قوي",
+          "correctAnswers": [
+            "strong"
+          ],
+          "acceptedVariants": [
+            "strong",
+            "strong"
+          ],
+          "hints": [
+            "بتبدأ بـ s"
+          ],
+          "feedback": {
+            "correct": "strong = قوي.",
+            "wrongCategory": {
+              "spelling": "الإملاء: strong"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.w5.words7"
+          ]
+        },
+        {
+          "activityId": "w5u7.s5.a3",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w5.words7",
+          "prompt": "نعسان",
+          "correctAnswers": [
+            "sleepy"
+          ],
+          "acceptedVariants": [
+            "sleepy",
+            "sleepy"
+          ],
+          "hints": [
+            "بتبدأ بـ s"
+          ],
+          "feedback": {
+            "correct": "sleepy = نعسان.",
+            "wrongCategory": {
+              "spelling": "الإملاء: sleepy"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.w5.words7"
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "discuss",
+      "title": "مناقشة",
+      "intro": "قولها بصوت عالي، وبعدين اكتبها. مفيش درجة هنا.",
+      "prompts": [
+        {
+          "q": "Is food at home cheaper than food in restaurants?",
+          "ar": "الأكل في البيت أرخص من المطاعم؟",
+          "starters": [
+            "I think",
+            "It is cheaper",
+            "On the other hand"
+          ]
+        },
+        {
+          "q": "What do you do to stay healthy?",
+          "ar": "بتعمل إيه عشان تفضل صحي؟",
+          "starters": [
+            "I try to",
+            "I don't have much"
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "independent",
+      "title": "استخدم لوحدك",
+      "prompt": "اكتب 4 جمل تقارن فيها بين أكلين أو مكانين، وتقول إيه الأحسن وليه.",
+      "model": "Fish is cheaper than meat in my city. Vegetables are healthier than fast food. The restaurant near my home is the best because it is cheap and clean. I eat there once a week.",
+      "rubric": {
+        "minWords": 25,
+        "maxWords": 70,
+        "requiredPhrases": [
+          "than"
+        ],
+        "linkers": [
+          "because",
+          "but",
+          "and"
+        ],
+        "structures": [
+          {
+            "re": "\\b\\w+er\\s+than\\b|more\\s+\\w+\\s+than",
+            "label": "مقارنة"
+          },
+          {
+            "re": "\\bthe\\s+(best|cheapest|most)\\b",
+            "label": "تفضيل"
+          }
+        ],
+        "objectiveId": "obj.w5.write"
+      },
+      "checklist": [
+        "كتبت العدد المطلوب من الجمل",
+        "استخدمت قاعدة الأسبوع",
+        "استخدمت رابطين على الأقل",
+        "كل جملة بحرف كبير ونقطة"
+      ],
+      "minWords": 25,
+      "timeWords": [
+        "because",
+        "but",
+        "and"
+      ]
+    },
+    {
+      "stage": "mastery",
+      "title": "اختبار الإتقان",
+      "passMark": 4,
+      "intro": "خمسة أسئلة على حاجة جديدة. محتاج 4 من 5.",
+      "activities": [
+        {
+          "activityId": "w5u7.s8.a1",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w5.words7",
+          "prompt": "جعان",
+          "correctAnswers": [
+            "hungry"
+          ],
+          "acceptedVariants": [
+            "hungry",
+            "hungry"
+          ],
+          "hints": [
+            "عدد الحروف: 6"
+          ],
+          "feedback": {
+            "correct": "hungry = جعان.",
+            "wrongCategory": {
+              "spelling": "الإملاء: hungry"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.w5.words7"
+          ]
+        },
+        {
+          "activityId": "w5u7.s8.a2",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w5.words7",
+          "prompt": "عطشان",
+          "correctAnswers": [
+            "thirsty"
+          ],
+          "acceptedVariants": [
+            "thirsty",
+            "thirsty"
+          ],
+          "hints": [
+            "عدد الحروف: 7"
+          ],
+          "feedback": {
+            "correct": "thirsty = عطشان.",
+            "wrongCategory": {
+              "spelling": "الإملاء: thirsty"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.w5.words7"
+          ]
+        },
+        {
+          "activityId": "w5u7.s8.a3",
+          "activityType": "transform",
+          "skill": "grammar",
+          "objectiveId": "obj.w5.g2",
+          "prompt": "كمّل: This book is ___ (expensive) than that one.",
+          "correctAnswers": [
+            "more expensive"
+          ],
+          "acceptedVariants": [
+            "more expensive"
+          ],
+          "hints": [
+            "صفة طويلة: more"
+          ],
+          "feedback": {
+            "correct": "صح: more expensive.",
+            "wrongCategory": {
+              "verb-form": "الصفة الطويلة بتاخد more."
+            }
+          },
+          "errorCategories": [
+            "verb-form",
+            "spelling"
+          ],
+          "masteryTargets": [
+            "obj.w5.g2"
+          ]
+        },
+        {
+          "activityId": "w5u7.s8.a4",
+          "activityType": "pick",
+          "skill": "grammar",
+          "objectiveId": "obj.w5.g2",
+          "prompt": "إيه الصح؟",
+          "options": [
+            "I have many books and much water.",
+            "I have much books and many water.",
+            "I have many books and many water."
+          ],
+          "correctAnswers": [
+            "I have many books and much water."
+          ],
+          "hints": [],
+          "feedback": {
+            "correct": "صح.",
+            "wrongCategory": {
+              "vocabulary": "many للمعدود و much لغير المعدود."
+            }
+          },
+          "errorCategories": [
+            "vocabulary"
+          ],
+          "masteryTargets": []
+        },
+        {
+          "activityId": "w5u7.s8.a5",
+          "activityType": "build",
+          "skill": "grammar",
+          "objectiveId": "obj.w5.g2",
+          "prompt": "ركّب الجملة: We were thirsty after the match.",
+          "tiles": [
+            "We",
+            "were",
+            "thirsty",
+            "after",
+            "the",
+            "match",
+            "too much",
+            "sick"
+          ],
+          "correctAnswers": [
+            "We were thirsty after the match"
+          ],
+          "acceptedVariants": [
+            "We were thirsty after the match."
+          ],
+          "hints": [
+            "ابدأ بالفاعل"
+          ],
+          "feedback": {
+            "correct": "صح.",
+            "wrongCategory": {
+              "word-order": "الترتيب: الفاعل ثم الفعل ثم الباقي."
+            }
+          },
+          "errorCategories": [
+            "word-order"
+          ],
+          "masteryTargets": []
+        }
+      ]
+    }
+  ],
+  "review": {
+    "wordIds": [
+      "weak",
+      "strong",
+      "sleepy",
+      "hungry",
+      "thirsty"
+    ],
+    "objectiveOffsets": {
+      "obj.w5.g2": [
+        1,
+        3,
+        7
+      ],
+      "obj.w5.write": [
+        2,
+        7,
+        14
+      ],
+      "obj.w5.words7": [
+        1,
+        3,
+        7
+      ]
+    }
+  }
+}

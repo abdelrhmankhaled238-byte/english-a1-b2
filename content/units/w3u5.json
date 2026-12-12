@@ -1,0 +1,611 @@
+{
+  "unitId": "w3u5",
+  "contentVersion": 1,
+  "reviewStatus": "needs-human-review",
+  "level": "A1",
+  "week": 3,
+  "day": 5,
+  "title": "البيت والمدينة · يوم 5",
+  "communicativeObjective": "تستخدم حروف الجر in / on / at وكلمات الاستفهام في الكلام عن can، there is / are، حروف الجر، كلمات الاستفهام",
+  "learningObjectives": [
+    {
+      "id": "obj.w3.g1",
+      "ar": "can / can't و there is / there are",
+      "skill": "grammar"
+    },
+    {
+      "id": "obj.w3.g2",
+      "ar": "حروف الجر in / on / at وكلمات الاستفهام",
+      "skill": "grammar"
+    },
+    {
+      "id": "obj.w3.words5",
+      "ar": "كلمات اليوم 5 في الأسبوع 3",
+      "skill": "vocab"
+    },
+    {
+      "id": "obj.w3.write",
+      "ar": "كتابة فقرة قصيرة على هدف الأسبوع",
+      "skill": "writing"
+    }
+  ],
+  "prerequisiteIds": [
+    "obj.w3.g1"
+  ],
+  "targetVocabularyIds": [
+    "between",
+    "in front of",
+    "left",
+    "right",
+    "straight",
+    "where"
+  ],
+  "targetGrammarIds": [
+    "obj.w3.g2"
+  ],
+  "skillTargets": {
+    "vocab": 4,
+    "grammar": 3,
+    "listening": 1,
+    "speaking": 1,
+    "writing": 1
+  },
+  "estimatedMinutes": 15,
+  "stages": [
+    {
+      "stage": "retrieval",
+      "title": "استرجاع",
+      "activities": [
+        {
+          "activityId": "w3u5.s1.a1",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w3.words5",
+          "prompt": "صيدلية",
+          "correctAnswers": [
+            "pharmacy"
+          ],
+          "acceptedVariants": [
+            "pharmacy",
+            "pharmacy"
+          ],
+          "hints": [
+            "من كلمات امبارح: بتبدأ بـ p"
+          ],
+          "feedback": {
+            "correct": "pharmacy = صيدلية.",
+            "wrongCategory": {
+              "spelling": "الإملاء: pharmacy"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": []
+        },
+        {
+          "activityId": "w3u5.s1.a2",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w3.words5",
+          "prompt": "جامع",
+          "correctAnswers": [
+            "mosque"
+          ],
+          "acceptedVariants": [
+            "mosque",
+            "mosque"
+          ],
+          "hints": [
+            "من كلمات امبارح: بتبدأ بـ m"
+          ],
+          "feedback": {
+            "correct": "mosque = جامع.",
+            "wrongCategory": {
+              "spelling": "الإملاء: mosque"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": []
+        }
+      ]
+    },
+    {
+      "stage": "input",
+      "title": "المدخل",
+      "intro": "جمل النهارده بصوتها. اسمع كل واحدة واقرا معناها.",
+      "items": [
+        {
+          "en": "The shop is between the bank and the park.",
+          "ar": "بين",
+          "word": "between"
+        },
+        {
+          "en": "The bus stops in front of my house.",
+          "ar": "قدّام",
+          "word": "in front of"
+        },
+        {
+          "en": "Turn left at the corner.",
+          "ar": "شمال",
+          "word": "left"
+        },
+        {
+          "en": "The market is on the right.",
+          "ar": "يمين",
+          "word": "right"
+        },
+        {
+          "en": "Go straight for two minutes.",
+          "ar": "على طول",
+          "word": "straight"
+        },
+        {
+          "en": "Where is the station?",
+          "ar": "فين",
+          "word": "where"
+        }
+      ]
+    },
+    {
+      "stage": "noticing",
+      "title": "لاحظ",
+      "notes": [
+        {
+          "id": "note.w3.can",
+          "title": "can / can't و there is / are",
+          "rule": "can + الفعل للمقدرة (I can swim)، و can't للنفي. و there is للمفرد و there are للجمع.",
+          "pair": [
+            {
+              "en": "Can you help me?",
+              "ar": "تقدر تساعدني؟"
+            },
+            {
+              "en": "There are two banks here.",
+              "ar": "فيه بنكين هنا."
+            }
+          ],
+          "arabic": "«أقدر» = can، و«فيه» = there is / there are حسب العدد.",
+          "error": "الغلط الشائع: There is two banks — الصح There are."
+        },
+        {
+          "id": "note.w3.prep",
+          "title": "in / on / at والاستفهام",
+          "rule": "in للداخل، on للسطح، at للمكان المحدد. والسؤال: Where is …? / What is …? / Who is …?",
+          "pair": [
+            {
+              "en": "The keys are on the table.",
+              "ar": "المفاتيح على الترابيزة."
+            },
+            {
+              "en": "Where is the pharmacy?",
+              "ar": "الصيدلية فين؟"
+            }
+          ],
+          "arabic": "«فين» = Where، و«إيه» = What، و«مين» = Who.",
+          "error": "الغلط الشائع: in the table — الصح on the table."
+        }
+      ]
+    },
+    {
+      "stage": "guided",
+      "title": "تمرين موجّه",
+      "activities": [
+        {
+          "activityId": "w3u5.s4.a1",
+          "activityType": "transform",
+          "skill": "grammar",
+          "objectiveId": "obj.w3.g2",
+          "prompt": "كمّل: There ___ two banks in my street.",
+          "correctAnswers": [
+            "are"
+          ],
+          "acceptedVariants": [
+            "are"
+          ],
+          "hints": [
+            "two banks جمع"
+          ],
+          "feedback": {
+            "correct": "صح: are.",
+            "wrongCategory": {
+              "agreement": "الجمع بياخد are."
+            }
+          },
+          "errorCategories": [
+            "agreement",
+            "verb-form"
+          ],
+          "masteryTargets": [
+            "obj.w3.g2"
+          ]
+        },
+        {
+          "activityId": "w3u5.s4.a2",
+          "activityType": "build",
+          "skill": "grammar",
+          "objectiveId": "obj.w3.g2",
+          "prompt": "ركّب الجملة: Go straight for two minutes.",
+          "tiles": [
+            "Go",
+            "straight",
+            "for",
+            "two",
+            "minutes",
+            "where",
+            "who"
+          ],
+          "correctAnswers": [
+            "Go straight for two minutes"
+          ],
+          "acceptedVariants": [
+            "Go straight for two minutes.",
+            "go straight for two minutes"
+          ],
+          "hints": [
+            "اقرا كلمات اليوم وابدأ بالفاعل"
+          ],
+          "feedback": {
+            "correct": "صح.",
+            "wrongCategory": {
+              "word-order": "الترتيب: الفاعل، بعدين الفعل، بعدين الباقي."
+            }
+          },
+          "errorCategories": [
+            "word-order"
+          ],
+          "masteryTargets": []
+        }
+      ]
+    },
+    {
+      "stage": "retrieval2",
+      "title": "استرجاع نشط",
+      "intro": "من غير اختيارات. اكتب من دماغك.",
+      "activities": [
+        {
+          "activityId": "w3u5.s5.a1",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w3.words5",
+          "prompt": "بين",
+          "correctAnswers": [
+            "between"
+          ],
+          "acceptedVariants": [
+            "between",
+            "between"
+          ],
+          "hints": [
+            "بتبدأ بـ b"
+          ],
+          "feedback": {
+            "correct": "between = بين.",
+            "wrongCategory": {
+              "spelling": "الإملاء: between"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.w3.words5"
+          ]
+        },
+        {
+          "activityId": "w3u5.s5.a2",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w3.words5",
+          "prompt": "قدّام",
+          "correctAnswers": [
+            "in front of"
+          ],
+          "acceptedVariants": [
+            "in front of",
+            "in front of"
+          ],
+          "hints": [
+            "بتبدأ بـ i"
+          ],
+          "feedback": {
+            "correct": "in front of = قدّام.",
+            "wrongCategory": {
+              "spelling": "الإملاء: in front of"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.w3.words5"
+          ]
+        },
+        {
+          "activityId": "w3u5.s5.a3",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w3.words5",
+          "prompt": "شمال",
+          "correctAnswers": [
+            "left"
+          ],
+          "acceptedVariants": [
+            "left",
+            "left"
+          ],
+          "hints": [
+            "بتبدأ بـ l"
+          ],
+          "feedback": {
+            "correct": "left = شمال.",
+            "wrongCategory": {
+              "spelling": "الإملاء: left"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.w3.words5"
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "discuss",
+      "title": "مناقشة",
+      "intro": "قولها بصوت عالي، وبعدين اكتبها. مفيش درجة هنا.",
+      "prompts": [
+        {
+          "q": "What is there in your street?",
+          "ar": "فيه إيه في شارعك؟",
+          "starters": [
+            "There is",
+            "There are"
+          ]
+        },
+        {
+          "q": "Can you swim? Can you cook?",
+          "ar": "تعرف تعوم؟ تعرف تطبخ؟",
+          "starters": [
+            "I can",
+            "I can't"
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "independent",
+      "title": "استخدم لوحدك",
+      "prompt": "اكتب 3-4 جمل: اسأل عن طريقك لصيدلية وبنك، وقول إنت فين دلوقتي.",
+      "model": "Excuse me, where is the pharmacy? Is there a bank near here? I am in front of the school. Thank you.",
+      "rubric": {
+        "minWords": 15,
+        "maxWords": 55,
+        "requiredPhrases": [
+          "where"
+        ],
+        "linkers": [
+          "and",
+          "near",
+          "in front of"
+        ],
+        "structures": [
+          {
+            "re": "where\\s+is",
+            "label": "Where is"
+          },
+          {
+            "re": "there\\s+(is|are)",
+            "label": "there is/are"
+          }
+        ],
+        "objectiveId": "obj.w3.write"
+      },
+      "checklist": [
+        "كتبت العدد المطلوب من الجمل",
+        "استخدمت قاعدة الأسبوع",
+        "استخدمت رابطين على الأقل",
+        "كل جملة بحرف كبير ونقطة"
+      ],
+      "minWords": 15,
+      "timeWords": [
+        "and",
+        "near",
+        "in front of"
+      ]
+    },
+    {
+      "stage": "mastery",
+      "title": "اختبار الإتقان",
+      "passMark": 4,
+      "intro": "خمسة أسئلة على حاجة جديدة. محتاج 4 من 5.",
+      "activities": [
+        {
+          "activityId": "w3u5.s8.a1",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w3.words5",
+          "prompt": "على طول",
+          "correctAnswers": [
+            "straight"
+          ],
+          "acceptedVariants": [
+            "straight",
+            "straight"
+          ],
+          "hints": [
+            "عدد الحروف: 8"
+          ],
+          "feedback": {
+            "correct": "straight = على طول.",
+            "wrongCategory": {
+              "spelling": "الإملاء: straight"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.w3.words5"
+          ]
+        },
+        {
+          "activityId": "w3u5.s8.a2",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w3.words5",
+          "prompt": "فين",
+          "correctAnswers": [
+            "where"
+          ],
+          "acceptedVariants": [
+            "where",
+            "where"
+          ],
+          "hints": [
+            "عدد الحروف: 5"
+          ],
+          "feedback": {
+            "correct": "where = فين.",
+            "wrongCategory": {
+              "spelling": "الإملاء: where"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.w3.words5"
+          ]
+        },
+        {
+          "activityId": "w3u5.s8.a3",
+          "activityType": "transform",
+          "skill": "grammar",
+          "objectiveId": "obj.w3.g2",
+          "prompt": "كمّل: There ___ a pharmacy near my house.",
+          "correctAnswers": [
+            "is"
+          ],
+          "acceptedVariants": [
+            "is"
+          ],
+          "hints": [
+            "مفرد"
+          ],
+          "feedback": {
+            "correct": "صح: is.",
+            "wrongCategory": {
+              "agreement": "مفرد واحد: is."
+            }
+          },
+          "errorCategories": [
+            "agreement",
+            "verb-form"
+          ],
+          "masteryTargets": [
+            "obj.w3.g2"
+          ]
+        },
+        {
+          "activityId": "w3u5.s8.a4",
+          "activityType": "pick",
+          "skill": "grammar",
+          "objectiveId": "obj.w3.g2",
+          "prompt": "إيه الصح؟",
+          "options": [
+            "There is a small shop on my street.",
+            "There are a small shop on my street.",
+            "There a small shop on my street."
+          ],
+          "correctAnswers": [
+            "There is a small shop on my street."
+          ],
+          "hints": [],
+          "feedback": {
+            "correct": "صح.",
+            "wrongCategory": {
+              "agreement": "مفرد: There is."
+            }
+          },
+          "errorCategories": [
+            "agreement"
+          ],
+          "masteryTargets": []
+        },
+        {
+          "activityId": "w3u5.s8.a5",
+          "activityType": "build",
+          "skill": "grammar",
+          "objectiveId": "obj.w3.g2",
+          "prompt": "ركّب الجملة: Where is the station?",
+          "tiles": [
+            "Where",
+            "is",
+            "the",
+            "station",
+            "ask",
+            "market"
+          ],
+          "correctAnswers": [
+            "Where is the station?"
+          ],
+          "acceptedVariants": [
+            "Where is the station?"
+          ],
+          "hints": [
+            "ابدأ بالفاعل"
+          ],
+          "feedback": {
+            "correct": "صح.",
+            "wrongCategory": {
+              "word-order": "الترتيب: الفاعل ثم الفعل ثم الباقي."
+            }
+          },
+          "errorCategories": [
+            "word-order"
+          ],
+          "masteryTargets": []
+        }
+      ]
+    }
+  ],
+  "review": {
+    "wordIds": [
+      "between",
+      "in front of",
+      "left",
+      "right",
+      "straight",
+      "where"
+    ],
+    "objectiveOffsets": {
+      "obj.w3.g2": [
+        1,
+        3,
+        7
+      ],
+      "obj.w3.write": [
+        2,
+        7,
+        14
+      ],
+      "obj.w3.words5": [
+        1,
+        3,
+        7
+      ]
+    }
+  }
+}

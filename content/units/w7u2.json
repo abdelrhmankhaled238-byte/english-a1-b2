@@ -1,0 +1,610 @@
+{
+  "unitId": "w7u2",
+  "contentVersion": 1,
+  "reviewStatus": "needs-human-review",
+  "level": "B1",
+  "week": 7,
+  "day": 2,
+  "title": "التكنولوجيا والنصايح والاحتمالات · يوم 2",
+  "communicativeObjective": "تستخدم must / have to / should / might في الكلام عن must / should / have to، الجمل الشرطية الأولى، التكنولوجيا",
+  "learningObjectives": [
+    {
+      "id": "obj.w7.g1",
+      "ar": "must / have to / should / might",
+      "skill": "grammar"
+    },
+    {
+      "id": "obj.w7.g2",
+      "ar": "الشرط الأول وجمل الوقت",
+      "skill": "grammar"
+    },
+    {
+      "id": "obj.w7.words2",
+      "ar": "كلمات اليوم 2 في الأسبوع 7",
+      "skill": "vocab"
+    },
+    {
+      "id": "obj.w7.write",
+      "ar": "كتابة فقرة قصيرة على هدف الأسبوع",
+      "skill": "writing"
+    }
+  ],
+  "prerequisiteIds": [],
+  "targetVocabularyIds": [
+    "update",
+    "password",
+    "account",
+    "website",
+    "connection",
+    "online"
+  ],
+  "targetGrammarIds": [
+    "obj.w7.g1"
+  ],
+  "skillTargets": {
+    "vocab": 4,
+    "grammar": 3,
+    "listening": 1,
+    "speaking": 1,
+    "writing": 1
+  },
+  "estimatedMinutes": 15,
+  "stages": [
+    {
+      "stage": "retrieval",
+      "title": "استرجاع",
+      "activities": [
+        {
+          "activityId": "w7u2.s1.a1",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w7.words2",
+          "prompt": "جهاز",
+          "correctAnswers": [
+            "device"
+          ],
+          "acceptedVariants": [
+            "device",
+            "device"
+          ],
+          "hints": [
+            "من كلمات امبارح: بتبدأ بـ d"
+          ],
+          "feedback": {
+            "correct": "device = جهاز.",
+            "wrongCategory": {
+              "spelling": "الإملاء: device"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": []
+        },
+        {
+          "activityId": "w7u2.s1.a2",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w7.words2",
+          "prompt": "شاشة",
+          "correctAnswers": [
+            "screen"
+          ],
+          "acceptedVariants": [
+            "screen",
+            "screen"
+          ],
+          "hints": [
+            "من كلمات امبارح: بتبدأ بـ s"
+          ],
+          "feedback": {
+            "correct": "screen = شاشة.",
+            "wrongCategory": {
+              "spelling": "الإملاء: screen"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": []
+        }
+      ]
+    },
+    {
+      "stage": "input",
+      "title": "المدخل",
+      "intro": "جمل النهارده بصوتها. اسمع كل واحدة واقرا معناها.",
+      "items": [
+        {
+          "en": "Please update the app before you start.",
+          "ar": "تحديث / يحدّث",
+          "word": "update"
+        },
+        {
+          "en": "Never share your password with anyone.",
+          "ar": "باسورد",
+          "word": "password"
+        },
+        {
+          "en": "I created a new account yesterday.",
+          "ar": "حساب",
+          "word": "account"
+        },
+        {
+          "en": "The website is not working.",
+          "ar": "موقع",
+          "word": "website"
+        },
+        {
+          "en": "The internet connection is very slow.",
+          "ar": "اتصال",
+          "word": "connection"
+        },
+        {
+          "en": "I study English online.",
+          "ar": "أونلاين",
+          "word": "online"
+        }
+      ]
+    },
+    {
+      "stage": "noticing",
+      "title": "لاحظ",
+      "notes": [
+        {
+          "id": "note.w7.modal",
+          "title": "must / have to / should / might",
+          "rule": "must و have to للضرورة، should للنصيحة، might للاحتمال. وكلهم + الفعل في المصدر.",
+          "pair": [
+            {
+              "en": "You should check your flight before you leave.",
+              "ar": "المفروض تراجع رحلتك قبل ما تمشي."
+            },
+            {
+              "en": "It might rain tonight.",
+              "ar": "ممكن تمطر الليلة."
+            }
+          ],
+          "arabic": "«المفروض» = should، و«لازم» = must / have to، و«ممكن» = might.",
+          "error": "الغلط الشائع: You should to check — الصح should check."
+        },
+        {
+          "id": "note.w7.cond1",
+          "title": "الشرط الأول وجمل الوقت",
+          "rule": "If + مضارع بسيط، والنتيجة will + الفعل: If it rains, we will stay at home. وجمل الوقت: when / as soon as / before + مضارع.",
+          "pair": [
+            {
+              "en": "If it rains, we will stay at home.",
+              "ar": "لو مطرت، هنقعد في البيت."
+            },
+            {
+              "en": "Call me as soon as you arrive.",
+              "ar": "كلمني أول ما توصل."
+            }
+          ],
+          "arabic": "«لو … هن» = if + مضارع، وبعدها will.",
+          "error": "الغلط الشائع: If it will rain — الصح If it rains."
+        }
+      ]
+    },
+    {
+      "stage": "guided",
+      "title": "تمرين موجّه",
+      "activities": [
+        {
+          "activityId": "w7u2.s4.a1",
+          "activityType": "transform",
+          "skill": "grammar",
+          "objectiveId": "obj.w7.g1",
+          "prompt": "كمّل: If it ___ (rain), we will stay at home.",
+          "correctAnswers": [
+            "rains"
+          ],
+          "acceptedVariants": [
+            "rains"
+          ],
+          "hints": [
+            "بعد if مضارع بسيط"
+          ],
+          "feedback": {
+            "correct": "صح: rains.",
+            "wrongCategory": {
+              "verb-form": "بعد if بنستخدم المضارع: rains."
+            }
+          },
+          "errorCategories": [
+            "verb-form",
+            "spelling"
+          ],
+          "masteryTargets": [
+            "obj.w7.g1"
+          ]
+        },
+        {
+          "activityId": "w7u2.s4.a2",
+          "activityType": "build",
+          "skill": "grammar",
+          "objectiveId": "obj.w7.g1",
+          "prompt": "ركّب الجملة: Never share your password with anyone.",
+          "tiles": [
+            "Never",
+            "share",
+            "your",
+            "password",
+            "with",
+            "anyone",
+            "probably",
+            "solution"
+          ],
+          "correctAnswers": [
+            "Never share your password with anyone"
+          ],
+          "acceptedVariants": [
+            "Never share your password with anyone.",
+            "never share your password with anyone"
+          ],
+          "hints": [
+            "اقرا كلمات اليوم وابدأ بالفاعل"
+          ],
+          "feedback": {
+            "correct": "صح.",
+            "wrongCategory": {
+              "word-order": "الترتيب: الفاعل، بعدين الفعل، بعدين الباقي."
+            }
+          },
+          "errorCategories": [
+            "word-order"
+          ],
+          "masteryTargets": []
+        }
+      ]
+    },
+    {
+      "stage": "retrieval2",
+      "title": "استرجاع نشط",
+      "intro": "من غير اختيارات. اكتب من دماغك.",
+      "activities": [
+        {
+          "activityId": "w7u2.s5.a1",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w7.words2",
+          "prompt": "تحديث / يحدّث",
+          "correctAnswers": [
+            "update"
+          ],
+          "acceptedVariants": [
+            "update",
+            "update"
+          ],
+          "hints": [
+            "بتبدأ بـ u"
+          ],
+          "feedback": {
+            "correct": "update = تحديث / يحدّث.",
+            "wrongCategory": {
+              "spelling": "الإملاء: update"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.w7.words2"
+          ]
+        },
+        {
+          "activityId": "w7u2.s5.a2",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w7.words2",
+          "prompt": "باسورد",
+          "correctAnswers": [
+            "password"
+          ],
+          "acceptedVariants": [
+            "password",
+            "password"
+          ],
+          "hints": [
+            "بتبدأ بـ p"
+          ],
+          "feedback": {
+            "correct": "password = باسورد.",
+            "wrongCategory": {
+              "spelling": "الإملاء: password"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.w7.words2"
+          ]
+        },
+        {
+          "activityId": "w7u2.s5.a3",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w7.words2",
+          "prompt": "حساب",
+          "correctAnswers": [
+            "account"
+          ],
+          "acceptedVariants": [
+            "account",
+            "account"
+          ],
+          "hints": [
+            "بتبدأ بـ a"
+          ],
+          "feedback": {
+            "correct": "account = حساب.",
+            "wrongCategory": {
+              "spelling": "الإملاء: account"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.w7.words2"
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "discuss",
+      "title": "مناقشة",
+      "intro": "قولها بصوت عالي، وبعدين اكتبها. مفيش درجة هنا.",
+      "prompts": [
+        {
+          "q": "What will you do if your internet stops tonight?",
+          "ar": "هتعمل إيه لو النت قطع الليلة؟",
+          "starters": [
+            "If my internet stops",
+            "I will"
+          ]
+        },
+        {
+          "q": "Which apps or sites might help with listening?",
+          "ar": "إيه التطبيقات اللي ممكن تساعد في الاستماع؟",
+          "starters": [
+            "They might",
+            "I use"
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "independent",
+      "title": "استخدم لوحدك",
+      "prompt": "اكتب 4 جمل عن التكنولوجيا في حياتك: بتستخدمها في إيه، وإيه اللي لازم تحترس منه.",
+      "model": "I use my phone for work and study. I should turn it off at night. If I use it too much, I will not sleep well. It might affect my eyes.",
+      "rubric": {
+        "minWords": 25,
+        "maxWords": 70,
+        "requiredPhrases": [
+          "i "
+        ],
+        "linkers": [
+          "and",
+          "if",
+          "because"
+        ],
+        "structures": [
+          {
+            "re": "\\bshould\\b|\\bmust\\b|\\bmight\\b",
+            "label": "modal"
+          },
+          {
+            "re": "\\bif\\b",
+            "label": "شرط"
+          }
+        ],
+        "objectiveId": "obj.w7.write"
+      },
+      "checklist": [
+        "كتبت العدد المطلوب من الجمل",
+        "استخدمت قاعدة الأسبوع",
+        "استخدمت رابطين على الأقل",
+        "كل جملة بحرف كبير ونقطة"
+      ],
+      "minWords": 25,
+      "timeWords": [
+        "and",
+        "if",
+        "because"
+      ]
+    },
+    {
+      "stage": "mastery",
+      "title": "اختبار الإتقان",
+      "passMark": 4,
+      "intro": "خمسة أسئلة على حاجة جديدة. محتاج 4 من 5.",
+      "activities": [
+        {
+          "activityId": "w7u2.s8.a1",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w7.words2",
+          "prompt": "اتصال",
+          "correctAnswers": [
+            "connection"
+          ],
+          "acceptedVariants": [
+            "connection",
+            "connection"
+          ],
+          "hints": [
+            "عدد الحروف: 10"
+          ],
+          "feedback": {
+            "correct": "connection = اتصال.",
+            "wrongCategory": {
+              "spelling": "الإملاء: connection"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.w7.words2"
+          ]
+        },
+        {
+          "activityId": "w7u2.s8.a2",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w7.words2",
+          "prompt": "أونلاين",
+          "correctAnswers": [
+            "online"
+          ],
+          "acceptedVariants": [
+            "online",
+            "online"
+          ],
+          "hints": [
+            "عدد الحروف: 6"
+          ],
+          "feedback": {
+            "correct": "online = أونلاين.",
+            "wrongCategory": {
+              "spelling": "الإملاء: online"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.w7.words2"
+          ]
+        },
+        {
+          "activityId": "w7u2.s8.a3",
+          "activityType": "transform",
+          "skill": "grammar",
+          "objectiveId": "obj.w7.g1",
+          "prompt": "اكتب بالإنجليزي: لو مطرت، هنقعد في البيت.",
+          "correctAnswers": [
+            "If it rains, we will stay at home"
+          ],
+          "acceptedVariants": [
+            "If it rains, we will stay at home"
+          ],
+          "hints": [
+            "if + مضارع + will"
+          ],
+          "feedback": {
+            "correct": "صح: If it rains, we will stay at home.",
+            "wrongCategory": {
+              "verb-form": "if + rains + will stay."
+            }
+          },
+          "errorCategories": [
+            "verb-form",
+            "word-order"
+          ],
+          "masteryTargets": [
+            "obj.w7.g1"
+          ]
+        },
+        {
+          "activityId": "w7u2.s8.a4",
+          "activityType": "pick",
+          "skill": "grammar",
+          "objectiveId": "obj.w7.g1",
+          "prompt": "إيه الصح؟",
+          "options": [
+            "If I have time, I will call you.",
+            "If I will have time, I call you.",
+            "If I have time, I call you tomorrow."
+          ],
+          "correctAnswers": [
+            "If I have time, I will call you."
+          ],
+          "hints": [],
+          "feedback": {
+            "correct": "صح.",
+            "wrongCategory": {
+              "verb-form": "if + مضارع، والنتيجة will."
+            }
+          },
+          "errorCategories": [
+            "verb-form"
+          ],
+          "masteryTargets": []
+        },
+        {
+          "activityId": "w7u2.s8.a5",
+          "activityType": "build",
+          "skill": "grammar",
+          "objectiveId": "obj.w7.g1",
+          "prompt": "ركّب الجملة: I study English online.",
+          "tiles": [
+            "I",
+            "study",
+            "English",
+            "online",
+            "as soon as",
+            "charge"
+          ],
+          "correctAnswers": [
+            "I study English online"
+          ],
+          "acceptedVariants": [
+            "I study English online."
+          ],
+          "hints": [
+            "ابدأ بالفاعل"
+          ],
+          "feedback": {
+            "correct": "صح.",
+            "wrongCategory": {
+              "word-order": "الترتيب: الفاعل ثم الفعل ثم الباقي."
+            }
+          },
+          "errorCategories": [
+            "word-order"
+          ],
+          "masteryTargets": []
+        }
+      ]
+    }
+  ],
+  "review": {
+    "wordIds": [
+      "update",
+      "password",
+      "account",
+      "website",
+      "connection",
+      "online"
+    ],
+    "objectiveOffsets": {
+      "obj.w7.g1": [
+        1,
+        3,
+        7
+      ],
+      "obj.w7.write": [
+        2,
+        7,
+        14
+      ],
+      "obj.w7.words2": [
+        1,
+        3,
+        7
+      ]
+    }
+  }
+}

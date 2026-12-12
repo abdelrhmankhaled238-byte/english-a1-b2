@@ -1,0 +1,607 @@
+{
+  "unitId": "w9u3",
+  "contentVersion": 1,
+  "reviewStatus": "needs-human-review",
+  "level": "B1",
+  "week": 9,
+  "day": 3,
+  "title": "البيئة والعلاقات والأفعال المركبة · يوم 3",
+  "communicativeObjective": "تستخدم الكلام المنقول (Reported Speech) في الكلام عن الكلام المنقول، جمل الوصل (who / which / that)، phrasal verbs",
+  "learningObjectives": [
+    {
+      "id": "obj.w9.g1",
+      "ar": "الكلام المنقول (Reported Speech)",
+      "skill": "grammar"
+    },
+    {
+      "id": "obj.w9.g2",
+      "ar": "جمل الوصل: who / which / that / where",
+      "skill": "grammar"
+    },
+    {
+      "id": "obj.w9.words3",
+      "ar": "كلمات اليوم 3 في الأسبوع 9",
+      "skill": "vocab"
+    },
+    {
+      "id": "obj.w9.write",
+      "ar": "كتابة فقرة قصيرة على هدف الأسبوع",
+      "skill": "writing"
+    }
+  ],
+  "prerequisiteIds": [],
+  "targetVocabularyIds": [
+    "relationship",
+    "trust",
+    "argue",
+    "agree",
+    "disagree",
+    "apologise"
+  ],
+  "targetGrammarIds": [
+    "obj.w9.g1"
+  ],
+  "skillTargets": {
+    "vocab": 4,
+    "grammar": 3,
+    "listening": 1,
+    "speaking": 1,
+    "writing": 1
+  },
+  "estimatedMinutes": 15,
+  "stages": [
+    {
+      "stage": "retrieval",
+      "title": "استرجاع",
+      "activities": [
+        {
+          "activityId": "w9u3.s1.a1",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w9.words3",
+          "prompt": "وقود",
+          "correctAnswers": [
+            "fuel"
+          ],
+          "acceptedVariants": [
+            "fuel",
+            "fuel"
+          ],
+          "hints": [
+            "من كلمات امبارح: بتبدأ بـ f"
+          ],
+          "feedback": {
+            "correct": "fuel = وقود.",
+            "wrongCategory": {
+              "spelling": "الإملاء: fuel"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": []
+        },
+        {
+          "activityId": "w9u3.s1.a2",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w9.words3",
+          "prompt": "الاحتباس الحراري",
+          "correctAnswers": [
+            "global warming"
+          ],
+          "acceptedVariants": [
+            "global warming",
+            "global warming"
+          ],
+          "hints": [
+            "من كلمات امبارح: بتبدأ بـ g"
+          ],
+          "feedback": {
+            "correct": "global warming = الاحتباس الحراري.",
+            "wrongCategory": {
+              "spelling": "الإملاء: global warming"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": []
+        }
+      ]
+    },
+    {
+      "stage": "input",
+      "title": "المدخل",
+      "intro": "جمل النهارده بصوتها. اسمع كل واحدة واقرا معناها.",
+      "items": [
+        {
+          "en": "A good relationship needs trust.",
+          "ar": "علاقة",
+          "word": "relationship"
+        },
+        {
+          "en": "I trust my best friend.",
+          "ar": "ثقة / يثق",
+          "word": "trust"
+        },
+        {
+          "en": "They argued about money.",
+          "ar": "يتخانق / يجادل",
+          "word": "argue"
+        },
+        {
+          "en": "I agree with you completely.",
+          "ar": "يوافق",
+          "word": "agree"
+        },
+        {
+          "en": "I disagree with that idea.",
+          "ar": "يختلف",
+          "word": "disagree"
+        },
+        {
+          "en": "He apologised for being late.",
+          "ar": "يعتذر",
+          "word": "apologise"
+        }
+      ]
+    },
+    {
+      "stage": "noticing",
+      "title": "لاحظ",
+      "notes": [
+        {
+          "id": "note.w9.report",
+          "title": "الكلام المنقول",
+          "rule": "لما تنقل كلام حد: she said that … والفعل بيرجع خطوة للماضي (will → would, is → was).",
+          "pair": [
+            {
+              "en": "She said that she would call me.",
+              "ar": "هي قالت إنها هتكلمني."
+            },
+            {
+              "en": "He said he was tired.",
+              "ar": "هو قال إنه كان تعبان."
+            }
+          ],
+          "arabic": "«قال إنه» = said that، والفعل بيتغير للماضي.",
+          "error": "الغلط الشائع: She said she will call — الصح would call."
+        },
+        {
+          "id": "note.w9.rel",
+          "title": "جمل الوصل: who / which / that / where",
+          "rule": "who للناس، which للأشياء، where للمكان، و that تنفع للاتنين في الكلام العادي.",
+          "pair": [
+            {
+              "en": "The man who lives next door is a doctor.",
+              "ar": "الراجل اللي ساكن جنبي دكتور."
+            },
+            {
+              "en": "The book which I read was useful.",
+              "ar": "الكتاب اللي قريته كان مفيد."
+            }
+          ],
+          "arabic": "«اللي» في المصري = who / which حسب اللي قبله.",
+          "error": "الغلط الشائع: the man which — الصح who."
+        }
+      ]
+    },
+    {
+      "stage": "guided",
+      "title": "تمرين موجّه",
+      "activities": [
+        {
+          "activityId": "w9u3.s4.a1",
+          "activityType": "transform",
+          "skill": "grammar",
+          "objectiveId": "obj.w9.g1",
+          "prompt": "كمّل: The book ___ I read was useful.",
+          "correctAnswers": [
+            "which"
+          ],
+          "acceptedVariants": [
+            "which"
+          ],
+          "hints": [
+            "للأشياء"
+          ],
+          "feedback": {
+            "correct": "صح: which.",
+            "wrongCategory": {
+              "vocabulary": "which للأشياء."
+            }
+          },
+          "errorCategories": [
+            "vocabulary"
+          ],
+          "masteryTargets": [
+            "obj.w9.g1"
+          ]
+        },
+        {
+          "activityId": "w9u3.s4.a2",
+          "activityType": "build",
+          "skill": "grammar",
+          "objectiveId": "obj.w9.g1",
+          "prompt": "ركّب الجملة: They argued about money.",
+          "tiles": [
+            "They",
+            "argued",
+            "about",
+            "money",
+            "energy",
+            "environment"
+          ],
+          "correctAnswers": [
+            "They argued about money"
+          ],
+          "acceptedVariants": [
+            "They argued about money.",
+            "they argued about money"
+          ],
+          "hints": [
+            "اقرا كلمات اليوم وابدأ بالفاعل"
+          ],
+          "feedback": {
+            "correct": "صح.",
+            "wrongCategory": {
+              "word-order": "الترتيب: الفاعل، بعدين الفعل، بعدين الباقي."
+            }
+          },
+          "errorCategories": [
+            "word-order"
+          ],
+          "masteryTargets": []
+        }
+      ]
+    },
+    {
+      "stage": "retrieval2",
+      "title": "استرجاع نشط",
+      "intro": "من غير اختيارات. اكتب من دماغك.",
+      "activities": [
+        {
+          "activityId": "w9u3.s5.a1",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w9.words3",
+          "prompt": "علاقة",
+          "correctAnswers": [
+            "relationship"
+          ],
+          "acceptedVariants": [
+            "relationship",
+            "relationship"
+          ],
+          "hints": [
+            "بتبدأ بـ r"
+          ],
+          "feedback": {
+            "correct": "relationship = علاقة.",
+            "wrongCategory": {
+              "spelling": "الإملاء: relationship"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.w9.words3"
+          ]
+        },
+        {
+          "activityId": "w9u3.s5.a2",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w9.words3",
+          "prompt": "ثقة / يثق",
+          "correctAnswers": [
+            "trust"
+          ],
+          "acceptedVariants": [
+            "trust",
+            "trust"
+          ],
+          "hints": [
+            "بتبدأ بـ t"
+          ],
+          "feedback": {
+            "correct": "trust = ثقة / يثق.",
+            "wrongCategory": {
+              "spelling": "الإملاء: trust"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.w9.words3"
+          ]
+        },
+        {
+          "activityId": "w9u3.s5.a3",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w9.words3",
+          "prompt": "يتخانق / يجادل",
+          "correctAnswers": [
+            "argue"
+          ],
+          "acceptedVariants": [
+            "argue",
+            "argue"
+          ],
+          "hints": [
+            "بتبدأ بـ a"
+          ],
+          "feedback": {
+            "correct": "argue = يتخانق / يجادل.",
+            "wrongCategory": {
+              "spelling": "الإملاء: argue"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.w9.words3"
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "discuss",
+      "title": "مناقشة",
+      "intro": "قولها بصوت عالي، وبعدين اكتبها. مفيش درجة هنا.",
+      "prompts": [
+        {
+          "q": "What did someone tell you this week?",
+          "ar": "حد قالك إيه الأسبوع ده؟",
+          "starters": [
+            "He said",
+            "She told me"
+          ]
+        },
+        {
+          "q": "Describe a person who helped you.",
+          "ar": "وصف حد ساعدك.",
+          "starters": [
+            "The person who",
+            "He is the one who"
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "independent",
+      "title": "استخدم لوحدك",
+      "prompt": "اكتب 4 جمل عن البيئة في مدينتك: إيه المشكلة، ومين المسؤول، وإيه اللي المفروض يتعمل.",
+      "model": "There is too much plastic in my city. The people who throw rubbish in the street should pay. The beach which I visited last year was cleaner. I think the government said it would act.",
+      "rubric": {
+        "minWords": 25,
+        "maxWords": 75,
+        "requiredPhrases": [
+          "which"
+        ],
+        "linkers": [
+          "and",
+          "because",
+          "I think"
+        ],
+        "structures": [
+          {
+            "re": "\\b(who|which|where)\\b",
+            "label": "وصل"
+          },
+          {
+            "re": "\\bsaid\\b|\\bwould\\b",
+            "label": "منقول"
+          }
+        ],
+        "objectiveId": "obj.w9.write"
+      },
+      "checklist": [
+        "كتبت العدد المطلوب من الجمل",
+        "استخدمت قاعدة الأسبوع",
+        "استخدمت رابطين على الأقل",
+        "كل جملة بحرف كبير ونقطة"
+      ],
+      "minWords": 25,
+      "timeWords": [
+        "and",
+        "because",
+        "I think"
+      ]
+    },
+    {
+      "stage": "mastery",
+      "title": "اختبار الإتقان",
+      "passMark": 4,
+      "intro": "خمسة أسئلة على حاجة جديدة. محتاج 4 من 5.",
+      "activities": [
+        {
+          "activityId": "w9u3.s8.a1",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w9.words3",
+          "prompt": "يختلف",
+          "correctAnswers": [
+            "disagree"
+          ],
+          "acceptedVariants": [
+            "disagree",
+            "disagree"
+          ],
+          "hints": [
+            "عدد الحروف: 8"
+          ],
+          "feedback": {
+            "correct": "disagree = يختلف.",
+            "wrongCategory": {
+              "spelling": "الإملاء: disagree"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.w9.words3"
+          ]
+        },
+        {
+          "activityId": "w9u3.s8.a2",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w9.words3",
+          "prompt": "يعتذر",
+          "correctAnswers": [
+            "apologise"
+          ],
+          "acceptedVariants": [
+            "apologise",
+            "apologise"
+          ],
+          "hints": [
+            "عدد الحروف: 9"
+          ],
+          "feedback": {
+            "correct": "apologise = يعتذر.",
+            "wrongCategory": {
+              "spelling": "الإملاء: apologise"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.w9.words3"
+          ]
+        },
+        {
+          "activityId": "w9u3.s8.a3",
+          "activityType": "transform",
+          "skill": "grammar",
+          "objectiveId": "obj.w9.g1",
+          "prompt": "كمّل: He said he ___ (be) tired.",
+          "correctAnswers": [
+            "was"
+          ],
+          "acceptedVariants": [
+            "was"
+          ],
+          "hints": [
+            "is → was"
+          ],
+          "feedback": {
+            "correct": "صح: was.",
+            "wrongCategory": {
+              "verb-form": "في المنقول: was."
+            }
+          },
+          "errorCategories": [
+            "verb-form"
+          ],
+          "masteryTargets": [
+            "obj.w9.g1"
+          ]
+        },
+        {
+          "activityId": "w9u3.s8.a4",
+          "activityType": "pick",
+          "skill": "grammar",
+          "objectiveId": "obj.w9.g1",
+          "prompt": "إيه الصح؟",
+          "options": [
+            "She said that she was busy.",
+            "She said that she is busy yesterday.",
+            "She say that she was busy."
+          ],
+          "correctAnswers": [
+            "She said that she was busy."
+          ],
+          "hints": [],
+          "feedback": {
+            "correct": "صح.",
+            "wrongCategory": {
+              "verb-form": "said + was."
+            }
+          },
+          "errorCategories": [
+            "verb-form"
+          ],
+          "masteryTargets": []
+        },
+        {
+          "activityId": "w9u3.s8.a5",
+          "activityType": "build",
+          "skill": "grammar",
+          "objectiveId": "obj.w9.g1",
+          "prompt": "ركّب الجملة: He apologised for being late.",
+          "tiles": [
+            "He",
+            "apologised",
+            "for",
+            "being",
+            "late",
+            "look forward to",
+            "cooperate"
+          ],
+          "correctAnswers": [
+            "He apologised for being late"
+          ],
+          "acceptedVariants": [
+            "He apologised for being late."
+          ],
+          "hints": [
+            "ابدأ بالفاعل"
+          ],
+          "feedback": {
+            "correct": "صح.",
+            "wrongCategory": {
+              "word-order": "الترتيب: الفاعل ثم الفعل ثم الباقي."
+            }
+          },
+          "errorCategories": [
+            "word-order"
+          ],
+          "masteryTargets": []
+        }
+      ]
+    }
+  ],
+  "review": {
+    "wordIds": [
+      "relationship",
+      "trust",
+      "argue",
+      "agree",
+      "disagree",
+      "apologise"
+    ],
+    "objectiveOffsets": {
+      "obj.w9.g1": [
+        1,
+        3,
+        7
+      ],
+      "obj.w9.write": [
+        2,
+        7,
+        14
+      ],
+      "obj.w9.words3": [
+        1,
+        3,
+        7
+      ]
+    }
+  }
+}

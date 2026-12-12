@@ -1,0 +1,611 @@
+{
+  "unitId": "w3u3",
+  "contentVersion": 1,
+  "reviewStatus": "needs-human-review",
+  "level": "A1",
+  "week": 3,
+  "day": 3,
+  "title": "البيت والمدينة · يوم 3",
+  "communicativeObjective": "تستخدم can / can't و there is / there are في الكلام عن can، there is / are، حروف الجر، كلمات الاستفهام",
+  "learningObjectives": [
+    {
+      "id": "obj.w3.g1",
+      "ar": "can / can't و there is / there are",
+      "skill": "grammar"
+    },
+    {
+      "id": "obj.w3.g2",
+      "ar": "حروف الجر in / on / at وكلمات الاستفهام",
+      "skill": "grammar"
+    },
+    {
+      "id": "obj.w3.words3",
+      "ar": "كلمات اليوم 3 في الأسبوع 3",
+      "skill": "vocab"
+    },
+    {
+      "id": "obj.w3.write",
+      "ar": "كتابة فقرة قصيرة على هدف الأسبوع",
+      "skill": "writing"
+    }
+  ],
+  "prerequisiteIds": [],
+  "targetVocabularyIds": [
+    "market",
+    "hospital",
+    "bank",
+    "station",
+    "park",
+    "restaurant"
+  ],
+  "targetGrammarIds": [
+    "obj.w3.g1"
+  ],
+  "skillTargets": {
+    "vocab": 4,
+    "grammar": 3,
+    "listening": 1,
+    "speaking": 1,
+    "writing": 1
+  },
+  "estimatedMinutes": 15,
+  "stages": [
+    {
+      "stage": "retrieval",
+      "title": "استرجاع",
+      "activities": [
+        {
+          "activityId": "w3u3.s1.a1",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w3.words3",
+          "prompt": "ترابيزة",
+          "correctAnswers": [
+            "table"
+          ],
+          "acceptedVariants": [
+            "table",
+            "table"
+          ],
+          "hints": [
+            "من كلمات امبارح: بتبدأ بـ t"
+          ],
+          "feedback": {
+            "correct": "table = ترابيزة.",
+            "wrongCategory": {
+              "spelling": "الإملاء: table"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": []
+        },
+        {
+          "activityId": "w3u3.s1.a2",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w3.words3",
+          "prompt": "كرسي",
+          "correctAnswers": [
+            "chair"
+          ],
+          "acceptedVariants": [
+            "chair",
+            "chair"
+          ],
+          "hints": [
+            "من كلمات امبارح: بتبدأ بـ c"
+          ],
+          "feedback": {
+            "correct": "chair = كرسي.",
+            "wrongCategory": {
+              "spelling": "الإملاء: chair"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": []
+        }
+      ]
+    },
+    {
+      "stage": "input",
+      "title": "المدخل",
+      "intro": "جمل النهارده بصوتها. اسمع كل واحدة واقرا معناها.",
+      "items": [
+        {
+          "en": "I buy fruit from the market.",
+          "ar": "سوق",
+          "word": "market"
+        },
+        {
+          "en": "The hospital is behind the bank.",
+          "ar": "مستشفى",
+          "word": "hospital"
+        },
+        {
+          "en": "The bank is on the corner.",
+          "ar": "بنك",
+          "word": "bank"
+        },
+        {
+          "en": "The train station is far from here.",
+          "ar": "محطة",
+          "word": "station"
+        },
+        {
+          "en": "We walk in the park on Fridays.",
+          "ar": "حديقة",
+          "word": "park"
+        },
+        {
+          "en": "There is a good restaurant here.",
+          "ar": "مطعم",
+          "word": "restaurant"
+        }
+      ]
+    },
+    {
+      "stage": "noticing",
+      "title": "لاحظ",
+      "notes": [
+        {
+          "id": "note.w3.can",
+          "title": "can / can't و there is / are",
+          "rule": "can + الفعل للمقدرة (I can swim)، و can't للنفي. و there is للمفرد و there are للجمع.",
+          "pair": [
+            {
+              "en": "Can you help me?",
+              "ar": "تقدر تساعدني؟"
+            },
+            {
+              "en": "There are two banks here.",
+              "ar": "فيه بنكين هنا."
+            }
+          ],
+          "arabic": "«أقدر» = can، و«فيه» = there is / there are حسب العدد.",
+          "error": "الغلط الشائع: There is two banks — الصح There are."
+        },
+        {
+          "id": "note.w3.prep",
+          "title": "in / on / at والاستفهام",
+          "rule": "in للداخل، on للسطح، at للمكان المحدد. والسؤال: Where is …? / What is …? / Who is …?",
+          "pair": [
+            {
+              "en": "The keys are on the table.",
+              "ar": "المفاتيح على الترابيزة."
+            },
+            {
+              "en": "Where is the pharmacy?",
+              "ar": "الصيدلية فين؟"
+            }
+          ],
+          "arabic": "«فين» = Where، و«إيه» = What، و«مين» = Who.",
+          "error": "الغلط الشائع: in the table — الصح on the table."
+        }
+      ]
+    },
+    {
+      "stage": "guided",
+      "title": "تمرين موجّه",
+      "activities": [
+        {
+          "activityId": "w3u3.s4.a1",
+          "activityType": "transform",
+          "skill": "grammar",
+          "objectiveId": "obj.w3.g1",
+          "prompt": "اكتب بالإنجليزي: تقدر تساعدني؟",
+          "correctAnswers": [
+            "Can you help me"
+          ],
+          "acceptedVariants": [
+            "Can you help me"
+          ],
+          "hints": [
+            "Can + you + الفعل"
+          ],
+          "feedback": {
+            "correct": "صح: Can you help me?",
+            "wrongCategory": {
+              "word-order": "السؤال: Can you help me?"
+            }
+          },
+          "errorCategories": [
+            "word-order"
+          ],
+          "masteryTargets": [
+            "obj.w3.g1"
+          ]
+        },
+        {
+          "activityId": "w3u3.s4.a2",
+          "activityType": "build",
+          "skill": "grammar",
+          "objectiveId": "obj.w3.g1",
+          "prompt": "ركّب الجملة: The bank is on the corner.",
+          "tiles": [
+            "The",
+            "bank",
+            "is",
+            "on",
+            "the",
+            "corner",
+            "how many",
+            "chair"
+          ],
+          "correctAnswers": [
+            "The bank is on the corner"
+          ],
+          "acceptedVariants": [
+            "The bank is on the corner.",
+            "the bank is on the corner"
+          ],
+          "hints": [
+            "اقرا كلمات اليوم وابدأ بالفاعل"
+          ],
+          "feedback": {
+            "correct": "صح.",
+            "wrongCategory": {
+              "word-order": "الترتيب: الفاعل، بعدين الفعل، بعدين الباقي."
+            }
+          },
+          "errorCategories": [
+            "word-order"
+          ],
+          "masteryTargets": []
+        }
+      ]
+    },
+    {
+      "stage": "retrieval2",
+      "title": "استرجاع نشط",
+      "intro": "من غير اختيارات. اكتب من دماغك.",
+      "activities": [
+        {
+          "activityId": "w3u3.s5.a1",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w3.words3",
+          "prompt": "سوق",
+          "correctAnswers": [
+            "market"
+          ],
+          "acceptedVariants": [
+            "market",
+            "market"
+          ],
+          "hints": [
+            "بتبدأ بـ m"
+          ],
+          "feedback": {
+            "correct": "market = سوق.",
+            "wrongCategory": {
+              "spelling": "الإملاء: market"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.w3.words3"
+          ]
+        },
+        {
+          "activityId": "w3u3.s5.a2",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w3.words3",
+          "prompt": "مستشفى",
+          "correctAnswers": [
+            "hospital"
+          ],
+          "acceptedVariants": [
+            "hospital",
+            "hospital"
+          ],
+          "hints": [
+            "بتبدأ بـ h"
+          ],
+          "feedback": {
+            "correct": "hospital = مستشفى.",
+            "wrongCategory": {
+              "spelling": "الإملاء: hospital"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.w3.words3"
+          ]
+        },
+        {
+          "activityId": "w3u3.s5.a3",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w3.words3",
+          "prompt": "بنك",
+          "correctAnswers": [
+            "bank"
+          ],
+          "acceptedVariants": [
+            "bank",
+            "bank"
+          ],
+          "hints": [
+            "بتبدأ بـ b"
+          ],
+          "feedback": {
+            "correct": "bank = بنك.",
+            "wrongCategory": {
+              "spelling": "الإملاء: bank"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.w3.words3"
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "discuss",
+      "title": "مناقشة",
+      "intro": "قولها بصوت عالي، وبعدين اكتبها. مفيش درجة هنا.",
+      "prompts": [
+        {
+          "q": "What is there in your street?",
+          "ar": "فيه إيه في شارعك؟",
+          "starters": [
+            "There is",
+            "There are"
+          ]
+        },
+        {
+          "q": "Can you swim? Can you cook?",
+          "ar": "تعرف تعوم؟ تعرف تطبخ؟",
+          "starters": [
+            "I can",
+            "I can't"
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "independent",
+      "title": "استخدم لوحدك",
+      "prompt": "اكتب 3-4 جمل عن البيت: فيه كام أوضة، وفين المطبخ، وتقدر تعمل إيه في البيت.",
+      "model": "There are three rooms in my flat. The kitchen is small. There is a big window in my room. I can study there.",
+      "rubric": {
+        "minWords": 18,
+        "maxWords": 60,
+        "requiredPhrases": [
+          "there"
+        ],
+        "linkers": [
+          "and",
+          "in",
+          "on"
+        ],
+        "structures": [
+          {
+            "re": "there\\s+(is|are)",
+            "label": "there is/are"
+          },
+          {
+            "re": "\\bin\\b|\\bon\\b",
+            "label": "in / on"
+          }
+        ],
+        "objectiveId": "obj.w3.write"
+      },
+      "checklist": [
+        "كتبت العدد المطلوب من الجمل",
+        "استخدمت قاعدة الأسبوع",
+        "استخدمت رابطين على الأقل",
+        "كل جملة بحرف كبير ونقطة"
+      ],
+      "minWords": 18,
+      "timeWords": [
+        "and",
+        "in",
+        "on"
+      ]
+    },
+    {
+      "stage": "mastery",
+      "title": "اختبار الإتقان",
+      "passMark": 4,
+      "intro": "خمسة أسئلة على حاجة جديدة. محتاج 4 من 5.",
+      "activities": [
+        {
+          "activityId": "w3u3.s8.a1",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w3.words3",
+          "prompt": "حديقة",
+          "correctAnswers": [
+            "park"
+          ],
+          "acceptedVariants": [
+            "park",
+            "park"
+          ],
+          "hints": [
+            "عدد الحروف: 4"
+          ],
+          "feedback": {
+            "correct": "park = حديقة.",
+            "wrongCategory": {
+              "spelling": "الإملاء: park"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.w3.words3"
+          ]
+        },
+        {
+          "activityId": "w3u3.s8.a2",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w3.words3",
+          "prompt": "مطعم",
+          "correctAnswers": [
+            "restaurant"
+          ],
+          "acceptedVariants": [
+            "restaurant",
+            "restaurant"
+          ],
+          "hints": [
+            "عدد الحروف: 10"
+          ],
+          "feedback": {
+            "correct": "restaurant = مطعم.",
+            "wrongCategory": {
+              "spelling": "الإملاء: restaurant"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.w3.words3"
+          ]
+        },
+        {
+          "activityId": "w3u3.s8.a3",
+          "activityType": "transform",
+          "skill": "grammar",
+          "objectiveId": "obj.w3.g1",
+          "prompt": "كمّل: There ___ a pharmacy near my house.",
+          "correctAnswers": [
+            "is"
+          ],
+          "acceptedVariants": [
+            "is"
+          ],
+          "hints": [
+            "مفرد"
+          ],
+          "feedback": {
+            "correct": "صح: is.",
+            "wrongCategory": {
+              "agreement": "مفرد واحد: is."
+            }
+          },
+          "errorCategories": [
+            "agreement",
+            "verb-form"
+          ],
+          "masteryTargets": [
+            "obj.w3.g1"
+          ]
+        },
+        {
+          "activityId": "w3u3.s8.a4",
+          "activityType": "pick",
+          "skill": "grammar",
+          "objectiveId": "obj.w3.g1",
+          "prompt": "إيه الصح؟",
+          "options": [
+            "There is a small shop on my street.",
+            "There are a small shop on my street.",
+            "There a small shop on my street."
+          ],
+          "correctAnswers": [
+            "There is a small shop on my street."
+          ],
+          "hints": [],
+          "feedback": {
+            "correct": "صح.",
+            "wrongCategory": {
+              "agreement": "مفرد: There is."
+            }
+          },
+          "errorCategories": [
+            "agreement"
+          ],
+          "masteryTargets": []
+        },
+        {
+          "activityId": "w3u3.s8.a5",
+          "activityType": "build",
+          "skill": "grammar",
+          "objectiveId": "obj.w3.g1",
+          "prompt": "ركّب الجملة: There is a good restaurant here.",
+          "tiles": [
+            "There",
+            "is",
+            "a",
+            "good",
+            "restaurant",
+            "here",
+            "bed",
+            "window"
+          ],
+          "correctAnswers": [
+            "There is a good restaurant here"
+          ],
+          "acceptedVariants": [
+            "There is a good restaurant here."
+          ],
+          "hints": [
+            "ابدأ بالفاعل"
+          ],
+          "feedback": {
+            "correct": "صح.",
+            "wrongCategory": {
+              "word-order": "الترتيب: الفاعل ثم الفعل ثم الباقي."
+            }
+          },
+          "errorCategories": [
+            "word-order"
+          ],
+          "masteryTargets": []
+        }
+      ]
+    }
+  ],
+  "review": {
+    "wordIds": [
+      "market",
+      "hospital",
+      "bank",
+      "station",
+      "park",
+      "restaurant"
+    ],
+    "objectiveOffsets": {
+      "obj.w3.g1": [
+        1,
+        3,
+        7
+      ],
+      "obj.w3.write": [
+        2,
+        7,
+        14
+      ],
+      "obj.w3.words3": [
+        1,
+        3,
+        7
+      ]
+    }
+  }
+}

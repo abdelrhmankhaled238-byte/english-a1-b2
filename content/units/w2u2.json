@@ -1,0 +1,607 @@
+{
+  "unitId": "w2u2",
+  "contentVersion": 1,
+  "reviewStatus": "needs-human-review",
+  "level": "A1",
+  "week": 2,
+  "day": 2,
+  "title": "الروتين اليومي والأكل · يوم 2",
+  "communicativeObjective": "تستخدم المضارع البسيط: الإثبات في الكلام عن المضارع البسيط، have / has، أكل وشرب وروتين",
+  "learningObjectives": [
+    {
+      "id": "obj.w2.g1",
+      "ar": "المضارع البسيط: الإثبات",
+      "skill": "grammar"
+    },
+    {
+      "id": "obj.w2.g2",
+      "ar": "المضارع البسيط: النفي والسؤال",
+      "skill": "grammar"
+    },
+    {
+      "id": "obj.w2.words2",
+      "ar": "كلمات اليوم 2 في الأسبوع 2",
+      "skill": "vocab"
+    },
+    {
+      "id": "obj.w2.write",
+      "ar": "كتابة فقرة قصيرة على هدف الأسبوع",
+      "skill": "writing"
+    }
+  ],
+  "prerequisiteIds": [],
+  "targetVocabularyIds": [
+    "chicken",
+    "egg",
+    "milk",
+    "tea",
+    "coffee",
+    "fruit"
+  ],
+  "targetGrammarIds": [
+    "obj.w2.g1"
+  ],
+  "skillTargets": {
+    "vocab": 4,
+    "grammar": 3,
+    "listening": 1,
+    "speaking": 1,
+    "writing": 1
+  },
+  "estimatedMinutes": 15,
+  "stages": [
+    {
+      "stage": "retrieval",
+      "title": "استرجاع",
+      "activities": [
+        {
+          "activityId": "w2u2.s1.a1",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w2.words2",
+          "prompt": "يصحى",
+          "correctAnswers": [
+            "wake up"
+          ],
+          "acceptedVariants": [
+            "wake up",
+            "wake up"
+          ],
+          "hints": [
+            "من كلمات امبارح: بتبدأ بـ w"
+          ],
+          "feedback": {
+            "correct": "wake up = يصحى.",
+            "wrongCategory": {
+              "spelling": "الإملاء: wake up"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": []
+        },
+        {
+          "activityId": "w2u2.s1.a2",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w2.words2",
+          "prompt": "فطار",
+          "correctAnswers": [
+            "breakfast"
+          ],
+          "acceptedVariants": [
+            "breakfast",
+            "breakfast"
+          ],
+          "hints": [
+            "من كلمات امبارح: بتبدأ بـ b"
+          ],
+          "feedback": {
+            "correct": "breakfast = فطار.",
+            "wrongCategory": {
+              "spelling": "الإملاء: breakfast"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": []
+        }
+      ]
+    },
+    {
+      "stage": "input",
+      "title": "المدخل",
+      "intro": "جمل النهارده بصوتها. اسمع كل واحدة واقرا معناها.",
+      "items": [
+        {
+          "en": "My mother cooks chicken on Fridays.",
+          "ar": "فراخ",
+          "word": "chicken"
+        },
+        {
+          "en": "He eats an egg for breakfast.",
+          "ar": "بيضة",
+          "word": "egg"
+        },
+        {
+          "en": "The children drink milk in the morning.",
+          "ar": "لبن",
+          "word": "milk"
+        },
+        {
+          "en": "My father drinks tea after lunch.",
+          "ar": "شاي",
+          "word": "tea"
+        },
+        {
+          "en": "I do not drink coffee at night.",
+          "ar": "قهوة",
+          "word": "coffee"
+        },
+        {
+          "en": "She eats fruit every day.",
+          "ar": "فاكهة",
+          "word": "fruit"
+        }
+      ]
+    },
+    {
+      "stage": "noticing",
+      "title": "لاحظ",
+      "notes": [
+        {
+          "id": "note.w2.present",
+          "title": "المضارع البسيط: الإثبات",
+          "rule": "مع I / you / we / they الفعل زي ما هو (I eat), ومع he / she / it بنزود s أو es (she eats, he goes).",
+          "pair": [
+            {
+              "en": "I have breakfast at seven.",
+              "ar": "بفطر الساعة سبعة."
+            },
+            {
+              "en": "She has lunch at two.",
+              "ar": "هي بتتغدى الساعة اتنين."
+            }
+          ],
+          "arabic": "«بفطر» فعل واحد في المصري لكل الضمائر؛ في الإنجليزي he/she بياخدوا s.",
+          "error": "الغلط الشائع: She eat — الصح She eats."
+        },
+        {
+          "id": "note.w2.negq",
+          "title": "النفي والسؤال: don't / doesn't",
+          "rule": "النفي: I don't eat meat / she doesn't eat meat. السؤال: Do you eat meat? / Does she eat meat? والفعل بعدها بيرجع للمصدر.",
+          "pair": [
+            {
+              "en": "I don't drink coffee.",
+              "ar": "مش بشرب قهوة."
+            },
+            {
+              "en": "Does he work here?",
+              "ar": "هو بيشتغل هنا؟"
+            }
+          ],
+          "arabic": "«مش بشرب» = don't + الفعل، و«بتشرب؟» = Do you + الفعل.",
+          "error": "الغلط الشائع: She doesn't eats — الصح doesn't eat."
+        }
+      ]
+    },
+    {
+      "stage": "guided",
+      "title": "تمرين موجّه",
+      "activities": [
+        {
+          "activityId": "w2u2.s4.a1",
+          "activityType": "transform",
+          "skill": "grammar",
+          "objectiveId": "obj.w2.g1",
+          "prompt": "اكتب بالإنجليزي: مش بشرب قهوة.",
+          "correctAnswers": [
+            "I don't drink coffee"
+          ],
+          "acceptedVariants": [
+            "I don't drink coffee"
+          ],
+          "hints": [
+            "don't + الفعل"
+          ],
+          "feedback": {
+            "correct": "صح: I don't drink coffee.",
+            "wrongCategory": {
+              "verb-form": "النفي: don't + drink."
+            }
+          },
+          "errorCategories": [
+            "verb-form",
+            "word-order"
+          ],
+          "masteryTargets": [
+            "obj.w2.g1"
+          ]
+        },
+        {
+          "activityId": "w2u2.s4.a2",
+          "activityType": "build",
+          "skill": "grammar",
+          "objectiveId": "obj.w2.g1",
+          "prompt": "ركّب الجملة: He eats an egg for breakfast.",
+          "tiles": [
+            "He",
+            "eats",
+            "an",
+            "egg",
+            "for",
+            "breakfast",
+            "fruit",
+            "chicken"
+          ],
+          "correctAnswers": [
+            "He eats an egg for breakfast"
+          ],
+          "acceptedVariants": [
+            "He eats an egg for breakfast.",
+            "he eats an egg for breakfast"
+          ],
+          "hints": [
+            "اقرا كلمات اليوم وابدأ بالفاعل"
+          ],
+          "feedback": {
+            "correct": "صح.",
+            "wrongCategory": {
+              "word-order": "الترتيب: الفاعل، بعدين الفعل، بعدين الباقي."
+            }
+          },
+          "errorCategories": [
+            "word-order"
+          ],
+          "masteryTargets": []
+        }
+      ]
+    },
+    {
+      "stage": "retrieval2",
+      "title": "استرجاع نشط",
+      "intro": "من غير اختيارات. اكتب من دماغك.",
+      "activities": [
+        {
+          "activityId": "w2u2.s5.a1",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w2.words2",
+          "prompt": "فراخ",
+          "correctAnswers": [
+            "chicken"
+          ],
+          "acceptedVariants": [
+            "chicken",
+            "chicken"
+          ],
+          "hints": [
+            "بتبدأ بـ c"
+          ],
+          "feedback": {
+            "correct": "chicken = فراخ.",
+            "wrongCategory": {
+              "spelling": "الإملاء: chicken"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.w2.words2"
+          ]
+        },
+        {
+          "activityId": "w2u2.s5.a2",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w2.words2",
+          "prompt": "بيضة",
+          "correctAnswers": [
+            "egg"
+          ],
+          "acceptedVariants": [
+            "egg",
+            "egg"
+          ],
+          "hints": [
+            "بتبدأ بـ e"
+          ],
+          "feedback": {
+            "correct": "egg = بيضة.",
+            "wrongCategory": {
+              "spelling": "الإملاء: egg"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.w2.words2"
+          ]
+        },
+        {
+          "activityId": "w2u2.s5.a3",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w2.words2",
+          "prompt": "لبن",
+          "correctAnswers": [
+            "milk"
+          ],
+          "acceptedVariants": [
+            "milk",
+            "milk"
+          ],
+          "hints": [
+            "بتبدأ بـ m"
+          ],
+          "feedback": {
+            "correct": "milk = لبن.",
+            "wrongCategory": {
+              "spelling": "الإملاء: milk"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.w2.words2"
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "discuss",
+      "title": "مناقشة",
+      "intro": "قولها بصوت عالي، وبعدين اكتبها. مفيش درجة هنا.",
+      "prompts": [
+        {
+          "q": "What time do you have breakfast and lunch?",
+          "ar": "بتفطر وتتغدى الساعة كام؟",
+          "starters": [
+            "I have breakfast at",
+            "I have lunch at"
+          ]
+        },
+        {
+          "q": "Does anyone in your family cook every day?",
+          "ar": "فيه حد في عيلتك بيطبخ كل يوم؟",
+          "starters": [
+            "My mother cooks",
+            "My father doesn't"
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "independent",
+      "title": "استخدم لوحدك",
+      "prompt": "اكتب 3-4 جمل: روتين حد من عيلتك (بياكل إيه، بيروح فين، وبيشتغل امتى).",
+      "model": "My father works in a school. He has lunch at two. He doesn't drink coffee. He goes to bed early.",
+      "rubric": {
+        "minWords": 18,
+        "maxWords": 60,
+        "requiredPhrases": [
+          "he "
+        ],
+        "linkers": [
+          "and",
+          "but",
+          "every"
+        ],
+        "structures": [
+          {
+            "re": "\\b(he|she)\\s+\\w+s\\b",
+            "label": "he/she + s"
+          }
+        ],
+        "objectiveId": "obj.w2.write"
+      },
+      "checklist": [
+        "كتبت العدد المطلوب من الجمل",
+        "استخدمت قاعدة الأسبوع",
+        "استخدمت رابطين على الأقل",
+        "كل جملة بحرف كبير ونقطة"
+      ],
+      "minWords": 18,
+      "timeWords": [
+        "and",
+        "but",
+        "every"
+      ]
+    },
+    {
+      "stage": "mastery",
+      "title": "اختبار الإتقان",
+      "passMark": 4,
+      "intro": "خمسة أسئلة على حاجة جديدة. محتاج 4 من 5.",
+      "activities": [
+        {
+          "activityId": "w2u2.s8.a1",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w2.words2",
+          "prompt": "قهوة",
+          "correctAnswers": [
+            "coffee"
+          ],
+          "acceptedVariants": [
+            "coffee",
+            "coffee"
+          ],
+          "hints": [
+            "عدد الحروف: 6"
+          ],
+          "feedback": {
+            "correct": "coffee = قهوة.",
+            "wrongCategory": {
+              "spelling": "الإملاء: coffee"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.w2.words2"
+          ]
+        },
+        {
+          "activityId": "w2u2.s8.a2",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w2.words2",
+          "prompt": "فاكهة",
+          "correctAnswers": [
+            "fruit"
+          ],
+          "acceptedVariants": [
+            "fruit",
+            "fruit"
+          ],
+          "hints": [
+            "عدد الحروف: 5"
+          ],
+          "feedback": {
+            "correct": "fruit = فاكهة.",
+            "wrongCategory": {
+              "spelling": "الإملاء: fruit"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.w2.words2"
+          ]
+        },
+        {
+          "activityId": "w2u2.s8.a3",
+          "activityType": "transform",
+          "skill": "grammar",
+          "objectiveId": "obj.w2.g1",
+          "prompt": "اكتب بالإنجليزي: هي مش بتاكل لحمة.",
+          "correctAnswers": [
+            "She doesn't eat meat"
+          ],
+          "acceptedVariants": [
+            "She doesn't eat meat"
+          ],
+          "hints": [
+            "doesn't + الفعل"
+          ],
+          "feedback": {
+            "correct": "صح: She doesn't eat meat.",
+            "wrongCategory": {
+              "verb-form": "النفي مع she: doesn't eat."
+            }
+          },
+          "errorCategories": [
+            "verb-form",
+            "word-order"
+          ],
+          "masteryTargets": [
+            "obj.w2.g1"
+          ]
+        },
+        {
+          "activityId": "w2u2.s8.a4",
+          "activityType": "pick",
+          "skill": "grammar",
+          "objectiveId": "obj.w2.g1",
+          "prompt": "إيه السؤال الصح؟",
+          "options": [
+            "Do you like tea?",
+            "You like tea?",
+            "Does you like tea?"
+          ],
+          "correctAnswers": [
+            "Do you like tea?"
+          ],
+          "hints": [],
+          "feedback": {
+            "correct": "صح.",
+            "wrongCategory": {
+              "word-order": "مع you: Do you + الفعل."
+            }
+          },
+          "errorCategories": [
+            "word-order"
+          ],
+          "masteryTargets": []
+        },
+        {
+          "activityId": "w2u2.s8.a5",
+          "activityType": "build",
+          "skill": "grammar",
+          "objectiveId": "obj.w2.g1",
+          "prompt": "ركّب الجملة: She eats fruit every day.",
+          "tiles": [
+            "She",
+            "eats",
+            "fruit",
+            "every",
+            "day",
+            "open",
+            "dinner"
+          ],
+          "correctAnswers": [
+            "She eats fruit every day"
+          ],
+          "acceptedVariants": [
+            "She eats fruit every day."
+          ],
+          "hints": [
+            "ابدأ بالفاعل"
+          ],
+          "feedback": {
+            "correct": "صح.",
+            "wrongCategory": {
+              "word-order": "الترتيب: الفاعل ثم الفعل ثم الباقي."
+            }
+          },
+          "errorCategories": [
+            "word-order"
+          ],
+          "masteryTargets": []
+        }
+      ]
+    }
+  ],
+  "review": {
+    "wordIds": [
+      "chicken",
+      "egg",
+      "milk",
+      "tea",
+      "coffee",
+      "fruit"
+    ],
+    "objectiveOffsets": {
+      "obj.w2.g1": [
+        1,
+        3,
+        7
+      ],
+      "obj.w2.write": [
+        2,
+        7,
+        14
+      ],
+      "obj.w2.words2": [
+        1,
+        3,
+        7
+      ]
+    }
+  }
+}

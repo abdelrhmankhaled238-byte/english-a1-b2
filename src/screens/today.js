@@ -3,21 +3,8 @@ import { tasksFor, isDone, dayDone, currentDay } from '../plan.js';
 import { dueCards } from '../srs.js';
 import { fmt, ratio } from '../ui.js';
 import { challenges, recommendations } from '../challenges.js';
+import { unitForDay } from '../units.js';
 
-/* Units rebuilt to the new standard. When the day he is on has one, the day screen offers it
-   above the ordinary task list, so it is part of his flow instead of something he has to find. */
-const DAY_UNITS = {
-  'w1d1': { id: 'w1u1', title: 'أول لقاء: سلّم وعرّف نفسك', minutes: 14 },
-  'w1d2': { id: 'w1u2', title: 'عيلتي وأصحابي', minutes: 14 },
-  'w1d3': { id: 'w1u3', title: 'ناس وأرقام: كام واحد؟', minutes: 14 },
-  'w1d4': { id: 'w1u4', title: 'اعرف نفسك وعرّف غيرك', minutes: 14 },
-  'w1d5': { id: 'w1u5', title: 'يومي: بعمل إيه كل يوم', minutes: 14 },
-  'w1d6': { id: 'w1u6', title: 'بسكن فين وبدرس إيه', minutes: 14 },
-  'w1d7': { id: 'w1u7', title: 'حاسس بإيه؟', minutes: 14 },
-  'w10d1': { id: 'w10u1', title: 'قرار مهني: تاخد المخاطرة ولا لأ؟', minutes: 22 },
-  'w11d1': { id: 'w11u1', title: 'خبر علمي: نصدّق إيه؟', minutes: 20 },
-  'w12d1': { id: 'w12u1', title: 'مقابلة شغل: تتكلم عن نفسك بثقة', minutes: 20 }
-};
 
 export function todayScreen(ctx) {
   const { state, course } = ctx;
@@ -76,7 +63,7 @@ export function todayScreen(ctx) {
     ...tips.map((line) => el('p', { class: 'card-sub', text: line }))
   ]);
 
-  const unitToday = DAY_UNITS[`w${day.week}d${day.n}`];
+  const unitToday = unitForDay(day.week, day.n);
   const unitCard = unitToday ? el('div', { class: 'card stack' }, [
     el('div', { class: 'row-between' }, [
       el('div', { class: 'stack' }, [

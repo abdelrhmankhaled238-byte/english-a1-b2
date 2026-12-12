@@ -1,0 +1,606 @@
+{
+  "unitId": "w4u2",
+  "contentVersion": 1,
+  "reviewStatus": "needs-human-review",
+  "level": "A2",
+  "week": 4,
+  "day": 2,
+  "title": "السفر والتسوق · يوم 2",
+  "communicativeObjective": "تستخدم الماضي البسيط (Past Simple) في الكلام عن الماضي البسيط، المضارع المستمر، سفر وشراء",
+  "learningObjectives": [
+    {
+      "id": "obj.w4.g1",
+      "ar": "الماضي البسيط (Past Simple)",
+      "skill": "grammar"
+    },
+    {
+      "id": "obj.w4.g2",
+      "ar": "المضارع المستمر (Present Continuous)",
+      "skill": "grammar"
+    },
+    {
+      "id": "obj.w4.words2",
+      "ar": "كلمات اليوم 2 في الأسبوع 4",
+      "skill": "vocab"
+    },
+    {
+      "id": "obj.w4.write",
+      "ar": "كتابة فقرة قصيرة على هدف الأسبوع",
+      "skill": "writing"
+    }
+  ],
+  "prerequisiteIds": [],
+  "targetVocabularyIds": [
+    "luggage",
+    "arrive",
+    "leave",
+    "stay",
+    "visit",
+    "map"
+  ],
+  "targetGrammarIds": [
+    "obj.w4.g1"
+  ],
+  "skillTargets": {
+    "vocab": 4,
+    "grammar": 3,
+    "listening": 1,
+    "speaking": 1,
+    "writing": 1
+  },
+  "estimatedMinutes": 15,
+  "stages": [
+    {
+      "stage": "retrieval",
+      "title": "استرجاع",
+      "activities": [
+        {
+          "activityId": "w4u2.s1.a1",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w4.words2",
+          "prompt": "يسافر",
+          "correctAnswers": [
+            "travel"
+          ],
+          "acceptedVariants": [
+            "travel",
+            "travel"
+          ],
+          "hints": [
+            "من كلمات امبارح: بتبدأ بـ t"
+          ],
+          "feedback": {
+            "correct": "travel = يسافر.",
+            "wrongCategory": {
+              "spelling": "الإملاء: travel"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": []
+        },
+        {
+          "activityId": "w4u2.s1.a2",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w4.words2",
+          "prompt": "رحلة",
+          "correctAnswers": [
+            "trip"
+          ],
+          "acceptedVariants": [
+            "trip",
+            "trip"
+          ],
+          "hints": [
+            "من كلمات امبارح: بتبدأ بـ t"
+          ],
+          "feedback": {
+            "correct": "trip = رحلة.",
+            "wrongCategory": {
+              "spelling": "الإملاء: trip"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": []
+        }
+      ]
+    },
+    {
+      "stage": "input",
+      "title": "المدخل",
+      "intro": "جمل النهارده بصوتها. اسمع كل واحدة واقرا معناها.",
+      "items": [
+        {
+          "en": "My luggage is very heavy.",
+          "ar": "شنط السفر",
+          "word": "luggage"
+        },
+        {
+          "en": "The train arrives at six.",
+          "ar": "يوصل",
+          "word": "arrive"
+        },
+        {
+          "en": "We left home at five.",
+          "ar": "يسيب / يغادر",
+          "word": "leave"
+        },
+        {
+          "en": "We stayed in a small hotel.",
+          "ar": "يقعد / يقيم",
+          "word": "stay"
+        },
+        {
+          "en": "Last year we visited Aswan.",
+          "ar": "يزور",
+          "word": "visit"
+        },
+        {
+          "en": "I looked at the map.",
+          "ar": "خريطة",
+          "word": "map"
+        }
+      ]
+    },
+    {
+      "stage": "noticing",
+      "title": "لاحظ",
+      "notes": [
+        {
+          "id": "note.w4.past",
+          "title": "الماضي البسيط",
+          "rule": "الفعل المنتظم بياخد -ed (visit → visited)، وغير المنتظم بيتغير (go → went, buy → bought). والنفي والسؤال بـ did: I didn't go / Did you go?",
+          "pair": [
+            {
+              "en": "Yesterday I went to the market.",
+              "ar": "امبارح رحت السوق."
+            },
+            {
+              "en": "We didn't buy anything.",
+              "ar": "احنا مشترينش حاجة."
+            }
+          ],
+          "arabic": "«رحت» فعل ماضي في المصري؛ في الإنجليزي الفعل بيتغير شكله أو بنستخدم did.",
+          "error": "الغلط الشائع: I didn't went — الصح I didn't go."
+        },
+        {
+          "id": "note.w4.cont",
+          "title": "المضارع المستمر",
+          "rule": "am / is / are + الفعل + ing لحاجة بتحصل دلوقتي: I am waiting. We are staying at a hotel.",
+          "pair": [
+            {
+              "en": "We are staying at a small hotel.",
+              "ar": "احنا قاعدين في فندق صغير."
+            },
+            {
+              "en": "She is buying a ticket now.",
+              "ar": "هي بتشتري تذكرة دلوقتي."
+            }
+          ],
+          "arabic": "«قاعد في» أو «بيشتري دلوقتي» = am/is/are + ing.",
+          "error": "الغلط الشائع: I waiting — الصح I am waiting."
+        }
+      ]
+    },
+    {
+      "stage": "guided",
+      "title": "تمرين موجّه",
+      "activities": [
+        {
+          "activityId": "w4u2.s4.a1",
+          "activityType": "transform",
+          "skill": "grammar",
+          "objectiveId": "obj.w4.g1",
+          "prompt": "اكتب بالإنجليزي: إحنا مشترينش حاجة.",
+          "correctAnswers": [
+            "We didn't buy anything"
+          ],
+          "acceptedVariants": [
+            "We didn't buy anything"
+          ],
+          "hints": [
+            "didn't + الفعل"
+          ],
+          "feedback": {
+            "correct": "صح: We didn't buy anything.",
+            "wrongCategory": {
+              "verb-form": "النفي: didn't buy."
+            }
+          },
+          "errorCategories": [
+            "verb-form",
+            "word-order"
+          ],
+          "masteryTargets": [
+            "obj.w4.g1"
+          ]
+        },
+        {
+          "activityId": "w4u2.s4.a2",
+          "activityType": "build",
+          "skill": "grammar",
+          "objectiveId": "obj.w4.g1",
+          "prompt": "ركّب الجملة: The train arrives at six.",
+          "tiles": [
+            "The",
+            "train",
+            "arrives",
+            "at",
+            "six",
+            "take a photo",
+            "last week"
+          ],
+          "correctAnswers": [
+            "The train arrives at six"
+          ],
+          "acceptedVariants": [
+            "The train arrives at six.",
+            "the train arrives at six"
+          ],
+          "hints": [
+            "اقرا كلمات اليوم وابدأ بالفاعل"
+          ],
+          "feedback": {
+            "correct": "صح.",
+            "wrongCategory": {
+              "word-order": "الترتيب: الفاعل، بعدين الفعل، بعدين الباقي."
+            }
+          },
+          "errorCategories": [
+            "word-order"
+          ],
+          "masteryTargets": []
+        }
+      ]
+    },
+    {
+      "stage": "retrieval2",
+      "title": "استرجاع نشط",
+      "intro": "من غير اختيارات. اكتب من دماغك.",
+      "activities": [
+        {
+          "activityId": "w4u2.s5.a1",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w4.words2",
+          "prompt": "شنط السفر",
+          "correctAnswers": [
+            "luggage"
+          ],
+          "acceptedVariants": [
+            "luggage",
+            "luggage"
+          ],
+          "hints": [
+            "بتبدأ بـ l"
+          ],
+          "feedback": {
+            "correct": "luggage = شنط السفر.",
+            "wrongCategory": {
+              "spelling": "الإملاء: luggage"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.w4.words2"
+          ]
+        },
+        {
+          "activityId": "w4u2.s5.a2",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w4.words2",
+          "prompt": "يوصل",
+          "correctAnswers": [
+            "arrive"
+          ],
+          "acceptedVariants": [
+            "arrive",
+            "arrive"
+          ],
+          "hints": [
+            "بتبدأ بـ a"
+          ],
+          "feedback": {
+            "correct": "arrive = يوصل.",
+            "wrongCategory": {
+              "spelling": "الإملاء: arrive"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.w4.words2"
+          ]
+        },
+        {
+          "activityId": "w4u2.s5.a3",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w4.words2",
+          "prompt": "يسيب / يغادر",
+          "correctAnswers": [
+            "leave"
+          ],
+          "acceptedVariants": [
+            "leave",
+            "leave"
+          ],
+          "hints": [
+            "بتبدأ بـ l"
+          ],
+          "feedback": {
+            "correct": "leave = يسيب / يغادر.",
+            "wrongCategory": {
+              "spelling": "الإملاء: leave"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.w4.words2"
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "discuss",
+      "title": "مناقشة",
+      "intro": "قولها بصوت عالي، وبعدين اكتبها. مفيش درجة هنا.",
+      "prompts": [
+        {
+          "q": "What are you doing these days?",
+          "ar": "بتعمل إيه الأيام دي؟",
+          "starters": [
+            "I am",
+            "I'm not"
+          ]
+        },
+        {
+          "q": "How much did your last purchase cost?",
+          "ar": "آخر حاجة اشتريتها كانت بكام؟",
+          "starters": [
+            "It cost",
+            "I paid"
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "independent",
+      "title": "استخدم لوحدك",
+      "prompt": "اكتب 4 جمل: إنت دلوقتي بتعمل إيه، وبتشتري إيه، وبتستنى إيه.",
+      "model": "I am sitting in a cafe now. I am drinking tea and waiting for my friend. I am buying a ticket online. We are going to the cinema.",
+      "rubric": {
+        "minWords": 22,
+        "maxWords": 65,
+        "requiredPhrases": [
+          "i am"
+        ],
+        "linkers": [
+          "and",
+          "now",
+          "because"
+        ],
+        "structures": [
+          {
+            "re": "\\b(am|is|are)\\s+\\w+ing\\b",
+            "label": "مستمر"
+          }
+        ],
+        "objectiveId": "obj.w4.write"
+      },
+      "checklist": [
+        "كتبت العدد المطلوب من الجمل",
+        "استخدمت قاعدة الأسبوع",
+        "استخدمت رابطين على الأقل",
+        "كل جملة بحرف كبير ونقطة"
+      ],
+      "minWords": 22,
+      "timeWords": [
+        "and",
+        "now",
+        "because"
+      ]
+    },
+    {
+      "stage": "mastery",
+      "title": "اختبار الإتقان",
+      "passMark": 4,
+      "intro": "خمسة أسئلة على حاجة جديدة. محتاج 4 من 5.",
+      "activities": [
+        {
+          "activityId": "w4u2.s8.a1",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w4.words2",
+          "prompt": "يزور",
+          "correctAnswers": [
+            "visit"
+          ],
+          "acceptedVariants": [
+            "visit",
+            "visit"
+          ],
+          "hints": [
+            "عدد الحروف: 5"
+          ],
+          "feedback": {
+            "correct": "visit = يزور.",
+            "wrongCategory": {
+              "spelling": "الإملاء: visit"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.w4.words2"
+          ]
+        },
+        {
+          "activityId": "w4u2.s8.a2",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w4.words2",
+          "prompt": "خريطة",
+          "correctAnswers": [
+            "map"
+          ],
+          "acceptedVariants": [
+            "map",
+            "map"
+          ],
+          "hints": [
+            "عدد الحروف: 3"
+          ],
+          "feedback": {
+            "correct": "map = خريطة.",
+            "wrongCategory": {
+              "spelling": "الإملاء: map"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.w4.words2"
+          ]
+        },
+        {
+          "activityId": "w4u2.s8.a3",
+          "activityType": "transform",
+          "skill": "grammar",
+          "objectiveId": "obj.w4.g1",
+          "prompt": "اكتب بالإنجليزي: هو بيدفع دلوقتي.",
+          "correctAnswers": [
+            "He is paying now"
+          ],
+          "acceptedVariants": [
+            "He is paying now"
+          ],
+          "hints": [
+            "is + paying"
+          ],
+          "feedback": {
+            "correct": "صح: He is paying now.",
+            "wrongCategory": {
+              "verb-form": "المستمر: is + paying."
+            }
+          },
+          "errorCategories": [
+            "verb-form",
+            "word-order"
+          ],
+          "masteryTargets": [
+            "obj.w4.g1"
+          ]
+        },
+        {
+          "activityId": "w4u2.s8.a4",
+          "activityType": "pick",
+          "skill": "grammar",
+          "objectiveId": "obj.w4.g1",
+          "prompt": "إيه الصح؟",
+          "options": [
+            "They are waiting for the bus.",
+            "They waiting for the bus.",
+            "They is waiting for the bus."
+          ],
+          "correctAnswers": [
+            "They are waiting for the bus."
+          ],
+          "hints": [],
+          "feedback": {
+            "correct": "صح.",
+            "wrongCategory": {
+              "verb-form": "they + are + ing."
+            }
+          },
+          "errorCategories": [
+            "verb-form"
+          ],
+          "masteryTargets": []
+        },
+        {
+          "activityId": "w4u2.s8.a5",
+          "activityType": "build",
+          "skill": "grammar",
+          "objectiveId": "obj.w4.g1",
+          "prompt": "ركّب الجملة: I looked at the map.",
+          "tiles": [
+            "I",
+            "looked",
+            "at",
+            "the",
+            "map",
+            "buy",
+            "sea"
+          ],
+          "correctAnswers": [
+            "I looked at the map"
+          ],
+          "acceptedVariants": [
+            "I looked at the map."
+          ],
+          "hints": [
+            "ابدأ بالفاعل"
+          ],
+          "feedback": {
+            "correct": "صح.",
+            "wrongCategory": {
+              "word-order": "الترتيب: الفاعل ثم الفعل ثم الباقي."
+            }
+          },
+          "errorCategories": [
+            "word-order"
+          ],
+          "masteryTargets": []
+        }
+      ]
+    }
+  ],
+  "review": {
+    "wordIds": [
+      "luggage",
+      "arrive",
+      "leave",
+      "stay",
+      "visit",
+      "map"
+    ],
+    "objectiveOffsets": {
+      "obj.w4.g1": [
+        1,
+        3,
+        7
+      ],
+      "obj.w4.write": [
+        2,
+        7,
+        14
+      ],
+      "obj.w4.words2": [
+        1,
+        3,
+        7
+      ]
+    }
+  }
+}

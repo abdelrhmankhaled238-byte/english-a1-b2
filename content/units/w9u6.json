@@ -1,0 +1,605 @@
+{
+  "unitId": "w9u6",
+  "contentVersion": 1,
+  "reviewStatus": "needs-human-review",
+  "level": "B1",
+  "week": 9,
+  "day": 6,
+  "title": "البيئة والعلاقات والأفعال المركبة · يوم 6",
+  "communicativeObjective": "تستخدم جمل الوصل: who / which / that / where في الكلام عن الكلام المنقول، جمل الوصل (who / which / that)، phrasal verbs",
+  "learningObjectives": [
+    {
+      "id": "obj.w9.g1",
+      "ar": "الكلام المنقول (Reported Speech)",
+      "skill": "grammar"
+    },
+    {
+      "id": "obj.w9.g2",
+      "ar": "جمل الوصل: who / which / that / where",
+      "skill": "grammar"
+    },
+    {
+      "id": "obj.w9.words6",
+      "ar": "كلمات اليوم 6 في الأسبوع 9",
+      "skill": "vocab"
+    },
+    {
+      "id": "obj.w9.write",
+      "ar": "كتابة فقرة قصيرة على هدف الأسبوع",
+      "skill": "writing"
+    }
+  ],
+  "prerequisiteIds": [
+    "obj.w9.g1"
+  ],
+  "targetVocabularyIds": [
+    "carry on",
+    "run out of",
+    "come up with",
+    "deal with",
+    "stress"
+  ],
+  "targetGrammarIds": [
+    "obj.w9.g2"
+  ],
+  "skillTargets": {
+    "vocab": 4,
+    "grammar": 3,
+    "listening": 1,
+    "speaking": 1,
+    "writing": 1
+  },
+  "estimatedMinutes": 15,
+  "stages": [
+    {
+      "stage": "retrieval",
+      "title": "استرجاع",
+      "activities": [
+        {
+          "activityId": "w9u6.s1.a1",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w9.words6",
+          "prompt": "يشغّل",
+          "correctAnswers": [
+            "turn on"
+          ],
+          "acceptedVariants": [
+            "turn on",
+            "turn on"
+          ],
+          "hints": [
+            "من كلمات امبارح: بتبدأ بـ t"
+          ],
+          "feedback": {
+            "correct": "turn on = يشغّل.",
+            "wrongCategory": {
+              "spelling": "الإملاء: turn on"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": []
+        },
+        {
+          "activityId": "w9u6.s1.a2",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w9.words6",
+          "prompt": "يطفّي",
+          "correctAnswers": [
+            "turn off"
+          ],
+          "acceptedVariants": [
+            "turn off",
+            "turn off"
+          ],
+          "hints": [
+            "من كلمات امبارح: بتبدأ بـ t"
+          ],
+          "feedback": {
+            "correct": "turn off = يطفّي.",
+            "wrongCategory": {
+              "spelling": "الإملاء: turn off"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": []
+        }
+      ]
+    },
+    {
+      "stage": "input",
+      "title": "المدخل",
+      "intro": "جمل النهارده بصوتها. اسمع كل واحدة واقرا معناها.",
+      "items": [
+        {
+          "en": "Carry on with your work.",
+          "ar": "يكمل",
+          "word": "carry on"
+        },
+        {
+          "en": "We ran out of petrol.",
+          "ar": "يخلص عنده",
+          "word": "run out of"
+        },
+        {
+          "en": "She came up with a great idea.",
+          "ar": "يطلع بفكرة",
+          "word": "come up with"
+        },
+        {
+          "en": "How do you deal with stress?",
+          "ar": "يتعامل مع",
+          "word": "deal with"
+        },
+        {
+          "en": "Stress is bad for your health.",
+          "ar": "ضغط عصبي",
+          "word": "stress"
+        }
+      ]
+    },
+    {
+      "stage": "noticing",
+      "title": "لاحظ",
+      "notes": [
+        {
+          "id": "note.w9.report",
+          "title": "الكلام المنقول",
+          "rule": "لما تنقل كلام حد: she said that … والفعل بيرجع خطوة للماضي (will → would, is → was).",
+          "pair": [
+            {
+              "en": "She said that she would call me.",
+              "ar": "هي قالت إنها هتكلمني."
+            },
+            {
+              "en": "He said he was tired.",
+              "ar": "هو قال إنه كان تعبان."
+            }
+          ],
+          "arabic": "«قال إنه» = said that، والفعل بيتغير للماضي.",
+          "error": "الغلط الشائع: She said she will call — الصح would call."
+        },
+        {
+          "id": "note.w9.rel",
+          "title": "جمل الوصل: who / which / that / where",
+          "rule": "who للناس، which للأشياء، where للمكان، و that تنفع للاتنين في الكلام العادي.",
+          "pair": [
+            {
+              "en": "The man who lives next door is a doctor.",
+              "ar": "الراجل اللي ساكن جنبي دكتور."
+            },
+            {
+              "en": "The book which I read was useful.",
+              "ar": "الكتاب اللي قريته كان مفيد."
+            }
+          ],
+          "arabic": "«اللي» في المصري = who / which حسب اللي قبله.",
+          "error": "الغلط الشائع: the man which — الصح who."
+        }
+      ]
+    },
+    {
+      "stage": "guided",
+      "title": "تمرين موجّه",
+      "activities": [
+        {
+          "activityId": "w9u6.s4.a1",
+          "activityType": "transform",
+          "skill": "grammar",
+          "objectiveId": "obj.w9.g2",
+          "prompt": "كمّل: The book ___ I read was useful.",
+          "correctAnswers": [
+            "which"
+          ],
+          "acceptedVariants": [
+            "which"
+          ],
+          "hints": [
+            "للأشياء"
+          ],
+          "feedback": {
+            "correct": "صح: which.",
+            "wrongCategory": {
+              "vocabulary": "which للأشياء."
+            }
+          },
+          "errorCategories": [
+            "vocabulary"
+          ],
+          "masteryTargets": [
+            "obj.w9.g2"
+          ]
+        },
+        {
+          "activityId": "w9u6.s4.a2",
+          "activityType": "build",
+          "skill": "grammar",
+          "objectiveId": "obj.w9.g2",
+          "prompt": "ركّب الجملة: Carry on with your work.",
+          "tiles": [
+            "Carry",
+            "on",
+            "with",
+            "your",
+            "work",
+            "run out of",
+            "waste"
+          ],
+          "correctAnswers": [
+            "Carry on with your work"
+          ],
+          "acceptedVariants": [
+            "Carry on with your work.",
+            "carry on with your work"
+          ],
+          "hints": [
+            "اقرا كلمات اليوم وابدأ بالفاعل"
+          ],
+          "feedback": {
+            "correct": "صح.",
+            "wrongCategory": {
+              "word-order": "الترتيب: الفاعل، بعدين الفعل، بعدين الباقي."
+            }
+          },
+          "errorCategories": [
+            "word-order"
+          ],
+          "masteryTargets": []
+        }
+      ]
+    },
+    {
+      "stage": "retrieval2",
+      "title": "استرجاع نشط",
+      "intro": "من غير اختيارات. اكتب من دماغك.",
+      "activities": [
+        {
+          "activityId": "w9u6.s5.a1",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w9.words6",
+          "prompt": "يكمل",
+          "correctAnswers": [
+            "carry on"
+          ],
+          "acceptedVariants": [
+            "carry on",
+            "carry on"
+          ],
+          "hints": [
+            "بتبدأ بـ c"
+          ],
+          "feedback": {
+            "correct": "carry on = يكمل.",
+            "wrongCategory": {
+              "spelling": "الإملاء: carry on"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.w9.words6"
+          ]
+        },
+        {
+          "activityId": "w9u6.s5.a2",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w9.words6",
+          "prompt": "يخلص عنده",
+          "correctAnswers": [
+            "run out of"
+          ],
+          "acceptedVariants": [
+            "run out of",
+            "run out of"
+          ],
+          "hints": [
+            "بتبدأ بـ r"
+          ],
+          "feedback": {
+            "correct": "run out of = يخلص عنده.",
+            "wrongCategory": {
+              "spelling": "الإملاء: run out of"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.w9.words6"
+          ]
+        },
+        {
+          "activityId": "w9u6.s5.a3",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w9.words6",
+          "prompt": "يطلع بفكرة",
+          "correctAnswers": [
+            "come up with"
+          ],
+          "acceptedVariants": [
+            "come up with",
+            "come up with"
+          ],
+          "hints": [
+            "بتبدأ بـ c"
+          ],
+          "feedback": {
+            "correct": "come up with = يطلع بفكرة.",
+            "wrongCategory": {
+              "spelling": "الإملاء: come up with"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.w9.words6"
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "discuss",
+      "title": "مناقشة",
+      "intro": "قولها بصوت عالي، وبعدين اكتبها. مفيش درجة هنا.",
+      "prompts": [
+        {
+          "q": "Describe a person who helped you.",
+          "ar": "وصف حد ساعدك.",
+          "starters": [
+            "The person who",
+            "He is the one who"
+          ]
+        },
+        {
+          "q": "What is the best place in your city, and why?",
+          "ar": "أحسن مكان في مدينتك إيه، وليه؟",
+          "starters": [
+            "The place where",
+            "It is the best because"
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "independent",
+      "title": "استخدم لوحدك",
+      "prompt": "اكتب 4 جمل عن البيئة في مدينتك: إيه المشكلة، ومين المسؤول، وإيه اللي المفروض يتعمل.",
+      "model": "There is too much plastic in my city. The people who throw rubbish in the street should pay. The beach which I visited last year was cleaner. I think the government said it would act.",
+      "rubric": {
+        "minWords": 25,
+        "maxWords": 75,
+        "requiredPhrases": [
+          "which"
+        ],
+        "linkers": [
+          "and",
+          "because",
+          "I think"
+        ],
+        "structures": [
+          {
+            "re": "\\b(who|which|where)\\b",
+            "label": "وصل"
+          },
+          {
+            "re": "\\bsaid\\b|\\bwould\\b",
+            "label": "منقول"
+          }
+        ],
+        "objectiveId": "obj.w9.write"
+      },
+      "checklist": [
+        "كتبت العدد المطلوب من الجمل",
+        "استخدمت قاعدة الأسبوع",
+        "استخدمت رابطين على الأقل",
+        "كل جملة بحرف كبير ونقطة"
+      ],
+      "minWords": 25,
+      "timeWords": [
+        "and",
+        "because",
+        "I think"
+      ]
+    },
+    {
+      "stage": "mastery",
+      "title": "اختبار الإتقان",
+      "passMark": 4,
+      "intro": "خمسة أسئلة على حاجة جديدة. محتاج 4 من 5.",
+      "activities": [
+        {
+          "activityId": "w9u6.s8.a1",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w9.words6",
+          "prompt": "يتعامل مع",
+          "correctAnswers": [
+            "deal with"
+          ],
+          "acceptedVariants": [
+            "deal with",
+            "deal with"
+          ],
+          "hints": [
+            "عدد الحروف: 9"
+          ],
+          "feedback": {
+            "correct": "deal with = يتعامل مع.",
+            "wrongCategory": {
+              "spelling": "الإملاء: deal with"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.w9.words6"
+          ]
+        },
+        {
+          "activityId": "w9u6.s8.a2",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w9.words6",
+          "prompt": "ضغط عصبي",
+          "correctAnswers": [
+            "stress"
+          ],
+          "acceptedVariants": [
+            "stress",
+            "stress"
+          ],
+          "hints": [
+            "عدد الحروف: 6"
+          ],
+          "feedback": {
+            "correct": "stress = ضغط عصبي.",
+            "wrongCategory": {
+              "spelling": "الإملاء: stress"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.w9.words6"
+          ]
+        },
+        {
+          "activityId": "w9u6.s8.a3",
+          "activityType": "transform",
+          "skill": "grammar",
+          "objectiveId": "obj.w9.g2",
+          "prompt": "اكتب بالإنجليزي: الكتاب اللي قريته كان مفيد.",
+          "correctAnswers": [
+            "The book which I read was useful"
+          ],
+          "acceptedVariants": [
+            "The book which I read was useful"
+          ],
+          "hints": [
+            "which للأشياء"
+          ],
+          "feedback": {
+            "correct": "صح: The book which I read was useful.",
+            "wrongCategory": {
+              "word-order": "which للأشياء."
+            }
+          },
+          "errorCategories": [
+            "word-order",
+            "verb-form"
+          ],
+          "masteryTargets": [
+            "obj.w9.g2"
+          ]
+        },
+        {
+          "activityId": "w9u6.s8.a4",
+          "activityType": "pick",
+          "skill": "grammar",
+          "objectiveId": "obj.w9.g2",
+          "prompt": "إيه الصح؟",
+          "options": [
+            "This is the place where I work.",
+            "This is the place which I work.",
+            "This is the place who I work."
+          ],
+          "correctAnswers": [
+            "This is the place where I work."
+          ],
+          "hints": [],
+          "feedback": {
+            "correct": "صح.",
+            "wrongCategory": {
+              "vocabulary": "للمكان: where."
+            }
+          },
+          "errorCategories": [
+            "vocabulary"
+          ],
+          "masteryTargets": []
+        },
+        {
+          "activityId": "w9u6.s8.a5",
+          "activityType": "build",
+          "skill": "grammar",
+          "objectiveId": "obj.w9.g2",
+          "prompt": "ركّب الجملة: Stress is bad for your health.",
+          "tiles": [
+            "Stress",
+            "is",
+            "bad",
+            "for",
+            "your",
+            "health",
+            "apologise",
+            "electricity"
+          ],
+          "correctAnswers": [
+            "Stress is bad for your health"
+          ],
+          "acceptedVariants": [
+            "Stress is bad for your health."
+          ],
+          "hints": [
+            "ابدأ بالفاعل"
+          ],
+          "feedback": {
+            "correct": "صح.",
+            "wrongCategory": {
+              "word-order": "الترتيب: الفاعل ثم الفعل ثم الباقي."
+            }
+          },
+          "errorCategories": [
+            "word-order"
+          ],
+          "masteryTargets": []
+        }
+      ]
+    }
+  ],
+  "review": {
+    "wordIds": [
+      "carry on",
+      "run out of",
+      "come up with",
+      "deal with",
+      "stress"
+    ],
+    "objectiveOffsets": {
+      "obj.w9.g2": [
+        1,
+        3,
+        7
+      ],
+      "obj.w9.write": [
+        2,
+        7,
+        14
+      ],
+      "obj.w9.words6": [
+        1,
+        3,
+        7
+      ]
+    }
+  }
+}

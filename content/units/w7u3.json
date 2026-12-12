@@ -1,0 +1,611 @@
+{
+  "unitId": "w7u3",
+  "contentVersion": 1,
+  "reviewStatus": "needs-human-review",
+  "level": "B1",
+  "week": 7,
+  "day": 3,
+  "title": "التكنولوجيا والنصايح والاحتمالات · يوم 3",
+  "communicativeObjective": "تستخدم must / have to / should / might في الكلام عن must / should / have to، الجمل الشرطية الأولى، التكنولوجيا",
+  "learningObjectives": [
+    {
+      "id": "obj.w7.g1",
+      "ar": "must / have to / should / might",
+      "skill": "grammar"
+    },
+    {
+      "id": "obj.w7.g2",
+      "ar": "الشرط الأول وجمل الوقت",
+      "skill": "grammar"
+    },
+    {
+      "id": "obj.w7.words3",
+      "ar": "كلمات اليوم 3 في الأسبوع 7",
+      "skill": "vocab"
+    },
+    {
+      "id": "obj.w7.write",
+      "ar": "كتابة فقرة قصيرة على هدف الأسبوع",
+      "skill": "writing"
+    }
+  ],
+  "prerequisiteIds": [],
+  "targetVocabularyIds": [
+    "search",
+    "message",
+    "delete",
+    "save",
+    "share",
+    "safe"
+  ],
+  "targetGrammarIds": [
+    "obj.w7.g1"
+  ],
+  "skillTargets": {
+    "vocab": 4,
+    "grammar": 3,
+    "listening": 1,
+    "speaking": 1,
+    "writing": 1
+  },
+  "estimatedMinutes": 15,
+  "stages": [
+    {
+      "stage": "retrieval",
+      "title": "استرجاع",
+      "activities": [
+        {
+          "activityId": "w7u3.s1.a1",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w7.words3",
+          "prompt": "تحديث / يحدّث",
+          "correctAnswers": [
+            "update"
+          ],
+          "acceptedVariants": [
+            "update",
+            "update"
+          ],
+          "hints": [
+            "من كلمات امبارح: بتبدأ بـ u"
+          ],
+          "feedback": {
+            "correct": "update = تحديث / يحدّث.",
+            "wrongCategory": {
+              "spelling": "الإملاء: update"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": []
+        },
+        {
+          "activityId": "w7u3.s1.a2",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w7.words3",
+          "prompt": "باسورد",
+          "correctAnswers": [
+            "password"
+          ],
+          "acceptedVariants": [
+            "password",
+            "password"
+          ],
+          "hints": [
+            "من كلمات امبارح: بتبدأ بـ p"
+          ],
+          "feedback": {
+            "correct": "password = باسورد.",
+            "wrongCategory": {
+              "spelling": "الإملاء: password"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": []
+        }
+      ]
+    },
+    {
+      "stage": "input",
+      "title": "المدخل",
+      "intro": "جمل النهارده بصوتها. اسمع كل واحدة واقرا معناها.",
+      "items": [
+        {
+          "en": "Search for the answer on the internet.",
+          "ar": "يدوّر",
+          "word": "search"
+        },
+        {
+          "en": "I sent him a message an hour ago.",
+          "ar": "رسالة",
+          "word": "message"
+        },
+        {
+          "en": "Do not delete the file.",
+          "ar": "يمسح",
+          "word": "delete"
+        },
+        {
+          "en": "Save your work every few minutes.",
+          "ar": "يحفظ / يوفّر",
+          "word": "save"
+        },
+        {
+          "en": "Can you share the photos with me?",
+          "ar": "يشارك",
+          "word": "share"
+        },
+        {
+          "en": "Is it safe to use this website?",
+          "ar": "آمن",
+          "word": "safe"
+        }
+      ]
+    },
+    {
+      "stage": "noticing",
+      "title": "لاحظ",
+      "notes": [
+        {
+          "id": "note.w7.modal",
+          "title": "must / have to / should / might",
+          "rule": "must و have to للضرورة، should للنصيحة، might للاحتمال. وكلهم + الفعل في المصدر.",
+          "pair": [
+            {
+              "en": "You should check your flight before you leave.",
+              "ar": "المفروض تراجع رحلتك قبل ما تمشي."
+            },
+            {
+              "en": "It might rain tonight.",
+              "ar": "ممكن تمطر الليلة."
+            }
+          ],
+          "arabic": "«المفروض» = should، و«لازم» = must / have to، و«ممكن» = might.",
+          "error": "الغلط الشائع: You should to check — الصح should check."
+        },
+        {
+          "id": "note.w7.cond1",
+          "title": "الشرط الأول وجمل الوقت",
+          "rule": "If + مضارع بسيط، والنتيجة will + الفعل: If it rains, we will stay at home. وجمل الوقت: when / as soon as / before + مضارع.",
+          "pair": [
+            {
+              "en": "If it rains, we will stay at home.",
+              "ar": "لو مطرت، هنقعد في البيت."
+            },
+            {
+              "en": "Call me as soon as you arrive.",
+              "ar": "كلمني أول ما توصل."
+            }
+          ],
+          "arabic": "«لو … هن» = if + مضارع، وبعدها will.",
+          "error": "الغلط الشائع: If it will rain — الصح If it rains."
+        }
+      ]
+    },
+    {
+      "stage": "guided",
+      "title": "تمرين موجّه",
+      "activities": [
+        {
+          "activityId": "w7u3.s4.a1",
+          "activityType": "transform",
+          "skill": "grammar",
+          "objectiveId": "obj.w7.g1",
+          "prompt": "اكتب بالإنجليزي: كلمني أول ما توصل.",
+          "correctAnswers": [
+            "Call me as soon as you arrive"
+          ],
+          "acceptedVariants": [
+            "Call me as soon as you arrive"
+          ],
+          "hints": [
+            "as soon as + مضارع"
+          ],
+          "feedback": {
+            "correct": "صح: Call me as soon as you arrive.",
+            "wrongCategory": {
+              "verb-form": "as soon as + arrive."
+            }
+          },
+          "errorCategories": [
+            "verb-form",
+            "word-order"
+          ],
+          "masteryTargets": [
+            "obj.w7.g1"
+          ]
+        },
+        {
+          "activityId": "w7u3.s4.a2",
+          "activityType": "build",
+          "skill": "grammar",
+          "objectiveId": "obj.w7.g1",
+          "prompt": "ركّب الجملة: Do not delete the file.",
+          "tiles": [
+            "Do",
+            "not",
+            "delete",
+            "the",
+            "file",
+            "save",
+            "until"
+          ],
+          "correctAnswers": [
+            "Do not delete the file"
+          ],
+          "acceptedVariants": [
+            "Do not delete the file.",
+            "do not delete the file"
+          ],
+          "hints": [
+            "اقرا كلمات اليوم وابدأ بالفاعل"
+          ],
+          "feedback": {
+            "correct": "صح.",
+            "wrongCategory": {
+              "word-order": "الترتيب: الفاعل، بعدين الفعل، بعدين الباقي."
+            }
+          },
+          "errorCategories": [
+            "word-order"
+          ],
+          "masteryTargets": []
+        }
+      ]
+    },
+    {
+      "stage": "retrieval2",
+      "title": "استرجاع نشط",
+      "intro": "من غير اختيارات. اكتب من دماغك.",
+      "activities": [
+        {
+          "activityId": "w7u3.s5.a1",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w7.words3",
+          "prompt": "يدوّر",
+          "correctAnswers": [
+            "search"
+          ],
+          "acceptedVariants": [
+            "search",
+            "search"
+          ],
+          "hints": [
+            "بتبدأ بـ s"
+          ],
+          "feedback": {
+            "correct": "search = يدوّر.",
+            "wrongCategory": {
+              "spelling": "الإملاء: search"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.w7.words3"
+          ]
+        },
+        {
+          "activityId": "w7u3.s5.a2",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w7.words3",
+          "prompt": "رسالة",
+          "correctAnswers": [
+            "message"
+          ],
+          "acceptedVariants": [
+            "message",
+            "message"
+          ],
+          "hints": [
+            "بتبدأ بـ m"
+          ],
+          "feedback": {
+            "correct": "message = رسالة.",
+            "wrongCategory": {
+              "spelling": "الإملاء: message"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.w7.words3"
+          ]
+        },
+        {
+          "activityId": "w7u3.s5.a3",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w7.words3",
+          "prompt": "يمسح",
+          "correctAnswers": [
+            "delete"
+          ],
+          "acceptedVariants": [
+            "delete",
+            "delete"
+          ],
+          "hints": [
+            "بتبدأ بـ d"
+          ],
+          "feedback": {
+            "correct": "delete = يمسح.",
+            "wrongCategory": {
+              "spelling": "الإملاء: delete"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.w7.words3"
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "discuss",
+      "title": "مناقشة",
+      "intro": "قولها بصوت عالي، وبعدين اكتبها. مفيش درجة هنا.",
+      "prompts": [
+        {
+          "q": "What should a beginner do to learn English faster?",
+          "ar": "المبتدئ يعمل إيه عشان يتعلم إنجليزي أسرع؟",
+          "starters": [
+            "They should",
+            "I think they must"
+          ]
+        },
+        {
+          "q": "What will you do if your internet stops tonight?",
+          "ar": "هتعمل إيه لو النت قطع الليلة؟",
+          "starters": [
+            "If my internet stops",
+            "I will"
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "independent",
+      "title": "استخدم لوحدك",
+      "prompt": "اكتب 4 جمل: خطة للسفر لو معاك إجازة الأسبوع الجاي (will / going to / if).",
+      "model": "If I have a holiday next week, I will travel to the coast. I am going to book a small hotel. I should check the bus times before I go. If the weather is bad, I will stay one more day.",
+      "rubric": {
+        "minWords": 25,
+        "maxWords": 75,
+        "requiredPhrases": [
+          "if"
+        ],
+        "linkers": [
+          "if",
+          "and",
+          "before"
+        ],
+        "structures": [
+          {
+            "re": "\\bif\\b",
+            "label": "شرط"
+          },
+          {
+            "re": "will|going to",
+            "label": "مستقبل"
+          }
+        ],
+        "objectiveId": "obj.w7.write"
+      },
+      "checklist": [
+        "كتبت العدد المطلوب من الجمل",
+        "استخدمت قاعدة الأسبوع",
+        "استخدمت رابطين على الأقل",
+        "كل جملة بحرف كبير ونقطة"
+      ],
+      "minWords": 25,
+      "timeWords": [
+        "if",
+        "and",
+        "before"
+      ]
+    },
+    {
+      "stage": "mastery",
+      "title": "اختبار الإتقان",
+      "passMark": 4,
+      "intro": "خمسة أسئلة على حاجة جديدة. محتاج 4 من 5.",
+      "activities": [
+        {
+          "activityId": "w7u3.s8.a1",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w7.words3",
+          "prompt": "يشارك",
+          "correctAnswers": [
+            "share"
+          ],
+          "acceptedVariants": [
+            "share",
+            "share"
+          ],
+          "hints": [
+            "عدد الحروف: 5"
+          ],
+          "feedback": {
+            "correct": "share = يشارك.",
+            "wrongCategory": {
+              "spelling": "الإملاء: share"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.w7.words3"
+          ]
+        },
+        {
+          "activityId": "w7u3.s8.a2",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w7.words3",
+          "prompt": "آمن",
+          "correctAnswers": [
+            "safe"
+          ],
+          "acceptedVariants": [
+            "safe",
+            "safe"
+          ],
+          "hints": [
+            "عدد الحروف: 4"
+          ],
+          "feedback": {
+            "correct": "safe = آمن.",
+            "wrongCategory": {
+              "spelling": "الإملاء: safe"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.w7.words3"
+          ]
+        },
+        {
+          "activityId": "w7u3.s8.a3",
+          "activityType": "transform",
+          "skill": "grammar",
+          "objectiveId": "obj.w7.g1",
+          "prompt": "كمّل: You ___ (should) to check the address.",
+          "correctAnswers": [
+            "should"
+          ],
+          "acceptedVariants": [
+            "should"
+          ],
+          "hints": [
+            "should من غير to"
+          ],
+          "feedback": {
+            "correct": "صح: should.",
+            "wrongCategory": {
+              "verb-form": "should من غير to."
+            }
+          },
+          "errorCategories": [
+            "verb-form"
+          ],
+          "masteryTargets": [
+            "obj.w7.g1"
+          ]
+        },
+        {
+          "activityId": "w7u3.s8.a4",
+          "activityType": "pick",
+          "skill": "grammar",
+          "objectiveId": "obj.w7.g1",
+          "prompt": "إيه الصح؟",
+          "options": [
+            "You should turn off your phone before the class.",
+            "You should to turn off your phone before the class.",
+            "You should turning off your phone before the class."
+          ],
+          "correctAnswers": [
+            "You should turn off your phone before the class."
+          ],
+          "hints": [],
+          "feedback": {
+            "correct": "صح.",
+            "wrongCategory": {
+              "verb-form": "should + الفعل."
+            }
+          },
+          "errorCategories": [
+            "verb-form"
+          ],
+          "masteryTargets": []
+        },
+        {
+          "activityId": "w7u3.s8.a5",
+          "activityType": "build",
+          "skill": "grammar",
+          "objectiveId": "obj.w7.g1",
+          "prompt": "ركّب الجملة: Is it safe to use this website?",
+          "tiles": [
+            "Is",
+            "it",
+            "safe",
+            "to",
+            "use",
+            "this",
+            "website",
+            "miss",
+            "save"
+          ],
+          "correctAnswers": [
+            "Is it safe to use this website?"
+          ],
+          "acceptedVariants": [
+            "Is it safe to use this website?"
+          ],
+          "hints": [
+            "ابدأ بالفاعل"
+          ],
+          "feedback": {
+            "correct": "صح.",
+            "wrongCategory": {
+              "word-order": "الترتيب: الفاعل ثم الفعل ثم الباقي."
+            }
+          },
+          "errorCategories": [
+            "word-order"
+          ],
+          "masteryTargets": []
+        }
+      ]
+    }
+  ],
+  "review": {
+    "wordIds": [
+      "search",
+      "message",
+      "delete",
+      "save",
+      "share",
+      "safe"
+    ],
+    "objectiveOffsets": {
+      "obj.w7.g1": [
+        1,
+        3,
+        7
+      ],
+      "obj.w7.write": [
+        2,
+        7,
+        14
+      ],
+      "obj.w7.words3": [
+        1,
+        3,
+        7
+      ]
+    }
+  }
+}

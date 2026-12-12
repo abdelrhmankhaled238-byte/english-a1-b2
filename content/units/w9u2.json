@@ -1,0 +1,608 @@
+{
+  "unitId": "w9u2",
+  "contentVersion": 1,
+  "reviewStatus": "needs-human-review",
+  "level": "B1",
+  "week": 9,
+  "day": 2,
+  "title": "البيئة والعلاقات والأفعال المركبة · يوم 2",
+  "communicativeObjective": "تستخدم الكلام المنقول (Reported Speech) في الكلام عن الكلام المنقول، جمل الوصل (who / which / that)، phrasal verbs",
+  "learningObjectives": [
+    {
+      "id": "obj.w9.g1",
+      "ar": "الكلام المنقول (Reported Speech)",
+      "skill": "grammar"
+    },
+    {
+      "id": "obj.w9.g2",
+      "ar": "جمل الوصل: who / which / that / where",
+      "skill": "grammar"
+    },
+    {
+      "id": "obj.w9.words2",
+      "ar": "كلمات اليوم 2 في الأسبوع 9",
+      "skill": "vocab"
+    },
+    {
+      "id": "obj.w9.write",
+      "ar": "كتابة فقرة قصيرة على هدف الأسبوع",
+      "skill": "writing"
+    }
+  ],
+  "prerequisiteIds": [],
+  "targetVocabularyIds": [
+    "fuel",
+    "global warming",
+    "forest",
+    "species",
+    "damage",
+    "reduce"
+  ],
+  "targetGrammarIds": [
+    "obj.w9.g1"
+  ],
+  "skillTargets": {
+    "vocab": 4,
+    "grammar": 3,
+    "listening": 1,
+    "speaking": 1,
+    "writing": 1
+  },
+  "estimatedMinutes": 15,
+  "stages": [
+    {
+      "stage": "retrieval",
+      "title": "استرجاع",
+      "activities": [
+        {
+          "activityId": "w9u2.s1.a1",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w9.words2",
+          "prompt": "بيئة",
+          "correctAnswers": [
+            "environment"
+          ],
+          "acceptedVariants": [
+            "environment",
+            "environment"
+          ],
+          "hints": [
+            "من كلمات امبارح: بتبدأ بـ e"
+          ],
+          "feedback": {
+            "correct": "environment = بيئة.",
+            "wrongCategory": {
+              "spelling": "الإملاء: environment"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": []
+        },
+        {
+          "activityId": "w9u2.s1.a2",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w9.words2",
+          "prompt": "مناخ",
+          "correctAnswers": [
+            "climate"
+          ],
+          "acceptedVariants": [
+            "climate",
+            "climate"
+          ],
+          "hints": [
+            "من كلمات امبارح: بتبدأ بـ c"
+          ],
+          "feedback": {
+            "correct": "climate = مناخ.",
+            "wrongCategory": {
+              "spelling": "الإملاء: climate"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": []
+        }
+      ]
+    },
+    {
+      "stage": "input",
+      "title": "المدخل",
+      "intro": "جمل النهارده بصوتها. اسمع كل واحدة واقرا معناها.",
+      "items": [
+        {
+          "en": "Fuel prices have gone up.",
+          "ar": "وقود",
+          "word": "fuel"
+        },
+        {
+          "en": "Global warming is a danger for everyone.",
+          "ar": "الاحتباس الحراري",
+          "word": "global warming"
+        },
+        {
+          "en": "Forests give us clean air.",
+          "ar": "غابة",
+          "word": "forest"
+        },
+        {
+          "en": "Many species are in danger.",
+          "ar": "نوع (كائنات)",
+          "word": "species"
+        },
+        {
+          "en": "The storm damaged many houses.",
+          "ar": "ضرر / يضر",
+          "word": "damage"
+        },
+        {
+          "en": "We should reduce plastic use.",
+          "ar": "يقلل",
+          "word": "reduce"
+        }
+      ]
+    },
+    {
+      "stage": "noticing",
+      "title": "لاحظ",
+      "notes": [
+        {
+          "id": "note.w9.report",
+          "title": "الكلام المنقول",
+          "rule": "لما تنقل كلام حد: she said that … والفعل بيرجع خطوة للماضي (will → would, is → was).",
+          "pair": [
+            {
+              "en": "She said that she would call me.",
+              "ar": "هي قالت إنها هتكلمني."
+            },
+            {
+              "en": "He said he was tired.",
+              "ar": "هو قال إنه كان تعبان."
+            }
+          ],
+          "arabic": "«قال إنه» = said that، والفعل بيتغير للماضي.",
+          "error": "الغلط الشائع: She said she will call — الصح would call."
+        },
+        {
+          "id": "note.w9.rel",
+          "title": "جمل الوصل: who / which / that / where",
+          "rule": "who للناس، which للأشياء، where للمكان، و that تنفع للاتنين في الكلام العادي.",
+          "pair": [
+            {
+              "en": "The man who lives next door is a doctor.",
+              "ar": "الراجل اللي ساكن جنبي دكتور."
+            },
+            {
+              "en": "The book which I read was useful.",
+              "ar": "الكتاب اللي قريته كان مفيد."
+            }
+          ],
+          "arabic": "«اللي» في المصري = who / which حسب اللي قبله.",
+          "error": "الغلط الشائع: the man which — الصح who."
+        }
+      ]
+    },
+    {
+      "stage": "guided",
+      "title": "تمرين موجّه",
+      "activities": [
+        {
+          "activityId": "w9u2.s4.a1",
+          "activityType": "transform",
+          "skill": "grammar",
+          "objectiveId": "obj.w9.g1",
+          "prompt": "اكتب بالإنجليزي: الراجل اللي ساكن جنبي دكتور.",
+          "correctAnswers": [
+            "The man who lives next door is a doctor"
+          ],
+          "acceptedVariants": [
+            "The man who lives next door is a doctor"
+          ],
+          "hints": [
+            "who للناس"
+          ],
+          "feedback": {
+            "correct": "صح: The man who lives next door is a doctor.",
+            "wrongCategory": {
+              "word-order": "who للناس."
+            }
+          },
+          "errorCategories": [
+            "word-order",
+            "verb-form"
+          ],
+          "masteryTargets": [
+            "obj.w9.g1"
+          ]
+        },
+        {
+          "activityId": "w9u2.s4.a2",
+          "activityType": "build",
+          "skill": "grammar",
+          "objectiveId": "obj.w9.g1",
+          "prompt": "ركّب الجملة: Global warming is a danger for everyone.",
+          "tiles": [
+            "Global",
+            "warming",
+            "is",
+            "a",
+            "danger",
+            "for",
+            "everyone",
+            "reduce",
+            "forgive"
+          ],
+          "correctAnswers": [
+            "Global warming is a danger for everyone"
+          ],
+          "acceptedVariants": [
+            "Global warming is a danger for everyone.",
+            "global warming is a danger for everyone"
+          ],
+          "hints": [
+            "اقرا كلمات اليوم وابدأ بالفاعل"
+          ],
+          "feedback": {
+            "correct": "صح.",
+            "wrongCategory": {
+              "word-order": "الترتيب: الفاعل، بعدين الفعل، بعدين الباقي."
+            }
+          },
+          "errorCategories": [
+            "word-order"
+          ],
+          "masteryTargets": []
+        }
+      ]
+    },
+    {
+      "stage": "retrieval2",
+      "title": "استرجاع نشط",
+      "intro": "من غير اختيارات. اكتب من دماغك.",
+      "activities": [
+        {
+          "activityId": "w9u2.s5.a1",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w9.words2",
+          "prompt": "وقود",
+          "correctAnswers": [
+            "fuel"
+          ],
+          "acceptedVariants": [
+            "fuel",
+            "fuel"
+          ],
+          "hints": [
+            "بتبدأ بـ f"
+          ],
+          "feedback": {
+            "correct": "fuel = وقود.",
+            "wrongCategory": {
+              "spelling": "الإملاء: fuel"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.w9.words2"
+          ]
+        },
+        {
+          "activityId": "w9u2.s5.a2",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w9.words2",
+          "prompt": "الاحتباس الحراري",
+          "correctAnswers": [
+            "global warming"
+          ],
+          "acceptedVariants": [
+            "global warming",
+            "global warming"
+          ],
+          "hints": [
+            "بتبدأ بـ g"
+          ],
+          "feedback": {
+            "correct": "global warming = الاحتباس الحراري.",
+            "wrongCategory": {
+              "spelling": "الإملاء: global warming"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.w9.words2"
+          ]
+        },
+        {
+          "activityId": "w9u2.s5.a3",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w9.words2",
+          "prompt": "غابة",
+          "correctAnswers": [
+            "forest"
+          ],
+          "acceptedVariants": [
+            "forest",
+            "forest"
+          ],
+          "hints": [
+            "بتبدأ بـ f"
+          ],
+          "feedback": {
+            "correct": "forest = غابة.",
+            "wrongCategory": {
+              "spelling": "الإملاء: forest"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.w9.words2"
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "discuss",
+      "title": "مناقشة",
+      "intro": "قولها بصوت عالي، وبعدين اكتبها. مفيش درجة هنا.",
+      "prompts": [
+        {
+          "q": "Describe a person who helped you.",
+          "ar": "وصف حد ساعدك.",
+          "starters": [
+            "The person who",
+            "He is the one who"
+          ]
+        },
+        {
+          "q": "What is the best place in your city, and why?",
+          "ar": "أحسن مكان في مدينتك إيه، وليه؟",
+          "starters": [
+            "The place where",
+            "It is the best because"
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "independent",
+      "title": "استخدم لوحدك",
+      "prompt": "اكتب 4 جمل عن مكان بتحبه: فيه إيه، ومين بيروحه، وليه بتحبه (where / who).",
+      "model": "The cafe where I study is near my house. The people who work there are friendly. The room which I like is quiet. I go there every evening.",
+      "rubric": {
+        "minWords": 25,
+        "maxWords": 70,
+        "requiredPhrases": [
+          "where"
+        ],
+        "linkers": [
+          "and",
+          "because",
+          "but"
+        ],
+        "structures": [
+          {
+            "re": "\\b(who|which|where)\\b",
+            "label": "وصل"
+          }
+        ],
+        "objectiveId": "obj.w9.write"
+      },
+      "checklist": [
+        "كتبت العدد المطلوب من الجمل",
+        "استخدمت قاعدة الأسبوع",
+        "استخدمت رابطين على الأقل",
+        "كل جملة بحرف كبير ونقطة"
+      ],
+      "minWords": 25,
+      "timeWords": [
+        "and",
+        "because",
+        "but"
+      ]
+    },
+    {
+      "stage": "mastery",
+      "title": "اختبار الإتقان",
+      "passMark": 4,
+      "intro": "خمسة أسئلة على حاجة جديدة. محتاج 4 من 5.",
+      "activities": [
+        {
+          "activityId": "w9u2.s8.a1",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w9.words2",
+          "prompt": "ضرر / يضر",
+          "correctAnswers": [
+            "damage"
+          ],
+          "acceptedVariants": [
+            "damage",
+            "damage"
+          ],
+          "hints": [
+            "عدد الحروف: 6"
+          ],
+          "feedback": {
+            "correct": "damage = ضرر / يضر.",
+            "wrongCategory": {
+              "spelling": "الإملاء: damage"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.w9.words2"
+          ]
+        },
+        {
+          "activityId": "w9u2.s8.a2",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w9.words2",
+          "prompt": "يقلل",
+          "correctAnswers": [
+            "reduce"
+          ],
+          "acceptedVariants": [
+            "reduce",
+            "reduce"
+          ],
+          "hints": [
+            "عدد الحروف: 6"
+          ],
+          "feedback": {
+            "correct": "reduce = يقلل.",
+            "wrongCategory": {
+              "spelling": "الإملاء: reduce"
+            }
+          },
+          "errorCategories": [
+            "spelling",
+            "meaning"
+          ],
+          "masteryTargets": [
+            "obj.w9.words2"
+          ]
+        },
+        {
+          "activityId": "w9u2.s8.a3",
+          "activityType": "transform",
+          "skill": "grammar",
+          "objectiveId": "obj.w9.g1",
+          "prompt": "اكتب بالإنجليزي: الكتاب اللي قريته كان مفيد.",
+          "correctAnswers": [
+            "The book which I read was useful"
+          ],
+          "acceptedVariants": [
+            "The book which I read was useful"
+          ],
+          "hints": [
+            "which للأشياء"
+          ],
+          "feedback": {
+            "correct": "صح: The book which I read was useful.",
+            "wrongCategory": {
+              "word-order": "which للأشياء."
+            }
+          },
+          "errorCategories": [
+            "word-order",
+            "verb-form"
+          ],
+          "masteryTargets": [
+            "obj.w9.g1"
+          ]
+        },
+        {
+          "activityId": "w9u2.s8.a4",
+          "activityType": "pick",
+          "skill": "grammar",
+          "objectiveId": "obj.w9.g1",
+          "prompt": "إيه الصح؟",
+          "options": [
+            "This is the place where I work.",
+            "This is the place which I work.",
+            "This is the place who I work."
+          ],
+          "correctAnswers": [
+            "This is the place where I work."
+          ],
+          "hints": [],
+          "feedback": {
+            "correct": "صح.",
+            "wrongCategory": {
+              "vocabulary": "للمكان: where."
+            }
+          },
+          "errorCategories": [
+            "vocabulary"
+          ],
+          "masteryTargets": []
+        },
+        {
+          "activityId": "w9u2.s8.a5",
+          "activityType": "build",
+          "skill": "grammar",
+          "objectiveId": "obj.w9.g1",
+          "prompt": "ركّب الجملة: We should reduce plastic use.",
+          "tiles": [
+            "We",
+            "should",
+            "reduce",
+            "plastic",
+            "use",
+            "forest",
+            "damage"
+          ],
+          "correctAnswers": [
+            "We should reduce plastic use"
+          ],
+          "acceptedVariants": [
+            "We should reduce plastic use."
+          ],
+          "hints": [
+            "ابدأ بالفاعل"
+          ],
+          "feedback": {
+            "correct": "صح.",
+            "wrongCategory": {
+              "word-order": "الترتيب: الفاعل ثم الفعل ثم الباقي."
+            }
+          },
+          "errorCategories": [
+            "word-order"
+          ],
+          "masteryTargets": []
+        }
+      ]
+    }
+  ],
+  "review": {
+    "wordIds": [
+      "fuel",
+      "global warming",
+      "forest",
+      "species",
+      "damage",
+      "reduce"
+    ],
+    "objectiveOffsets": {
+      "obj.w9.g1": [
+        1,
+        3,
+        7
+      ],
+      "obj.w9.write": [
+        2,
+        7,
+        14
+      ],
+      "obj.w9.words2": [
+        1,
+        3,
+        7
+      ]
+    }
+  }
+}
