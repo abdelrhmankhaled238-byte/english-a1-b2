@@ -1,0 +1,425 @@
+{
+  "unitId": "w1u4",
+  "contentVersion": 1,
+  "reviewStatus": "needs-human-review",
+  "level": "A1",
+  "week": 1,
+  "day": 4,
+  "title": "اعرف نفسك وعرّف غيرك",
+  "communicativeObjective": "تعرّف بنفسك وبتعريف حد تاني، وتقول الساعة إمتى، وتسأل عن الوقت",
+  "learningObjectives": [
+    { "id": "obj.w1.be", "ar": "استخدام am / is / are في جملة كاملة", "skill": "grammar" },
+    { "id": "obj.w1.a-an", "ar": "اختيار a أو an حسب الصوت اللي بعدها", "skill": "grammar" },
+    { "id": "obj.w1.plural", "ar": "جمع الاسم: s و es والجمع الشاذ", "skill": "grammar" },
+    { "id": "obj.w1.demon", "ar": "this / that / these / those مع الفعل المناسب", "skill": "grammar" },
+    { "id": "obj.w1.timewords", "ar": "الكلام عن الوقت: today / tomorrow / morning / night / time", "skill": "vocab" }
+  ],
+  "prerequisiteIds": ["obj.w1.be"],
+  "targetVocabularyIds": ["hundred", "today", "tomorrow", "morning", "night", "time"],
+  "targetGrammarIds": ["obj.w1.a-an", "obj.w1.plural", "obj.w1.demon"],
+  "skillTargets": { "vocab": 4, "grammar": 5, "listening": 2, "speaking": 1, "writing": 1 },
+  "estimatedMinutes": 14,
+  "stages": [
+    {
+      "stage": "retrieval",
+      "title": "استرجاع",
+      "activities": [
+        {
+          "activityId": "w1u4.s1.a1",
+          "activityType": "type_sentence",
+          "skill": "grammar",
+          "objectiveId": "obj.w1.be",
+          "prompt": "اكتب الجملة بالإنجليزي: هي أختي.",
+          "gloss": "استخدم is",
+          "correctAnswers": ["She is my sister"],
+          "acceptedVariants": ["She's my sister", "she is my sister", "She is my sister."],
+          "hints": ["هي = she، والفعل اللي معاها is"],
+          "feedback": {
+            "correct": "صح: she معاها is، والأخ بتاعها my sister.",
+            "wrongCategory": {
+              "verb-form": "مع she بنستخدم is مش are ولا am.",
+              "word-order": "الترتيب: الفاعل، بعدين الفعل، بعدين الباقي."
+            }
+          },
+          "errorCategories": ["verb-form", "word-order", "spelling"],
+          "masteryTargets": ["obj.w1.be"]
+        },
+        {
+          "activityId": "w1u4.s1.a2",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w1.be",
+          "prompt": "صديق",
+          "correctAnswers": ["friend"],
+          "acceptedVariants": ["friend"],
+          "hints": ["بتبدأ بـ f"],
+          "feedback": { "correct": "friend = صديق.", "wrongCategory": { "spelling": "friend فيها ie مش ei." } },
+          "errorCategories": ["spelling", "meaning"],
+          "masteryTargets": []
+        },
+        {
+          "activityId": "w1u4.s1.a3",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w1.be",
+          "prompt": "اسم",
+          "correctAnswers": ["name"],
+          "acceptedVariants": ["name"],
+          "hints": ["بتبدأ بـ n"],
+          "feedback": { "correct": "name = اسم.", "wrongCategory": { "spelling": "name بآخر e." } },
+          "errorCategories": ["spelling", "meaning"],
+          "masteryTargets": []
+        }
+      ]
+    },
+    {
+      "stage": "situation",
+      "title": "الموقف",
+      "scene": "في فصل إنجليزي، أول يوم",
+      "lines": [
+        { "en": "Hi! I'm Sara. What's your name?", "ar": "أهلاً! أنا سارة. اسمك إيه؟" },
+        { "en": "Hello. My name is Omar.", "ar": "أهلاً. اسمي عمر." },
+        { "en": "Nice to meet you, Omar. This is my friend, Hana.", "ar": "تشرّفت يا عمر. دي صاحبتي هانا." },
+        { "en": "Hi, Hana. Are you a student here?", "ar": "أهلاً هانا. إنتِ طالبة هنا؟" },
+        { "en": "Yes, I am. And these are my classmates.", "ar": "أيوه. ودول زمايلي." },
+        { "en": "What time is the class?", "ar": "الحصة الساعة كام؟" },
+        { "en": "At nine in the morning.", "ar": "الساعة تسعة الصبح." }
+      ],
+      "activities": [
+        {
+          "activityId": "w1u4.s2.a1",
+          "activityType": "pick",
+          "skill": "listening",
+          "objectiveId": "obj.w1.timewords",
+          "prompt": "مين صاحبة سارة؟",
+          "options": ["Hana", "Omar", "Sara"],
+          "correctAnswers": ["Hana"],
+          "hints": ["سارة عرّفت حد بعد ما قالت اسم صاحبها"],
+          "feedback": { "correct": "صح، هانا هي صاحبة سارة.", "wrongCategory": { "meaning": "سارة قالت: this is my friend, Hana." } },
+          "errorCategories": ["meaning"],
+          "masteryTargets": []
+        },
+        {
+          "activityId": "w1u4.s2.a2",
+          "activityType": "pick",
+          "skill": "listening",
+          "objectiveId": "obj.w1.timewords",
+          "prompt": "الحصة الساعة كام؟",
+          "options": ["nine in the morning", "nine at night", "ten in the morning"],
+          "correctAnswers": ["nine in the morning"],
+          "hints": ["آخر سطر في المحادثة"],
+          "feedback": { "correct": "صح: at nine in the morning.", "wrongCategory": { "meaning": "الإجابة: at nine in the morning." } },
+          "errorCategories": ["meaning"],
+          "masteryTargets": []
+        }
+      ]
+    },
+    {
+      "stage": "input",
+      "title": "المدخل",
+      "intro": "ست جمل بصوت مسجّل، وكلمتين على القاعدة الجديدة. اسمع كل جملة واقرا معناها.",
+      "items": [
+        { "en": "One hundred people are here.", "ar": "مية واحد هنا.", "word": "hundred" },
+        { "en": "Today is a good day.", "ar": "النهارده يوم حلو.", "word": "today" },
+        { "en": "We travel tomorrow morning.", "ar": "إحنا مسافرين بكرة الصبح.", "word": "tomorrow" },
+        { "en": "I drink tea in the morning.", "ar": "أنا بشرب شاي الصبح.", "word": "morning" },
+        { "en": "I sleep early at night.", "ar": "أنا بنام بدري بالليل.", "word": "night" },
+        { "en": "What time is it now?", "ar": "الساعة كام دلوقتي؟", "word": "time" }
+      ],
+      "extra": [
+        { "en": "This is a book.", "ar": "ده كتاب.", "note": "a قبل صوت ساكن" },
+        { "en": "These are my books.", "ar": "دول كتبي.", "note": "these مع الجمع، والفعل are" }
+      ]
+    },
+    {
+      "stage": "noticing",
+      "title": "لاحظ",
+      "notes": [
+        {
+          "id": "note.be",
+          "title": "am / is / are",
+          "rule": "كل جملة إنجليزي لازم فيها فعل. I am، و he / she / it is، و you / we / they are.",
+          "pair": [{ "en": "I am a student.", "ar": "أنا طالب." }, { "en": "They are my friends.", "ar": "دول صحابي." }],
+          "arabic": "«أنا طالب» في المصري من غير فعل، وفي الإنجليزي لازم am.",
+          "error": "الغلط الشائع: I student — الصح I am a student."
+        },
+        {
+          "id": "note.a-an",
+          "title": "a ولا an؟",
+          "rule": "بنختار حسب الصوت مش الحرف: a قبل صوت ساكن (a book, a man)، و an قبل صوت متحرك (an apple, an egg, an honest man).",
+          "pair": [{ "en": "a car", "ar": "عربية" }, { "en": "an orange", "ar": "برتقالة" }],
+          "arabic": "في المصري بنقول «عربية» من غير أداة، فالأداة دي حاجة جديدة لازم تتقال مع الاسم.",
+          "error": "الغلط الشائع: a apple — الصح an apple."
+        },
+        {
+          "id": "note.plural",
+          "title": "الجمع",
+          "rule": "بنزود s في الغالب (book → books). لو الكلمة بتنتهي بـ s, x, ch, sh بنزود es (box → boxes). وفيه جمع شاذ: man → men، woman → women، child → children.",
+          "pair": [{ "en": "one box, two boxes", "ar": "صندوق، صندوقين" }, { "en": "one child, three children", "ar": "طفل، تلات أطفال" }],
+          "arabic": "العربي بيجمع بطريقة تانية خالص، فخد بالك من es ومن الجمع الشاذ.",
+          "error": "الغلط الشائع: boxs و childs."
+        },
+        {
+          "id": "note.demon",
+          "title": "this / these / that / those",
+          "rule": "this (ده، قريب) مع is، و these (دول، قريب) مع are، و that (ده، بعيد) مع is، و those (دول، بعيد) مع are.",
+          "pair": [{ "en": "This is my friend.", "ar": "ده صاحبي." }, { "en": "Those are my friends.", "ar": "دول صحابي (بعيد)." }],
+          "arabic": "«ده» و«دول» في المصري واحد، فالإنجليزي بيفرّق بينهم بالقرب والعدد.",
+          "error": "الغلط الشائع: this are my books — الصح these are my books."
+        }
+      ]
+    },
+    {
+      "stage": "guided",
+      "title": "تمرين موجّه",
+      "activities": [
+        {
+          "activityId": "w1u4.s5.a1",
+          "activityType": "build",
+          "skill": "grammar",
+          "objectiveId": "obj.w1.demon",
+          "prompt": "ركّب الجملة: ده كتاب.",
+          "model": "This is a book.",
+          "tiles": ["This", "is", "a", "book", "These", "are"],
+          "correctAnswers": ["This is a book"],
+          "acceptedVariants": ["This is a book.", "this is a book"],
+          "hints": ["مفرد قريب = this، والفعل is"],
+          "feedback": { "correct": "صح. this + is للمفرد القريب.", "wrongCategory": { "agreement": "this معاها is، و these معاها are." } },
+          "errorCategories": ["agreement", "word-order"],
+          "masteryTargets": ["obj.w1.demon"]
+        },
+        {
+          "activityId": "w1u4.s5.a2",
+          "activityType": "build",
+          "skill": "grammar",
+          "objectiveId": "obj.w1.demon",
+          "prompt": "ركّب الجملة: دول كتبي.",
+          "tiles": ["These", "are", "my", "books", "This", "is"],
+          "correctAnswers": ["These are my books"],
+          "acceptedVariants": ["These are my books.", "these are my books"],
+          "hints": ["جمع قريب = these + are"],
+          "feedback": { "correct": "صح. these + are للجمع القريب.", "wrongCategory": { "agreement": "الجمع بياخد are." } },
+          "errorCategories": ["agreement", "word-order"],
+          "masteryTargets": ["obj.w1.demon"]
+        },
+        {
+          "activityId": "w1u4.s5.a3",
+          "activityType": "transform",
+          "skill": "grammar",
+          "objectiveId": "obj.w1.plural",
+          "prompt": "كمّل بالجمع: One box, two ___",
+          "correctAnswers": ["boxes"],
+          "acceptedVariants": ["boxes"],
+          "hints": ["box بتنتهي بـ x، فبنزود es"],
+          "feedback": { "correct": "صح: box → boxes.", "wrongCategory": { "plural": "بعد x بنزود es مش s بس." } },
+          "errorCategories": ["plural", "spelling"],
+          "masteryTargets": ["obj.w1.plural"]
+        },
+        {
+          "activityId": "w1u4.s5.a4",
+          "activityType": "transform",
+          "skill": "grammar",
+          "objectiveId": "obj.w1.demon",
+          "prompt": "حوّل للجمع: This is my friend.",
+          "correctAnswers": ["These are my friends"],
+          "acceptedVariants": ["These are my friends.", "these are my friends"],
+          "hints": ["this → these، is → are، friend → friends"],
+          "feedback": { "correct": "صح: غيّرت التلاتة مع بعض.", "wrongCategory": { "agreement": "الجمع محتاج تغيير this و is والاسم كلهم." } },
+          "errorCategories": ["agreement", "plural", "word-order"],
+          "masteryTargets": ["obj.w1.demon", "obj.w1.plural"]
+        },
+        {
+          "activityId": "w1u4.s5.a5",
+          "activityType": "transform",
+          "skill": "grammar",
+          "objectiveId": "obj.w1.a-an",
+          "prompt": "كمّل بالأداة الصح: I have ___ apple.",
+          "correctAnswers": ["an"],
+          "acceptedVariants": ["an"],
+          "hints": ["apple بتبدأ بصوت متحرك (a)"],
+          "feedback": { "correct": "صح: an apple لأن الصوت الأول متحرك.", "wrongCategory": { "article": "الصوت اللي بعد الأداة هو اللي بيحدد: an قبل صوت متحرك." } },
+          "errorCategories": ["article", "spelling"],
+          "masteryTargets": ["obj.w1.a-an"]
+        }
+      ]
+    },
+    {
+      "stage": "retrieval2",
+      "title": "استرجاع نشط",
+      "intro": "من غير اختيارات. اكتب من دماغك. لو غلط هديك مساعدة وأعيد المحاولة.",
+      "activities": [
+        {
+          "activityId": "w1u4.s6.a1",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w1.timewords",
+          "prompt": "مية",
+          "correctAnswers": ["hundred"],
+          "acceptedVariants": ["hundred", "a hundred", "one hundred"],
+          "hints": ["بتبدأ بـ h"],
+          "feedback": { "correct": "hundred = مية.", "wrongCategory": { "spelling": "hundred فيها u بعد الـ h." } },
+          "errorCategories": ["spelling", "meaning"],
+          "masteryTargets": ["obj.w1.timewords"]
+        },
+        {
+          "activityId": "w1u4.s6.a2",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w1.timewords",
+          "prompt": "بكرة",
+          "correctAnswers": ["tomorrow"],
+          "acceptedVariants": ["tomorrow"],
+          "hints": ["فيها r مرتين"],
+          "feedback": { "correct": "tomorrow = بكرة.", "wrongCategory": { "spelling": "tomorrow: to + morrow، فيها r مرتين." } },
+          "errorCategories": ["spelling", "meaning"],
+          "masteryTargets": ["obj.w1.timewords"]
+        },
+        {
+          "activityId": "w1u4.s6.a3",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w1.timewords",
+          "prompt": "الليل",
+          "correctAnswers": ["night"],
+          "acceptedVariants": ["night"],
+          "hints": ["بتبدأ بـ n"],
+          "feedback": { "correct": "night = الليل.", "wrongCategory": { "spelling": "night: gh مش سايلة." } },
+          "errorCategories": ["spelling", "meaning"],
+          "masteryTargets": ["obj.w1.timewords"]
+        },
+        {
+          "activityId": "w1u4.s6.a4",
+          "activityType": "type_sentence",
+          "skill": "vocab",
+          "objectiveId": "obj.w1.timewords",
+          "prompt": "اكتب بالإنجليزي: الساعة كام دلوقتي؟",
+          "correctAnswers": ["What time is it now"],
+          "acceptedVariants": ["What time is it now?", "What time is it?", "What's the time now?", "what time is it now"],
+          "hints": ["تبدأ بـ What time"],
+          "feedback": { "correct": "صح: What time is it now?", "wrongCategory": { "word-order": "السؤال: What time + is + it + now." } },
+          "errorCategories": ["word-order", "spelling"],
+          "masteryTargets": ["obj.w1.timewords"]
+        }
+      ]
+    },
+    {
+      "stage": "independent",
+      "title": "استخدم لوحدك",
+      "prompt": "اكتب 3 جمل من عندك: عرّف بنفسك، عرّف صاحبك، وقول بتذاكر إمتى.",
+      "model": "My name is Omar. This is my friend, Hana. I study in the morning.",
+      "checklist": [
+        "بدأت بـ My name is أو I am",
+        "استخدمت This is أو These are",
+        "ذكرت وقت (morning / night / today / tomorrow)",
+        "كل جملة بتبدأ بحرف كبير وتنتهي بنقطة"
+      ],
+      "minWords": 9,
+      "timeWords": ["morning", "night", "today", "tomorrow", "time", "evening", "afternoon"]
+    },
+    {
+      "stage": "mastery",
+      "title": "اختبار الإتقان",
+      "passMark": 6,
+      "intro": "ست أسئلة على حاجة جديدة مش من الأمثلة اللي شفتها. محتاج 5 من 6.",
+      "activities": [
+        {
+          "activityId": "w1u4.s9.a1",
+          "activityType": "type_word",
+          "skill": "vocab",
+          "objectiveId": "obj.w1.timewords",
+          "prompt": "وقت / ساعة",
+          "correctAnswers": ["time"],
+          "acceptedVariants": ["time"],
+          "hints": ["أربع حروف"],
+          "feedback": { "correct": "time = وقت.", "wrongCategory": { "spelling": "time: t-i-m-e." } },
+          "errorCategories": ["spelling", "meaning"],
+          "masteryTargets": ["obj.w1.timewords"]
+        },
+        {
+          "activityId": "w1u4.s9.a2",
+          "activityType": "transform",
+          "skill": "grammar",
+          "objectiveId": "obj.w1.plural",
+          "prompt": "كمّل بالجمع: One child, three ___",
+          "correctAnswers": ["children"],
+          "acceptedVariants": ["children"],
+          "hints": ["جمع شاذ، مش childs"],
+          "feedback": { "correct": "صح: child → children.", "wrongCategory": { "plural": "child جمعها children، وهي شاذة." } },
+          "errorCategories": ["plural", "spelling"],
+          "masteryTargets": ["obj.w1.plural"]
+        },
+        {
+          "activityId": "w1u4.s9.a3",
+          "activityType": "build",
+          "skill": "grammar",
+          "objectiveId": "obj.w1.demon",
+          "prompt": "ركّب الجملة: دول أولادي (بعيد).",
+          "tiles": ["Those", "are", "my", "children", "That", "is"],
+          "correctAnswers": ["Those are my children"],
+          "acceptedVariants": ["Those are my children.", "those are my children"],
+          "hints": ["بعيد وجمع = those + are"],
+          "feedback": { "correct": "صح: those + are + children.", "wrongCategory": { "agreement": "بعيد وجمع = those are." } },
+          "errorCategories": ["agreement", "word-order"],
+          "masteryTargets": ["obj.w1.demon"]
+        },
+        {
+          "activityId": "w1u4.s9.a4",
+          "activityType": "listen_pick",
+          "skill": "listening",
+          "objectiveId": "obj.w1.timewords",
+          "prompt": "اسمع الجملة، واختار اللي سمعته بالظبط.",
+          "audio": "I sleep early at night.",
+          "options": ["I sleep early at night.", "I sleep late at night.", "I sleep early in the morning."],
+          "correctAnswers": ["I sleep early at night."],
+          "hints": ["ركّز على early / late"],
+          "feedback": { "correct": "صح: I sleep early at night.", "wrongCategory": { "meaning": "الجملة كانت: I sleep early at night." } },
+          "errorCategories": ["meaning"],
+          "masteryTargets": []
+        },
+        {
+          "activityId": "w1u4.s9.a5",
+          "activityType": "type_sentence",
+          "skill": "grammar",
+          "objectiveId": "obj.w1.demon",
+          "prompt": "اكتب بالإنجليزي: دي كتبي (قريبة منك).",
+          "correctAnswers": ["These are my books"],
+          "acceptedVariants": ["These are my books.", "these are my books"],
+          "hints": ["قريب وجمع = these"],
+          "feedback": { "correct": "صح: These are my books.", "wrongCategory": { "agreement": "قريب وجمع: these + are." } },
+          "errorCategories": ["agreement", "plural", "word-order"],
+          "masteryTargets": ["obj.w1.demon"]
+        },
+        {
+          "activityId": "w1u4.s9.a6",
+          "activityType": "transform",
+          "skill": "grammar",
+          "objectiveId": "obj.w1.demon",
+          "prompt": "حوّل للجمع: This is a man.",
+          "correctAnswers": ["These are men"],
+          "acceptedVariants": ["These are men.", "these are men"],
+          "hints": ["this → these، is → are، man → men"],
+          "feedback": { "correct": "صح: These are men.", "wrongCategory": { "plural": "man جمعها men، والجملة كلها بتتحول للجمع." } },
+          "errorCategories": ["plural", "agreement", "word-order"],
+          "masteryTargets": ["obj.w1.demon", "obj.w1.plural"]
+        },
+        {
+          "activityId": "w1u4.s9.a7",
+          "activityType": "transform",
+          "skill": "grammar",
+          "objectiveId": "obj.w1.a-an",
+          "prompt": "كمّل بالأداة الصح: He is ___ honest man.",
+          "correctAnswers": ["an"],
+          "acceptedVariants": ["an"],
+          "hints": ["honest بتبدأ بحرف h بس صوته مش بيتنطق، فالصوت الأول متحرك"],
+          "feedback": { "correct": "صح: an honest man لأن الصوت الأول متحرك.", "wrongCategory": { "article": "القاعدة على الصوت مش على الحرف: honest بتبدأ بصوت متحرك." } },
+          "errorCategories": ["article", "spelling"],
+          "masteryTargets": ["obj.w1.a-an"]
+        }
+      ]
+    }
+  ],
+  "review": {
+    "wordIds": ["hundred", "today", "tomorrow", "morning", "night", "time"],
+    "objectiveOffsets": { "obj.w1.a-an": [1, 3, 7], "obj.w1.plural": [1, 3, 7], "obj.w1.demon": [1, 3, 7], "obj.w1.timewords": [1, 3, 7] }
+  }
+}

@@ -215,3 +215,26 @@ bdi.num { white-space: nowrap; }
 .wl-body { margin: auto 0; display: flex; flex-direction: column; gap: var(--s5); }
 .wl-note { color: var(--ink-2); font-size: var(--fs-small); }
 .wl-actions { display: grid; gap: var(--s2); }
+
+/* unit: the rebuilt lesson format. Everything here reuses the app's tokens. */
+.unit-dialogue { gap: var(--s1); }
+.unit-line, .unit-item { display: flex; align-items: flex-start; gap: var(--s2); padding: var(--s2) 0; border-bottom: 1px solid var(--line); }
+.unit-line:last-child, .unit-item:last-child { border-bottom: 0; }
+.unit-line-main { min-width: 0; flex: 1; }
+.unit-en { font-size: var(--fs-body); font-weight: 600; direction: ltr; text-align: left; }
+.unit-note { border-color: var(--accent-wash); }
+.unit-input { min-height: 56px; height: 56px; font-size: 16px; }
+.unit-tray { display: flex; flex-wrap: wrap; gap: var(--s2); margin-top: var(--s3); }
+.unit-tile {
+  min-height: 42px; padding: 0 var(--s3); border-radius: var(--r-md);
+  border: 1px solid var(--line); background: var(--surface-2); color: var(--ink);
+  font-size: var(--fs-body); font-weight: 600; direction: ltr;
+}
+.unit-tile.on { background: var(--accent-wash); border-color: var(--accent); color: var(--accent); }
+.unit-built { display: flex; flex-wrap: wrap; gap: var(--s2); min-height: 42px; align-items: center; direction: ltr; justify-content: flex-start; }
+.unit-check { display: flex; align-items: flex-start; gap: var(--s2); min-height: var(--tap); padding: var(--s1) 0; font-size: var(--fs-small); color: var(--ink-2); }
+.unit-check span { flex: 1; min-width: 0; }
+.unit-check input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); }
+.unit-opt-ltr { text-align: left; }
+/* a check result is a sentence, not a label: it has to wrap inside the screen */
+.unit-notes .pill { white-space: normal; text-align: right; line-height: 1.5; padding: var(--s2) var(--s3); }

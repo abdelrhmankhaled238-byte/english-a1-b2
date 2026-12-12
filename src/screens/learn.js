@@ -3,6 +3,11 @@ import { bestOf } from './weektests.js';
 import { CHECKPOINT_WEEKS, checkpointBest } from './checkpoints.js';
 import { tasksFor, isDone, dayDone, wordsInSchedule, currentDay } from '../plan.js';
 
+/* Units rebuilt to the new standard (docs/LESSON_DESIGN_STANDARD.md), listed on their week. */
+const UNITS = {
+  1: [{ id: 'w1u4', title: 'اعرف نفسك وعرّف غيرك', sub: '14 دقيقة · a/an والجمع و this/these · بكتابة وكلام' }]
+};
+
 /* A week opens when he has finished three of the previous week's days, or scored 80 on its
    test. The reason is shown, never just a lock. */
 export function weekState(state, course, n) {
@@ -96,6 +101,24 @@ function dayList(ctx, week) {
       ])
     ]));
   });
+  /* rebuilt units, one at a time. A week with no unit simply has no row. */
+  const units = UNITS[week.n] || [];
+  units.forEach((unit) => {
+    host.appendChild(el('button', {
+      class: 'card card-tight',
+      style: 'text-align:right; width:100%',
+      onclick: () => ctx.go(`#/unit/${unit.id}`)
+    }, [
+      el('div', { class: 'row-between' }, [
+        el('div', { class: 'stack' }, [
+          el('p', { class: 'card-title', text: `وحدة جديدة · ${unit.title}` }),
+          el('p', { class: 'card-sub', text: unit.sub })
+        ]),
+        el('span', { class: 'pill good', text: 'جديد' })
+      ])
+    ]));
+  });
+
   const checkpoint = CHECKPOINT_WEEKS[week.n];
   if (checkpoint) {
     const cpBest = checkpointBest(ctx.state, checkpoint.id);

@@ -1,0 +1,142 @@
+# CURRICULUM IMPLEMENTATION TRACKER
+
+Living document. Any agent resuming this work reads this file first. Update it at the end of every
+stretch; never mark an item done that was not executed and verified.
+
+Repo: `abdelrhmankhaled238-byte/english-a1-b2`, branch `main` is the deployed app.
+Live: https://abdelrhmankhaled238-byte.github.io/english-a1-b2/
+Owner: Abdo Khaled (A1 now, targeting B2, 15 min/day, phone, often offline, Egyptian Arabic).
+Hard constraints: static PWA on GitHub Pages, no backend, no runtime AI, no API keys, offline must
+work, drawn SVG icons only, one numeral system, existing learner data must never be lost.
+
+Status legend: `[x]` done and verified · `[~]` partial · `[ ]` not started · `[!]` blocked on a
+decision or on content that does not exist.
+
+---
+
+## Phase 1 — Audit  `[x]`
+
+- [x] Read the whole codebase (main, store, plan, srs, stats, challenges, session, drills, tasks,
+      weektests, checkpoints, speech, audio, all screens).
+- [x] Counted the shipped curriculum with a script (words, audio coverage, lessons, exercises,
+      readings, writing, tests, stories, placement).
+- [x] Judged English naturalness: 30 random examples read by eye + a 16-pattern error regex over 480
+      examples (0 hits).
+- [x] Measured a performance baseline (FCP 156 ms local, 41 requests, 390 KB, 185 DOM nodes).
+- [x] `docs/CURRICULUM_AUDIT.md` written with Critical/High/Medium/Low findings and an evidence line
+      for each.
+
+## Phase 2 — Blueprint  `[x]`
+
+- [x] `docs/CEFR_CURRICULUM_MAP.md`: the hierarchy that exists, per-level inventory, derived can-do
+      statements, the honest Pre-A1..C2 verdict (C1/C2 out of scope), target architecture and the
+      first prerequisite chain.
+- [x] `docs/PEDAGOGICAL_FOUNDATION.md`: principles applied, split into established evidence,
+      engineering assumptions, and items that need human review.
+- [x] `docs/LESSON_DESIGN_STANDARD.md`: the 10-stage cycle adapted to a 15-minute offline session.
+- [x] `docs/ACTIVITY_DESIGN_STANDARD.md`: activity schema, allowed types, and the acceptance rules
+      (no MCQ dominance, accepted variants, error categories, feedback template).
+
+## Phase 3 — Pilot unit  `[~]`
+
+Unit chosen: **w1u4 — «اعرف نفسك وعرّف غيرك»** (week 1, day 4; a/an, plural, this/that/these/those;
+day-4 words: hundred, today, tomorrow, morning, night, time).
+
+- [x] `content/units/w1u4.json` — unit file with objectives, prerequisites, stages, activities,
+      accepted variants, error categories, hints, feedback text.
+- [x] `src/screens/unit.js` — the stage engine (10 stages, deterministic, offline).
+- [x] Route `#/unit/w1u4`; entry from اتعلم (week 1) and a direct link.
+- [x] Additive learner state: `state.mastery` (per objective: recognition / production / retention),
+      `state.objectives` (review schedule), `state.unitRuns` (per-run log). No migration needed.
+- [x] Typed production with accepted variants, hint-then-retry, and error-category feedback.
+- [x] Mastery check with a pass rule (5 of 6) and a re-teach branch on failure.
+- [x] SRS scheduling from the unit: day-4 words graded from actual performance; objectives scheduled
+      at +1/+3/+7 days.
+- [x] Verified on a phone viewport, offline-capable (all assets precached), pushed live.
+- [x] Verified twice end to end with a scripted walk-through on a 390x844 viewport:
+      **correct path** 21 answers, 21 correct, 5 objectives recorded, 4 objective reviews scheduled
+      (+1/+3/+7), 6 words written to the SRS, the writing saved to the notebook, XP 130 -> 140;
+      **wrong path** with empty and misspelled answers: hint shown on the first attempt, the model
+      and the rule on the second, 15 rows written to the mistake bank with their error category,
+      and the mastery check failed instead of passing. Both runs were checked in `state`.
+
+Known limitation of the pilot (recorded here so it is not mistaken for done): on a failed mastery
+check the engine re-shows the missed notes and re-asks the **same** items, because there is only one
+item per objective in the unit file. The standard requires a new form on retry. That needs a second
+item bank per objective (content work) and is tracked in Phase 4 below.
+
+## Phase 4 — Core mechanisms to upgrade next  `[ ]`
+
+Ordered by the audit's severity, not by ease:
+
+- [ ] Second item bank per objective so a failed mastery check re-asks a **new** form (see the pilot's
+      known limitation above).
+
+- [ ] **C2** Replace recognition weight in the weekly test and checkpoints: at least 40% of items
+      typed production (fill from a word bank, transform, build, dictation) while keeping MCQ for
+      fast retrieval checks.
+- [ ] **C3** Extend `state.mastery` to every existing unit: on finishing a day, record which
+      objectives the day's lesson covered and at what level (recognised / produced).
+- [ ] **H3** Schedule grammar objectives in the same review queue as words, with a different
+      retrieval format each time (transform -> build -> free sentence).
+- [ ] **H4** Make review productive: due items are retrieved by typing or building, with recognition
+      only as a fallback when the typed answer is wrong twice.
+- [ ] **H2** Adopt the error taxonomy and feedback template from `ACTIVITY_DESIGN_STANDARD.md` in the
+      existing session engine (not only in the new unit screen).
+- [ ] **H9** Extend placement: add a 10-item listening section and a 5-item written production task;
+      report per-skill strengths instead of one level string.
+- [ ] **H1** Author 12 short dialogues (one per week) with gist + specific-information tasks. Audio is
+      TTS, so each dialogue must ship as text + per-line clips; label it as generated audio.
+- [ ] **H5** Build a graded reading library: 3 texts per week (one easy, one at level, one stretch),
+      with tap-for-meaning and "save to review".
+- [ ] **H6** Pronunciation strand: minimal pairs per level, word-stress marking, weak forms; mic use
+      stays optional and never scored offline.
+- [ ] **H7** Writing rubrics per level that check the target structure (e.g. B1 passive: does the
+      paragraph contain one passive? does it use the past participle correctly?).
+
+## Phase 5 — Curriculum expansion  `[ ]`
+
+- [ ] Rebuild weeks 10-12 as real B2 (argument, register, extended listening, source-based writing)
+      before touching anything else: they are the weakest link in the level claim.
+- [ ] Pre-A1 survival module (see map section 5).
+- [ ] Add the missing grammar spine items listed in the map (used to, purpose, so/such, too/enough,
+      as...as, participle clauses, question tags, phrasal verbs).
+
+## Phase 6 — QA  `[ ]`
+
+- [ ] Ship the content checks that this audit ran ad hoc as `tools/check-content.mjs`
+      (ids unique, answer keys present, options >= 2, accepted variants non-empty, audio hash present
+      for every word and example, no duplicate sentences, no Latin letters in Arabic fields).
+- [ ] Schema validation for unit files.
+- [ ] Regression sweep: every route, every button, phone viewport, plus a migrated-state run.
+
+## Phase 7 — Evaluation  `[ ]`
+
+- [ ] `docs/PERFORMANCE_REPORT.md` with before/after numbers once Phase 4 lands.
+- [ ] `docs/FINAL_VALIDATION_REPORT.md` — only when there is real evidence. No proficiency claims
+      without learner data.
+- [ ] `docs/ASSESSMENT_FRAMEWORK.md`, `docs/ADAPTIVE_LEARNING_DESIGN.md`,
+      `docs/CONTENT_QUALITY_STANDARD.md` — not yet written; they are referenced by the spec and must
+      be written when Phase 4 starts.
+
+---
+
+## Decisions taken (with the reason)
+
+1. **Units are additive files, not a rewrite of `weeks.json`.** The existing day flow keeps working
+   for all 84 days while units are introduced one at a time. A missing unit file is not an error.
+2. **No new storage key.** Mastery, objective schedules and unit runs live inside `b2state.v1`, so
+   there is no second migration path and the backup/restore in حسابي keeps working untouched.
+3. **C1/C2 are out of scope** and must be said in-app rather than faked.
+4. **Audio stays generated.** No licensed audio may be shipped; every new line either has a shipped
+   clip or falls back to the device voice, and the UI must not call generated audio "recorded".
+5. **No UI redesigns.** A unit may add the components it needs (tiles, chat lines, stage bar) using
+   the existing tokens; it may not restyle the app.
+
+## Known limitations to keep in mind
+
+- All audio is TTS (2 en-US voices). Listening variety is a content problem, not a code problem.
+- The mic needs network + a Chromium recogniser; offline speaking practice is self-assessment only,
+  by design, and must never show a fabricated score.
+- No frequency list is bundled, so vocabulary prioritisation cannot be validated offline.
+- Human educational review has not happened for any of this; the docs say so where it matters.
