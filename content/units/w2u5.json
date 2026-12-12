@@ -1,613 +1,675 @@
 {
-  "unitId": "w2u5",
-  "contentVersion": 1,
-  "reviewStatus": "needs-human-review",
-  "level": "A1",
-  "week": 2,
-  "day": 5,
-  "title": "الروتين اليومي والأكل · يوم 5",
-  "communicativeObjective": "تستخدم المضارع البسيط: النفي والسؤال في الكلام عن المضارع البسيط، have / has، أكل وشرب وروتين",
-  "learningObjectives": [
-    {
-      "id": "obj.w2.g1",
-      "ar": "المضارع البسيط: الإثبات",
-      "skill": "grammar"
-    },
-    {
-      "id": "obj.w2.g2",
-      "ar": "المضارع البسيط: النفي والسؤال",
-      "skill": "grammar"
-    },
-    {
-      "id": "obj.w2.words5",
-      "ar": "كلمات اليوم 5 في الأسبوع 2",
-      "skill": "vocab"
-    },
-    {
-      "id": "obj.w2.write",
-      "ar": "كتابة فقرة قصيرة على هدف الأسبوع",
-      "skill": "writing"
-    }
-  ],
-  "prerequisiteIds": [
-    "obj.w2.g1"
-  ],
-  "targetVocabularyIds": [
-    "wash",
-    "school",
-    "work",
-    "home",
-    "bus",
-    "always"
-  ],
-  "targetGrammarIds": [
-    "obj.w2.g2"
-  ],
-  "skillTargets": {
-    "vocab": 4,
-    "grammar": 3,
-    "listening": 1,
-    "speaking": 1,
-    "writing": 1
+ "unitId": "w2u5",
+ "contentVersion": 1,
+ "reviewStatus": "needs-human-review",
+ "level": "A1",
+ "week": 2,
+ "day": 5,
+ "title": "الروتين اليومي والأكل · يوم 5",
+ "communicativeObjective": "تستخدم المضارع البسيط: النفي والسؤال في الكلام عن المضارع البسيط، have / has، أكل وشرب وروتين",
+ "learningObjectives": [
+  {
+   "id": "obj.w2.g1",
+   "ar": "المضارع البسيط: الإثبات",
+   "skill": "grammar"
   },
-  "estimatedMinutes": 15,
-  "stages": [
-    {
-      "stage": "retrieval",
-      "title": "استرجاع",
-      "activities": [
-        {
-          "activityId": "w2u5.s1.a1",
-          "activityType": "type_word",
-          "skill": "vocab",
-          "objectiveId": "obj.w2.words5",
-          "prompt": "يخلّص",
-          "correctAnswers": [
-            "finish"
-          ],
-          "acceptedVariants": [
-            "finish",
-            "finish"
-          ],
-          "hints": [
-            "من كلمات امبارح: بتبدأ بـ f"
-          ],
-          "feedback": {
-            "correct": "finish = يخلّص.",
-            "wrongCategory": {
-              "spelling": "الإملاء: finish"
-            }
-          },
-          "errorCategories": [
-            "spelling",
-            "meaning"
-          ],
-          "masteryTargets": []
-        },
-        {
-          "activityId": "w2u5.s1.a2",
-          "activityType": "type_word",
-          "skill": "vocab",
-          "objectiveId": "obj.w2.words5",
-          "prompt": "يقرأ",
-          "correctAnswers": [
-            "read"
-          ],
-          "acceptedVariants": [
-            "read",
-            "read"
-          ],
-          "hints": [
-            "من كلمات امبارح: بتبدأ بـ r"
-          ],
-          "feedback": {
-            "correct": "read = يقرأ.",
-            "wrongCategory": {
-              "spelling": "الإملاء: read"
-            }
-          },
-          "errorCategories": [
-            "spelling",
-            "meaning"
-          ],
-          "masteryTargets": []
-        }
-      ]
-    },
-    {
-      "stage": "input",
-      "title": "المدخل",
-      "intro": "جمل النهارده بصوتها. اسمع كل واحدة واقرا معناها.",
-      "items": [
-        {
-          "en": "I wash my hands before eating.",
-          "ar": "يغسل",
-          "word": "wash"
-        },
-        {
-          "en": "My sister goes to school by bus.",
-          "ar": "مدرسة",
-          "word": "school"
-        },
-        {
-          "en": "I go to work at eight.",
-          "ar": "شغل",
-          "word": "work"
-        },
-        {
-          "en": "I come home at six.",
-          "ar": "بيت",
-          "word": "home"
-        },
-        {
-          "en": "I take the bus to the university.",
-          "ar": "أتوبيس",
-          "word": "bus"
-        },
-        {
-          "en": "I always drink water in the morning.",
-          "ar": "دايماً",
-          "word": "always"
-        }
-      ]
-    },
-    {
-      "stage": "noticing",
-      "title": "لاحظ",
-      "notes": [
-        {
-          "id": "note.w2.present",
-          "title": "المضارع البسيط: الإثبات",
-          "rule": "مع I / you / we / they الفعل زي ما هو (I eat), ومع he / she / it بنزود s أو es (she eats, he goes).",
-          "pair": [
-            {
-              "en": "I have breakfast at seven.",
-              "ar": "بفطر الساعة سبعة."
-            },
-            {
-              "en": "She has lunch at two.",
-              "ar": "هي بتتغدى الساعة اتنين."
-            }
-          ],
-          "arabic": "«بفطر» فعل واحد في المصري لكل الضمائر؛ في الإنجليزي he/she بياخدوا s.",
-          "error": "الغلط الشائع: She eat — الصح She eats."
-        },
-        {
-          "id": "note.w2.negq",
-          "title": "النفي والسؤال: don't / doesn't",
-          "rule": "النفي: I don't eat meat / she doesn't eat meat. السؤال: Do you eat meat? / Does she eat meat? والفعل بعدها بيرجع للمصدر.",
-          "pair": [
-            {
-              "en": "I don't drink coffee.",
-              "ar": "مش بشرب قهوة."
-            },
-            {
-              "en": "Does he work here?",
-              "ar": "هو بيشتغل هنا؟"
-            }
-          ],
-          "arabic": "«مش بشرب» = don't + الفعل، و«بتشرب؟» = Do you + الفعل.",
-          "error": "الغلط الشائع: She doesn't eats — الصح doesn't eat."
-        }
-      ]
-    },
-    {
-      "stage": "guided",
-      "title": "تمرين موجّه",
-      "activities": [
-        {
-          "activityId": "w2u5.s4.a1",
-          "activityType": "transform",
-          "skill": "grammar",
-          "objectiveId": "obj.w2.g2",
-          "prompt": "اكتب بالإنجليزي: مش بشرب قهوة.",
-          "correctAnswers": [
-            "I don't drink coffee"
-          ],
-          "acceptedVariants": [
-            "I don't drink coffee"
-          ],
-          "hints": [
-            "don't + الفعل"
-          ],
-          "feedback": {
-            "correct": "صح: I don't drink coffee.",
-            "wrongCategory": {
-              "verb-form": "النفي: don't + drink."
-            }
-          },
-          "errorCategories": [
-            "verb-form",
-            "word-order"
-          ],
-          "masteryTargets": [
-            "obj.w2.g2"
-          ]
-        },
-        {
-          "activityId": "w2u5.s4.a2",
-          "activityType": "build",
-          "skill": "grammar",
-          "objectiveId": "obj.w2.g2",
-          "prompt": "ركّب الجملة: I take the bus to the university.",
-          "tiles": [
-            "I",
-            "take",
-            "the",
-            "bus",
-            "to",
-            "the",
-            "university",
-            "every day",
-            "play"
-          ],
-          "correctAnswers": [
-            "I take the bus to the university"
-          ],
-          "acceptedVariants": [
-            "I take the bus to the university.",
-            "i take the bus to the university"
-          ],
-          "hints": [
-            "اقرا كلمات اليوم وابدأ بالفاعل"
-          ],
-          "feedback": {
-            "correct": "صح.",
-            "wrongCategory": {
-              "word-order": "الترتيب: الفاعل، بعدين الفعل، بعدين الباقي."
-            }
-          },
-          "errorCategories": [
-            "word-order"
-          ],
-          "masteryTargets": []
-        }
-      ]
-    },
-    {
-      "stage": "retrieval2",
-      "title": "استرجاع نشط",
-      "intro": "من غير اختيارات. اكتب من دماغك.",
-      "activities": [
-        {
-          "activityId": "w2u5.s5.a1",
-          "activityType": "type_word",
-          "skill": "vocab",
-          "objectiveId": "obj.w2.words5",
-          "prompt": "يغسل",
-          "correctAnswers": [
-            "wash"
-          ],
-          "acceptedVariants": [
-            "wash",
-            "wash"
-          ],
-          "hints": [
-            "بتبدأ بـ w"
-          ],
-          "feedback": {
-            "correct": "wash = يغسل.",
-            "wrongCategory": {
-              "spelling": "الإملاء: wash"
-            }
-          },
-          "errorCategories": [
-            "spelling",
-            "meaning"
-          ],
-          "masteryTargets": [
-            "obj.w2.words5"
-          ]
-        },
-        {
-          "activityId": "w2u5.s5.a2",
-          "activityType": "type_word",
-          "skill": "vocab",
-          "objectiveId": "obj.w2.words5",
-          "prompt": "مدرسة",
-          "correctAnswers": [
-            "school"
-          ],
-          "acceptedVariants": [
-            "school",
-            "school"
-          ],
-          "hints": [
-            "بتبدأ بـ s"
-          ],
-          "feedback": {
-            "correct": "school = مدرسة.",
-            "wrongCategory": {
-              "spelling": "الإملاء: school"
-            }
-          },
-          "errorCategories": [
-            "spelling",
-            "meaning"
-          ],
-          "masteryTargets": [
-            "obj.w2.words5"
-          ]
-        },
-        {
-          "activityId": "w2u5.s5.a3",
-          "activityType": "type_word",
-          "skill": "vocab",
-          "objectiveId": "obj.w2.words5",
-          "prompt": "شغل",
-          "correctAnswers": [
-            "work"
-          ],
-          "acceptedVariants": [
-            "work",
-            "work"
-          ],
-          "hints": [
-            "بتبدأ بـ w"
-          ],
-          "feedback": {
-            "correct": "work = شغل.",
-            "wrongCategory": {
-              "spelling": "الإملاء: work"
-            }
-          },
-          "errorCategories": [
-            "spelling",
-            "meaning"
-          ],
-          "masteryTargets": [
-            "obj.w2.words5"
-          ]
-        }
-      ]
-    },
-    {
-      "stage": "discuss",
-      "title": "مناقشة",
-      "intro": "قولها بصوت عالي، وبعدين اكتبها. مفيش درجة هنا.",
-      "prompts": [
-        {
-          "q": "What do you eat and drink every day?",
-          "ar": "بتاكل وتشرب إيه كل يوم؟",
-          "starters": [
-            "I usually",
-            "I don't",
-            "Every morning"
-          ]
-        },
-        {
-          "q": "What time do you have breakfast and lunch?",
-          "ar": "بتفطر وتتغدى الساعة كام؟",
-          "starters": [
-            "I have breakfast at",
-            "I have lunch at"
-          ]
-        }
-      ]
-    },
-    {
-      "stage": "independent",
-      "title": "استخدم لوحدك",
-      "prompt": "اكتب 3-4 جمل: روتين حد من عيلتك (بياكل إيه، بيروح فين، وبيشتغل امتى).",
-      "model": "My father works in a school. He has lunch at two. He doesn't drink coffee. He goes to bed early.",
-      "rubric": {
-        "minWords": 18,
-        "maxWords": 60,
-        "requiredPhrases": [
-          "he "
-        ],
-        "linkers": [
-          "and",
-          "but",
-          "every"
-        ],
-        "structures": [
-          {
-            "re": "\\b(he|she)\\s+\\w+s\\b",
-            "label": "he/she + s"
-          }
-        ],
-        "objectiveId": "obj.w2.write"
-      },
-      "checklist": [
-        "كتبت العدد المطلوب من الجمل",
-        "استخدمت قاعدة الأسبوع",
-        "استخدمت رابطين على الأقل",
-        "كل جملة بحرف كبير ونقطة"
-      ],
-      "minWords": 18,
-      "timeWords": [
-        "and",
-        "but",
-        "every"
-      ]
-    },
-    {
-      "stage": "mastery",
-      "title": "اختبار الإتقان",
-      "passMark": 4,
-      "intro": "خمسة أسئلة على حاجة جديدة. محتاج 4 من 5.",
-      "activities": [
-        {
-          "activityId": "w2u5.s8.a1",
-          "activityType": "type_word",
-          "skill": "vocab",
-          "objectiveId": "obj.w2.words5",
-          "prompt": "أتوبيس",
-          "correctAnswers": [
-            "bus"
-          ],
-          "acceptedVariants": [
-            "bus",
-            "bus"
-          ],
-          "hints": [
-            "عدد الحروف: 3"
-          ],
-          "feedback": {
-            "correct": "bus = أتوبيس.",
-            "wrongCategory": {
-              "spelling": "الإملاء: bus"
-            }
-          },
-          "errorCategories": [
-            "spelling",
-            "meaning"
-          ],
-          "masteryTargets": [
-            "obj.w2.words5"
-          ]
-        },
-        {
-          "activityId": "w2u5.s8.a2",
-          "activityType": "type_word",
-          "skill": "vocab",
-          "objectiveId": "obj.w2.words5",
-          "prompt": "دايماً",
-          "correctAnswers": [
-            "always"
-          ],
-          "acceptedVariants": [
-            "always",
-            "always"
-          ],
-          "hints": [
-            "عدد الحروف: 6"
-          ],
-          "feedback": {
-            "correct": "always = دايماً.",
-            "wrongCategory": {
-              "spelling": "الإملاء: always"
-            }
-          },
-          "errorCategories": [
-            "spelling",
-            "meaning"
-          ],
-          "masteryTargets": [
-            "obj.w2.words5"
-          ]
-        },
-        {
-          "activityId": "w2u5.s8.a3",
-          "activityType": "transform",
-          "skill": "grammar",
-          "objectiveId": "obj.w2.g2",
-          "prompt": "كمّل: He ___ (go) to work at eight.",
-          "correctAnswers": [
-            "goes"
-          ],
-          "acceptedVariants": [
-            "goes"
-          ],
-          "hints": [
-            "مع he بنزود es"
-          ],
-          "feedback": {
-            "correct": "صح: goes.",
-            "wrongCategory": {
-              "verb-form": "مع he الفعل بياخد es: goes."
-            }
-          },
-          "errorCategories": [
-            "verb-form",
-            "spelling"
-          ],
-          "masteryTargets": [
-            "obj.w2.g2"
-          ]
-        },
-        {
-          "activityId": "w2u5.s8.a4",
-          "activityType": "pick",
-          "skill": "grammar",
-          "objectiveId": "obj.w2.g2",
-          "prompt": "إيه الصح؟",
-          "options": [
-            "She has breakfast at seven.",
-            "She have breakfast at seven.",
-            "She haves breakfast at seven."
-          ],
-          "correctAnswers": [
-            "She has breakfast at seven."
-          ],
-          "hints": [],
-          "feedback": {
-            "correct": "صح.",
-            "wrongCategory": {
-              "verb-form": "مع she: has."
-            }
-          },
-          "errorCategories": [
-            "verb-form"
-          ],
-          "masteryTargets": []
-        },
-        {
-          "activityId": "w2u5.s8.a5",
-          "activityType": "build",
-          "skill": "grammar",
-          "objectiveId": "obj.w2.g2",
-          "prompt": "ركّب الجملة: I always drink water in the morning.",
-          "tiles": [
-            "I",
-            "always",
-            "drink",
-            "water",
-            "in",
-            "the",
-            "morning",
-            "fruit",
-            "tea"
-          ],
-          "correctAnswers": [
-            "I always drink water in the morning"
-          ],
-          "acceptedVariants": [
-            "I always drink water in the morning."
-          ],
-          "hints": [
-            "ابدأ بالفاعل"
-          ],
-          "feedback": {
-            "correct": "صح.",
-            "wrongCategory": {
-              "word-order": "الترتيب: الفاعل ثم الفعل ثم الباقي."
-            }
-          },
-          "errorCategories": [
-            "word-order"
-          ],
-          "masteryTargets": []
-        }
-      ]
-    }
-  ],
-  "review": {
-    "wordIds": [
-      "wash",
-      "school",
-      "work",
-      "home",
-      "bus",
-      "always"
-    ],
-    "objectiveOffsets": {
-      "obj.w2.g2": [
-        1,
-        3,
-        7
-      ],
-      "obj.w2.write": [
-        2,
-        7,
-        14
-      ],
-      "obj.w2.words5": [
-        1,
-        3,
-        7
-      ]
-    }
+  {
+   "id": "obj.w2.g2",
+   "ar": "المضارع البسيط: النفي والسؤال",
+   "skill": "grammar"
+  },
+  {
+   "id": "obj.w2.words5",
+   "ar": "كلمات اليوم 5 في الأسبوع 2",
+   "skill": "vocab"
+  },
+  {
+   "id": "obj.w2.write",
+   "ar": "كتابة فقرة قصيرة على هدف الأسبوع",
+   "skill": "writing"
   }
+ ],
+ "prerequisiteIds": [
+  "obj.w2.g1"
+ ],
+ "targetVocabularyIds": [
+  "wash",
+  "school",
+  "work",
+  "home",
+  "bus",
+  "always"
+ ],
+ "targetGrammarIds": [
+  "obj.w2.g2"
+ ],
+ "skillTargets": {
+  "vocab": 4,
+  "grammar": 3,
+  "listening": 1,
+  "speaking": 1,
+  "writing": 1
+ },
+ "estimatedMinutes": 15,
+ "stages": [
+  {
+   "stage": "situation",
+   "title": "الموقف",
+   "scene": "الصبح قبل الشغل والمدرسة",
+   "lines": [
+    {
+     "en": "What time do you wake up?",
+     "ar": "بتصحى الساعة كام؟"
+    },
+    {
+     "en": "I always wake up at six and wash my face.",
+     "ar": "بصحى دايمًا الساعة ستة وبغسل وشي."
+    },
+    {
+     "en": "How do you go to work?",
+     "ar": "بتروح الشغل إزاي؟"
+    },
+    {
+     "en": "By bus. The bus is full every morning.",
+     "ar": "بالأتوبيس. الأتوبيس بيبقى مليان كل صباح."
+    },
+    {
+     "en": "Do the children walk to school?",
+     "ar": "العيال بيروحوا المدرسة ماشي؟"
+    },
+    {
+     "en": "Yes, the school is near home, so they walk.",
+     "ar": "أيوه، المدرسة قريبة من البيت، فبيروحوا ماشي."
+    }
+   ],
+   "activities": [
+    {
+     "activityId": "w2u5.s2.a1",
+     "activityType": "pick",
+     "skill": "listening",
+     "objectiveId": "obj.w2.words5",
+     "prompt": "بيروح الشغل إزاي؟",
+     "options": [
+      "by bus",
+      "by car",
+      "he walks"
+     ],
+     "correctAnswers": [
+      "by bus"
+     ],
+     "acceptedVariants": [],
+     "hints": [
+      "الجملة الرابعة بتقول الوسيلة."
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "اسمعه تاني، الإجابة في المحادثة."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": []
+    }
+   ]
+  },
+  {
+   "stage": "retrieval",
+   "title": "استرجاع",
+   "activities": [
+    {
+     "activityId": "w2u5.s1.a1",
+     "activityType": "type_word",
+     "skill": "vocab",
+     "objectiveId": "obj.w2.words5",
+     "prompt": "يخلّص",
+     "correctAnswers": [
+      "finish"
+     ],
+     "acceptedVariants": [
+      "finish",
+      "finish"
+     ],
+     "hints": [
+      "من كلمات امبارح: بتبدأ بـ f"
+     ],
+     "feedback": {
+      "correct": "finish = يخلّص.",
+      "wrongCategory": {
+       "spelling": "الإملاء: finish"
+      }
+     },
+     "errorCategories": [
+      "spelling",
+      "meaning"
+     ],
+     "masteryTargets": []
+    },
+    {
+     "activityId": "w2u5.s1.a2",
+     "activityType": "type_word",
+     "skill": "vocab",
+     "objectiveId": "obj.w2.words5",
+     "prompt": "يقرأ",
+     "correctAnswers": [
+      "read"
+     ],
+     "acceptedVariants": [
+      "read",
+      "read"
+     ],
+     "hints": [
+      "من كلمات امبارح: بتبدأ بـ r"
+     ],
+     "feedback": {
+      "correct": "read = يقرأ.",
+      "wrongCategory": {
+       "spelling": "الإملاء: read"
+      }
+     },
+     "errorCategories": [
+      "spelling",
+      "meaning"
+     ],
+     "masteryTargets": []
+    }
+   ]
+  },
+  {
+   "stage": "input",
+   "title": "المدخل",
+   "intro": "جمل النهارده بصوتها. اسمع كل واحدة واقرا معناها.",
+   "items": [
+    {
+     "en": "I wash my hands before eating.",
+     "ar": "يغسل",
+     "word": "wash"
+    },
+    {
+     "en": "My sister goes to school by bus.",
+     "ar": "مدرسة",
+     "word": "school"
+    },
+    {
+     "en": "I go to work at eight.",
+     "ar": "شغل",
+     "word": "work"
+    },
+    {
+     "en": "I come home at six.",
+     "ar": "بيت",
+     "word": "home"
+    },
+    {
+     "en": "I take the bus to the university.",
+     "ar": "أتوبيس",
+     "word": "bus"
+    },
+    {
+     "en": "I always drink water in the morning.",
+     "ar": "دايماً",
+     "word": "always"
+    }
+   ]
+  },
+  {
+   "stage": "noticing",
+   "title": "لاحظ",
+   "notes": [
+    {
+     "id": "note.w2.present",
+     "title": "المضارع البسيط: الإثبات",
+     "rule": "مع I / you / we / they الفعل زي ما هو (I eat), ومع he / she / it بنزود s أو es (she eats, he goes).",
+     "pair": [
+      {
+       "en": "I have breakfast at seven.",
+       "ar": "بفطر الساعة سبعة."
+      },
+      {
+       "en": "She has lunch at two.",
+       "ar": "هي بتتغدى الساعة اتنين."
+      }
+     ],
+     "arabic": "«بفطر» فعل واحد في المصري لكل الضمائر؛ في الإنجليزي he/she بياخدوا s.",
+     "error": "الغلط الشائع: She eat — الصح She eats."
+    },
+    {
+     "id": "note.w2.negq",
+     "title": "النفي والسؤال: don't / doesn't",
+     "rule": "النفي: I don't eat meat / she doesn't eat meat. السؤال: Do you eat meat? / Does she eat meat? والفعل بعدها بيرجع للمصدر.",
+     "pair": [
+      {
+       "en": "I don't drink coffee.",
+       "ar": "مش بشرب قهوة."
+      },
+      {
+       "en": "Does he work here?",
+       "ar": "هو بيشتغل هنا؟"
+      }
+     ],
+     "arabic": "«مش بشرب» = don't + الفعل، و«بتشرب؟» = Do you + الفعل.",
+     "error": "الغلط الشائع: She doesn't eats — الصح doesn't eat."
+    }
+   ]
+  },
+  {
+   "stage": "guided",
+   "title": "تمرين موجّه",
+   "activities": [
+    {
+     "activityId": "w2u5.s4.a1",
+     "activityType": "transform",
+     "skill": "grammar",
+     "objectiveId": "obj.w2.g2",
+     "prompt": "اكتب بالإنجليزي: مش بشرب قهوة.",
+     "correctAnswers": [
+      "I don't drink coffee"
+     ],
+     "acceptedVariants": [
+      "I don't drink coffee"
+     ],
+     "hints": [
+      "don't + الفعل"
+     ],
+     "feedback": {
+      "correct": "صح: I don't drink coffee.",
+      "wrongCategory": {
+       "verb-form": "النفي: don't + drink."
+      }
+     },
+     "errorCategories": [
+      "verb-form",
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.w2.g2"
+     ]
+    },
+    {
+     "activityId": "w2u5.s4.a2",
+     "activityType": "build",
+     "skill": "grammar",
+     "objectiveId": "obj.w2.g2",
+     "prompt": "ركّب الجملة: I take the bus to the university.",
+     "tiles": [
+      "I",
+      "take",
+      "the",
+      "bus",
+      "to",
+      "the",
+      "university",
+      "every day",
+      "play"
+     ],
+     "correctAnswers": [
+      "I take the bus to the university"
+     ],
+     "acceptedVariants": [
+      "I take the bus to the university.",
+      "i take the bus to the university"
+     ],
+     "hints": [
+      "اقرا كلمات اليوم وابدأ بالفاعل"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "الترتيب: الفاعل، بعدين الفعل، بعدين الباقي."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": []
+    }
+   ]
+  },
+  {
+   "stage": "retrieval2",
+   "title": "استرجاع نشط",
+   "intro": "من غير اختيارات. اكتب من دماغك.",
+   "activities": [
+    {
+     "activityId": "w2u5.s5.a1",
+     "activityType": "type_word",
+     "skill": "vocab",
+     "objectiveId": "obj.w2.words5",
+     "prompt": "يغسل",
+     "correctAnswers": [
+      "wash"
+     ],
+     "acceptedVariants": [
+      "wash",
+      "wash"
+     ],
+     "hints": [
+      "بتبدأ بـ w"
+     ],
+     "feedback": {
+      "correct": "wash = يغسل.",
+      "wrongCategory": {
+       "spelling": "الإملاء: wash"
+      }
+     },
+     "errorCategories": [
+      "spelling",
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.w2.words5"
+     ]
+    },
+    {
+     "activityId": "w2u5.s5.a2",
+     "activityType": "type_word",
+     "skill": "vocab",
+     "objectiveId": "obj.w2.words5",
+     "prompt": "مدرسة",
+     "correctAnswers": [
+      "school"
+     ],
+     "acceptedVariants": [
+      "school",
+      "school"
+     ],
+     "hints": [
+      "بتبدأ بـ s"
+     ],
+     "feedback": {
+      "correct": "school = مدرسة.",
+      "wrongCategory": {
+       "spelling": "الإملاء: school"
+      }
+     },
+     "errorCategories": [
+      "spelling",
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.w2.words5"
+     ]
+    },
+    {
+     "activityId": "w2u5.s5.a3",
+     "activityType": "type_word",
+     "skill": "vocab",
+     "objectiveId": "obj.w2.words5",
+     "prompt": "شغل",
+     "correctAnswers": [
+      "work"
+     ],
+     "acceptedVariants": [
+      "work",
+      "work"
+     ],
+     "hints": [
+      "بتبدأ بـ w"
+     ],
+     "feedback": {
+      "correct": "work = شغل.",
+      "wrongCategory": {
+       "spelling": "الإملاء: work"
+      }
+     },
+     "errorCategories": [
+      "spelling",
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.w2.words5"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "discuss",
+   "title": "مناقشة",
+   "intro": "قولها بصوت عالي، وبعدين اكتبها. مفيش درجة هنا.",
+   "prompts": [
+    {
+     "q": "What do you eat and drink every day?",
+     "ar": "بتاكل وتشرب إيه كل يوم؟",
+     "starters": [
+      "I usually",
+      "I don't",
+      "Every morning"
+     ]
+    },
+    {
+     "q": "What time do you have breakfast and lunch?",
+     "ar": "بتفطر وتتغدى الساعة كام؟",
+     "starters": [
+      "I have breakfast at",
+      "I have lunch at"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "independent",
+   "title": "استخدم لوحدك",
+   "prompt": "اكتب 3-4 جمل: روتين حد من عيلتك (بياكل إيه، بيروح فين، وبيشتغل امتى).",
+   "model": "My father works in a school. He has lunch at two. He doesn't drink coffee. He goes to bed early.",
+   "rubric": {
+    "minWords": 18,
+    "maxWords": 60,
+    "requiredPhrases": [
+     "he "
+    ],
+    "linkers": [
+     "and",
+     "but",
+     "every"
+    ],
+    "structures": [
+     {
+      "re": "\\b(he|she)\\s+\\w+s\\b",
+      "label": "he/she + s"
+     }
+    ],
+    "objectiveId": "obj.w2.write"
+   },
+   "checklist": [
+    "كتبت العدد المطلوب من الجمل",
+    "استخدمت قاعدة الأسبوع",
+    "استخدمت رابطين على الأقل",
+    "كل جملة بحرف كبير ونقطة"
+   ],
+   "minWords": 18,
+   "timeWords": [
+    "and",
+    "but",
+    "every"
+   ]
+  },
+  {
+   "stage": "mastery",
+   "title": "اختبار الإتقان",
+   "passMark": 4,
+   "intro": "خمسة أسئلة على حاجة جديدة. محتاج 4 من 5.",
+   "activities": [
+    {
+     "activityId": "w2u5.s8.a1",
+     "activityType": "type_word",
+     "skill": "vocab",
+     "objectiveId": "obj.w2.words5",
+     "prompt": "أتوبيس",
+     "correctAnswers": [
+      "bus"
+     ],
+     "acceptedVariants": [
+      "bus",
+      "bus"
+     ],
+     "hints": [
+      "عدد الحروف: 3"
+     ],
+     "feedback": {
+      "correct": "bus = أتوبيس.",
+      "wrongCategory": {
+       "spelling": "الإملاء: bus"
+      }
+     },
+     "errorCategories": [
+      "spelling",
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.w2.words5"
+     ]
+    },
+    {
+     "activityId": "w2u5.s8.a2",
+     "activityType": "type_word",
+     "skill": "vocab",
+     "objectiveId": "obj.w2.words5",
+     "prompt": "دايماً",
+     "correctAnswers": [
+      "always"
+     ],
+     "acceptedVariants": [
+      "always",
+      "always"
+     ],
+     "hints": [
+      "عدد الحروف: 6"
+     ],
+     "feedback": {
+      "correct": "always = دايماً.",
+      "wrongCategory": {
+       "spelling": "الإملاء: always"
+      }
+     },
+     "errorCategories": [
+      "spelling",
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.w2.words5"
+     ]
+    },
+    {
+     "activityId": "w2u5.s8.a3",
+     "activityType": "transform",
+     "skill": "grammar",
+     "objectiveId": "obj.w2.g2",
+     "prompt": "كمّل: He ___ (go) to work at eight.",
+     "correctAnswers": [
+      "goes"
+     ],
+     "acceptedVariants": [
+      "goes"
+     ],
+     "hints": [
+      "مع he بنزود es"
+     ],
+     "feedback": {
+      "correct": "صح: goes.",
+      "wrongCategory": {
+       "verb-form": "مع he الفعل بياخد es: goes."
+      }
+     },
+     "errorCategories": [
+      "verb-form",
+      "spelling"
+     ],
+     "masteryTargets": [
+      "obj.w2.g2"
+     ]
+    },
+    {
+     "activityId": "w2u5.s8.a4",
+     "activityType": "pick",
+     "skill": "grammar",
+     "objectiveId": "obj.w2.g2",
+     "prompt": "إيه الصح؟",
+     "options": [
+      "She has breakfast at seven.",
+      "She have breakfast at seven.",
+      "She haves breakfast at seven."
+     ],
+     "correctAnswers": [
+      "She has breakfast at seven."
+     ],
+     "hints": [],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "verb-form": "مع she: has."
+      }
+     },
+     "errorCategories": [
+      "verb-form"
+     ],
+     "masteryTargets": []
+    },
+    {
+     "activityId": "w2u5.s8.a5",
+     "activityType": "build",
+     "skill": "grammar",
+     "objectiveId": "obj.w2.g2",
+     "prompt": "ركّب الجملة: I always drink water in the morning.",
+     "tiles": [
+      "I",
+      "always",
+      "drink",
+      "water",
+      "in",
+      "the",
+      "morning",
+      "fruit",
+      "tea"
+     ],
+     "correctAnswers": [
+      "I always drink water in the morning"
+     ],
+     "acceptedVariants": [
+      "I always drink water in the morning."
+     ],
+     "hints": [
+      "ابدأ بالفاعل"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "الترتيب: الفاعل ثم الفعل ثم الباقي."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": []
+    }
+   ]
+  }
+ ],
+ "review": {
+  "wordIds": [
+   "wash",
+   "school",
+   "work",
+   "home",
+   "bus",
+   "always"
+  ],
+  "objectiveOffsets": {
+   "obj.w2.g2": [
+    1,
+    3,
+    7
+   ],
+   "obj.w2.write": [
+    2,
+    7,
+    14
+   ],
+   "obj.w2.words5": [
+    1,
+    3,
+    7
+   ]
+  }
+ }
 }

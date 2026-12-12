@@ -1,607 +1,669 @@
 {
-  "unitId": "w2u6",
-  "contentVersion": 1,
-  "reviewStatus": "needs-human-review",
-  "level": "A1",
-  "week": 2,
-  "day": 6,
-  "title": "الروتين اليومي والأكل · يوم 6",
-  "communicativeObjective": "تستخدم المضارع البسيط: النفي والسؤال في الكلام عن المضارع البسيط، have / has، أكل وشرب وروتين",
-  "learningObjectives": [
-    {
-      "id": "obj.w2.g1",
-      "ar": "المضارع البسيط: الإثبات",
-      "skill": "grammar"
-    },
-    {
-      "id": "obj.w2.g2",
-      "ar": "المضارع البسيط: النفي والسؤال",
-      "skill": "grammar"
-    },
-    {
-      "id": "obj.w2.words6",
-      "ar": "كلمات اليوم 6 في الأسبوع 2",
-      "skill": "vocab"
-    },
-    {
-      "id": "obj.w2.write",
-      "ar": "كتابة فقرة قصيرة على هدف الأسبوع",
-      "skill": "writing"
-    }
-  ],
-  "prerequisiteIds": [
-    "obj.w2.g1"
-  ],
-  "targetVocabularyIds": [
-    "usually",
-    "sometimes",
-    "never",
-    "every day",
-    "early"
-  ],
-  "targetGrammarIds": [
-    "obj.w2.g2"
-  ],
-  "skillTargets": {
-    "vocab": 4,
-    "grammar": 3,
-    "listening": 1,
-    "speaking": 1,
-    "writing": 1
+ "unitId": "w2u6",
+ "contentVersion": 1,
+ "reviewStatus": "needs-human-review",
+ "level": "A1",
+ "week": 2,
+ "day": 6,
+ "title": "الروتين اليومي والأكل · يوم 6",
+ "communicativeObjective": "تستخدم المضارع البسيط: النفي والسؤال في الكلام عن المضارع البسيط، have / has، أكل وشرب وروتين",
+ "learningObjectives": [
+  {
+   "id": "obj.w2.g1",
+   "ar": "المضارع البسيط: الإثبات",
+   "skill": "grammar"
   },
-  "estimatedMinutes": 15,
-  "stages": [
-    {
-      "stage": "retrieval",
-      "title": "استرجاع",
-      "activities": [
-        {
-          "activityId": "w2u6.s1.a1",
-          "activityType": "type_word",
-          "skill": "vocab",
-          "objectiveId": "obj.w2.words6",
-          "prompt": "يغسل",
-          "correctAnswers": [
-            "wash"
-          ],
-          "acceptedVariants": [
-            "wash",
-            "wash"
-          ],
-          "hints": [
-            "من كلمات امبارح: بتبدأ بـ w"
-          ],
-          "feedback": {
-            "correct": "wash = يغسل.",
-            "wrongCategory": {
-              "spelling": "الإملاء: wash"
-            }
-          },
-          "errorCategories": [
-            "spelling",
-            "meaning"
-          ],
-          "masteryTargets": []
-        },
-        {
-          "activityId": "w2u6.s1.a2",
-          "activityType": "type_word",
-          "skill": "vocab",
-          "objectiveId": "obj.w2.words6",
-          "prompt": "مدرسة",
-          "correctAnswers": [
-            "school"
-          ],
-          "acceptedVariants": [
-            "school",
-            "school"
-          ],
-          "hints": [
-            "من كلمات امبارح: بتبدأ بـ s"
-          ],
-          "feedback": {
-            "correct": "school = مدرسة.",
-            "wrongCategory": {
-              "spelling": "الإملاء: school"
-            }
-          },
-          "errorCategories": [
-            "spelling",
-            "meaning"
-          ],
-          "masteryTargets": []
-        }
-      ]
-    },
-    {
-      "stage": "input",
-      "title": "المدخل",
-      "intro": "جمل النهارده بصوتها. اسمع كل واحدة واقرا معناها.",
-      "items": [
-        {
-          "en": "We usually eat dinner at eight.",
-          "ar": "عادةً",
-          "word": "usually"
-        },
-        {
-          "en": "Sometimes I walk to work.",
-          "ar": "أحياناً",
-          "word": "sometimes"
-        },
-        {
-          "en": "He never eats late at night.",
-          "ar": "أبداً",
-          "word": "never"
-        },
-        {
-          "en": "I study English every day.",
-          "ar": "كل يوم",
-          "word": "every day"
-        },
-        {
-          "en": "I wake up early on Sunday.",
-          "ar": "بدري",
-          "word": "early"
-        }
-      ]
-    },
-    {
-      "stage": "noticing",
-      "title": "لاحظ",
-      "notes": [
-        {
-          "id": "note.w2.present",
-          "title": "المضارع البسيط: الإثبات",
-          "rule": "مع I / you / we / they الفعل زي ما هو (I eat), ومع he / she / it بنزود s أو es (she eats, he goes).",
-          "pair": [
-            {
-              "en": "I have breakfast at seven.",
-              "ar": "بفطر الساعة سبعة."
-            },
-            {
-              "en": "She has lunch at two.",
-              "ar": "هي بتتغدى الساعة اتنين."
-            }
-          ],
-          "arabic": "«بفطر» فعل واحد في المصري لكل الضمائر؛ في الإنجليزي he/she بياخدوا s.",
-          "error": "الغلط الشائع: She eat — الصح She eats."
-        },
-        {
-          "id": "note.w2.negq",
-          "title": "النفي والسؤال: don't / doesn't",
-          "rule": "النفي: I don't eat meat / she doesn't eat meat. السؤال: Do you eat meat? / Does she eat meat? والفعل بعدها بيرجع للمصدر.",
-          "pair": [
-            {
-              "en": "I don't drink coffee.",
-              "ar": "مش بشرب قهوة."
-            },
-            {
-              "en": "Does he work here?",
-              "ar": "هو بيشتغل هنا؟"
-            }
-          ],
-          "arabic": "«مش بشرب» = don't + الفعل، و«بتشرب؟» = Do you + الفعل.",
-          "error": "الغلط الشائع: She doesn't eats — الصح doesn't eat."
-        }
-      ]
-    },
-    {
-      "stage": "guided",
-      "title": "تمرين موجّه",
-      "activities": [
-        {
-          "activityId": "w2u6.s4.a1",
-          "activityType": "transform",
-          "skill": "grammar",
-          "objectiveId": "obj.w2.g2",
-          "prompt": "اكتب بالإنجليزي: هو بيشتغل هنا؟",
-          "correctAnswers": [
-            "Does he work here"
-          ],
-          "acceptedVariants": [
-            "Does he work here"
-          ],
-          "hints": [
-            "Does + he + الفعل"
-          ],
-          "feedback": {
-            "correct": "صح: Does he work here?",
-            "wrongCategory": {
-              "word-order": "السؤال: Does + he + work."
-            }
-          },
-          "errorCategories": [
-            "word-order",
-            "verb-form"
-          ],
-          "masteryTargets": [
-            "obj.w2.g2"
-          ]
-        },
-        {
-          "activityId": "w2u6.s4.a2",
-          "activityType": "build",
-          "skill": "grammar",
-          "objectiveId": "obj.w2.g2",
-          "prompt": "ركّب الجملة: We usually eat dinner at eight.",
-          "tiles": [
-            "We",
-            "usually",
-            "eat",
-            "dinner",
-            "at",
-            "eight",
-            "vegetable",
-            "lunch"
-          ],
-          "correctAnswers": [
-            "We usually eat dinner at eight"
-          ],
-          "acceptedVariants": [
-            "We usually eat dinner at eight.",
-            "we usually eat dinner at eight"
-          ],
-          "hints": [
-            "اقرا كلمات اليوم وابدأ بالفاعل"
-          ],
-          "feedback": {
-            "correct": "صح.",
-            "wrongCategory": {
-              "word-order": "الترتيب: الفاعل، بعدين الفعل، بعدين الباقي."
-            }
-          },
-          "errorCategories": [
-            "word-order"
-          ],
-          "masteryTargets": []
-        }
-      ]
-    },
-    {
-      "stage": "retrieval2",
-      "title": "استرجاع نشط",
-      "intro": "من غير اختيارات. اكتب من دماغك.",
-      "activities": [
-        {
-          "activityId": "w2u6.s5.a1",
-          "activityType": "type_word",
-          "skill": "vocab",
-          "objectiveId": "obj.w2.words6",
-          "prompt": "عادةً",
-          "correctAnswers": [
-            "usually"
-          ],
-          "acceptedVariants": [
-            "usually",
-            "usually"
-          ],
-          "hints": [
-            "بتبدأ بـ u"
-          ],
-          "feedback": {
-            "correct": "usually = عادةً.",
-            "wrongCategory": {
-              "spelling": "الإملاء: usually"
-            }
-          },
-          "errorCategories": [
-            "spelling",
-            "meaning"
-          ],
-          "masteryTargets": [
-            "obj.w2.words6"
-          ]
-        },
-        {
-          "activityId": "w2u6.s5.a2",
-          "activityType": "type_word",
-          "skill": "vocab",
-          "objectiveId": "obj.w2.words6",
-          "prompt": "أحياناً",
-          "correctAnswers": [
-            "sometimes"
-          ],
-          "acceptedVariants": [
-            "sometimes",
-            "sometimes"
-          ],
-          "hints": [
-            "بتبدأ بـ s"
-          ],
-          "feedback": {
-            "correct": "sometimes = أحياناً.",
-            "wrongCategory": {
-              "spelling": "الإملاء: sometimes"
-            }
-          },
-          "errorCategories": [
-            "spelling",
-            "meaning"
-          ],
-          "masteryTargets": [
-            "obj.w2.words6"
-          ]
-        },
-        {
-          "activityId": "w2u6.s5.a3",
-          "activityType": "type_word",
-          "skill": "vocab",
-          "objectiveId": "obj.w2.words6",
-          "prompt": "أبداً",
-          "correctAnswers": [
-            "never"
-          ],
-          "acceptedVariants": [
-            "never",
-            "never"
-          ],
-          "hints": [
-            "بتبدأ بـ n"
-          ],
-          "feedback": {
-            "correct": "never = أبداً.",
-            "wrongCategory": {
-              "spelling": "الإملاء: never"
-            }
-          },
-          "errorCategories": [
-            "spelling",
-            "meaning"
-          ],
-          "masteryTargets": [
-            "obj.w2.words6"
-          ]
-        }
-      ]
-    },
-    {
-      "stage": "discuss",
-      "title": "مناقشة",
-      "intro": "قولها بصوت عالي، وبعدين اكتبها. مفيش درجة هنا.",
-      "prompts": [
-        {
-          "q": "What time do you have breakfast and lunch?",
-          "ar": "بتفطر وتتغدى الساعة كام؟",
-          "starters": [
-            "I have breakfast at",
-            "I have lunch at"
-          ]
-        },
-        {
-          "q": "Does anyone in your family cook every day?",
-          "ar": "فيه حد في عيلتك بيطبخ كل يوم؟",
-          "starters": [
-            "My mother cooks",
-            "My father doesn't"
-          ]
-        }
-      ]
-    },
-    {
-      "stage": "independent",
-      "title": "استخدم لوحدك",
-      "prompt": "اكتب 3 أسئلة تسألها لصاحبك عن يومه وأكله، وجاوب على واحد منهم.",
-      "model": "Do you have breakfast at home? Does your mother cook every day? Do you drink tea at night? I drink tea in the morning.",
-      "rubric": {
-        "minWords": 18,
-        "maxWords": 60,
-        "requiredPhrases": [
-          "do you"
-        ],
-        "linkers": [
-          "do you",
-          "does",
-          "and"
-        ],
-        "structures": [
-          {
-            "re": "\\bdo\\s+you\\b",
-            "label": "Do you"
-          },
-          {
-            "re": "\\bdoes\\s+\\w+",
-            "label": "Does + فاعل"
-          }
-        ],
-        "objectiveId": "obj.w2.write"
-      },
-      "checklist": [
-        "كتبت العدد المطلوب من الجمل",
-        "استخدمت قاعدة الأسبوع",
-        "استخدمت رابطين على الأقل",
-        "كل جملة بحرف كبير ونقطة"
-      ],
-      "minWords": 18,
-      "timeWords": [
-        "do you",
-        "does",
-        "and"
-      ]
-    },
-    {
-      "stage": "mastery",
-      "title": "اختبار الإتقان",
-      "passMark": 4,
-      "intro": "خمسة أسئلة على حاجة جديدة. محتاج 4 من 5.",
-      "activities": [
-        {
-          "activityId": "w2u6.s8.a1",
-          "activityType": "type_word",
-          "skill": "vocab",
-          "objectiveId": "obj.w2.words6",
-          "prompt": "كل يوم",
-          "correctAnswers": [
-            "every day"
-          ],
-          "acceptedVariants": [
-            "every day",
-            "every day"
-          ],
-          "hints": [
-            "عدد الحروف: 9"
-          ],
-          "feedback": {
-            "correct": "every day = كل يوم.",
-            "wrongCategory": {
-              "spelling": "الإملاء: every day"
-            }
-          },
-          "errorCategories": [
-            "spelling",
-            "meaning"
-          ],
-          "masteryTargets": [
-            "obj.w2.words6"
-          ]
-        },
-        {
-          "activityId": "w2u6.s8.a2",
-          "activityType": "type_word",
-          "skill": "vocab",
-          "objectiveId": "obj.w2.words6",
-          "prompt": "بدري",
-          "correctAnswers": [
-            "early"
-          ],
-          "acceptedVariants": [
-            "early",
-            "early"
-          ],
-          "hints": [
-            "عدد الحروف: 5"
-          ],
-          "feedback": {
-            "correct": "early = بدري.",
-            "wrongCategory": {
-              "spelling": "الإملاء: early"
-            }
-          },
-          "errorCategories": [
-            "spelling",
-            "meaning"
-          ],
-          "masteryTargets": [
-            "obj.w2.words6"
-          ]
-        },
-        {
-          "activityId": "w2u6.s8.a3",
-          "activityType": "transform",
-          "skill": "grammar",
-          "objectiveId": "obj.w2.g2",
-          "prompt": "اكتب بالإنجليزي: هي مش بتاكل لحمة.",
-          "correctAnswers": [
-            "She doesn't eat meat"
-          ],
-          "acceptedVariants": [
-            "She doesn't eat meat"
-          ],
-          "hints": [
-            "doesn't + الفعل"
-          ],
-          "feedback": {
-            "correct": "صح: She doesn't eat meat.",
-            "wrongCategory": {
-              "verb-form": "النفي مع she: doesn't eat."
-            }
-          },
-          "errorCategories": [
-            "verb-form",
-            "word-order"
-          ],
-          "masteryTargets": [
-            "obj.w2.g2"
-          ]
-        },
-        {
-          "activityId": "w2u6.s8.a4",
-          "activityType": "pick",
-          "skill": "grammar",
-          "objectiveId": "obj.w2.g2",
-          "prompt": "إيه السؤال الصح؟",
-          "options": [
-            "Do you like tea?",
-            "You like tea?",
-            "Does you like tea?"
-          ],
-          "correctAnswers": [
-            "Do you like tea?"
-          ],
-          "hints": [],
-          "feedback": {
-            "correct": "صح.",
-            "wrongCategory": {
-              "word-order": "مع you: Do you + الفعل."
-            }
-          },
-          "errorCategories": [
-            "word-order"
-          ],
-          "masteryTargets": []
-        },
-        {
-          "activityId": "w2u6.s8.a5",
-          "activityType": "build",
-          "skill": "grammar",
-          "objectiveId": "obj.w2.g2",
-          "prompt": "ركّب الجملة: I wake up early on Sunday.",
-          "tiles": [
-            "I",
-            "wake",
-            "up",
-            "early",
-            "on",
-            "Sunday",
-            "sometimes",
-            "free"
-          ],
-          "correctAnswers": [
-            "I wake up early on Sunday"
-          ],
-          "acceptedVariants": [
-            "I wake up early on Sunday."
-          ],
-          "hints": [
-            "ابدأ بالفاعل"
-          ],
-          "feedback": {
-            "correct": "صح.",
-            "wrongCategory": {
-              "word-order": "الترتيب: الفاعل ثم الفعل ثم الباقي."
-            }
-          },
-          "errorCategories": [
-            "word-order"
-          ],
-          "masteryTargets": []
-        }
-      ]
-    }
-  ],
-  "review": {
-    "wordIds": [
-      "usually",
-      "sometimes",
-      "never",
-      "every day",
-      "early"
-    ],
-    "objectiveOffsets": {
-      "obj.w2.g2": [
-        1,
-        3,
-        7
-      ],
-      "obj.w2.write": [
-        2,
-        7,
-        14
-      ],
-      "obj.w2.words6": [
-        1,
-        3,
-        7
-      ]
-    }
+  {
+   "id": "obj.w2.g2",
+   "ar": "المضارع البسيط: النفي والسؤال",
+   "skill": "grammar"
+  },
+  {
+   "id": "obj.w2.words6",
+   "ar": "كلمات اليوم 6 في الأسبوع 2",
+   "skill": "vocab"
+  },
+  {
+   "id": "obj.w2.write",
+   "ar": "كتابة فقرة قصيرة على هدف الأسبوع",
+   "skill": "writing"
   }
+ ],
+ "prerequisiteIds": [
+  "obj.w2.g1"
+ ],
+ "targetVocabularyIds": [
+  "usually",
+  "sometimes",
+  "never",
+  "every day",
+  "early"
+ ],
+ "targetGrammarIds": [
+  "obj.w2.g2"
+ ],
+ "skillTargets": {
+  "vocab": 4,
+  "grammar": 3,
+  "listening": 1,
+  "speaking": 1,
+  "writing": 1
+ },
+ "estimatedMinutes": 15,
+ "stages": [
+  {
+   "stage": "situation",
+   "title": "الموقف",
+   "scene": "بنسأل بعض عن الروتين",
+   "lines": [
+    {
+     "en": "Do you always have breakfast?",
+     "ar": "بتفطر دايمًا؟"
+    },
+    {
+     "en": "Usually, yes. Sometimes I am late and I skip it.",
+     "ar": "عادةً أيوه. أحيانًا بتأخر وبفوت الفطار."
+    },
+    {
+     "en": "Do you study every day?",
+     "ar": "بتدرس كل يوم؟"
+    },
+    {
+     "en": "I study every day, but I never study after midnight.",
+     "ar": "بدرس كل يوم، بس عمري ما بدرس بعد نص الليل."
+    },
+    {
+     "en": "Do you get up early on Friday?",
+     "ar": "بتصحى بدري يوم الجمعة؟"
+    },
+    {
+     "en": "Never. On Friday I sleep late.",
+     "ar": "عمري. يوم الجمعة بنام متأخر."
+    }
+   ],
+   "activities": [
+    {
+     "activityId": "w2u6.s2.a1",
+     "activityType": "pick",
+     "skill": "listening",
+     "objectiveId": "obj.w2.words6",
+     "prompt": "بيعمل إيه يوم الجمعة؟",
+     "options": [
+      "he sleeps late",
+      "he gets up early",
+      "he studies at midnight"
+     ],
+     "correctAnswers": [
+      "he sleeps late"
+     ],
+     "acceptedVariants": [],
+     "hints": [
+      "الجملة الأخيرة فيها الإجابة."
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "اسمعه تاني، الإجابة في المحادثة."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": []
+    }
+   ]
+  },
+  {
+   "stage": "retrieval",
+   "title": "استرجاع",
+   "activities": [
+    {
+     "activityId": "w2u6.s1.a1",
+     "activityType": "type_word",
+     "skill": "vocab",
+     "objectiveId": "obj.w2.words6",
+     "prompt": "يغسل",
+     "correctAnswers": [
+      "wash"
+     ],
+     "acceptedVariants": [
+      "wash",
+      "wash"
+     ],
+     "hints": [
+      "من كلمات امبارح: بتبدأ بـ w"
+     ],
+     "feedback": {
+      "correct": "wash = يغسل.",
+      "wrongCategory": {
+       "spelling": "الإملاء: wash"
+      }
+     },
+     "errorCategories": [
+      "spelling",
+      "meaning"
+     ],
+     "masteryTargets": []
+    },
+    {
+     "activityId": "w2u6.s1.a2",
+     "activityType": "type_word",
+     "skill": "vocab",
+     "objectiveId": "obj.w2.words6",
+     "prompt": "مدرسة",
+     "correctAnswers": [
+      "school"
+     ],
+     "acceptedVariants": [
+      "school",
+      "school"
+     ],
+     "hints": [
+      "من كلمات امبارح: بتبدأ بـ s"
+     ],
+     "feedback": {
+      "correct": "school = مدرسة.",
+      "wrongCategory": {
+       "spelling": "الإملاء: school"
+      }
+     },
+     "errorCategories": [
+      "spelling",
+      "meaning"
+     ],
+     "masteryTargets": []
+    }
+   ]
+  },
+  {
+   "stage": "input",
+   "title": "المدخل",
+   "intro": "جمل النهارده بصوتها. اسمع كل واحدة واقرا معناها.",
+   "items": [
+    {
+     "en": "We usually eat dinner at eight.",
+     "ar": "عادةً",
+     "word": "usually"
+    },
+    {
+     "en": "Sometimes I walk to work.",
+     "ar": "أحياناً",
+     "word": "sometimes"
+    },
+    {
+     "en": "He never eats late at night.",
+     "ar": "أبداً",
+     "word": "never"
+    },
+    {
+     "en": "I study English every day.",
+     "ar": "كل يوم",
+     "word": "every day"
+    },
+    {
+     "en": "I wake up early on Sunday.",
+     "ar": "بدري",
+     "word": "early"
+    }
+   ]
+  },
+  {
+   "stage": "noticing",
+   "title": "لاحظ",
+   "notes": [
+    {
+     "id": "note.w2.present",
+     "title": "المضارع البسيط: الإثبات",
+     "rule": "مع I / you / we / they الفعل زي ما هو (I eat), ومع he / she / it بنزود s أو es (she eats, he goes).",
+     "pair": [
+      {
+       "en": "I have breakfast at seven.",
+       "ar": "بفطر الساعة سبعة."
+      },
+      {
+       "en": "She has lunch at two.",
+       "ar": "هي بتتغدى الساعة اتنين."
+      }
+     ],
+     "arabic": "«بفطر» فعل واحد في المصري لكل الضمائر؛ في الإنجليزي he/she بياخدوا s.",
+     "error": "الغلط الشائع: She eat — الصح She eats."
+    },
+    {
+     "id": "note.w2.negq",
+     "title": "النفي والسؤال: don't / doesn't",
+     "rule": "النفي: I don't eat meat / she doesn't eat meat. السؤال: Do you eat meat? / Does she eat meat? والفعل بعدها بيرجع للمصدر.",
+     "pair": [
+      {
+       "en": "I don't drink coffee.",
+       "ar": "مش بشرب قهوة."
+      },
+      {
+       "en": "Does he work here?",
+       "ar": "هو بيشتغل هنا؟"
+      }
+     ],
+     "arabic": "«مش بشرب» = don't + الفعل، و«بتشرب؟» = Do you + الفعل.",
+     "error": "الغلط الشائع: She doesn't eats — الصح doesn't eat."
+    }
+   ]
+  },
+  {
+   "stage": "guided",
+   "title": "تمرين موجّه",
+   "activities": [
+    {
+     "activityId": "w2u6.s4.a1",
+     "activityType": "transform",
+     "skill": "grammar",
+     "objectiveId": "obj.w2.g2",
+     "prompt": "اكتب بالإنجليزي: هو بيشتغل هنا؟",
+     "correctAnswers": [
+      "Does he work here"
+     ],
+     "acceptedVariants": [
+      "Does he work here"
+     ],
+     "hints": [
+      "Does + he + الفعل"
+     ],
+     "feedback": {
+      "correct": "صح: Does he work here?",
+      "wrongCategory": {
+       "word-order": "السؤال: Does + he + work."
+      }
+     },
+     "errorCategories": [
+      "word-order",
+      "verb-form"
+     ],
+     "masteryTargets": [
+      "obj.w2.g2"
+     ]
+    },
+    {
+     "activityId": "w2u6.s4.a2",
+     "activityType": "build",
+     "skill": "grammar",
+     "objectiveId": "obj.w2.g2",
+     "prompt": "ركّب الجملة: We usually eat dinner at eight.",
+     "tiles": [
+      "We",
+      "usually",
+      "eat",
+      "dinner",
+      "at",
+      "eight",
+      "vegetable",
+      "lunch"
+     ],
+     "correctAnswers": [
+      "We usually eat dinner at eight"
+     ],
+     "acceptedVariants": [
+      "We usually eat dinner at eight.",
+      "we usually eat dinner at eight"
+     ],
+     "hints": [
+      "اقرا كلمات اليوم وابدأ بالفاعل"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "الترتيب: الفاعل، بعدين الفعل، بعدين الباقي."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": []
+    }
+   ]
+  },
+  {
+   "stage": "retrieval2",
+   "title": "استرجاع نشط",
+   "intro": "من غير اختيارات. اكتب من دماغك.",
+   "activities": [
+    {
+     "activityId": "w2u6.s5.a1",
+     "activityType": "type_word",
+     "skill": "vocab",
+     "objectiveId": "obj.w2.words6",
+     "prompt": "عادةً",
+     "correctAnswers": [
+      "usually"
+     ],
+     "acceptedVariants": [
+      "usually",
+      "usually"
+     ],
+     "hints": [
+      "بتبدأ بـ u"
+     ],
+     "feedback": {
+      "correct": "usually = عادةً.",
+      "wrongCategory": {
+       "spelling": "الإملاء: usually"
+      }
+     },
+     "errorCategories": [
+      "spelling",
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.w2.words6"
+     ]
+    },
+    {
+     "activityId": "w2u6.s5.a2",
+     "activityType": "type_word",
+     "skill": "vocab",
+     "objectiveId": "obj.w2.words6",
+     "prompt": "أحياناً",
+     "correctAnswers": [
+      "sometimes"
+     ],
+     "acceptedVariants": [
+      "sometimes",
+      "sometimes"
+     ],
+     "hints": [
+      "بتبدأ بـ s"
+     ],
+     "feedback": {
+      "correct": "sometimes = أحياناً.",
+      "wrongCategory": {
+       "spelling": "الإملاء: sometimes"
+      }
+     },
+     "errorCategories": [
+      "spelling",
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.w2.words6"
+     ]
+    },
+    {
+     "activityId": "w2u6.s5.a3",
+     "activityType": "type_word",
+     "skill": "vocab",
+     "objectiveId": "obj.w2.words6",
+     "prompt": "أبداً",
+     "correctAnswers": [
+      "never"
+     ],
+     "acceptedVariants": [
+      "never",
+      "never"
+     ],
+     "hints": [
+      "بتبدأ بـ n"
+     ],
+     "feedback": {
+      "correct": "never = أبداً.",
+      "wrongCategory": {
+       "spelling": "الإملاء: never"
+      }
+     },
+     "errorCategories": [
+      "spelling",
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.w2.words6"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "discuss",
+   "title": "مناقشة",
+   "intro": "قولها بصوت عالي، وبعدين اكتبها. مفيش درجة هنا.",
+   "prompts": [
+    {
+     "q": "What time do you have breakfast and lunch?",
+     "ar": "بتفطر وتتغدى الساعة كام؟",
+     "starters": [
+      "I have breakfast at",
+      "I have lunch at"
+     ]
+    },
+    {
+     "q": "Does anyone in your family cook every day?",
+     "ar": "فيه حد في عيلتك بيطبخ كل يوم؟",
+     "starters": [
+      "My mother cooks",
+      "My father doesn't"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "independent",
+   "title": "استخدم لوحدك",
+   "prompt": "اكتب 3 أسئلة تسألها لصاحبك عن يومه وأكله، وجاوب على واحد منهم.",
+   "model": "Do you have breakfast at home? Does your mother cook every day? Do you drink tea at night? I drink tea in the morning.",
+   "rubric": {
+    "minWords": 18,
+    "maxWords": 60,
+    "requiredPhrases": [
+     "do you"
+    ],
+    "linkers": [
+     "do you",
+     "does",
+     "and"
+    ],
+    "structures": [
+     {
+      "re": "\\bdo\\s+you\\b",
+      "label": "Do you"
+     },
+     {
+      "re": "\\bdoes\\s+\\w+",
+      "label": "Does + فاعل"
+     }
+    ],
+    "objectiveId": "obj.w2.write"
+   },
+   "checklist": [
+    "كتبت العدد المطلوب من الجمل",
+    "استخدمت قاعدة الأسبوع",
+    "استخدمت رابطين على الأقل",
+    "كل جملة بحرف كبير ونقطة"
+   ],
+   "minWords": 18,
+   "timeWords": [
+    "do you",
+    "does",
+    "and"
+   ]
+  },
+  {
+   "stage": "mastery",
+   "title": "اختبار الإتقان",
+   "passMark": 4,
+   "intro": "خمسة أسئلة على حاجة جديدة. محتاج 4 من 5.",
+   "activities": [
+    {
+     "activityId": "w2u6.s8.a1",
+     "activityType": "type_word",
+     "skill": "vocab",
+     "objectiveId": "obj.w2.words6",
+     "prompt": "كل يوم",
+     "correctAnswers": [
+      "every day"
+     ],
+     "acceptedVariants": [
+      "every day",
+      "every day"
+     ],
+     "hints": [
+      "عدد الحروف: 9"
+     ],
+     "feedback": {
+      "correct": "every day = كل يوم.",
+      "wrongCategory": {
+       "spelling": "الإملاء: every day"
+      }
+     },
+     "errorCategories": [
+      "spelling",
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.w2.words6"
+     ]
+    },
+    {
+     "activityId": "w2u6.s8.a2",
+     "activityType": "type_word",
+     "skill": "vocab",
+     "objectiveId": "obj.w2.words6",
+     "prompt": "بدري",
+     "correctAnswers": [
+      "early"
+     ],
+     "acceptedVariants": [
+      "early",
+      "early"
+     ],
+     "hints": [
+      "عدد الحروف: 5"
+     ],
+     "feedback": {
+      "correct": "early = بدري.",
+      "wrongCategory": {
+       "spelling": "الإملاء: early"
+      }
+     },
+     "errorCategories": [
+      "spelling",
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.w2.words6"
+     ]
+    },
+    {
+     "activityId": "w2u6.s8.a3",
+     "activityType": "transform",
+     "skill": "grammar",
+     "objectiveId": "obj.w2.g2",
+     "prompt": "اكتب بالإنجليزي: هي مش بتاكل لحمة.",
+     "correctAnswers": [
+      "She doesn't eat meat"
+     ],
+     "acceptedVariants": [
+      "She doesn't eat meat"
+     ],
+     "hints": [
+      "doesn't + الفعل"
+     ],
+     "feedback": {
+      "correct": "صح: She doesn't eat meat.",
+      "wrongCategory": {
+       "verb-form": "النفي مع she: doesn't eat."
+      }
+     },
+     "errorCategories": [
+      "verb-form",
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.w2.g2"
+     ]
+    },
+    {
+     "activityId": "w2u6.s8.a4",
+     "activityType": "pick",
+     "skill": "grammar",
+     "objectiveId": "obj.w2.g2",
+     "prompt": "إيه السؤال الصح؟",
+     "options": [
+      "Do you like tea?",
+      "You like tea?",
+      "Does you like tea?"
+     ],
+     "correctAnswers": [
+      "Do you like tea?"
+     ],
+     "hints": [],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "مع you: Do you + الفعل."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": []
+    },
+    {
+     "activityId": "w2u6.s8.a5",
+     "activityType": "build",
+     "skill": "grammar",
+     "objectiveId": "obj.w2.g2",
+     "prompt": "ركّب الجملة: I wake up early on Sunday.",
+     "tiles": [
+      "I",
+      "wake",
+      "up",
+      "early",
+      "on",
+      "Sunday",
+      "sometimes",
+      "free"
+     ],
+     "correctAnswers": [
+      "I wake up early on Sunday"
+     ],
+     "acceptedVariants": [
+      "I wake up early on Sunday."
+     ],
+     "hints": [
+      "ابدأ بالفاعل"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "الترتيب: الفاعل ثم الفعل ثم الباقي."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": []
+    }
+   ]
+  }
+ ],
+ "review": {
+  "wordIds": [
+   "usually",
+   "sometimes",
+   "never",
+   "every day",
+   "early"
+  ],
+  "objectiveOffsets": {
+   "obj.w2.g2": [
+    1,
+    3,
+    7
+   ],
+   "obj.w2.write": [
+    2,
+    7,
+    14
+   ],
+   "obj.w2.words6": [
+    1,
+    3,
+    7
+   ]
+  }
+ }
 }
