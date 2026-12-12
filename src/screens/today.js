@@ -46,50 +46,40 @@ export function todayScreen(ctx) {
 
   const ch = challenges(state, course);
   const tips = recommendations(state, course);
-  const chCard = el('div', { class: 'card stack' }, [
-    el('div', { class: 'row-between' }, [
-      el('p', { class: 'card-title', text: 'تحديات' }),
-      el('span', { class: 'pill', text: `${fmt.n(ch.filter((c) => c.done).length)} من ${fmt.n(ch.length)}` })
-    ]),
-    ...ch.map((c) => el('div', { class: 'row-between', style: 'gap: var(--s2); align-items: flex-start' }, [
-      el('span', { class: 'card-sub', text: c.ar }),
-      c.done ? el('span', { class: 'pill good', text: 'تم' }) : el('span', { class: 'pill' }, [ratio(c.have, c.need)])
-    ]))
-  ]);
-  const whyCard = el('div', { class: 'card stack' }, [
-    el('p', { class: 'card-title', text: 'ليه النهارده كده' }),
-    ...tips.map((line) => el('p', { class: 'card-sub', text: line }))
-  ]);
+
+  /* the challenges are a summary row that opens, not a wall: they are the second thing he
+     looks at, never the first */
+  const chList = el('div', { class: 'stack', style: 'display: none; gap: var(--s2)' }, ch.map((c) => el('div', { class: 'row-between', style: 'gap: var(--s2); align-items: flex-start' }, [
+    el('span', { class: 'card-sub', text: c.ar }),
+    c.done ? el('span', { class: 'pill good', text: 'تم' }) : el('span', { class: 'pill' }, [ratio(c.have, c.need)])
+  ])));
+  const chToggle = el('button', { class: 'btn btn-block' }, ['شوف التحديات']);
+  chToggle.addEventListener('click', () => {
+    const open = chList.style.display !== 'none';
+    chList.style.display = open ? 'none' : 'flex';
+    chToggle.textContent = open ? 'شوف التحديات' : 'اخفيهم';
+  });
 
   return [
     ...(setupBanner ? [setupBanner] : []),
-    chCard,
-    whyCard,
-    el('div', { class: 'card' }, [
-      el('div', { class: 'row-between' }, [
-        el('div', { class: 'stack' }, [
-          el('p', { class: 'screen-title', text: `اليوم ${fmt.n(day.global)} من ${fmt.n(course.days.length)}` }),
-          el('p', { class: 'screen-sub', text: `الأسبوع ${fmt.n(day.week)} · ${week.title}` })
-        ]),
-        el('div', { class: 'pill' + (xpToday >= goal ? ' good' : ''), text: xpToday >= goal ? 'وصلت هدف النهارده' : `هدفك ${fmt.n(goal)} نقطة` })
-      ]),
-      el('div', { class: 'meter', style: 'margin-top: var(--s3)' }, [
+
+    /* one obvious thing to do today, before any number */
+    el('div', { class: 'card stack' }, [
+      el('p', { class: 'screen-sub', text: `اليوم ${fmt.n(day.global)} من ${fmt.n(course.days.length)} · الأسبوع ${fmt.n(day.week)}` }),
+      el('p', { class: 'screen-title', text: isDone(state, day, startTask.id) ? `راجع: ${startTask.title}` : startTask.title }),
+      el('p', { class: 'card-sub', text: startTask.sub }),
+      el('button', {
+        class: 'btn btn-primary btn-block',
+        style: 'margin-top: var(--s3)',
+        onclick: () => ctx.go(`#/session/${startTask.kind}/w${day.week}d${day.n}`)
+      }, [isDone(state, day, startTask.id) ? 'راجعها تاني' : 'ابدأ دلوقتي']),
+      el('div', { class: 'meter', style: 'margin-top: var(--s4)' }, [
         el('i', { style: `width: ${fmt.pct(done, total)}%` })
       ]),
-      el('p', { class: 'card-sub', style: 'margin-top: var(--s2)', text: `${fmt.n(done)} من ${fmt.n(total)} مهام خلصتها النهارده` }),
-      el('div', { class: 'row', style: 'margin-top: var(--s4); gap: var(--s2)' }, [
-        el('button', {
-          class: 'btn btn-primary btn-block',
-          onclick: () => ctx.go(`#/session/${startTask.kind}/w${day.week}d${day.n}`)
-        }, [isDone(state, day, startTask.id) ? 'راجع تاني' : 'ابدأ النهارده']),
-        el('button', { class: 'btn', onclick: () => ctx.go('#/learn') }, ['الخطة'])
+      el('div', { class: 'row-between', style: 'margin-top: var(--s2)' }, [
+        el('span', { class: 'card-sub', text: `${fmt.n(done)} من ${fmt.n(total)} مهام النهارده` }),
+        el('button', { class: 'btn btn-ghost', onclick: () => ctx.go('#/learn') }, ['الخطة كلها'])
       ])
-    ]),
-
-    el('div', { class: 'stat-grid' }, [
-      el('div', { class: 'stat' }, [el('b', { text: fmt.n(streak) }), el('small', { text: 'يوم ورا يوم' })]),
-      el('div', { class: 'stat' }, [el('b', { text: fmt.n(state.xp) }), el('small', { text: 'نقطة' })]),
-      el('div', { class: 'stat' }, [el('b', { text: fmt.n(due) }), el('small', { text: 'مستنية مراجعة' })])
     ]),
 
     due > 0 ? el('div', { class: 'card' }, [
@@ -111,13 +101,33 @@ export function todayScreen(ctx) {
         class: 'rowitem',
         onclick: () => ctx.go(`#/session/${task.kind}/w${day.week}d${day.n}`)
       }, [
-        el('span', { class: 'rowitem-n' + (isDone(state, day, task.id) ? ' done' : ''), }, isDone(state, day, task.id) ? [icon('check', 16)] : [fmt.n(i + 1)]),,
+        el('span', { class: 'rowitem-n' + (isDone(state, day, task.id) ? ' done' : ''), }, isDone(state, day, task.id) ? [icon('check', 16)] : [fmt.n(i + 1)]),
         el('span', { class: 'rowitem-main' }, [
           el('b', { text: task.title }),
           el('small', { text: task.sub })
         ]),
         el('span', { class: 'pill', text: isDone(state, day, task.id) ? 'خلصت' : 'ابدأ' })
       ])))
+    ]),
+
+    el('div', { class: 'card stack' }, [
+      el('div', { class: 'row-between' }, [
+        el('p', { class: 'card-title', text: 'تحديات' }),
+        el('span', { class: 'pill', text: `${fmt.n(ch.filter((c) => c.done).length)} من ${fmt.n(ch.length)}` })
+      ]),
+      chToggle,
+      chList
+    ]),
+
+    el('div', { class: 'card stack' }, [
+      el('p', { class: 'card-title', text: 'ليه النهارده كده' }),
+      ...tips.map((line) => el('p', { class: 'card-sub', text: line }))
+    ]),
+
+    el('div', { class: 'stat-grid' }, [
+      el('div', { class: 'stat' }, [el('b', { text: fmt.n(streak) }), el('small', { text: 'يوم ورا يوم' })]),
+      el('div', { class: 'stat' }, [el('b', { text: fmt.n(state.xp) }), el('small', { text: 'نقطة' })]),
+      el('div', { class: 'stat' }, [el('b', { text: fmt.n(due) }), el('small', { text: 'مستنية مراجعة' })])
     ]),
 
     el('div', { class: 'card card-tight' }, [

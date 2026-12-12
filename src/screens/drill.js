@@ -50,18 +50,32 @@ export function drillScreen(ctx) {
   ]));
 
   host.appendChild(el('div', { class: 'card stack' }, [
-    el('p', { class: 'card-title', text: 'قراءة وكتابة وترتيب' }),
+    el('p', { class: 'card-title', text: 'قراءة وكتابة' }),
     el('p', { class: 'card-sub', text: 'نص الأسبوع وأسئلته، مهمة كتابة بنموذج، وترتيب جمل من كلماتك.' }),
     el('button', { class: 'btn btn-block', onclick: () => ctx.go(`#/reading/w${day.week}`) }, ['قراءة النص']),
     el('button', { class: 'btn btn-block', onclick: () => ctx.go(`#/writing/w${day.week}`) }, ['مهمة كتابة']),
-    el('button', { class: 'btn btn-block', onclick: () => ctx.go(`#/order/w${day.week}`) }, ['رتّب الجملة']),
-    el('button', { class: 'btn btn-block', onclick: () => ctx.go('#/sounds') }, ['أصوات صعبة: p/b · v/f · th · ship/sheep']),
-    el('button', { class: 'btn btn-block', onclick: () => ctx.go('#/real') }, ['إنجليزي حقيقي: الكتاب مقابل الواقع']),
-    el('button', { class: 'btn btn-block', onclick: () => ctx.go('#/level') }, ['اختبار المستوى']),
+    el('button', { class: 'btn btn-block', onclick: () => ctx.go(`#/order/w${day.week}`) }, ['رتّب الجملة'])
+  ]));
+
+  /* everything that is material rather than practice, in one place instead of eleven rows
+     mixed into the drills */
+  host.appendChild(el('div', { class: 'card stack' }, [
+    el('p', { class: 'card-title', text: 'مكتبة' }),
+    el('p', { class: 'card-sub', text: 'كلمات المنهج، القصص والمشاهد والأغاني، والأصوات الصعبة.' }),
     el('button', { class: 'btn btn-block', onclick: () => ctx.go('#/words') }, ['كل الكلمات (480)']),
     el('button', { class: 'btn btn-block', onclick: () => ctx.go('#/stories') }, ['قصص (A1 لـ B2)']),
     el('button', { class: 'btn btn-block', onclick: () => ctx.go('#/scenes') }, ['مشاهد قصيرة']),
-    el('button', { class: 'btn btn-block', onclick: () => ctx.go('#/songs') }, ['أغاني المنهج'])
+    el('button', { class: 'btn btn-block', onclick: () => ctx.go('#/songs') }, ['أغاني المنهج']),
+    el('button', { class: 'btn btn-block', onclick: () => ctx.go('#/lessons') }, ['كل الدروس']),
+    el('button', { class: 'btn btn-block', onclick: () => ctx.go('#/sounds') }, ['أصوات صعبة: p/b · v/f · th · ship/sheep']),
+    el('button', { class: 'btn btn-block', onclick: () => ctx.go('#/real') }, ['إنجليزي حقيقي: الكتاب مقابل الواقع']),
+    el('button', { class: 'btn btn-block', onclick: () => ctx.go('#/immersion') }, ['إنجليزي حقيقي: ٦ مهام النهارده'])
+  ]));
+
+  host.appendChild(el('div', { class: 'card stack' }, [
+    el('p', { class: 'card-title', text: 'اختبار' }),
+    el('p', { class: 'card-sub', text: 'تقدير مستواك، وبيقولك تبدأ من فين.' }),
+    el('button', { class: 'btn btn-block', onclick: () => ctx.go('#/level') }, ['اختبار المستوى'])
   ]));
 
   host.appendChild(el('div', { class: 'card stack' }, [
