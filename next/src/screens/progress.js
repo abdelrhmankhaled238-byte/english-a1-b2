@@ -1,0 +1,64 @@
+import { el, fmt } from '../ui.js';
+import { status, isDue } from '../srs.js';
+import { streakOf } from './today.js';
+
+export function progressScreen(ctx) {
+  const { state, course } = ctx;
+  const recs = Object.entries(state.srs);
+  const mastered = recs.filter(([, r]) => status(r) === 'mastered').length;
+  const weak = recs.filter(([, r]) => status(r) === 'weak').length;
+  const due = recs.filter(([, r]) => isDue(r)).length;
+  const seen = recs.length;
+
+  const days = [];
+  for (let i = 13; i >= 0; i--) {
+    const d = new Date();
+    d.setDate(d.getDate() - i);
+    days.push({ key: d.toISOString().slice(0, 10), xp: state.days[d.toISOString().slice(0, 10)] || 0 });
+  }
+  const max = Math.max(1, ...days.map((d) => d.xp));
+
+  const host = el('div', { class: 'stack' });
+  host.appendChild(el('div', { class: 'stack' }, [
+    el('p', { class: 'screen-title', text: 'تقدمي' }),
+    el('p', { class: 'screen-sub', text: 'اللي اتحسن، واللي محتاج شغل.' })
+  ]));
+
+  host.appendChild(el('div', { class: 'stat-grid' }, [
+    el('div', { class: 'stat' }, [el('b', { text: fmt.n(streakOf(state.days)) }), el('small', { text: 'ستريك' })]),
+    el('div', { class: 'stat' }, [el('b', { text: fmt.n(state.xp) }), el('small', { text: 'نقطة' })]),
+    el('div', { class: 'stat' }, [el('b', { text: fmt.n(seen) }), el('small', { text: 'كلمة دخلت جدولك' })])
+  ]));
+
+  host.appendChild(el('div', { class: 'card stack' }, [
+    el('div', { class: 'row-between' }, [
+      el('p', { class: 'card-title', text: 'آخر 14 يوم' }),
+      el('span', { class: 'pill', text: `${fmt.n(days.reduce((s, d) => s + d.xp, 0))} نقطة` })
+    ]),
+    el('div', { class: 'chart' }, days.map((d) => el('i', {
+      class: d.xp ? '' : 'zero',
+      style: `height: ${Math.round((d.xp / max) * 100)}%`,
+      title: `${d.key}: ${d.xp}`
+    })))
+  ]));
+
+  host.appendChild(el('div', { class: 'card stack' }, [
+    el('p', { class: 'card-title', text: 'حالة كلماتك' }),
+    bar('متقنة', mastered, seen, 'var(--good)'),
+    bar('ضعيفة', weak, seen, 'var(--warn)'),
+    bar('مستنية مراجعة', due, seen, 'var(--accent)'),
+    el('p', { class: 'card-sub', text: `من ${fmt.n(course.wordCount)} كلمة في المنهج، دخل ${fmt.n(seen)} في جدول المراجعة بتاعك.` })
+  ]));
+
+  return host;
+}
+
+function bar(label, value, total, color) {
+  return el('div', { class: 'stack', style: 'gap: var(--s1)' }, [
+    el('div', { class: 'row-between' }, [
+      el('span', { class: 'card-sub', text: label }),
+      el('span', { class: 'pill', text: `${fmt.n(value)} / ${fmt.n(total)}` })
+    ]),
+    el('div', { class: 'meter' }, [el('i', { style: `width: ${fmt.pct(value, total)}%; background: ${color}` })])
+  ]);
+}
