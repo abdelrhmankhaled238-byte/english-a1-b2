@@ -46,19 +46,15 @@ export function todayScreen(ctx) {
 
   const ch = challenges(state, course);
   const tips = recommendations(state, course);
-  /* the eleven challenges live in a bounded box he swipes inside, so they never push the day
-     card off the screen; the page itself still scrolls normally around it */
-  const chRows = el('div', { class: 'challenge-box', role: 'group', 'aria-label': 'تحديات' }, ch.map((c) => el('div', { class: 'row-between', style: 'gap: var(--s2); align-items: flex-start; padding: 6px 0' }, [
-    el('span', { class: 'card-sub', text: c.ar }),
-    c.done ? el('span', { class: 'pill good', text: 'تم' }) : el('span', { class: 'pill' }, [ratio(c.have, c.need)])
-  ])));
   const chCard = el('div', { class: 'card stack' }, [
     el('div', { class: 'row-between' }, [
       el('p', { class: 'card-title', text: 'تحديات' }),
       el('span', { class: 'pill', text: `${fmt.n(ch.filter((c) => c.done).length)} من ${fmt.n(ch.length)}` })
     ]),
-    chRows,
-    el('p', { class: 'card-sub', style: 'font-size: var(--fs-micro)', text: 'اسحب جوه الصندوق تشوف الباقي' })
+    ...ch.map((c) => el('div', { class: 'row-between', style: 'gap: var(--s2); align-items: flex-start' }, [
+      el('span', { class: 'card-sub', text: c.ar }),
+      c.done ? el('span', { class: 'pill good', text: 'تم' }) : el('span', { class: 'pill' }, [ratio(c.have, c.need)])
+    ]))
   ]);
   const whyCard = el('div', { class: 'card stack' }, [
     el('p', { class: 'card-title', text: 'ليه النهارده كده' }),

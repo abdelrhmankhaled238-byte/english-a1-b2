@@ -177,18 +177,3 @@ bdi.num { white-space: nowrap; }
 
 /* the day he is on, in the week's day list */
 .card-on { border: 1.5px solid var(--accent); }
-
-/* the challenges are a bounded box with its own scroll: fixed height, all eleven reachable by
-   swiping inside, and touch scrolling handed to the box while the page keeps its own */
-.challenge-box {
-  max-height: 232px;
-  overflow-y: auto;
-  overscroll-behavior: contain;
-  -webkit-overflow-scrolling: touch;
-  touch-action: pan-y;
-  border-top: 1px solid var(--line);
-  border-bottom: 1px solid var(--line);
-  padding: var(--s1) 0;
-}
-.challenge-box::-webkit-scrollbar { width: 4px; }
-.challenge-box::-webkit-scrollbar-thumb { background: var(--line); border-radius: 4px; }
