@@ -133,6 +133,46 @@ export function unitScreen(ctx, params) {
   let index = 0;
   let points = 0;
 
+  /* Second question bank: a mastery item that is failed gets a different item for the same
+     objective on the retry, taken from the practice already in the unit. Without this the retry
+     showed the identical question, which teaches the answer, not the objective. */
+  const spareItems = {};
+  const spareUsed = {};
+  function indexSpares() {
+    Object.keys(spareItems).forEach((k) => delete spareItems[k]);
+    Object.keys(spareUsed).forEach((k) => delete spareUsed[k]);
+    const masteryIds = new Set((unit.stages.find((s) => s.stage === 'mastery') || { activities: [] }).activities.map((a) => a.activityId));
+    unit.stages.forEach((stage) => {
+      (stage.activities || []).forEach((activity) => {
+        const id = activity.objectiveId;
+        if (!id || masteryIds.has(activity.activityId)) return;
+        (spareItems[id] = spareItems[id] || []).push(activity);
+      });
+    });
+  }
+  function nextSpareFor(activity) {
+    const id = activity.objectiveId || (activity.masteryTargets || [])[0];
+    const pool = spareItems[id] || [];
+    const used = spareUsed[id] || 0;
+    if (!pool.length) return null;
+    /* prefer the same kind of task, then anything left for the objective */
+    const sameKind = pool.filter((a) => a.activityType === activity.activityType && !a.unitSpareUsed);
+    const pickFrom = sameKind.length ? sameKind : pool.filter((a) => !a.unitSpareUsed);
+    if (!pickFrom.length) return null;
+    const alt = pickFrom[0];
+    alt.unitSpareUsed = true;
+    spareUsed[id] = used + 1;
+    return alt;
+  }
+  function swapMasteryItems() {
+    let swapped = 0;
+    steps.filter((s) => s.mastery).forEach((step) => {
+      const alt = nextSpareFor(step.activity);
+      if (alt) { step.activity = alt; swapped += 1; }
+    });
+    return swapped;
+  }
+
   const voice = state.voice || 'f';
   const play = (text, opts = {}) => {
     const kind = audio.play(text, { voice, ...opts });
@@ -689,7 +729,14 @@ export function unitScreen(ctx, params) {
         ...(missed.length
           ? missed.slice(0, 3).map((w) => el('p', { class: 'card-sub', text: `${w.activity.prompt} — ${w.activity.feedback.wrongCategory?.[w.category] || ''}` }))
           : [el('p', { class: 'card-sub', text: 'راجع الملاحظات وارجع للاختبار.' })]),
-        el('button', { class: 'btn btn-block', onclick: () => { index = steps.findIndex((s) => s.type === 'masteryIntro'); if (index < 0) index = 0; results.length = 0; wrong.length = 0; draw(); } }, ['راجع وأعد الاختبار'])
+        el('button', { class: 'btn btn-block', onclick: () => {
+          const swapped = swapMasteryItems();
+          index = steps.findIndex((s) => s.type === 'masteryIntro');
+          if (index < 0) index = 0;
+          results.length = 0; wrong.length = 0;
+          if (swapped) toast('الاختبار التاني بأسئلة تانية على نفس النقط.', 2600);
+          draw();
+        } }, ['راجع وأعد الاختبار بأسئلة تانية'])
       ]));
     }
 
@@ -807,6 +854,7 @@ export function unitScreen(ctx, params) {
       }
       unit = data;
       steps = buildSteps(unit);
+      indexSpares();
       if (!state.unitRuns[unitId]) state.unitRuns[unitId] = { unitId, startedAt: Date.now() };
       draw();
     })
