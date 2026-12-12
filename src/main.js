@@ -147,6 +147,10 @@ async function boot() {
   if (!state.goal) state.goal = 15;
   ctx.applyTheme();
   loadIndex();
+  fetch('content/extra.json')
+    .then((r) => (r.ok ? r.json() : null))
+    .then((data) => { if (data && Array.isArray(data.PLACEMENT)) { ctx.placement = data.PLACEMENT; render(); } })
+    .catch(() => {});
   if (!location.hash) location.replace('#/today');
   window.addEventListener('hashchange', render);
   render();

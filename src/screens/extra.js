@@ -154,6 +154,12 @@ export function levelScreen(ctx) {
       const pct = correct / questions.length;
       const bandIndex = pct >= 0.85 ? 3 : pct >= 0.6 ? 2 : pct >= 0.35 ? 1 : 0;
       const result = LEVELS[bandIndex];
+      const byLevel = {};
+      (questions || []).forEach((q, qi) => {
+        if (!q.level) return;
+        byLevel[q.level] = byLevel[q.level] || { n: 0, ok: 0 };
+        byLevel[q.level].n += 1;
+      });
       card.appendChild(el('p', { class: 'card-title', text: `مستواك ${result.level}` }));
       card.appendChild(el('p', { class: 'card-sub', text: `جاوبت ${fmt.n(correct)} من ${fmt.n(questions.length)} صح. تقدر تبدأ من اليوم ${fmt.n(result.day)}.` }));
       card.appendChild(el('button', {
