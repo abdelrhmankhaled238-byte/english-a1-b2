@@ -52,6 +52,68 @@
  "estimatedMinutes": 15,
  "stages": [
   {
+   "stage": "situation",
+   "title": "الموقف",
+   "scene": "عن اختراع مشهور",
+   "lines": [
+    {
+     "en": "Who discovered this?",
+     "ar": "مين اكتشف ده؟"
+    },
+    {
+     "en": "Scientists discovered the planet last year, and the report was published in May.",
+     "ar": "العلماء اكتشفوا الكوكب السنة اللي فاتت، والتقرير اتنشر في مايو."
+    },
+    {
+     "en": "Who built the bridge?",
+     "ar": "مين بنى الكوبري؟"
+    },
+    {
+     "en": "The bridge was built in 2010, and the factory produces steel here.",
+     "ar": "الكوبري اتبنى في 2010، والمصنع بينتج صلب هنا."
+    },
+    {
+     "en": "Is the engineer famous?",
+     "ar": "المهندس مشهور؟"
+    },
+    {
+     "en": "Very famous. He published a book about the bridge.",
+     "ar": "مشهور جدًا. نشر كتاب عن الكوبري."
+    }
+   ],
+   "activities": [
+    {
+     "activityId": "w8u7.s2.a1",
+     "activityType": "pick",
+     "skill": "listening",
+     "objectiveId": "obj.w8.words7",
+     "prompt": "الكوبري اتبنى سنة كام؟",
+     "options": [
+      "2010",
+      "2001",
+      "2020"
+     ],
+     "correctAnswers": [
+      "2010"
+     ],
+     "acceptedVariants": [],
+     "hints": [
+      "الجملة الرابعة فيها السنة."
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "اسمعه تاني، الإجابة في المحادثة."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": []
+    }
+   ]
+  },
+  {
    "stage": "retrieval",
    "title": "استرجاع",
    "activities": [

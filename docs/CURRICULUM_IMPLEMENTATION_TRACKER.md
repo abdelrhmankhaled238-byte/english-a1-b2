@@ -216,7 +216,9 @@ week's target structure, Egyptian Arabic glosses, and one listening pick answere
 | 5 | days 2-7 | 9cd7cff | w5u2, w5u7 driven end to end |
 | 6 | days 2-7 | 9cd7cff+ | w6u2, w6u6 driven end to end |
 | 7 | days 2-7 | 9cd7cff+ | w7u3, w7u7 driven end to end |
-| 8 | not started | - | - |
-| 9 | not started | - | - |
+| 8 | days 2-7 | next commit | w8u3, w8u6 driven end to end |
+| 9 | days 2-7 | next commit | w9u2, w9u5 driven end to end |
 
-Next unit to author: **w8u2**. Weeks 10-12 open on their reading stage by design, not on a scene.
+All 63 non-B2 units now open on an authored scene. Weeks 10-12 open on their reading stage by
+ design. Next jobs are the docs, the schema validation and regression sweep, then the third item
+ for the four objectives whose retry still repeats. Weeks 10-12 open on their reading stage by design, not on a scene.
