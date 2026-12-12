@@ -1,7 +1,8 @@
 import { el, icon } from '../ui.js';
 import { tasksFor, isDone, dayDone, currentDay } from '../plan.js';
 import { dueCards } from '../srs.js';
-import { fmt } from '../ui.js';
+import { fmt, ratio } from '../ui.js';
+import { challenges, recommendations } from '../challenges.js';
 
 export function todayScreen(ctx) {
   const { state, course } = ctx;
@@ -43,8 +44,27 @@ export function todayScreen(ctx) {
     el('button', { class: 'btn btn-primary btn-block', onclick: () => ctx.go('#/onb') }, ['ظبط خطتك (دقيقة)'])
   ]);
 
+  const ch = challenges(state, course);
+  const tips = recommendations(state, course);
+  const chCard = el('div', { class: 'card stack' }, [
+    el('div', { class: 'row-between' }, [
+      el('p', { class: 'card-title', text: 'تحديات' }),
+      el('span', { class: 'pill', text: `${fmt.n(ch.filter((c) => c.done).length)} من ${fmt.n(ch.length)}` })
+    ]),
+    ...ch.map((c) => el('div', { class: 'row-between', style: 'gap: var(--s2); align-items: flex-start' }, [
+      el('span', { class: 'card-sub', text: c.ar }),
+      c.done ? el('span', { class: 'pill good', text: 'تم' }) : el('span', { class: 'pill' }, [ratio(c.have, c.need)])
+    ]))
+  ]);
+  const whyCard = el('div', { class: 'card stack' }, [
+    el('p', { class: 'card-title', text: 'ليه النهارده كده' }),
+    ...tips.map((line) => el('p', { class: 'card-sub', text: line }))
+  ]);
+
   return [
     ...(setupBanner ? [setupBanner] : []),
+    chCard,
+    whyCard,
     el('div', { class: 'card' }, [
       el('div', { class: 'row-between' }, [
         el('div', { class: 'stack' }, [
