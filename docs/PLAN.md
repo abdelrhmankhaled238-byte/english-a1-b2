@@ -29,3 +29,23 @@ Known content facts to design around:
 - The old app's task ids are shaped like `ex{n}.{a}.{l}` and `rd{n}.{a}`, not day/task pairs, so old completed-task keys are carried but not re-pointed at new screens. Points, streak days, schedule and position are the things that visibly survive.
 
 Next: `index.html` + `src/main.js` + `styles/app.css` for the shell (five tabs, today screen, word session, notebook screen), then screenshots at 390x844, then audio/animation, then branch deploy.
+
+## Status, phase 4 (branch rebuild, pushed)
+Done and verified at 390x844:
+- Shell and screens: today, learn (weeks → days → day), session engine (words, exercise, grammar, listen, speak), review, notebook, drill, progress, account. Dark mode. SVG tab icons (emoji shipped as empty boxes, so no emoji in navigation).
+- Migration: b2prog.v1 + b2srs.v1..v4 + b2mis.v1 + b2log.v1 + b2real.v1 → b2state.v1, old keys untouched, newest due wins. 18 checks.
+- Content: 12 weeks, 84 days, 480 word slots, 24 lessons on days 1 and 4, 240 exercises with three choices. 14 checks.
+- Offline: sw.js precaches shell + course + audio index, caches mp3 on first play. Proven with the network cut (app renders, chant screen opens, cached clip fetch returns 200).
+- Chant: src/chant.js generates the beat (oscillator kick, noise hat) and schedules our own recordings on the audio clock; src/screens/chant.js animates word chips on the beat. Route #/chant/w{n}, entry on the drill screen.
+- Speaking: src/speech.js wraps the browser recogniser, scores word hits plus character closeness, names missed words; honest fallback when unsupported/offline. Weak words land in state.voiceWeak and show on the drill screen. 9 checks.
+
+Next, in order:
+1. Mini-dialogue animation (two speakers alternating on words he just learned) and a rhythm drill that speeds up on weak words.
+2. Real-phone pass: mic permission, audio unlock, safe areas, iOS quirks.
+3. Cutover: merge rebuild into main, keep assets/a (same hashes, same files), bump the SW version, verify the live URL, then tell him the one tap.
+
+Traps found the hard way, keep them:
+- audio.js must resolve baseURI lazily or nothing can be imported in node.
+- A CSS selector without its dot silently ships a visible "next" button before an answer.
+- Emoji in navigation renders as tofu on some Android builds.
+- Headless Chrome exposes SpeechRecognition but hears nothing, so the fallback path is what a test shows.
