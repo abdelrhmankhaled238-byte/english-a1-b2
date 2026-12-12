@@ -1,6 +1,6 @@
 /* Offline support. The shell and the whole course are precached on install; audio is cached
    the first time it is played, so a lesson he has heard keeps working with no network. */
-const VERSION = 'b3-2026-12-12b';
+const VERSION = 'b3-2026-12-12c';
 const SHELL = 'shell-' + VERSION;
 const AUDIO = 'audio-v1';
 const ASSETS = [
@@ -13,6 +13,7 @@ const ASSETS = [
   'styles/app.css',
   'content/weeks.json',
   'content/audio-index.json',
+  'content/extras.json',
   'src/main.js',
   'src/store.js',
   'src/srs.js',
@@ -28,7 +29,8 @@ const ASSETS = [
   'src/screens/drill.js',
   'src/screens/progress.js',
   'src/screens/account.js',
-  'src/screens/chant.js'
+  'src/screens/chant.js',
+  'src/screens/stories.js'
 ];
 
 self.addEventListener('install', (event) => {
