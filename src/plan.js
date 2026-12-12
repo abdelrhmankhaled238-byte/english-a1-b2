@@ -60,7 +60,25 @@ export function applyLegacy(state, course) {
     tasksFor(day, course).forEach((task) => mark(day, task.id));
   });
 
+  /* the old app stored completion as a bitmask per DAY: d[dayNumber] = mask, bit i = task i
+     done that day (1 << i). Those keys came across as numeric keys holding numbers. */
   Object.keys(done).forEach((key) => {
+    if (!/^\d+$/.test(key)) return;
+    const dayNumber = Number(key);
+    const mask = Number(done[key]) || 0;
+    const day = course.days[dayNumber - 1];
+    if (!day) return;
+    const list = tasksFor(day, course);
+    for (let i = 0; i < 16; i++) {
+      if (mask & (1 << i)) {
+        const task = list[i];
+        if (task) mark(day, task.id);
+      }
+    }
+  });
+
+  Object.keys(done).forEach((key) => {
+    if (/^\d+$/.test(key)) return;
     const m = /^(?:ex|rd|gr|ls|wr|sp)(\d+)/.exec(key);
     if (!m) return;
     const week = course.weeks[Number(m[1]) - 1];
