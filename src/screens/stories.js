@@ -28,7 +28,7 @@ export function storiesScreen(ctx, params) {
     clear(box);
     box.appendChild(el('div', { class: 'stack' }, [
       el('p', { class: 'screen-title', text: kind === 'scenes' ? 'مشاهد' : kind === 'songs' ? 'أغاني' : 'قصص' }),
-      el('p', { class: 'screen-sub', text: kind === 'scenes' ? 'مشاهد قصيرة من الحياة اليومية.' : kind === 'songs' ? 'أغاني المنهج بكلماتها.' : 'قصص متدرجة من A1 لـ B2، وبعدها أسئلة.' })
+      el('p', { class: 'screen-sub', text: kind === 'scenes' ? 'مشاهد قصيرة من الحياة اليومية.' : kind === 'songs' ? 'أغاني تسمعها وتتعلم منها.' : 'قصص متدرجة من A1 لـ B2، وبعدها أسئلة.' })
     ]));
     list.forEach((item) => {
       box.appendChild(el('button', { class: 'card card-tight', style: 'text-align:right; width:100%', onclick: () => ctx.go(`#/${kind}/${item.id}`) }, [
