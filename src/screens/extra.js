@@ -198,6 +198,7 @@ export function levelScreen(ctx) {
     card.appendChild(el('p', { class: 'card-title', dir: 'ltr', text: q.sentence }));
     const grid = el('div', { class: 'answer-grid' });
     let done = false;
+    const feedback = el('div', { class: 'stack', style: 'gap: var(--s2); margin-top: var(--s3)' });
     shuffle(q.options).forEach((option) => {
       grid.appendChild(el('button', {
         class: 'answer',
@@ -208,11 +209,16 @@ export function levelScreen(ctx) {
           if (ok) correct += 1;
           e.currentTarget.classList.add(ok ? 'ok' : 'no');
           if (!ok) [...grid.children].forEach((b) => { if (b.textContent === q.answer) b.classList.add('ok'); });
-          setTimeout(() => { index += 1; show(); }, 700);
+          feedback.appendChild(el('p', { class: ok ? 'pill good' : 'pill', text: ok ? 'صح' : `لأ، الصح: ${q.answer}` }));
+          feedback.appendChild(el('button', {
+            class: 'btn btn-primary btn-block',
+            onclick: () => { index += 1; show(); }
+          }, [index + 1 >= questions.length ? 'شوف نتيجتك' : 'التالي']));
         }
       }, [option]));
     });
     card.appendChild(grid);
+    card.appendChild(feedback);
   };
   show();
   return host;

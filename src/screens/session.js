@@ -270,12 +270,54 @@ export function sessionScreen(ctx, params) {
               const rec = ctx.state.srs[q.word.id] || newRecord();
               ctx.state.srs[q.word.id] = grade(rec, ok ? 'good' : 'again');
             }
+            showFeedback(ok);
             next.classList.remove('is-hidden');
             next.textContent = i + 1 >= questions.length ? 'خلصت' : 'التالي';
           }
         }, [option]));
       });
+
+      /* a wrong answer must say what the right one is, in Arabic, and let him hear it again */
+      function showFeedback(ok) {
+        const spoken = q.word ? q.word.en : q.prompt;
+        const card = el('div', { class: 'card stack', style: 'gap: var(--s2); margin-top: var(--s3)' }, [
+          el('p', { class: 'card-title', text: ok ? 'صح' : 'مش صح' }),
+          ok
+            ? el('p', { class: 'card-sub', text: q.word ? `${q.word.en} يعني «${q.word.ar}»` : `الإجابة: ${q.answer}` })
+            : el('p', { class: 'card-sub', text: q.word
+                ? `الصح: ${q.answer}، ومعناها «${q.word.ar}». الكلمة دي هترجعلك تاني في المراجعة.`
+                : `الصح: ${q.answer}. اقرا الجملة كاملة بالصح.` }),
+          el('button', { class: 'btn btn-ghost', style: 'justify-content:flex-start', onclick: () => audio.play(spoken, { voice }) }, [icon('speaker'), ' اسمعها تاني'])
+        ]);
+        body.appendChild(card);
+      }
+
+      /* help before answering: take one wrong option away, or skip and see the answer */
+      const help = el('div', { class: 'row-between', style: 'margin-top: var(--s3)' });
+      const hint = el('button', { class: 'btn btn-ghost' }, ['مساعدة: اشيل اختيار']);
+      hint.onclick = () => {
+        const wrong = [...grid.children].find((b) => !b.disabled && b.textContent !== q.answer);
+        if (wrong) { wrong.disabled = true; wrong.style.opacity = '0.35'; }
+        hint.disabled = true;
+      };
+      const skip = el('button', { class: 'btn btn-ghost' }, ['تخطي']);
+      skip.onclick = () => {
+        if (answered) return;
+        answered = true;
+        [...grid.children].forEach((b) => { b.disabled = true; if (b.textContent === q.answer) b.classList.add('ok'); });
+        if (q.word) {
+          const rec = ctx.state.srs[q.word.id] || newRecord();
+          ctx.state.srs[q.word.id] = grade(rec, 'again');
+          recordMistake(ctx, q.word, 'meaning');
+        }
+        showFeedback(false);
+        next.classList.remove('is-hidden');
+        next.textContent = i + 1 >= questions.length ? 'خلصت' : 'التالي';
+      };
+      help.appendChild(hint);
+      help.appendChild(skip);
       body.appendChild(grid);
+      body.appendChild(help);
       body.appendChild(next);
       host.appendChild(body);
     }
