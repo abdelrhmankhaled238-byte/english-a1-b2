@@ -1,5 +1,6 @@
 import { el, toast, fmt } from '../ui.js';
 import { recoverOldData } from '../store.js';
+import { applyLegacy } from '../plan.js';
 import { voiceIds, loadIndex } from '../audio.js';
 
 export function accountScreen(ctx) {
@@ -54,12 +55,15 @@ export function accountScreen(ctx) {
     el('button', {
       class: 'btn btn-block',
       onclick: () => {
-        const { before, after } = recoverOldData(ctx.state);
+        const { found, before, after } = recoverOldData(ctx.state);
+        const marked = applyLegacy(ctx.state, ctx.course);
         ctx.save();
-        toast(after.xp !== before.xp || after.srs !== before.srs
-          ? `اترجعت: ${fmt.n(after.xp)} نقطة و${fmt.n(after.srs)} كلمة`
-          : 'مفيش بيانات قديمة زيادة على الجهاز ده');
         ctx.render();
+        if (!found) {
+          toast('مفيش أي بيانات من النسخة القديمة على الجهاز ده. المتصفح مش حافظها، ومفيش حاجة اقدر أرجّعها من غيرها.', 7000);
+        } else {
+          toast(`لقيت ${fmt.n(found)} مدخل قديم. بقى عندك ${fmt.n(after.xp)} نقطة، ${fmt.n(after.srs)} كلمة في المراجعة، و${fmt.n(Object.keys(ctx.state.progress.done || {}).length)} مهمة متسجلة.`, 7000);
+        }
       }
     }, ['استرجع بيانات النسخة القديمة'])
   ]));

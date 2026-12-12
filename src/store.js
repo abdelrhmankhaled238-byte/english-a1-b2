@@ -99,6 +99,26 @@ export function migrate(oldProg, oldSrs, oldMis, oldLog, oldReal, now = Date.now
 
 /* Re-run the migration on demand and merge anything the first pass could not see. Safe to
    press more than once: it only adds what is missing. */
+function countOldEntries() {
+  let found = 0;
+  const prog = read(OLD.prog, null);
+  if (prog && typeof prog === 'object') {
+    found += 1;
+    found += Object.keys(prog.d || {}).length;
+    found += (Array.isArray(prog.cov) ? prog.cov.length : 0);
+    found += Object.keys(prog.days || {}).length;
+  }
+  OLD.srs.forEach((key) => {
+    const map = read(key, null);
+    if (map && typeof map === 'object') found += Object.keys(map).length;
+  });
+  const mis = read(OLD.mis, null);
+  if (mis && Array.isArray(mis.e)) found += mis.e.length;
+  const diary = read('b2diary.v1', null);
+  if (Array.isArray(diary)) found += diary.length;
+  return found;
+}
+
 export function recoverOldData(state) {
   const fresh = migrate(
     read(OLD.prog, {}), null, read(OLD.mis, {}), read(OLD.log, {}), read(OLD.real, {})
@@ -131,7 +151,18 @@ export function recoverOldData(state) {
       .filter((c) => c.en);
   }
   state.recoveredAt = Date.now();
-  return { before, after: { xp: state.xp, srs: Object.keys(state.srs).length } };
+  /* an earlier build may have set the one-time flags: a manual recovery must be able to
+     re-run the mapping regardless of what those flags say */
+  state.legacyApplied = false;
+  return {
+    found: countOldEntries(),
+    before,
+    after: {
+      xp: state.xp,
+      srs: Object.keys(state.srs).length,
+      done: Object.keys(state.progress.done || {}).length
+    }
+  };
 }
 
 export function hasOldData() {
