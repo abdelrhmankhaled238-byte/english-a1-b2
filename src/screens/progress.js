@@ -1,5 +1,5 @@
 import { el, fmt, ratio } from '../ui.js';
-import { status, isDue } from '../srs.js';
+import { status, dueCards } from '../srs.js';
 import { streakOf } from './today.js';
 
 export function progressScreen(ctx) {
@@ -7,7 +7,7 @@ export function progressScreen(ctx) {
   const recs = Object.entries(state.srs);
   const mastered = recs.filter(([, r]) => status(r) === 'mastered').length;
   const weak = recs.filter(([, r]) => status(r) === 'weak').length;
-  const due = recs.filter(([, r]) => isDue(r)).length;
+  const due = dueCards(state, ctx.course).length;
   const seen = recs.length;
 
   const days = [];

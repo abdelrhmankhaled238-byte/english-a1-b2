@@ -1,7 +1,7 @@
 /* One session engine for every task type: it owns the step counter, the answer feedback
    and the points, so no screen has to reinvent them. */
 import { el, clear, toast, fmt, icon, ratio, num } from '../ui.js';
-import { grade, newRecord, isDue } from '../srs.js';
+import { grade, newRecord, dueCards } from '../srs.js';
 import { markDone, advanceIfDone, currentDay } from '../plan.js';
 import * as audio from '../audio.js';
 import { listen, score as scoreSpeech, band, supported as micSupported } from '../speech.js';
@@ -63,7 +63,7 @@ export function sessionScreen(ctx, params) {
   if (kind === 'review') {
     /* Review asks him to recognise the word, not to rate his own memory: he sees the English
        word and picks the Arabic meaning, and the schedule is graded from his answer. */
-    const due = Object.entries(ctx.state.srs).filter(([, rec]) => isDue(rec)).map(([id]) => ctx.course.words[id] || (ctx.state.realDeck || {})[id]).filter(Boolean).slice(0, 20);
+    const due = dueCards(ctx.state, ctx.course).map((row) => row.item).slice(0, 20);
     if (!due.length) {
       const today = currentDay(ctx.state, ctx.course);
       const label = today ? `راجع كلمات اليوم ${fmt.n(today.n)}` : 'راجع كلمات النهارده';
@@ -139,7 +139,7 @@ export function sessionScreen(ctx, params) {
 
   if (kind === 'words') {
     const words = kind === 'review'
-      ? Object.entries(ctx.state.srs).filter(([, r]) => isDue(r)).map(([id]) => ctx.course.words[id] || (ctx.state.realDeck || {})[id]).filter(Boolean).slice(0, 20)
+      ? dueCards(ctx.state, ctx.course).map((row) => row.item).slice(0, 20)
       : (day ? day.words.map((id) => ctx.course.words[id]).filter(Boolean) : []);
 
     if (!words.length) {

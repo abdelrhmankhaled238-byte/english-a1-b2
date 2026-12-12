@@ -1,13 +1,13 @@
 import { el, icon } from '../ui.js';
 import { tasksFor, isDone, dayDone, currentDay } from '../plan.js';
-import { isDue } from '../srs.js';
+import { dueCards } from '../srs.js';
 import { fmt } from '../ui.js';
 
 export function todayScreen(ctx) {
   const { state, course } = ctx;
   const day = currentDay(state, course);
   const week = course.weeks[day.week - 1];
-  const due = Object.values(state.srs).filter((r) => isDue(r)).length;
+  const due = dueCards(state, course).length;
   const { done, total } = dayDone(state, day, course);
   const goal = state.goal || 15;
   const xpToday = state.days[new Date().toISOString().slice(0, 10)] || 0;

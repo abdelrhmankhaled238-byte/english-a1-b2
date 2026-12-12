@@ -99,12 +99,15 @@ export function storiesScreen(ctx, params) {
         ...(item.listen || []).map((line) => el('p', { class: 'card-sub', text: line }))
       ]));
       (item.repeat || []).forEach((phrase) => {
-        const canPlay = !!audio.clipFor(phrase, voice(ctx));
+        /* the shipped recordings are the course's own words and sentences; a song phrase is
+           not in them, so it plays in the device voice and says so instead of looking broken */
+        const shipped = !!audio.clipFor(phrase, voice(ctx));
         box.appendChild(el('div', { class: 'card row-between' }, [
           el('p', { dir: 'ltr', style: 'font-weight:600', text: phrase }),
-          canPlay
-            ? el('button', { class: 'btn', onclick: () => audio.play(phrase, { voice: voice(ctx) }) }, [icon('speaker'), ' اسمع'])
-            : el('span', { class: 'pill', text: 'مش متسجلة' })
+          el('button', { class: 'btn', onclick: () => audio.play(phrase, { voice: voice(ctx) }) }, [
+            icon('speaker'),
+            shipped ? ' اسمع' : ' اسمع (صوت الجهاز)'
+          ])
         ]));
       });
       if (item.tip) box.appendChild(el('div', { class: 'card' }, [el('p', { class: 'card-sub', text: item.tip })]));

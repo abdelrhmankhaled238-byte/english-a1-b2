@@ -1,10 +1,10 @@
 import { el, fmt } from '../ui.js';
-import { isDue, status } from '../srs.js';
+import { dueCards, status } from '../srs.js';
 import { currentDay } from '../plan.js';
 
 export function drillScreen(ctx) {
   const { state, course } = ctx;
-  const due = Object.values(state.srs).filter((r) => isDue(r)).length;
+  const due = dueCards(state, course).length;
   const day = currentDay(state, course) && currentDay(state, course).words.length
     ? currentDay(state, course)
     : (course.days.find((d) => d.words.length) || course.days[0]);

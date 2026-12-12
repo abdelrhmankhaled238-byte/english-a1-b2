@@ -36,3 +36,15 @@ export function status(rec, now = Date.now()) {
 export function isDue(rec, now = Date.now()) {
   return !!rec && rec.d <= todayNumber(now);
 }
+
+/* Due cards that actually exist in the course or the real-English deck. A legacy key that
+   matches no word ("1.0" with d 999999 in his old data) counts as due in storage but can
+   never be shown, so every screen that counts or lists due cards uses this one function. */
+export function dueCards(state, course, now = Date.now()) {
+  const words = (course && course.words) || {};
+  const deck = (state && state.realDeck) || {};
+  return Object.entries((state && state.srs) || {})
+    .filter(([, rec]) => isDue(rec, now))
+    .map(([id]) => ({ id, item: words[id] || deck[id] || null, rec: state.srs[id] }))
+    .filter((row) => row.item);
+}
