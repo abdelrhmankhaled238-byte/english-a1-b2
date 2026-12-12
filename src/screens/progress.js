@@ -2,6 +2,7 @@ import { el, fmt, ratio } from '../ui.js';
 import { status, dueCards } from '../srs.js';
 import { streakOf } from './today.js';
 import { skillStats, lastDays } from '../stats.js';
+import { bestStreak } from '../milestones.js';
 
 export function progressScreen(ctx) {
   const { state, course } = ctx;
@@ -28,7 +29,20 @@ export function progressScreen(ctx) {
   host.appendChild(el('div', { class: 'stat-grid' }, [
     el('div', { class: 'stat' }, [el('b', { text: fmt.n(streakOf(state.days)) }), el('small', { text: 'ستريك' })]),
     el('div', { class: 'stat' }, [el('b', { text: fmt.n(state.xp) }), el('small', { text: 'نقطة' })]),
-    el('div', { class: 'stat' }, [el('b', { text: fmt.n(seen) }), el('small', { text: 'كلمة دخلت جدولك' })])
+    el('div', { class: 'stat' }, [el('b', { text: fmt.n(seen) }), el('small', { text: 'كلمة دخلت جدولك' })]),
+    el('div', { class: 'stat' }, [el('b', { text: fmt.n(bestStreak(state)) }), el('small', { text: 'أطول ستريك' })])
+  ]));
+
+  host.appendChild(el('button', {
+    class: 'card row-between',
+    style: 'text-align:right; width:100%',
+    onclick: () => ctx.go('#/milestones')
+  }, [
+    el('div', { class: 'stack' }, [
+      el('p', { class: 'card-title', text: 'اللي وصلت ليه' }),
+      el('p', { class: 'card-sub', text: 'القدرات والإنجازات، وكل واحدة ناقصة إيه' })
+    ]),
+    el('span', { class: 'pill', text: 'افتح' })
   ]));
 
   host.appendChild(el('div', { class: 'card stack' }, [

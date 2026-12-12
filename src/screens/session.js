@@ -403,6 +403,7 @@ export function sessionScreen(ctx, params) {
               }
               recordAnswer(ctx.state, m.kind === 'grammar' ? 'grammar' : 'vocab', true);
               logDay(ctx.state, { m: 1 });
+              ctx.state.fixedMistakes = (Number(ctx.state.fixedMistakes) || 0) + 1;
               ctx.save();
             }
             body.appendChild(el('p', { class: ok ? 'pill good' : 'pill', text: ok ? 'صح، خرجت من البنك' : `لسه غلط. الصح: ${answer}` }));
