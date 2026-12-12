@@ -1,5 +1,5 @@
 /* Offline support for the English A1-B2 app (GitHub Pages). v2 */
-const VERSION = 'v2f-2026-12-08';
+const VERSION = 'v2g-2026-12-12';
 const CACHE = 'a1b2-' + VERSION;
 const AUDIO = 'a1b2-audio-v1';
 const BASE = '/english-a1-b2/';
@@ -8,6 +8,8 @@ const PRECACHE = [
   BASE + 'index.html',
   BASE + 'assets/index-DaDQvUhr.js',
   BASE + 'assets/index-Vybz4NmZ.css',
+  BASE + 'patch.css',
+  BASE + 'patch.js',
   BASE + 'manifest.json',
   BASE + 'icon-192.png',
   BASE + 'icon-512.png',

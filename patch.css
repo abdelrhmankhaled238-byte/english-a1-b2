@@ -1,0 +1,38 @@
+/* Professional pass, 12 Dec 2026: header, navigation, touch targets, type floor. */
+.en-app .file-header { padding: 0 0 8px; }
+.en-app .file-title { font-size: 18px; line-height: 1.35; margin: 0; letter-spacing: 0; }
+.en-app .file-intro { font-size: 13px; line-height: 1.55; margin: 4px 0 0; }
+.en-app:has(.file-nav button.on:not(:first-child)) .file-intro { display: none; }
+.en-app:has(.file-nav button.on:not(:first-child)) .file-header { padding: 0 0 6px; }
+
+.en-app .file-nav {
+    position: sticky; top: 0; z-index: 30;
+    display: flex; flex-wrap: nowrap; gap: 4px;
+    margin: 0 0 12px; padding: 6px 0;
+    background: var(--ds-page);
+    border-bottom: 1px solid var(--ds-hairline);
+    overflow-x: auto; scrollbar-width: none;
+}
+.en-app .file-nav::-webkit-scrollbar { display: none; }
+.en-app .file-nav button {
+    flex: 1 0 auto; min-width: 44px; min-height: 44px;
+    padding: 11px 10px; border: 0; border-radius: 12px;
+    background: transparent; color: var(--ds-ink-2);
+    font-size: 15px; font-weight: 600; line-height: 1;
+}
+.en-app .file-nav button.on { background: var(--ds-teal-wash); color: var(--ds-ink); }
+
+/* the same reassurance already sits in settings, it does not need to follow him everywhere */
+.en-app .file-closing { display: none; }
+
+/* type floor: nothing below 13px, body text at 14px */
+.en-app .en-sub, .en-app .en-top-s, .en-app .en-box-s, .en-app .en-task-n,
+.en-app .en-week-s, .en-app .en-wa, .en-app .en-step-n, .en-app .en-meter-v,
+.en-app .en-check-line, .en-app .en-task-b small, .en-app .en-card small { font-size: 13px; }
+.en-app .en-stat-l, .en-app .en-badge b, .en-app .en-tag, .en-app .en-lv,
+.en-app .en-badge small, .en-app .en-day small { font-size: 12.5px; }
+
+/* every tappable row keeps a 44px minimum */
+.en-app .en-task { min-height: 44px; }
+.en-app .en-opt, .en-app .en-tile { min-height: 44px; }
+.en-app button[disabled] { opacity: .45; }
