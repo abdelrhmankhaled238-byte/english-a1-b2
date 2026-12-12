@@ -68,7 +68,12 @@
         for (var i = 0; i < all.length; i++) {
             var b = all[i], t = (b.textContent || '').trim();
             if (t !== 'عارفها' && t !== 'لسه مش حافظها') { continue; }
-            if (!b.disabled || b.dataset.patchArmed) { continue; }
+            if (b.dataset.patchArmed) {
+                /* the app re-disables them on every new card, which leaves the list stuck
+                   after the first word: keep them live, the handler reveals and answers */
+                if (b.disabled) { b.disabled = false; }
+                continue;
+            }
             b.dataset.patchArmed = '1';
             b.disabled = false;
             b.addEventListener('click', function (ev) {
@@ -129,35 +134,37 @@
         return t;
     }
 
-    function posStore() {
-        var p = { day: '', n: 0 };
-        try { p = JSON.parse(sessionStorage.getItem(POS_KEY)) || p; } catch (e) {}
-        return p;
+    function wordsSeen(day, word) {
+        var st = { day: '', words: [] };
+        try { st = JSON.parse(sessionStorage.getItem(POS_KEY)) || st; } catch (e) {}
+        if (st.day !== day || !st.words) { st = { day: day, words: [] }; }
+        if (word && st.words[st.words.length - 1] !== word) { st.words.push(word); }
+        try { sessionStorage.setItem(POS_KEY, JSON.stringify(st)); } catch (e) {}
+        return st.words.length;
     }
 
     function progress() {
         var t = totals();
-        var title = (document.querySelector('.en-top-t') || {}).textContent || '';
-        title = title.trim();
-        var label = '', cur = 0, tot = 0;
+        var title = ((document.querySelector('.en-top-t') || {}).textContent || '').trim();
+        var label = '', cur = 0, tot = 0, host = null;
 
         if (/كلمات اليوم/.test(title) && document.querySelector('.en-card')) {
-            var p = posStore();
-            if (p.day !== t.day) { p = { day: t.day, n: 0 }; }
-            cur = Math.min(t.words || 0, p.n + 1); tot = t.words;
-            if (!tot) { return; }
+            var w = document.querySelector('.en-big');
+            if (!t.words || !w) { return; }
+            tot = t.words;
+            cur = Math.min(tot, wordsSeen(t.day, (w.textContent || '').trim()));
+            host = document.querySelector('.en-card');
             label = 'كلمة ' + cur + ' من ' + tot;
         } else {
             var fill = document.querySelector('.en-bar-fill');
-            if (!fill || !document.querySelector('.en-q')) { return; }
+            host = document.querySelector('.en-q');
+            if (!fill || !host || !t.qs) { return; }
             var pct = parseFloat((fill.style.width || '0').replace('%', '')) || 0;
-            if (!t.qs) { return; }
             tot = t.qs;
             cur = Math.min(tot, Math.max(1, Math.round(pct / 100 * tot) + 1));
             label = 'سؤال ' + cur + ' من ' + tot;
         }
 
-        var host = document.querySelector('.en-q') || document.querySelector('.en-card');
         if (!host || !host.parentNode) { return; }
         var el = document.querySelector('.patch-prog');
         if (!el) {
@@ -167,19 +174,6 @@
         }
         if (el.textContent !== label) { el.textContent = label; }
     }
-
-    /* count the words he has actually rated, so the counter moves with him */
-    document.addEventListener('click', function (ev) {
-        var b = ev.target && ev.target.closest ? ev.target.closest('button') : null;
-        if (!b) { return; }
-        var t = (b.textContent || '').trim();
-        if (t !== 'عارفها' && t !== 'لسه مش حافظها') { return; }
-        var t2 = totals(), p = posStore();
-        if (p.day !== t2.day) { p = { day: t2.day, n: 0 }; }
-        p.n = p.n + 1;
-        try { sessionStorage.setItem(POS_KEY, JSON.stringify(p)); } catch (e) {}
-        setTimeout(progress, 260);
-    }, true);
 
     /* ================= دفتر جملّي ================= */
     var NB = 'b2nb.v1';

@@ -104,3 +104,13 @@
 .patch-nb-item small { display: block; margin-top: 4px; font-size: 12.5px; color: var(--ds-ink-2, #6b6560); }
 .patch-nb-del { min-width: 40px; min-height: 40px; border: 0; background: transparent; color: var(--ds-ink-2, #6b6560); font-size: 16px; }
 .patch-nb-empty { font-size: 14px; line-height: 1.6; color: var(--ds-ink-2, #6b6560); }
+
+/* a task screen does not need the app's intro paragraph again */
+.en-app:has(.en-top) .file-intro { display: none; }
+.en-app:has(.en-top) .file-header { padding: 0 0 4px; }
+
+/* keep the last card clear of the notebook button */
+.en-app { padding-bottom: 78px; }
+
+/* a rating button we keep live must not look dimmed */
+.en-app button[data-patch-armed] { opacity: 1; }
