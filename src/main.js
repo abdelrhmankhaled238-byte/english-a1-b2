@@ -23,6 +23,7 @@ import { checkpointScreen } from './screens/checkpoints.js';
 import { extraHub, scenarioScreen, missionScreen } from './screens/scenarios.js';
 import { milestonesScreen } from './screens/milestones.js';
 import { clozeScreen, matchScreen, builderScreen } from './screens/drills.js';
+import { lessonsScreen } from './screens/lessons.js';
 
 const TABS = [
   { id: 'today', svg: "<svg viewBox='0 0 24 24' width='20' height='20' fill='none' stroke='currentColor' stroke-width='1.8' stroke-linecap='round'><circle cx='12' cy='12' r='4'/><path d='M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M19 5l-1.5 1.5M6.5 17.5L5 19'/></svg>", label: 'النهارده', icon: '☀️', route: '#/today' },
@@ -82,6 +83,7 @@ function screenFor({ head, rest }) {
     case 'cloze': return clozeScreen(ctx);
     case 'match': return matchScreen(ctx);
     case 'builder': return builderScreen(ctx);
+    case 'lessons': return lessonsScreen(ctx);
     default: return todayScreen(ctx);
   }
 }
@@ -95,6 +97,7 @@ function tabFor(head) {
   if (['scenarios', 'missions', 'scenario', 'mission'].includes(head)) return 'learn';
   if (head === 'milestones') return 'progress';
   if (['cloze', 'match', 'builder'].includes(head)) return 'drill';
+  if (head === 'lessons') return 'learn';
   return TABS.some((t) => t.id === head) ? head : 'today';
 }
 

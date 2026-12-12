@@ -1,7 +1,26 @@
-import { el, fmt, icon, ratio, num } from '../ui.js';
+import { el, fmt, icon, ratio, num, toast } from '../ui.js';
 import { bestOf } from './weektests.js';
 import { CHECKPOINT_WEEKS, checkpointBest } from './checkpoints.js';
-import { tasksFor, isDone, dayDone, wordsInSchedule } from '../plan.js';
+import { tasksFor, isDone, dayDone, wordsInSchedule, currentDay } from '../plan.js';
+
+/* A week opens when he has finished three of the previous week's days, or scored 80 on its
+   test. The reason is shown, never just a lock. */
+export function weekState(state, course, n) {
+  if (n <= 1) return { open: true, reason: '' };
+  const prev = course.weeks[n - 2];
+  if (!prev) return { open: true, reason: '' };
+  const doneDays = prev.days.filter((day) => {
+    const { done, total } = dayDone(state, day, course);
+    return total > 0 && done === total;
+  }).length;
+  const best = bestOf(state, prev.n);
+  if (doneDays >= 3) return { open: true, reason: '' };
+  if (best !== null && best >= 80) return { open: true, reason: '' };
+  return {
+    open: false,
+    reason: `مقفول لحد ما تخلص ٣ أيام من الأسبوع ${fmt.n(prev.n)} (خلصت ${fmt.n(doneDays)})، أو تجيب ٨٠٪ في اختباره.`
+  };
+}
 
 export function learnScreen(ctx, params) {
   const weekNo = params && params[0] ? Number(params[0]) : null;
@@ -17,20 +36,25 @@ export function learnScreen(ctx, params) {
     el('p', { class: 'card-title', text: 'مش كتاب بس' }),
     el('p', { class: 'card-sub', text: 'محادثات مكتوبة تعرف ترد فيها، ومهام تعملها في حياتك.' }),
     el('button', { class: 'btn btn-block', onclick: () => ctx.go('#/scenarios') }, ['محادثات مكتوبة (4)']),
-    el('button', { class: 'btn btn-block', onclick: () => ctx.go('#/missions') }, ['مهام واقعية (6)'])
+    el('button', { class: 'btn btn-block', onclick: () => ctx.go('#/missions') }, ['مهام واقعية (6)']),
+    el('button', { class: 'btn btn-block', onclick: () => ctx.go('#/lessons') }, ['كل الدروس'])
   ]));
 
   ctx.course.weeks.forEach((week) => {
     const done = week.days.reduce((sum, day) => sum + dayDone(ctx.state, day, ctx.course).done, 0);
     const total = week.days.reduce((sum, day) => sum + tasksFor(day, ctx.course).length, 0);
-    host.appendChild(el('button', { class: 'card card-tight', style: 'text-align:right; width:100%', onclick: () => ctx.go(`#/learn/${week.n}`) }, [
+    const lock = weekState(ctx.state, ctx.course, week.n);
+    host.appendChild(el('button', { class: 'card card-tight', style: 'text-align:right; width:100%', onclick: () => (lock.open ? ctx.go(`#/learn/${week.n}`) : toast(lock.reason, 6000)) }, [
       el('div', { class: 'row-between' }, [
         el('div', { class: 'stack' }, [
           el('p', { class: 'card-title', text: `الأسبوع ${fmt.n(week.n)} · ${week.title}` }),
           el('p', { class: 'card-sub', text: week.theme }),
-          el('p', { class: 'card-sub', text: wordsInSchedule(ctx.state, ctx.course, week) ? `${fmt.n(wordsInSchedule(ctx.state, ctx.course, week))} كلمة من الأسبوع ده في جدول مراجعتك` : 'لسه مفيش كلمات من الأسبوع ده في المراجعة' })
+          el('p', { class: 'card-sub', text: wordsInSchedule(ctx.state, ctx.course, week) ? `${fmt.n(wordsInSchedule(ctx.state, ctx.course, week))} كلمة من الأسبوع ده في جدول مراجعتك` : 'لسه مفيش كلمات من الأسبوع ده في المراجعة' }),
+          lock.open ? null : el('p', { class: 'card-sub', text: lock.reason })
         ]),
-        el('span', { class: 'pill' + (done === total ? ' good' : '') }, [ratio(done, total)])
+        lock.open
+          ? el('span', { class: 'pill' + (done === total ? ' good' : '') }, [ratio(done, total)])
+          : el('span', { class: 'pill', text: 'مقفول' })
       ]),
       el('div', { class: 'meter', style: 'margin-top: var(--s3)' }, [el('i', { style: `width: ${fmt.pct(done, total)}%` })])
     ]));
@@ -45,17 +69,27 @@ function dayList(ctx, week) {
     el('p', { class: 'screen-title', text: `الأسبوع ${fmt.n(week.n)}` }),
     el('p', { class: 'screen-sub', text: week.title })
   ]));
+  const lock = weekState(ctx.state, ctx.course, week.n);
+  if (!lock.open) {
+    host.appendChild(el('div', { class: 'card stack' }, [
+      el('p', { class: 'card-title', text: 'الأسبوع ده لسه مقفول' }),
+      el('p', { class: 'card-sub', text: lock.reason }),
+      el('button', { class: 'btn btn-primary btn-block', onclick: () => ctx.go(`#/learn/${week.n - 1}`) }, [`افتح الأسبوع ${fmt.n(week.n - 1)}`])
+    ]));
+    return host;
+  }
+  const here = currentDay(ctx.state, ctx.course);
   week.days.forEach((day) => {
     const { done, total } = dayDone(ctx.state, day, ctx.course);
     const words = day.words.map((id) => ctx.course.words[id]).filter(Boolean);
     host.appendChild(el('button', {
-      class: 'card card-tight',
+      class: 'card card-tight' + (here && here.global === day.global ? ' card-on' : ''),
       style: 'text-align:right; width:100%',
       onclick: () => ctx.go(`#/day/w${day.week}d${day.n}`)
     }, [
       el('div', { class: 'row-between' }, [
         el('div', { class: 'stack' }, [
-          el('p', { class: 'card-title', text: `اليوم ${fmt.n(day.global)}` }),
+          el('p', { class: 'card-title', text: `اليوم ${fmt.n(day.global)}${here && here.global === day.global ? ' · إنت هنا' : ''}` }),
           el('p', { class: 'card-sub', text: `${words.map((w) => w.en).slice(0, 4).join(' · ')}${words.length > 4 ? ' …' : ''}` })
         ]),
         el('span', { class: 'pill' + (done === total ? ' good' : '') }, [num(done), ' من ', num(total)])
