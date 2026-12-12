@@ -167,7 +167,12 @@ Ordered by the audit's severity, not by ease:
       answers behave; the four rubric criteria and what they cannot judge; the weekly test's four
       produced items and the 80% unlock; the spaced-repetition rules; and an explicit list of what
       the app does not claim (no level, no proficiency estimate, no score from speech).
-- [ ] `docs/ADAPTIVE_LEARNING_DESIGN.md`, `docs/CONTENT_QUALITY_STANDARD.md` — not yet written.
+- [x] `docs/ADAPTIVE_LEARNING_DESIGN.md` written and checked against the code: what adapts (review
+      history, per-skill accuracy, mistake bank, objective outcomes, onboarding minutes and weak
+      skill), how the day's plan is cut by priority and reordered, the hint ladder and the second
+      question bank, and an explicit list of what does not adapt on purpose (syllabus order,
+      difficulty inside a unit, nothing decided by a model at runtime).
+- [ ] `docs/CONTENT_QUALITY_STANDARD.md` — not yet written.
 
 ---
 
