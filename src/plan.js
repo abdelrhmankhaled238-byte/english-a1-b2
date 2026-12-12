@@ -21,6 +21,10 @@ export function tasksFor(day, course, onb) {
   }
   list.push({ id: 'listen', kind: 'listen', title: 'استماع وإملاء', sub: `${Math.min(4, words.length)} جمل تسمعها وتكتبها` });
   list.push({ id: 'speak', kind: 'speak', title: 'نطق وكلام', sub: 'اسمع وقول بصوت عالي' });
+  /* the old course closed every week with a review day; the last day of the week is that day */
+  if (day.n === 7) {
+    list.push({ id: 'weekreview', kind: 'weekreview', title: 'مراجعة الأسبوع', sub: 'كلمات الأسبوع كلها، وبعدها اختبار الأسبوع' });
+  }
 
   if (!onb || typeof onb !== 'object') return list;
 

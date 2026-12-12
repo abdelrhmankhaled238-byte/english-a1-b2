@@ -1,4 +1,5 @@
 import { el, fmt, icon, ratio, num } from '../ui.js';
+import { bestOf } from './weektests.js';
 import { tasksFor, isDone, dayDone, wordsInSchedule } from '../plan.js';
 
 export function learnScreen(ctx, params) {
@@ -53,6 +54,21 @@ function dayList(ctx, week) {
       ])
     ]));
   });
+  /* the week closes with its own test, and the row carries the best score he has */
+  const best = bestOf(ctx.state, week.n);
+  host.appendChild(el('button', {
+    class: 'card card-tight',
+    style: 'text-align:right; width:100%',
+    onclick: () => ctx.go(`#/weektest/${week.n}`)
+  }, [
+    el('div', { class: 'row-between' }, [
+      el('div', { class: 'stack' }, [
+        el('p', { class: 'card-title', text: 'اختبار الأسبوع' }),
+        el('p', { class: 'card-sub', text: best === null ? '20 سؤال من كلمات الأسبوع ودروسه' : 'أحسن نتيجة ليك في الأسبوع ده' })
+      ]),
+      el('span', { class: 'pill' + (best !== null && best >= 70 ? ' good' : ''), text: best === null ? 'لسه' : `${fmt.n(best)}٪` })
+    ])
+  ]));
   return host;
 }
 

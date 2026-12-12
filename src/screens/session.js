@@ -325,6 +325,67 @@ export function sessionScreen(ctx, params) {
     return host;
   }
 
+  if (kind === 'weekreview') {
+    /* the week's own words, recognition only, then a pointer to the week test */
+    const week = day ? ctx.course.weeks[day.week - 1] : null;
+    const weekWords = week ? week.words.map((id) => ctx.course.words[id]).filter((w) => w && w.ar) : [];
+    if (!weekWords.length) {
+      clear(host);
+      host.appendChild(back);
+      host.appendChild(el('div', { class: 'card stack' }, [
+        el('p', { class: 'card-title', text: 'مفيش كلمات في الأسبوع ده' }),
+        el('button', { class: 'btn btn-primary btn-block', onclick: () => ctx.go('#/drill') }, ['→ اتمرن'])
+      ]));
+      return host;
+    }
+    const list = weekWords.slice(0, 12);
+    let i = 0;
+    let hits = 0;
+    const body = el('div', { class: 'stack' });
+    function showWeek() {
+      if (i >= list.length) {
+        const pct = Math.round((hits / list.length) * 100);
+        clear(body);
+        body.appendChild(el('div', { class: 'card stack' }, [
+          el('p', { class: 'card-title', text: 'خلصت مراجعة الأسبوع' }),
+          el('p', { class: 'card-sub', text: `عرفت ${fmt.n(hits)} من ${fmt.n(list.length)}. ${pct >= 70 ? 'جاهز لاختبار الأسبوع.' : 'راجع شوية كمان قبل الاختبار.'}` }),
+          el('button', { class: 'btn btn-primary btn-block', onclick: () => ctx.go(`#/weektest/${day.week}`) }, ['اختبار الأسبوع']),
+          el('button', { class: 'btn btn-block', onclick: () => finish('weekreview', 8) }, ['خلص المهمة'])
+        ]));
+        return;
+      }
+      const w = list[i];
+      frame('مراجعة الأسبوع');
+      setProgress(i, list.length);
+      clear(body);
+      body.appendChild(el('p', { class: 'card-title', text: w.ar }));
+      const grid = el('div', { class: 'answer-grid', style: 'margin-top: var(--s3)' });
+      const others = shuffle(weekWords.filter((o) => o.id !== w.id)).slice(0, 2).map((o) => o.en);
+      let done = false;
+      shuffle([w.en, ...others]).forEach((option) => {
+        grid.appendChild(el('button', {
+          class: 'answer',
+          onclick: (e) => {
+            if (done) return;
+            done = true;
+            const ok = option === w.en;
+            if (ok) hits += 1;
+            e.currentTarget.classList.add(ok ? 'ok' : 'no');
+            if (!ok) [...grid.children].forEach((b) => { if (b.textContent === w.en) b.classList.add('ok'); });
+            const rec = ctx.state.srs[w.id] || newRecord();
+            ctx.state.srs[w.id] = grade(rec, ok ? 'good' : 'again');
+            setTimeout(() => { i += 1; showWeek(); }, ok ? 450 : 900);
+          }
+        }, [option]));
+      });
+      body.appendChild(grid);
+      body.appendChild(el('button', { class: 'btn btn-ghost btn-block', onclick: () => { i += 1; showWeek(); } }, ['تخطي']));
+    }
+    showWeek();
+    host.appendChild(body);
+    return host;
+  }
+
   if (kind === 'listen') {
     const words = day ? day.words.map((id) => ctx.course.words[id]).filter(Boolean).slice(0, 4) : [];
     let i = 0;
