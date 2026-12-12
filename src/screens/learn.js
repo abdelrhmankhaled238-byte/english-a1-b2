@@ -13,6 +13,13 @@ export function learnScreen(ctx, params) {
     el('p', { class: 'screen-sub', text: `${fmt.n(ctx.course.weekCount)} أسبوع · ${fmt.n(ctx.course.wordCount)} كلمة · ${fmt.n(Object.keys(ctx.course.lessons).length)} درس` })
   ]));
 
+  host.appendChild(el('div', { class: 'card stack' }, [
+    el('p', { class: 'card-title', text: 'مش كتاب بس' }),
+    el('p', { class: 'card-sub', text: 'محادثات مكتوبة تعرف ترد فيها، ومهام تعملها في حياتك.' }),
+    el('button', { class: 'btn btn-block', onclick: () => ctx.go('#/scenarios') }, ['محادثات مكتوبة (4)']),
+    el('button', { class: 'btn btn-block', onclick: () => ctx.go('#/missions') }, ['مهام واقعية (6)'])
+  ]));
+
   ctx.course.weeks.forEach((week) => {
     const done = week.days.reduce((sum, day) => sum + dayDone(ctx.state, day, ctx.course).done, 0);
     const total = week.days.reduce((sum, day) => sum + tasksFor(day, ctx.course).length, 0);
