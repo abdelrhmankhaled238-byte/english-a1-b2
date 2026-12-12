@@ -48,7 +48,7 @@ function dayList(ctx, week) {
           el('p', { class: 'card-title', text: `اليوم ${fmt.n(day.global)}` }),
           el('p', { class: 'card-sub', text: `${words.map((w) => w.en).slice(0, 4).join(' · ')}${words.length > 4 ? ' …' : ''}` })
         ]),
-        el('span', { class: 'pill' + (done === total ? ' good' : ''), text: `${fmt.n(done)} / ${fmt.n(total)}` })
+        el('span', { class: 'pill' + (done === total ? ' good' : ''), text: `${fmt.n(done)} من ${fmt.n(total)}` })
       ])
     ]));
   });

@@ -145,4 +145,4 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .section-h { display: flex; align-items: baseline; justify-content: space-between; gap: var(--s2); }
 .section-h h2 { font-size: var(--fs-h); font-weight: 700; }
 .section-h button { border: 0; background: none; color: var(--accent); font-size: var(--fs-small); font-weight: 700; }
-is-hidden{display:none}
+.is-hidden { display: none; }
