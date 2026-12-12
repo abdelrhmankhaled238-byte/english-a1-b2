@@ -43,6 +43,14 @@ export function drillScreen(ctx) {
   ]));
 
   host.appendChild(el('div', { class: 'card stack' }, [
+    el('p', { class: 'card-title', text: 'قراءة وكتابة وترتيب' }),
+    el('p', { class: 'card-sub', text: 'نص الأسبوع وأسئلته، مهمة كتابة بنموذج، وترتيب جمل من كلماتك.' }),
+    el('button', { class: 'btn btn-block', onclick: () => ctx.go(`#/reading/w${day.week}`) }, ['قراءة النص']),
+    el('button', { class: 'btn btn-block', onclick: () => ctx.go(`#/writing/w${day.week}`) }, ['مهمة كتابة']),
+    el('button', { class: 'btn btn-block', onclick: () => ctx.go(`#/order/w${day.week}`) }, ['رتّب الجملة'])
+  ]));
+
+  host.appendChild(el('div', { class: 'card stack' }, [
     el('p', { class: 'card-title', text: 'ترنيمة الأسبوع' }),
     el('p', { class: 'card-sub', text: 'كلمات الأسبوع على إيقاع، تقولها معاها وتثبت من غير مجهود.' }),
     el('button', { class: 'btn btn-block', onclick: () => ctx.go(`#/chant/w${day.week}`) }, ['افتح الترنيمة'])

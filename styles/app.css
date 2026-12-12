@@ -159,3 +159,6 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .chant-chip small { display: block; color: var(--ink-2); font-size: var(--fs-micro); }
 .chant-chip.on { background: var(--accent); transform: translateY(-4px) scale(1.04); }
 .chant-chip.on b, .chant-chip.on small { color: var(--accent-ink); }
+
+/* reading */
+.reading-text { font-size: var(--fs-body); line-height: 1.8; }
