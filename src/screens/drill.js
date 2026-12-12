@@ -20,19 +20,19 @@ export function drillScreen(ctx) {
     el('p', { class: 'screen-sub', text: 'المراجعة والتمارين اللي مش مربوطة بيوم معيّن.' })
   ]));
 
-  host.appendChild(el('div', { class: 'card stack' }, [
+  host.appendChild(el('button', {
+    class: 'card stack',
+    style: 'text-align:right; width:100%',
+    onclick: () => ctx.go('#/session/review')
+  }, [
     el('div', { class: 'row-between' }, [
       el('div', { class: 'stack' }, [
         el('p', { class: 'card-title', text: 'مراجعة الكلمات' }),
-        el('p', { class: 'card-sub', text: due ? `${fmt.n(due)} كلمة وصل معادها` : 'مفيش كلمة مستنية دلوقتي' })
+        el('p', { class: 'card-sub', text: due ? `${fmt.n(due)} كلمة وصل معادها` : 'مفيش كلمة مستنية دلوقتي — تقدر تراجع كلمات النهارده' })
       ]),
       el('span', { class: 'pill' + (due ? ' good' : ''), text: fmt.n(due) })
     ]),
-    el('button', {
-      class: 'btn btn-primary btn-block',
-      disabled: !due,
-      onclick: () => ctx.go('#/session/review')
-    }, [due ? 'ابدأ المراجعة' : 'مفيش كلمات مستنية — كمّل مهام النهارده'])
+    el('span', { class: 'btn btn-primary btn-block', text: due ? 'ابدأ المراجعة' : 'افتح المراجعة' })
   ]));
 
   host.appendChild(el('div', { class: 'card stack' }, [

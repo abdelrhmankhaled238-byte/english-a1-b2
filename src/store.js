@@ -74,7 +74,10 @@ export function migrate(oldProg, oldSrs, oldMis, oldLog, oldReal, now = Date.now
     for (const id of Object.keys(map)) {
       const r = map[id];
       if (!r || typeof r !== 'object') continue;
-      const dueAt = oldDueToDate(r.d);
+      let dueAt = oldDueToDate(r.d);
+      /* the old app wrote 999999 as a "never scheduled" marker; left alone that word never
+         comes due again, so anything absurdly far out is treated as due now */
+      if (!isFinite(dueAt) || dueAt > now + 365 * 86400000) dueAt = now;
       const prev = srs[id];
       if (prev && prev.dueAt > dueAt) continue; /* the newest schedule wins */
       /* the scheduler's own field names, so a migrated word is a normal word */
@@ -174,10 +177,30 @@ function isEmpty(state) {
     && !Object.keys(state.progress?.done || {}).length);
 }
 
+/* Repairs a state already on the device: the same never-due clamp, applied on every boot. */
+export function repairSrs(state, now = Date.now()) {
+  const srs = state && state.srs;
+  if (!srs || typeof srs !== 'object') return 0;
+  const limit = Math.floor((now + 365 * 86400000) / 86400000);
+  let fixed = 0;
+  Object.keys(srs).forEach((id) => {
+    const rec = srs[id];
+    if (!rec || typeof rec !== 'object') return;
+    if (!isFinite(Number(rec.d)) || Number(rec.d) > limit) {
+      rec.d = Math.floor(now / 86400000);
+      fixed += 1;
+    }
+  });
+  return fixed;
+}
+
 export function load() {
   const saved = read(STATE_KEY, null);
   /* a blank state written before the old data was seen must not block the migration */
-  if (saved && saved.v === 1 && !(isEmpty(saved) && hasOldData())) return saved;
+  if (saved && saved.v === 1 && !(isEmpty(saved) && hasOldData())) {
+    if (repairSrs(saved)) save(saved);
+    return saved;
+  }
   if (hasOldData()) {
     const migrated = migrate(
       read(OLD.prog, {}), null, read(OLD.mis, {}), read(OLD.log, {}), read(OLD.real, {})

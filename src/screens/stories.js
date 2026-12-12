@@ -13,6 +13,24 @@ async function load() {
 
 const voice = (ctx) => ctx.state.voice || 'f';
 
+/* A story has English lines; a scene has where/what; a song has an artist. One row per item
+   must say something real, not a lone ellipsis. */
+function subtitle(item, kind) {
+  const cut = (t, n = 80) => String(t || '').slice(0, n);
+  if (kind === 'scenes') return cut(item.where || item.what || item.why);
+  if (kind === 'songs') return cut([item.artist, item.year].filter(Boolean).join(' · ') || item.tip);
+  return (item.en && item.en[0] ? cut(item.en[0], 70) : '') + '…';
+}
+
+function lineCard(text, ar, onSpeak) {
+  const row = el('div', { class: 'card stack', style: 'gap: var(--s2)' }, [
+    el('p', { dir: 'ltr', style: 'font-size: var(--fs-body)', text })
+  ]);
+  if (ar) row.appendChild(el('p', { class: 'card-sub', text: ar }));
+  if (onSpeak) row.appendChild(el('button', { class: 'btn btn-ghost', style: 'justify-content:flex-start', onclick: onSpeak }, [icon('speaker'), ' اسمع']));
+  return row;
+}
+
 export function storiesScreen(ctx, params) {
   const host = el('div', { class: 'stack' });
   const kind = (params && params[0]) || 'stories';
@@ -35,7 +53,7 @@ export function storiesScreen(ctx, params) {
         el('div', { class: 'row-between' }, [
           el('div', { class: 'stack' }, [
             el('p', { class: 'card-title', text: item.title }),
-            el('p', { class: 'card-sub', text: (item.en && item.en[0] ? String(item.en[0]).slice(0, 70) : '') + '…' })
+            el('p', { class: 'card-sub', text: subtitle(item, kind) })
           ]),
           el('span', { class: 'pill', text: item.level || '' })
         ])
@@ -56,6 +74,43 @@ export function storiesScreen(ctx, params) {
     }
     box.appendChild(el('p', { class: 'screen-title', text: item.title }));
     box.appendChild(el('p', { class: 'screen-sub', text: item.level || '' }));
+
+    if (kind2 === 'scenes') {
+      const facts = [
+        ['المكان', item.where],
+        ['إيه اللي تعمله', item.what],
+        ['ليه مفيد', item.why]
+      ].filter(([, v]) => v);
+      facts.forEach(([label, value]) => {
+        box.appendChild(el('div', { class: 'card stack', style: 'gap: var(--s2)' }, [
+          el('p', { class: 'card-sub', text: label }),
+          el('p', { style: 'font-size: var(--fs-body)', text: value })
+        ]));
+      });
+      (item.listen || []).forEach((line) => box.appendChild(lineCard(line, '', null)));
+      const back = el('button', { class: 'btn btn-primary btn-block', onclick: () => ctx.go('#/scenes') }, ['→ كل المشاهد']);
+      box.appendChild(back);
+      return;
+    }
+
+    if (kind2 === 'songs') {
+      box.appendChild(el('div', { class: 'card stack', style: 'gap: var(--s2)' }, [
+        el('p', { class: 'card-title', text: [item.artist, item.year].filter(Boolean).join(' · ') || 'الأغنية' }),
+        ...(item.listen || []).map((line) => el('p', { class: 'card-sub', text: line }))
+      ]));
+      (item.repeat || []).forEach((phrase) => {
+        const canPlay = !!audio.clipFor(phrase, voice(ctx));
+        box.appendChild(el('div', { class: 'card row-between' }, [
+          el('p', { dir: 'ltr', style: 'font-weight:600', text: phrase }),
+          canPlay
+            ? el('button', { class: 'btn', onclick: () => audio.play(phrase, { voice: voice(ctx) }) }, [icon('speaker'), ' اسمع'])
+            : el('span', { class: 'pill', text: 'مش متسجلة' })
+        ]));
+      });
+      if (item.tip) box.appendChild(el('div', { class: 'card' }, [el('p', { class: 'card-sub', text: item.tip })]));
+      box.appendChild(el('button', { class: 'btn btn-primary btn-block', onclick: () => ctx.go('#/songs') }, ['→ كل الأغاني']));
+      return;
+    }
 
     (item.en || []).forEach((line, i) => {
       box.appendChild(el('div', { class: 'card stack', style: 'gap: var(--s2)' }, [

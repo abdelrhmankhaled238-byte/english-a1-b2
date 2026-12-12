@@ -2,7 +2,7 @@
    and the points, so no screen has to reinvent them. */
 import { el, clear, toast, fmt, icon } from '../ui.js';
 import { grade, newRecord, isDue } from '../srs.js';
-import { markDone, advanceIfDone } from '../plan.js';
+import { markDone, advanceIfDone, currentDay } from '../plan.js';
 import * as audio from '../audio.js';
 import { listen, score as scoreSpeech, band, supported as micSupported } from '../speech.js';
 
@@ -62,8 +62,18 @@ export function sessionScreen(ctx, params) {
        word and picks the Arabic meaning, and the schedule is graded from his answer. */
     const due = Object.entries(ctx.state.srs).filter(([, rec]) => isDue(rec)).map(([id]) => ctx.course.words[id] || (ctx.state.realDeck || {})[id]).filter(Boolean).slice(0, 20);
     if (!due.length) {
-      toast('مفيش كلمات مستنية مراجعة دلوقتي. كمّل مهام النهارده وهتلاقيها بكرة.');
-      ctx.go('#/drill');
+      const today = currentDay(ctx.state, ctx.course);
+      const label = today ? `راجع كلمات اليوم ${fmt.n(today.n)}` : 'راجع كلمات النهارده';
+      clear(host);
+      host.appendChild(back);
+      host.appendChild(el('div', { class: 'card stack' }, [
+        el('p', { class: 'card-title', text: 'مفيش كلمات مستنية مراجعة' }),
+        el('p', { class: 'card-sub', text: 'كل الكلمات اللي شفتها لسه مش وصل معادها. كمّل مهام النهارده، أو راجع كلمات اليوم دلوقتي.' }),
+        today
+          ? el('button', { class: 'btn btn-primary btn-block', onclick: () => ctx.go(`#/session/words/w${today.week}d${today.n}`) }, [label])
+          : null,
+        el('button', { class: 'btn btn-block', onclick: () => ctx.go('#/drill') }, ['→ اتمرن'])
+      ]));
       return host;
     }
     const pool = Object.values(ctx.course.words).filter((w) => w.ar);
@@ -330,7 +340,7 @@ export function sessionScreen(ctx, params) {
       class: 'btn btn-primary btn-block',
       style: 'margin-top: var(--s3)',
       onclick: () => {
-        if (markDone(ctx.state, day, 'lesson', 8)) { ctx.state.xp += 8; ctx.save(); }
+        if (markDone(ctx.state, day, 'lesson', 8)) { ctx.state.xp += 8; advanceIfDone(ctx.state, ctx.course); ctx.save(); }
         ctx.go(`#/session/grammar/w${day.week}d${day.n}`);
       }
     }, ['فهمت، جرّب التمارين']));
