@@ -58,7 +58,15 @@ export function welcomeScreen(ctx) {
   body.appendChild(el('div', { class: 'wl-hero' }, [
     el('div', { class: 'wl-mark', html: MARK }),
     el('h1', { class: 'wl-name', text: NAME }),
-    el('p', { class: 'wl-tag', text: 'من A1 لـ B2 في 12 أسبوع.' })
+    /* three short lines, each inside the tag's measure, so the level range never breaks across a
+       line and the tagline reads as a plan plus a material range, not a promise */
+    el('p', { class: 'wl-tag' }, [
+      el('span', { text: 'خطة 12 أسبوع' }),
+      el('br'),
+      el('span', { text: '15 دقيقة في اليوم' }),
+      el('br'),
+      el('span', { text: 'مواد من A1 لـ B2' })
+    ])
   ]));
 
   body.appendChild(el('div', { class: 'wl-tiles' }, POINTS.map((point) => el('div', { class: 'wl-tile' }, [

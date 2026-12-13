@@ -16,11 +16,11 @@ export function milestonesScreen(ctx) {
   host.appendChild(el('div', { class: 'card stack' }, [
     el('div', { class: 'row-between' }, [
       el('p', { class: 'card-title', text: 'تقرير الأسبوع' }),
-      el('span', { class: 'pill', text: `مستوى ${fmt.n(level.level)}` })
+      el('span', { class: 'pill', text: `مستوى التطبيق ${fmt.n(level.level)}` })
     ]),
     ...report.lines.map((line) => el('p', { class: 'card-sub', text: line })),
     el('div', { class: 'row-between' }, [
-      el('span', { class: 'card-sub', text: `الطريق للمستوى ${fmt.n(level.level + 1)}` }),
+      el('span', { class: 'card-sub', text: `الطريق لمستوى التطبيق ${fmt.n(level.level + 1)}` }),
       el('span', { class: 'pill' }, [ratio(level.into, level.size)])
     ]),
     el('div', { class: 'meter' }, [el('i', { style: `width: ${fmt.pct(level.into, level.size)}%` })]),

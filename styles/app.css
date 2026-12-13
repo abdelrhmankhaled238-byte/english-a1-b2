@@ -198,7 +198,7 @@ bdi.num { white-space: nowrap; }
   color: var(--accent); box-shadow: var(--shadow-1);
 }
 .wl-name { font-size: 36px; line-height: 1.1; font-weight: 800; letter-spacing: -.5px; }
-.wl-tag { color: var(--ink-2); font-size: var(--fs-body); max-width: 24ch; }
+.wl-tag { color: var(--ink-2); font-size: var(--fs-body); max-width: 26ch; line-height: 1.5; }
 .wl-tiles {
   background: var(--surface); border: 1px solid var(--line);
   border-radius: var(--r-lg); box-shadow: var(--shadow-1); padding: 0 var(--s4);

@@ -24,9 +24,9 @@ async function load() {
 
 /* which test closes which week, and what to call it on the row */
 export const CHECKPOINT_WEEKS = {
-  4: { id: 'cp-a2', label: 'اختبار مستوى A2' },
-  8: { id: 'cp-b1', label: 'اختبار مستوى B1' },
-  12: { id: 'final-b2', label: 'الاختبار النهائي B2' }
+  4: { id: 'cp-a2', label: 'اختبار الأسابيع 1-4 · مواد A2' },
+  8: { id: 'cp-b1', label: 'اختبار الأسابيع 1-8 · مواد B1' },
+  12: { id: 'final-b2', label: 'الاختبار النهائي · مواد B2' }
 };
 
 export function checkpointBest(state, id) {
@@ -88,7 +88,7 @@ export function checkpointScreen(ctx, params) {
           el('p', { class: 'card-title', text: passed ? `عدّيت: ${fmt.n(pct)}٪` : `${fmt.n(pct)}٪، محتاج ${fmt.n(PASS)}٪` }),
           el('p', { class: 'card-sub', text: `جاوبت ${fmt.n(correct)} من ${fmt.n(questions.length)} صح.${isBest ? ' دي أحسن نتيجة ليك في الاختبار ده.' : ''}` }),
           el('p', { class: 'card-sub', text: passed
-            ? 'الخطوة اللي بعدها: كمّل في الخطة عادي، المستوى اللي بعده بقى في متناولك.'
+            ? 'الخطوة اللي بعدها: كمّل في الخطة. الاختبار ده قاس الأسابيع اللي فاتت، ومش شهادة مستوى.'
             : 'ارجع لكلمات الأسابيع اللي فاتت وتمارينها، وبعدها جرّب تاني. الاختبار مش بيقفل حاجة.' }),
           el('button', { class: 'btn btn-primary btn-block', onclick: () => { index = 0; correct = 0; draw(); } }, ['جرّب تاني']),
           el('button', { class: 'btn btn-block', onclick: () => ctx.go('#/learn') }, ['→ الخطة'])
