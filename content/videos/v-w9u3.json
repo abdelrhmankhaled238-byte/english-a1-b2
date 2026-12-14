@@ -39,7 +39,7 @@
     {
       "sceneId": "s1",
       "stage": 1,
-      "background": "home",
+      "background": "restaurant",
       "alt": "كافيه، نادية وعمر قاعدين بعيد عن بعض",
       "cast": [
         "nadia",
@@ -61,7 +61,7 @@
     {
       "sceneId": "s2",
       "stage": 3,
-      "background": "home",
+      "background": "restaurant",
       "alt": "نادية بتبص في كوبايتها وعمر ساكت",
       "cast": [
         "nadia",
@@ -205,7 +205,7 @@
     {
       "sceneId": "s2a",
       "stage": 3,
-      "background": "home",
+      "background": "restaurant",
       "alt": "عمر قاعد لوحده ونادية مشيت",
       "cast": [
         "nadia",
@@ -233,7 +233,7 @@
     {
       "sceneId": "s2b",
       "stage": 3,
-      "background": "home",
+      "background": "restaurant",
       "alt": "عمر ونادية بيتكلموا بهدوء",
       "cast": [
         "nadia",
@@ -278,7 +278,7 @@
     {
       "sceneId": "s3",
       "stage": 4,
-      "background": "home",
+      "background": "restaurant",
       "alt": "نادية وعمر بيتكلموا عن الاعتذار",
       "cast": [
         "nadia",
@@ -326,7 +326,7 @@
     {
       "sceneId": "s4",
       "stage": 5,
-      "background": "home",
+      "background": "restaurant",
       "alt": "وقفة أسئلة على اللي سمعناه",
       "cast": [
         "nadia",

@@ -39,7 +39,7 @@
     {
       "sceneId": "s1",
       "stage": 1,
-      "background": "office",
+      "background": "hospital",
       "alt": "عيادة، منى بالبالطو الأبيض وعمر بيمسك ضهره",
       "cast": [
         "mona",
@@ -61,7 +61,7 @@
     {
       "sceneId": "s2",
       "stage": 3,
-      "background": "office",
+      "background": "hospital",
       "alt": "عمر بيكح وماسك ضهره ومنى بتسمع",
       "cast": [
         "mona",
@@ -199,7 +199,7 @@
     {
       "sceneId": "s2a",
       "stage": 3,
-      "background": "office",
+      "background": "hospital",
       "alt": "عمر بيمسك ضهره بقوة ومنى بتبصله",
       "cast": [
         "mona",
@@ -227,7 +227,7 @@
     {
       "sceneId": "s2c",
       "stage": 3,
-      "background": "office",
+      "background": "hospital",
       "alt": "منى بتكتب في الورقة وعمر قاعد قدامها",
       "cast": [
         "mona",
@@ -276,7 +276,7 @@
     {
       "sceneId": "s3",
       "stage": 4,
-      "background": "office",
+      "background": "hospital",
       "alt": "منى بتشرح وعمر بيسمع",
       "cast": [
         "mona",
@@ -329,7 +329,7 @@
     {
       "sceneId": "s4",
       "stage": 5,
-      "background": "office",
+      "background": "hospital",
       "alt": "وقفة أسئلة على اللي سمعناه",
       "cast": [
         "mona",

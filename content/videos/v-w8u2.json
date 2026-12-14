@@ -39,7 +39,7 @@
     {
       "sceneId": "s1",
       "stage": 1,
-      "background": "home",
+      "background": "restaurant",
       "alt": "كافيه، نادية وعمر قاعدين والتليفزيون شغال",
       "cast": [
         "nadia",
@@ -61,7 +61,7 @@
     {
       "sceneId": "s2",
       "stage": 3,
-      "background": "home",
+      "background": "restaurant",
       "alt": "نادية بتمسك موبايلها وعمر بيبص عليه",
       "cast": [
         "nadia",
@@ -205,7 +205,7 @@
     {
       "sceneId": "s2a",
       "stage": 3,
-      "background": "home",
+      "background": "restaurant",
       "alt": "نادية بتحط الموبايل على الترابيزة وعمر بيتكلم",
       "cast": [
         "nadia",
@@ -233,7 +233,7 @@
     {
       "sceneId": "s2b",
       "stage": 3,
-      "background": "home",
+      "background": "restaurant",
       "alt": "نادية بتضحك وعمر بيشرح",
       "cast": [
         "nadia",
@@ -250,7 +250,7 @@
     {
       "sceneId": "s2c",
       "stage": 3,
-      "background": "home",
+      "background": "restaurant",
       "alt": "نادية وعمر قاعدين والتليفونات في إيديهم",
       "cast": [
         "nadia",
@@ -278,7 +278,7 @@
     {
       "sceneId": "s3",
       "stage": 4,
-      "background": "home",
+      "background": "restaurant",
       "alt": "نادية وعمر بيتكلموا عن الإعلان",
       "cast": [
         "nadia",
@@ -326,7 +326,7 @@
     {
       "sceneId": "s4",
       "stage": 5,
-      "background": "home",
+      "background": "restaurant",
       "alt": "وقفة أسئلة على اللي سمعناه",
       "cast": [
         "nadia",

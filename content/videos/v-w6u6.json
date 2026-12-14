@@ -39,7 +39,7 @@
     {
       "sceneId": "s1",
       "stage": 1,
-      "background": "home",
+      "background": "restaurant",
       "alt": "كافيه، هانا قاعد وعمر داخل بشنطة سفر",
       "cast": [
         "hana",
@@ -61,7 +61,7 @@
     {
       "sceneId": "s2",
       "stage": 3,
-      "background": "home",
+      "background": "restaurant",
       "alt": "هانا بتسأل وعمر بيحط الشنطة",
       "cast": [
         "hana",
@@ -177,7 +177,7 @@
     {
       "sceneId": "s2a",
       "stage": 3,
-      "background": "home",
+      "background": "restaurant",
       "alt": "هانا بتبص على موبايلها وعمر ساكت",
       "cast": [
         "hana",
@@ -205,7 +205,7 @@
     {
       "sceneId": "s2b",
       "stage": 3,
-      "background": "home",
+      "background": "restaurant",
       "alt": "عمر بيحكي لهانا عن الثلج",
       "cast": [
         "hana",
@@ -222,7 +222,7 @@
     {
       "sceneId": "s2c",
       "stage": 3,
-      "background": "home",
+      "background": "restaurant",
       "alt": "هانا بتحط الشنطة جانب الكرسي وعمر قاعد",
       "cast": [
         "hana",
@@ -254,7 +254,7 @@
     {
       "sceneId": "s3",
       "stage": 4,
-      "background": "home",
+      "background": "restaurant",
       "alt": "هانا وعمر قاعدين بيتكلموا",
       "cast": [
         "hana",
@@ -307,7 +307,7 @@
     {
       "sceneId": "s4",
       "stage": 5,
-      "background": "home",
+      "background": "restaurant",
       "alt": "وقفة أسئلة على اللي سمعناه",
       "cast": [
         "hana",

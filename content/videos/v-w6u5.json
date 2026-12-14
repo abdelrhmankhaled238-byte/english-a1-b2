@@ -39,7 +39,7 @@
     {
       "sceneId": "s1",
       "stage": 1,
-      "background": "home",
+      "background": "restaurant",
       "alt": "كافيه، نادية وعمر قاعدين على ترابيزة وفيها كوبايتين",
       "cast": [
         "nadia",
@@ -61,7 +61,7 @@
     {
       "sceneId": "s2",
       "stage": 3,
-      "background": "home",
+      "background": "restaurant",
       "alt": "نادية بتسأل وعمر بيبص في كوبايته",
       "cast": [
         "nadia",
@@ -166,7 +166,7 @@
     {
       "sceneId": "s2a",
       "stage": 3,
-      "background": "home",
+      "background": "restaurant",
       "alt": "نادية بتبص على موبايلها وعمر ساكت",
       "cast": [
         "nadia",
@@ -194,7 +194,7 @@
     {
       "sceneId": "s2b",
       "stage": 3,
-      "background": "home",
+      "background": "restaurant",
       "alt": "عمر بيشرح هدفه ونادية بتسمع",
       "cast": [
         "nadia",
@@ -211,7 +211,7 @@
     {
       "sceneId": "s2c",
       "stage": 3,
-      "background": "home",
+      "background": "restaurant",
       "alt": "نادية بتشرب من كوبايتها وعمر بيشرح بإيده",
       "cast": [
         "nadia",
@@ -243,7 +243,7 @@
     {
       "sceneId": "s3",
       "stage": 4,
-      "background": "home",
+      "background": "restaurant",
       "alt": "عمر ونادية بيتكلموا عن الحلم والخطوة",
       "cast": [
         "nadia",
@@ -296,7 +296,7 @@
     {
       "sceneId": "s4",
       "stage": 5,
-      "background": "home",
+      "background": "restaurant",
       "alt": "وقفة أسئلة على اللي سمعناه",
       "cast": [
         "nadia",

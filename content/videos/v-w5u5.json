@@ -39,7 +39,7 @@
     {
       "sceneId": "s1",
       "stage": 1,
-      "background": "office",
+      "background": "hospital",
       "alt": "عيادة، نادية بتقرا ورقة وعمر قاعد قدامها",
       "cast": [
         "nadia",
@@ -61,7 +61,7 @@
     {
       "sceneId": "s2",
       "stage": 3,
-      "background": "office",
+      "background": "hospital",
       "alt": "عمر بيبتسم ونادية بتكتب",
       "cast": [
         "nadia",
@@ -188,7 +188,7 @@
     {
       "sceneId": "s2a",
       "stage": 3,
-      "background": "office",
+      "background": "hospital",
       "alt": "عمر بيكح ونادية بتبصله",
       "cast": [
         "nadia",
@@ -216,7 +216,7 @@
     {
       "sceneId": "s2c",
       "stage": 3,
-      "background": "office",
+      "background": "hospital",
       "alt": "نادية بتكتب في الملف وعمر قاعد",
       "cast": [
         "nadia",
@@ -265,7 +265,7 @@
     {
       "sceneId": "s3",
       "stage": 4,
-      "background": "office",
+      "background": "hospital",
       "alt": "نادية بتشرح وعمر بيسمع",
       "cast": [
         "nadia",
@@ -318,7 +318,7 @@
     {
       "sceneId": "s4",
       "stage": 5,
-      "background": "office",
+      "background": "hospital",
       "alt": "وقفة أسئلة على اللي سمعناه",
       "cast": [
         "nadia",

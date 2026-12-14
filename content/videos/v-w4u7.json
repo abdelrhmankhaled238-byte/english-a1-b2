@@ -39,7 +39,7 @@
     {
       "sceneId": "s1",
       "stage": 1,
-      "background": "home",
+      "background": "restaurant",
       "alt": "عمر وهانا قاعدين على ترابيزة كافيه، شنطة سفر جانبه",
       "cast": [
         "hana",
@@ -61,7 +61,7 @@
     {
       "sceneId": "s2",
       "stage": 3,
-      "background": "home",
+      "background": "restaurant",
       "alt": "عمر بيحكي لهانا وهو بيفتح صور الموبايل",
       "cast": [
         "hana",
@@ -199,7 +199,7 @@
     {
       "sceneId": "s2a",
       "stage": 3,
-      "background": "home",
+      "background": "restaurant",
       "alt": "هانا بتحكي عن نفسها وعمر ساكت",
       "cast": [
         "hana",
@@ -227,7 +227,7 @@
     {
       "sceneId": "s2c",
       "stage": 3,
-      "background": "home",
+      "background": "restaurant",
       "alt": "هانا قافلة الموبايل وعمر بيشرح بإيده",
       "cast": [
         "hana",
@@ -259,7 +259,7 @@
     {
       "sceneId": "s2b",
       "stage": 3,
-      "background": "home",
+      "background": "restaurant",
       "alt": "لحظة ما الاختيار الصح بيفرق",
       "cast": [
         "hana",
@@ -276,7 +276,7 @@
     {
       "sceneId": "s3",
       "stage": 4,
-      "background": "home",
+      "background": "restaurant",
       "alt": "عمر بيقارن بين رحلته وإقامة هانا",
       "cast": [
         "hana",
@@ -329,7 +329,7 @@
     {
       "sceneId": "s4",
       "stage": 5,
-      "background": "home",
+      "background": "restaurant",
       "alt": "وقفة أسئلة على اللي سمعناه",
       "cast": [
         "hana",

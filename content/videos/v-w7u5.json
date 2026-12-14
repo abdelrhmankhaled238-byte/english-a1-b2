@@ -38,7 +38,7 @@
     {
       "sceneId": "s1",
       "stage": 1,
-      "background": "street",
+      "background": "airport",
       "alt": "مطار، منى وعمر قدام شاشة الرحلات",
       "cast": [
         "mona",
@@ -60,7 +60,7 @@
     {
       "sceneId": "s2",
       "stage": 3,
-      "background": "street",
+      "background": "airport",
       "alt": "منى بتقرا من التليفون وعمر جانبها",
       "cast": [
         "mona",
@@ -220,7 +220,7 @@
     {
       "sceneId": "s2b",
       "stage": 3,
-      "background": "street",
+      "background": "airport",
       "alt": "عمر في المطار بياخد الطيارة",
       "cast": [
         "mona",
@@ -276,7 +276,7 @@
     {
       "sceneId": "s3",
       "stage": 4,
-      "background": "street",
+      "background": "airport",
       "alt": "منى بتشرح unless والشرط",
       "cast": [
         "mona",
@@ -324,7 +324,7 @@
     {
       "sceneId": "s4",
       "stage": 5,
-      "background": "street",
+      "background": "airport",
       "alt": "عمر بيكتب قراره",
       "cast": [
         "mona",

@@ -55,6 +55,32 @@ runs.
   It bit this test (the new block ran from a cached `speech-practice.js` until the entry expired).
   Once the worker controls the page, `networkFirst` bypasses it. Not fixed; a module-wide stamp
   would need the import graph rewritten by a build step.
+## Places moved to the template their narration names — integrating agent, 14 Dec 2026
+
+Item 2 of main's order: the narration wins over the template. 63 scenes in 10 lessons now declare a
+place instead of dressing the office or the living room, and every move is justified by that scene's
+own `alt` text (the Arabic description of what is drawn), not by the unit title.
+
+- **Clinic → `hospital`**, 18 scenes: `v-w5u1` s1-s4 («عيادة فيها مكتب وكرسي، نادية بالبالطو
+  الأبيض»), `v-w5u2` s1-s4 («عيادة، منى بالبالطو الأبيض»), `v-w5u5` s1-s4 («عيادة، نادية بتقرا
+  ورقة»). Their home scenes (s5/s6 in all three) stay `home`.
+- **Airport → `airport`**, 5 scenes: `v-w7u5` s1 («مطار، منى وعمر قدام شاشة الرحلات»), s2, s2b
+  («عمر في المطار بياخد الطيارة»), s3, s4. The two branch consequences that put him somewhere else
+  stayed: s2a «عمر واقف في محطة الباص» and s2c «عمر واقف في المحطة» are still `street`.
+- **Café → `restaurant`**, 40 scenes: the café openings and their scenes in `v-w4u7`, `v-w6u5`,
+  `v-w6u6`, `v-w8u2`, `v-w8u6`, `v-w9u3` («كافيه، …» in the alt of each). Where a branch consequence
+  moves to the flat (`v-w8u6` s2c, `v-w9u3` s2c «في البيت») it stays `home`.
+- Left alone as ambiguous: `v-w4u2` (a train station, no template for it, `street` is closer),
+  `v-w9u5` s2c («عمر بيحجز طيارة على اللابتوب» — he is at his desk), every scene that only mentions
+  a flight, a hotel or a hospital in conversation while the people are somewhere else, and `v-w5u3`
+  (a kitchen at home).
+
+Tested: `node tools/check-videos.mjs` exits 0 for all 66 (the three new places are in its allowed
+list), envelopes and the version index rebuilt, build stamp `b82-202612141420`. Lesson bytes: 76
+insertions and 76 deletions across 14 files, i.e. only the `background` values changed; the folder is
+1.2 MB. Not yet photographed: the eight templates as a set (item 3), so the visual pass on hospital,
+airport and restaurant is still owed.
+
 ## Per-unit environments, first pass — integrating agent, 14 Dec 2026
 
 Decided with main: **B**, the place stays the one each scene declares (the Arabic narration names it,

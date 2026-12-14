@@ -39,7 +39,7 @@
     {
       "sceneId": "s1",
       "stage": 1,
-      "background": "office",
+      "background": "hospital",
       "alt": "عيادة فيها مكتب وكرسي، نادية بالبالطو الأبيض وعمر قاعد قدامها",
       "cast": [
         "nadia",
@@ -61,7 +61,7 @@
     {
       "sceneId": "s2",
       "stage": 3,
-      "background": "office",
+      "background": "hospital",
       "alt": "عمر حاطط إيده على دماغه ونادية بتكتب",
       "cast": [
         "nadia",
@@ -199,7 +199,7 @@
     {
       "sceneId": "s2a",
       "stage": 3,
-      "background": "office",
+      "background": "hospital",
       "alt": "عمر بيمسك ضهره وهو قاعد على الكرسي",
       "cast": [
         "nadia",
@@ -227,7 +227,7 @@
     {
       "sceneId": "s2c",
       "stage": 3,
-      "background": "office",
+      "background": "hospital",
       "alt": "عمر واقف على باب العيادة ونادية بتبصله",
       "cast": [
         "nadia",
@@ -276,7 +276,7 @@
     {
       "sceneId": "s3",
       "stage": 4,
-      "background": "office",
+      "background": "hospital",
       "alt": "نادية بتشرح وعمر بيسمع",
       "cast": [
         "nadia",
@@ -329,7 +329,7 @@
     {
       "sceneId": "s4",
       "stage": 5,
-      "background": "office",
+      "background": "hospital",
       "alt": "وقفة أسئلة على اللي سمعناه",
       "cast": [
         "nadia",

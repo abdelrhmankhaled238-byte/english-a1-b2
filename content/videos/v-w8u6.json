@@ -39,7 +39,7 @@
     {
       "sceneId": "s1",
       "stage": 1,
-      "background": "home",
+      "background": "restaurant",
       "alt": "كافيه، هانا وعمر قاعدين وكتب هانا جانبها",
       "cast": [
         "hana",
@@ -61,7 +61,7 @@
     {
       "sceneId": "s2",
       "stage": 3,
-      "background": "home",
+      "background": "restaurant",
       "alt": "هانا بتحط الكتب على الترابيزة وعمر بيسمع",
       "cast": [
         "hana",
@@ -205,7 +205,7 @@
     {
       "sceneId": "s2a",
       "stage": 3,
-      "background": "home",
+      "background": "restaurant",
       "alt": "هانا بتقفل الكتاب وعمر بيتكلم",
       "cast": [
         "hana",
@@ -233,7 +233,7 @@
     {
       "sceneId": "s2b",
       "stage": 3,
-      "background": "home",
+      "background": "restaurant",
       "alt": "هانا وعمر بيكتبوا جدول على ورقة",
       "cast": [
         "hana",
@@ -278,7 +278,7 @@
     {
       "sceneId": "s3",
       "stage": 4,
-      "background": "home",
+      "background": "restaurant",
       "alt": "هانا بتشرح وعمر بيسمع",
       "cast": [
         "hana",
@@ -326,7 +326,7 @@
     {
       "sceneId": "s4",
       "stage": 5,
-      "background": "home",
+      "background": "restaurant",
       "alt": "وقفة أسئلة على اللي سمعناه",
       "cast": [
         "hana",
