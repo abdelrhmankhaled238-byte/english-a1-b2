@@ -18,8 +18,8 @@ through on a 390×844 viewport · `live` = deployed and played on the live URL �
 | Batch | Scope | State |
 |---|---|---|
 | 0 | Foundation, audit, standard, manifest | done 14 Dec 2026 |
-| 1 | Pilot: one lesson per level (A1, A2, B1, B2), integrated into the unit they belong to | in production |
-| 2 | Scale to the first four weeks at A1 (the weeks he is actually working through) | not started — blocked on Batch 1 review |
+| 1 | Pilot: one lesson per level (A1, A2, B1, B2), integrated into the unit they belong to | **built, checked, driven, live** |
+| 2 | Scale to the first four weeks at A1 (the weeks he is actually working through) | not started — waits on his verdict on Batch 1 |
 | 3 | A2 weeks 4–6 | not started |
 | 4 | B1 weeks 7–9 | not started |
 | 5 | B2 weeks 10–12 (three units) | not started |
@@ -30,15 +30,17 @@ No batch starts before the previous one has a reviewed score and a recorded deci
 
 ## 2. Lessons
 
-| ID | Unit | Level | Format | Length | Stages | Clips | Status | Score |
-|---|---|---|---|---|---|---|---|---|
-| `v-w1u4` | `w1u4` | A1 | conversation | — | — | — | planned | — |
-| `v-w4u1` | `w4u1` | A2 | conversation | — | — | — | planned | — |
-| `v-w7u1` | `w7u1` | B1 | conversation | — | — | — | planned | — |
-| `v-w10u1` | `w10u1` | B2 | conversation + listening challenge | — | — | — | planned | — |
+| ID | Unit | Level | Format | Spoken | Session | Beats | Checkpoints | Recorded clips | Status | Score |
+|---|---|---|---|---|---|---|---|---|---|---|
+| `v-w1u4` | `w1u4` | A1 | conversation | 38.4 s | ~2.3 min | 18 | 4 (3 production, 1 recognition) | 9/9 lines | live | 95/100 |
+| `v-w4u1` | `w4u1` | A2 | conversation | 46.4 s | ~2.4 min | 20 | 4 (3 production, 1 recognition) | 11/11 lines | live | 95/100 |
+| `v-w7u1` | `w7u1` | B1 | conversation | 50.1 s | ~2.5 min | 20 | 4 (3 production, 1 recognition) | 11/11 lines | live | 93/100 |
+| `v-w10u1` | `w10u1` | B2 | conversation | 57.6 s | ~2.7 min | 18 | 4 (3 production, 1 recognition) | 11/11 lines | live | 94/100 |
 
-The table is filled in §4 as each lesson is built. A row is only marked `live` after the deployed URL was
-played on a 390×844 viewport.
+Spoken length is measured with `ffprobe` over the shipped mp3 files (`measuredSpokenSeconds` in each lesson
+file). Session length adds ~25 s per checkpoint. **Every character line is a shipped recorded clip in both
+voices** — the device voice is never used in the pilots, because the dialogue was assembled from the unit's
+own recorded sentences (`VIDEO_CURRICULUM_AUDIT.md` §1, Fact 2).
 
 ---
 
@@ -46,59 +48,90 @@ played on a 390×844 viewport.
 
 | Item | State |
 |---|---|
-| `src/screens/video.js` (player) | not started |
-| `content/videos/` (lesson files) | not started |
-| `src/videos.js` (the one list of lessons) | not started |
-| Route `#/video/<id>` in `src/main.js` | not started |
-| Entry from the unit's situation stage (`src/screens/unit.js`) | not started |
-| `sw.js` precache + version bump | not started |
-| Caption / voice / speed preferences in `b2state.v1` | not started |
-| `state.videos` record (per-lesson runs, checkpoint results, heardFirst) | not started |
-| Automated checks (`tools/check-videos.mjs`) | not started |
+| `src/screens/video.js` (player, ~600 lines) | built |
+| `content/videos/*.json` (4 lesson files) | built |
+| `src/videos.js` (the one list of lessons) | built |
+| Route `#/video/<id>` in `src/main.js` | built |
+| Entry from the unit's situation stage (`src/screens/unit.js`) | built |
+| `sw.js` precache + version bump | built |
+| Caption / speed preferences in `b2state.v1` (`state.videos[id]`) | built |
+| `state.videos` run record (beats seen, checkpoint results, `heardFirst`) | built |
+| Automated checks (`tools/check-videos.mjs`) | built, exit 0 on all four |
 
 ---
 
 ## 4. Per-lesson record
 
-Template — one block per lesson, filled only from a run that happened.
+### v-w1u4 — أول يوم في الفصل: عرّف نفسك (A1, unit w1u4)
+- Format: conversation, two speakers, classroom then home.
+- Automated checks: schema ok · 9/9 lines have a clip in both voices · 0 English error patterns · answer
+  keys ok · every typed item has variants · one recognition item, three production · 7.8 KB · stages 1,3,4,5,6,7
+  present · objectives `obj.w1.be`, `obj.w1.a-an` exist in the unit.
+- Driven on 390×844: played from beat 1 through the line beats (captions and Arabic gloss shown, no device
+  voice label because every line is a clip); a wrong answer to c4 gave the hint only; the correct answer gave
+  "صح" and wrote `state.mastery["obj.w1.be"].production = "pass"` with `recognition: null`,
+  `retention: null`; `state.videos["v-w1u4"].checkpoints["v-w1u4.c4"] = {ok:true, attempts:2, assisted:false}`.
+- Score 95/100. Deductions: −1 cognitive load (the beat card sits over the speakers on text beats), −1 visual
+  (the 3:2 frame crops the bodies), −1 authenticity ("My mother is at home." is a thin reply in the transfer
+  scene), −1 accessibility (a text beat advances on its own unless he presses وقف), −1 mobile (the checkpoint
+  needed a taller frame, added).
+- Open: needs a teacher's read of the dialogue; the transfer scene is the weakest of the four.
 
-```
-### <videoId> — <title>
-- Unit / level / format:
-- Built: <commit>
-- Automated checks: schema ok · English sweep <n> hits · answer keys ok · variants ok · caption/audio ok ·
-  clip match <n>/<n> lines · size <n> KB
-- Driven on 390×844: <what was done> (correct path, wrong path, captions off, resume)
-- Screenshots:
-- Score: <n>/100 — deductions: <criterion −points: reason>
-- Critical errors found and fixed:
-- Open / needs human review:
-- Decision on the format:
-```
+### v-w4u1 — في المحل: السعر والمقاس (A2, unit w4u1)
+- Automated checks: 11/11 lines clipped in both voices · 0 error patterns · keys ok · 8.2 KB · all stages.
+- Driven: the listening checkpoint (c1) shows an audio replay button and Arabic options, and the option is
+  compared as a label — the earlier build compared options through the latin-only normaliser and would have
+  marked every Arabic option wrong; that is fixed and re-checked.
+- Score 95/100. Deductions: −1 cognitive load, −1 visual (frame crop), −1 authenticity (the shop lines are
+  strung sentences rather than one flowing exchange), −1 accessibility, −1 mobile.
+- Open: the teacher read; whether "We are staying at a small hotel." reads as a shop conversation or as an
+  aside (it is a deliberate change of scene, but the scene does not change on screen).
+
+### v-w7u1 — قبل السفر: نصيحة وشرط (B1, unit w7u1)
+- Automated checks: 11/11 lines clipped · 0 error patterns · keys ok · 8.1 KB · all stages.
+- Driven: c1 (should + infinitive) and c2 (first conditional) both graded; c4 is the single listening item.
+- Score 93/100. Deductions: −2 authenticity (the "It might rain this evening" → "If it rains, we will stay at
+  home" turn is a grammar example more than a real reply), −1 cognitive load, −1 visual, −1 accessibility,
+  −1 mobile.
+- Open: the teacher read; a second exchange would make the advice feel like a conversation.
+
+### v-w10u1 — قرار مهني: آخد المخاطرة ولا لأ؟ (B2, unit w10u1)
+- Automated checks: 11/11 lines clipped · 0 error patterns · keys ok · 8.8 KB · all stages.
+- Driven: c1 (third conditional gap), c2 (wish + past perfect, typed), c3 (discourse connector, recognition),
+  c4 (would have + past participle). Captions are off by default at B2, as the standard says.
+- Score 94/100. Deductions: −1 assessment validity (c1 supplies the sentence and asks for the gap, which cues
+  the form more than a free production would), −1 cognitive load, −1 visual, −1 accessibility, −1 mobile,
+  −1 authenticity ("If only I had more time." is a wish form sitting inside a third-conditional explanation).
+- Open: the teacher read; the B2 unit has no dialogue of its own, so this is the only spoken version of the
+  decision the reading discusses.
 
 ---
 
 ## 5. Known limitations of the current production method
 
-These are true of every lesson in this manifest until they are fixed, and they are not lesson defects:
+True of every lesson in this manifest until they are fixed, and not lesson defects:
 
-1. **Audio coverage.** Only lines whose text matches a shipped clip play in the recorded voice. Everything
-   else is the device voice, labelled on screen. Fixing this needs a TTS service or a voice actor; it is not
-   a code problem.
+1. **Audio coverage.** A character line plays in the recorded voice only if its text matches a shipped clip.
+   The pilots were built that way (100% coverage), which is also why their dialogue is assembled from the
+   app's own sentences. The 315 authored unit dialogue lines with no clip still play in the device voice.
+   Fixing that needs a TTS service or a voice actor; it is not a code problem.
 2. **No lip-sync, no facial expression, no camera work.** The speakers are SVG shapes with a mouth cue. The
    app does not claim otherwise anywhere.
-3. **No acoustic pronunciation scoring.** Pronunciation lessons teach noticing and flag recogniser misses.
+3. **No acoustic pronunciation scoring.** A pronunciation lesson here can teach noticing only.
 4. **The QA score is internal.** It measures production defects, not learning.
-5. **No learner data.** Nothing in this manifest says a lesson improved his English.
-6. **`reviewStatus: needs-human-review`** on every lesson file: the authored dialogue has not been read by
-   a teacher.
+5. **No learner data.** Nothing in this manifest says a lesson improved his English. The only honest test is
+   a delayed, unfamiliar item, or an external test.
+6. **`reviewStatus: needs-human-review`** on every lesson file: no teacher has read the dialogue yet.
+7. **Deploy lag.** The service worker fetches code with `cache: 'reload'` and the shell is cache-busted per
+   release (`?v=`), but a browser that visited in the previous few minutes can still show the older shell for
+   one load. A reload fixes it.
 
 ---
 
 ## 6. What the next stretch should do
 
-1. Finish Batch 1 and review it with him: does the animated lesson feel worth 90 seconds of his 15-minute
-   session, or would he rather have the same dialogue as text with a play button?
-2. Fix the device-voice problem if it turns out to matter to him: a TTS pass over the 315 authored dialogue
-   lines that have no clip would be the single biggest quality gain in the app.
-3. Then Batch 2, one format per batch, never ten lessons at once.
+1. Ask him one question: is a 40–60 second animated exchange with three or four questions worth two minutes
+   of his 15-minute unit, or would he rather have the same dialogue as text with a play button?
+2. If yes, Batch 2: the rest of week 1 (six more units), one format per batch, then stop and ask again.
+3. The single biggest quality gain is not more lessons: it is recording the 315 authored dialogue lines that
+   have no clip. Until that happens, most of the app's conversations are still the device voice.
