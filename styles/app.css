@@ -266,10 +266,12 @@ bdi.num { white-space: nowrap; }
 .vid-level { font-size: var(--fs-micro); color: var(--accent); font-weight: 600; letter-spacing: .02em; }
 .vid-title { font-size: var(--fs-h); font-weight: 700; color: var(--ink); }
 .vid-frame { position: relative; border-radius: var(--r-lg); overflow: hidden; background: var(--surface-2); box-shadow: var(--shadow-1); aspect-ratio: 3 / 2;
-  /* The stage is 3:2 and must fit the screen whole. On a wide, short viewport a full-width frame is
-     taller than the window, which pushed the bottom of the composition (faces, table) off screen.
-     The width is capped so the frame's height stays inside the viewport at 3:2, and it centres. */
-  width: min(100%, calc(64vh * 1.5)); margin-inline: auto; }
+  /* The stage is 3:2 and the whole lesson has to fit above the fixed tab bar: frame, captions,
+     progress, controls, toggles and the foot note. Measured at 1280x720 the chrome around the frame
+     is ~140px above it and ~240px below it, plus the 65px bar, so the frame's height is capped by
+     the viewport height minus that chrome (443px) and the width follows at 3:2. On a phone the
+     width cap wins, so nothing changes at 390x844. */
+  width: min(100%, calc((100dvh - 443px) * 1.5)); margin-inline: auto; }
 .vid-stage, .vid-svg { display: block; width: 100%; height: 100%; }
 .vid-stage { background: #eef1f2; }
 .vid-person { transition: transform .18s ease; }
