@@ -530,7 +530,7 @@ function build(host, ctx, lesson, videoId) {
     (BACKGROUNDS[scene.background] || BACKGROUNDS.classroom)(bg);
     /* the unit's own tone and objects, drawn over the place the scene asked for and behind the
        people, so nothing the learner reads ever changes */
-    bg.appendChild(svg('rect', { x: 0, y: 0, width: 390, height: 260, fill: stageUnit.tone, opacity: '0.10' }));
+    bg.appendChild(svg('rect', { x: 0, y: 0, width: 390, height: 260, fill: stageUnit.tone, opacity: '0.05' }));
     bg.appendChild(svg('rect', { x: 0, y: 0, width: 390, height: 9, fill: stageUnit.tone, opacity: '0.9' }));
     const propAt = [10, 334];
     stageUnit.props.forEach((name, i) => {
