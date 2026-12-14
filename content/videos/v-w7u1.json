@@ -8,12 +8,25 @@
   "formatLabel": "محادثة نصيحة",
   "title": "قبل السفر: نصيحة وشرط",
   "canDo": "تدّي نصيحة بـ should، وتقول شرط بـ If + مضارع + will",
-  "objectives": ["obj.w7.g1", "obj.w7.g2"],
-  "estimatedSeconds": 165,
+  "objectives": [
+    "obj.w7.g1",
+    "obj.w7.g2"
+  ],
+  "estimatedSeconds": 150,
   "captions": "en",
   "cast": [
-    { "id": "mona", "name": "Mona", "side": "left", "voice": "f" },
-    { "id": "omar", "name": "Omar", "side": "right", "voice": "m" }
+    {
+      "id": "mona",
+      "name": "Mona",
+      "side": "left",
+      "voice": "f"
+    },
+    {
+      "id": "omar",
+      "name": "Omar",
+      "side": "right",
+      "voice": "m"
+    }
   ],
   "scenes": [
     {
@@ -21,10 +34,21 @@
       "stage": 1,
       "background": "office",
       "alt": "مكتب، منى وعمر قاعدين",
-      "cast": ["mona", "omar"],
+      "cast": [
+        "mona",
+        "omar"
+      ],
       "beats": [
-        { "type": "text", "ar": "عمر مسافر بكرة، وفيه تأخير في رحلته. منى عايزة تقوله يعمل إيه من غير ما تقلق عليه.", "seconds": 5 },
-        { "type": "text", "ar": "بعد الدرس هتقدر تدّي نصيحة وتقول شرط: You should… / If it rains, we will…", "seconds": 5 }
+        {
+          "type": "text",
+          "ar": "عمر مسافر بكرة، وفيه تأخير في رحلته. منى عايزة تقوله يعمل إيه من غير ما تقلق عليه.",
+          "seconds": 5
+        },
+        {
+          "type": "text",
+          "ar": "بعد الدرس هتقدر تدّي نصيحة وتقول شرط: You should… / If it rains, we will…",
+          "seconds": 5
+        }
       ]
     },
     {
@@ -32,14 +56,47 @@
       "stage": 3,
       "background": "office",
       "alt": "عمر بيقول لمى فيه تأخير",
-      "cast": ["mona", "omar"],
+      "cast": [
+        "mona",
+        "omar"
+      ],
       "beats": [
-        { "type": "line", "speaker": "omar", "en": "There is a delay of one hour.", "ar": "في تأخير ساعة." },
-        { "type": "line", "speaker": "mona", "en": "You should check your flight before you leave.", "ar": "لازم تتأكد من رحلتك قبل ما تخرج." },
-        { "type": "line", "speaker": "omar", "en": "It might rain this evening.", "ar": "يمكن تمطر النهاردة بالليل." },
-        { "type": "line", "speaker": "mona", "en": "If it rains, we will stay at home.", "ar": "لو مطرت، هنقعد في البيت." },
-        { "type": "line", "speaker": "mona", "en": "Hurry up or you will miss the train.", "ar": "استعجل وإلا هتفوتك القطر." },
-        { "type": "line", "speaker": "mona", "en": "Call me as soon as you arrive.", "ar": "كلّمني أول ما توصل." }
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "There is a delay of one hour.",
+          "ar": "في تأخير ساعة."
+        },
+        {
+          "type": "line",
+          "speaker": "mona",
+          "en": "You should check your flight before you leave.",
+          "ar": "لازم تتأكد من رحلتك قبل ما تخرج."
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "It might rain this evening.",
+          "ar": "يمكن تمطر النهاردة بالليل."
+        },
+        {
+          "type": "line",
+          "speaker": "mona",
+          "en": "If it rains, we will stay at home.",
+          "ar": "لو مطرت، هنقعد في البيت."
+        },
+        {
+          "type": "line",
+          "speaker": "mona",
+          "en": "Hurry up or you will miss the train.",
+          "ar": "استعجل وإلا هتفوتك القطر."
+        },
+        {
+          "type": "line",
+          "speaker": "mona",
+          "en": "Call me as soon as you arrive.",
+          "ar": "كلّمني أول ما توصل."
+        }
       ]
     },
     {
@@ -47,13 +104,37 @@
       "stage": 4,
       "background": "office",
       "alt": "منى بتشرح الفرق بين should وmust",
-      "cast": ["mona", "omar"],
+      "cast": [
+        "mona",
+        "omar"
+      ],
       "beats": [
-        { "type": "text", "ar": "should = نصيحة · must / have to = لازم · might = يمكن يحصل", "seconds": 5 },
-        { "type": "line", "speaker": "omar", "en": "I must finish the report today.", "ar": "لازم أخلّص التقرير النهاردة." },
-        { "type": "text", "ar": "الشرط الأول: If + مضارع بسيط، وبعدها will + الفعل.", "seconds": 5 },
-        { "type": "line", "speaker": "mona", "en": "If it rains, we will stay at home.", "ar": "لو مطرت، هنقعد في البيت." },
-        { "type": "slow", "note": "ركّز على will stay — الشرط الأول: will في النص التاني" }
+        {
+          "type": "text",
+          "ar": "should = نصيحة · must / have to = لازم · might = يمكن يحصل",
+          "seconds": 5
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "I must finish the report today.",
+          "ar": "لازم أخلّص التقرير النهاردة."
+        },
+        {
+          "type": "text",
+          "ar": "الشرط الأول: If + مضارع بسيط، وبعدها will + الفعل.",
+          "seconds": 5
+        },
+        {
+          "type": "line",
+          "speaker": "mona",
+          "en": "If it rains, we will stay at home.",
+          "ar": "لو مطرت، هنقعد في البيت."
+        },
+        {
+          "type": "slow",
+          "note": "ركّز على will stay — الشرط الأول: will في النص التاني"
+        }
       ]
     },
     {
@@ -61,17 +142,32 @@
       "stage": 5,
       "background": "office",
       "alt": "عمر بيكتب نصيحة",
-      "cast": ["mona", "omar"],
+      "cast": [
+        "mona",
+        "omar"
+      ],
       "beats": [
         {
           "type": "checkpoint",
           "checkpointId": "v-w7u1.c1",
           "kicker": "دورك",
           "prompt": "انصح عمر بالإنجليزي: «لازم تتأكد من رحلتك» (نصيحة بـ should).",
-          "correctAnswers": ["You should check your flight"],
-          "acceptedVariants": ["You should check your flight before you leave", "you should check your flight.", "You should check your flight."],
-          "hints": ["should + الفعل في المصدر: check."],
-          "errorCategories": ["verb-form", "word-order", "spelling"],
+          "correctAnswers": [
+            "You should check your flight"
+          ],
+          "acceptedVariants": [
+            "You should check your flight before you leave",
+            "you should check your flight.",
+            "You should check your flight."
+          ],
+          "hints": [
+            "should + الفعل في المصدر: check."
+          ],
+          "errorCategories": [
+            "verb-form",
+            "word-order",
+            "spelling"
+          ],
           "feedback": {
             "correct": "صح: You should check your flight. — should + فعل مصدر.",
             "wrongCategory": {
@@ -81,7 +177,9 @@
             },
             "rule": "should + فعل في المصدر."
           },
-          "masteryTargets": ["obj.w7.g1"],
+          "masteryTargets": [
+            "obj.w7.g1"
+          ],
           "evidence": "production"
         },
         {
@@ -89,10 +187,20 @@
           "checkpointId": "v-w7u1.c2",
           "kicker": "دورك",
           "prompt": "كمّل الشرط الأول: If it rains, we ____ at home. (stay)",
-          "correctAnswers": ["will stay"],
-          "acceptedVariants": ["we will stay", "will stay at home"],
-          "hints": ["الشرط الأول: will + الفعل في النص التاني."],
-          "errorCategories": ["verb-form", "agreement"],
+          "correctAnswers": [
+            "will stay"
+          ],
+          "acceptedVariants": [
+            "we will stay",
+            "will stay at home"
+          ],
+          "hints": [
+            "الشرط الأول: will + الفعل في النص التاني."
+          ],
+          "errorCategories": [
+            "verb-form",
+            "agreement"
+          ],
           "feedback": {
             "correct": "صح: If it rains, we will stay at home.",
             "wrongCategory": {
@@ -101,7 +209,9 @@
             },
             "rule": "If + مضارع بسيط، will + فعل في المصدر."
           },
-          "masteryTargets": ["obj.w7.g2"],
+          "masteryTargets": [
+            "obj.w7.g2"
+          ],
           "evidence": "production"
         }
       ]
@@ -111,20 +221,49 @@
       "stage": 6,
       "background": "street",
       "alt": "في الشارع، عربية واقفة",
-      "cast": ["mona", "omar"],
+      "cast": [
+        "mona",
+        "omar"
+      ],
       "beats": [
-        { "type": "line", "speaker": "omar", "en": "We have a problem with the car.", "ar": "عندنا مشكلة في العربية." },
-        { "type": "line", "speaker": "mona", "en": "It is dangerous to drive fast.", "ar": "خطر إنك تسوق بسرعة." },
-        { "type": "line", "speaker": "omar", "en": "We need to find a solution.", "ar": "محتاجين نلاقي حل." },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "We have a problem with the car.",
+          "ar": "عندنا مشكلة في العربية."
+        },
+        {
+          "type": "line",
+          "speaker": "mona",
+          "en": "It is dangerous to drive fast.",
+          "ar": "خطر إنك تسوق بسرعة."
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "We need to find a solution.",
+          "ar": "محتاجين نلاقي حل."
+        },
         {
           "type": "checkpoint",
           "checkpointId": "v-w7u1.c3",
           "kicker": "دورك",
           "prompt": "انصحه بالإنجليزي: «لازم تروح دلوقتي» (استخدم must).",
-          "correctAnswers": ["You must go now"],
-          "acceptedVariants": ["You have to go now", "you must go now.", "You must go now."],
-          "hints": ["must + فعل في المصدر."],
-          "errorCategories": ["verb-form", "word-order"],
+          "correctAnswers": [
+            "You must go now"
+          ],
+          "acceptedVariants": [
+            "You have to go now",
+            "you must go now.",
+            "You must go now."
+          ],
+          "hints": [
+            "must + فعل في المصدر."
+          ],
+          "errorCategories": [
+            "verb-form",
+            "word-order"
+          ],
           "feedback": {
             "correct": "صح: You must go now. — must + فعل في المصدر.",
             "wrongCategory": {
@@ -133,7 +272,9 @@
             },
             "rule": "must / have to + فعل في المصدر."
           },
-          "masteryTargets": ["obj.w7.g1"],
+          "masteryTargets": [
+            "obj.w7.g1"
+          ],
           "evidence": "production"
         }
       ]
@@ -143,7 +284,10 @@
       "stage": 7,
       "background": "office",
       "alt": "آخر سؤال، عمر بيسمع",
-      "cast": ["mona", "omar"],
+      "cast": [
+        "mona",
+        "omar"
+      ],
       "beats": [
         {
           "type": "checkpoint",
@@ -152,19 +296,34 @@
           "prompt": "اسمع الجملة. معناها إيه؟",
           "audioPrompt": "Call me as soon as you arrive.",
           "audioSpeaker": "mona",
-          "options": ["كلّمني أول ما توصل", "كلّمني بعد أسبوع", "متكلّمنيش خالص"],
-          "correctAnswers": ["كلّمني أول ما توصل"],
-          "hints": ["as soon as = أول ما."],
-          "errorCategories": ["meaning"],
+          "options": [
+            "كلّمني أول ما توصل",
+            "كلّمني بعد أسبوع",
+            "متكلّمنيش خالص"
+          ],
+          "correctAnswers": [
+            "كلّمني أول ما توصل"
+          ],
+          "hints": [
+            "as soon as = أول ما."
+          ],
+          "errorCategories": [
+            "meaning"
+          ],
           "feedback": {
             "correct": "صح: as soon as you arrive = أول ما توصل.",
-            "wrongCategory": { "meaning": "as soon as معناها أول ما، مش بعد فترة." },
+            "wrongCategory": {
+              "meaning": "as soon as معناها أول ما، مش بعد فترة."
+            },
             "rule": "as soon as + مضارع = أول ما تحصل الحاجة."
           },
-          "masteryTargets": ["obj.w7.g2"],
+          "masteryTargets": [
+            "obj.w7.g2"
+          ],
           "evidence": "recognition"
         }
       ]
     }
-  ]
+  ],
+  "measuredSpokenSeconds": 50.1
 }

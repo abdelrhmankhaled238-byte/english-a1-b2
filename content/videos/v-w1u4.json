@@ -8,12 +8,25 @@
   "formatLabel": "محادثة في الفصل",
   "title": "أول يوم في الفصل: عرّف نفسك",
   "canDo": "تعرّف نفسك وتعرّف صاحبك بجملة كاملة فيها is / are وa / an",
-  "objectives": ["obj.w1.be", "obj.w1.a-an"],
-  "estimatedSeconds": 95,
+  "objectives": [
+    "obj.w1.be",
+    "obj.w1.a-an"
+  ],
+  "estimatedSeconds": 140,
   "captions": "both",
   "cast": [
-    { "id": "hana", "name": "Hana", "side": "left", "voice": "f" },
-    { "id": "omar", "name": "Omar", "side": "right", "voice": "m" }
+    {
+      "id": "hana",
+      "name": "Hana",
+      "side": "left",
+      "voice": "f"
+    },
+    {
+      "id": "omar",
+      "name": "Omar",
+      "side": "right",
+      "voice": "m"
+    }
   ],
   "scenes": [
     {
@@ -21,10 +34,21 @@
       "stage": 1,
       "background": "classroom",
       "alt": "فصل فيه سبورة ومقاعد، هانا وعمر واقفين",
-      "cast": ["hana", "omar"],
+      "cast": [
+        "hana",
+        "omar"
+      ],
       "beats": [
-        { "type": "text", "ar": "عمر أول يوم في كورس إنجليزي، وواقف عند الباب مش عارف يعرّف نفسه.", "seconds": 4 },
-        { "type": "text", "ar": "بعد الدرس ده هتقدر تعرّف نفسك وتعرّف صاحبك: My name is… / This is my friend…", "seconds": 5 }
+        {
+          "type": "text",
+          "ar": "عمر أول يوم في كورس إنجليزي، وواقف عند الباب مش عارف يعرّف نفسه.",
+          "seconds": 4
+        },
+        {
+          "type": "text",
+          "ar": "بعد الدرس ده هتقدر تعرّف نفسك وتعرّف صاحبك: My name is… / This is my friend…",
+          "seconds": 5
+        }
       ]
     },
     {
@@ -32,12 +56,35 @@
       "stage": 3,
       "background": "classroom",
       "alt": "هانا بتسأل عمر عن اسمه",
-      "cast": ["hana", "omar"],
+      "cast": [
+        "hana",
+        "omar"
+      ],
       "beats": [
-        { "type": "line", "speaker": "hana", "en": "What is your name?", "ar": "اسمك إيه؟" },
-        { "type": "line", "speaker": "omar", "en": "Hello. My name is Omar.", "ar": "أهلاً. اسمي عمر." },
-        { "type": "line", "speaker": "hana", "en": "Please sit down here.", "ar": "اتفضل اقعد هنا." },
-        { "type": "line", "speaker": "omar", "en": "Thanks for your help.", "ar": "شكرًا على مساعدتك." }
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "What is your name?",
+          "ar": "اسمك إيه؟"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "Hello. My name is Omar.",
+          "ar": "أهلاً. اسمي عمر."
+        },
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "Please sit down here.",
+          "ar": "اتفضل اقعد هنا."
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "Thanks for your help.",
+          "ar": "شكرًا على مساعدتك."
+        }
       ]
     },
     {
@@ -45,13 +92,37 @@
       "stage": 4,
       "background": "classroom",
       "alt": "عمر بيشاور على راجل في الفصل",
-      "cast": ["hana", "omar"],
+      "cast": [
+        "hana",
+        "omar"
+      ],
       "beats": [
-        { "type": "line", "speaker": "omar", "en": "That man is a doctor.", "ar": "الراجل ده دكتور." },
-        { "type": "text", "ar": "he / she / it → is · I → am · you / we / they → are", "seconds": 5 },
-        { "type": "line", "speaker": "hana", "en": "My sister is a student.", "ar": "أختي طالبة." },
-        { "type": "text", "ar": "a قبل صوت ساكن: a student · an قبل صوت متحرك: an engineer", "seconds": 5 },
-        { "type": "slow", "note": "ركّز على is a student — كلمة student تبدأ بصوت ساكن، فبنقول a" }
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "That man is a doctor.",
+          "ar": "الراجل ده دكتور."
+        },
+        {
+          "type": "text",
+          "ar": "he / she / it → is · I → am · you / we / they → are",
+          "seconds": 5
+        },
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "My sister is a student.",
+          "ar": "أختي طالبة."
+        },
+        {
+          "type": "text",
+          "ar": "a قبل صوت ساكن: a student · an قبل صوت متحرك: an engineer",
+          "seconds": 5
+        },
+        {
+          "type": "slow",
+          "note": "ركّز على is a student — كلمة student تبدأ بصوت ساكن، فبنقول a"
+        }
       ]
     },
     {
@@ -59,17 +130,33 @@
       "stage": 5,
       "background": "classroom",
       "alt": "هانا بتعرّف عمر على صاحبتها",
-      "cast": ["hana", "omar"],
+      "cast": [
+        "hana",
+        "omar"
+      ],
       "beats": [
         {
           "type": "checkpoint",
           "checkpointId": "v-w1u4.c1",
           "kicker": "دورك",
           "prompt": "هانا عرّفتك على صاحبتها هانا. اكتب اللي تقوله بالإنجليزي: «دي صاحبتي هانا».",
-          "correctAnswers": ["This is my friend Hana"],
-          "acceptedVariants": ["This is my friend, Hana", "this is my friend hana", "this is my friend, hana", "This is my friend hana"],
-          "hints": ["استخدم This is في الأول، وبعدها my friend، وبعدها الاسم."],
-          "errorCategories": ["word-order", "spelling", "meaning"],
+          "correctAnswers": [
+            "This is my friend Hana"
+          ],
+          "acceptedVariants": [
+            "This is my friend, Hana",
+            "this is my friend hana",
+            "this is my friend, hana",
+            "This is my friend hana"
+          ],
+          "hints": [
+            "استخدم This is في الأول، وبعدها my friend، وبعدها الاسم."
+          ],
+          "errorCategories": [
+            "word-order",
+            "spelling",
+            "meaning"
+          ],
           "feedback": {
             "correct": "صح: This is my friend Hana. — بنعرّف حد بـ This is.",
             "wrongCategory": {
@@ -79,7 +166,9 @@
             },
             "rule": "التعريف: This is + الشخص."
           },
-          "masteryTargets": ["obj.w1.be"],
+          "masteryTargets": [
+            "obj.w1.be"
+          ],
           "evidence": "production"
         },
         {
@@ -87,10 +176,22 @@
           "checkpointId": "v-w1u4.c2",
           "kicker": "دورك",
           "prompt": "اكتب بالإنجليزي: «هي طالبة».",
-          "correctAnswers": ["She is a student"],
-          "acceptedVariants": ["She's a student", "she is a student", "She is a student."],
-          "hints": ["she معاها is، وقبل student بنحط a."],
-          "errorCategories": ["agreement", "article", "spelling"],
+          "correctAnswers": [
+            "She is a student"
+          ],
+          "acceptedVariants": [
+            "She's a student",
+            "she is a student",
+            "She is a student."
+          ],
+          "hints": [
+            "she معاها is، وقبل student بنحط a."
+          ],
+          "errorCategories": [
+            "agreement",
+            "article",
+            "spelling"
+          ],
           "feedback": {
             "correct": "صح: She is a student. — is مع she، وa قبل student.",
             "wrongCategory": {
@@ -100,7 +201,10 @@
             },
             "rule": "he / she / it + is، وa قبل الاسم المفرد اللي بيبدأ بصوت ساكن."
           },
-          "masteryTargets": ["obj.w1.be", "obj.w1.a-an"],
+          "masteryTargets": [
+            "obj.w1.be",
+            "obj.w1.a-an"
+          ],
           "evidence": "production"
         }
       ]
@@ -110,11 +214,29 @@
       "stage": 6,
       "background": "home",
       "alt": "عمر بيعرّف صاحبه لأمه في البيت",
-      "cast": ["hana", "omar"],
+      "cast": [
+        "hana",
+        "omar"
+      ],
       "beats": [
-        { "type": "line", "speaker": "omar", "en": "He is my best friend.", "ar": "هو أعز صاحب ليا." },
-        { "type": "line", "speaker": "hana", "en": "Welcome to our home.", "ar": "أهلاً بيك في بيتنا." },
-        { "type": "line", "speaker": "omar", "en": "My mother is at home.", "ar": "أمي في البيت." }
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "He is my best friend.",
+          "ar": "هو أعز صاحب ليا."
+        },
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "Welcome to our home.",
+          "ar": "أهلاً بيك في بيتنا."
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "My mother is at home.",
+          "ar": "أمي في البيت."
+        }
       ]
     },
     {
@@ -122,7 +244,10 @@
       "stage": 7,
       "background": "classroom",
       "alt": "رجوع للفصل، أسئلة آخر الدرس",
-      "cast": ["hana", "omar"],
+      "cast": [
+        "hana",
+        "omar"
+      ],
       "beats": [
         {
           "type": "checkpoint",
@@ -131,16 +256,30 @@
           "prompt": "اسمع الجملة. بتسأل عن إيه؟",
           "audioPrompt": "What is your name?",
           "audioSpeaker": "hana",
-          "options": ["اسم الشخص", "وقت الدرس", "عدد الطلبة"],
-          "correctAnswers": ["اسم الشخص"],
-          "hints": ["name = اسم."],
-          "errorCategories": ["meaning"],
+          "options": [
+            "اسم الشخص",
+            "وقت الدرس",
+            "عدد الطلبة"
+          ],
+          "correctAnswers": [
+            "اسم الشخص"
+          ],
+          "hints": [
+            "name = اسم."
+          ],
+          "errorCategories": [
+            "meaning"
+          ],
           "feedback": {
             "correct": "صح: What is your name? بتسأل عن الاسم.",
-            "wrongCategory": { "meaning": "name = اسم، مش وقت ولا عدد." },
+            "wrongCategory": {
+              "meaning": "name = اسم، مش وقت ولا عدد."
+            },
             "rule": "What is your name? = اسمك إيه؟"
           },
-          "masteryTargets": ["obj.w1.be"],
+          "masteryTargets": [
+            "obj.w1.be"
+          ],
           "evidence": "recognition"
         },
         {
@@ -148,10 +287,23 @@
           "checkpointId": "v-w1u4.c4",
           "kicker": "دورك",
           "prompt": "اكتب اللي عمر قاله لما سألوه عن اسمه: «اسمي عمر».",
-          "correctAnswers": ["My name is Omar"],
-          "acceptedVariants": ["I am Omar", "I'm Omar", "my name is omar", "My name's Omar"],
-          "hints": ["My name + is + الاسم."],
-          "errorCategories": ["agreement", "word-order", "spelling"],
+          "correctAnswers": [
+            "My name is Omar"
+          ],
+          "acceptedVariants": [
+            "I am Omar",
+            "I'm Omar",
+            "my name is omar",
+            "My name's Omar"
+          ],
+          "hints": [
+            "My name + is + الاسم."
+          ],
+          "errorCategories": [
+            "agreement",
+            "word-order",
+            "spelling"
+          ],
           "feedback": {
             "correct": "صح. ده نفس اللي عمر قاله في أول المحادثة.",
             "wrongCategory": {
@@ -161,10 +313,13 @@
             },
             "rule": "My name is + الاسم."
           },
-          "masteryTargets": ["obj.w1.be"],
+          "masteryTargets": [
+            "obj.w1.be"
+          ],
           "evidence": "production"
         }
       ]
     }
-  ]
+  ],
+  "measuredSpokenSeconds": 38.4
 }

@@ -8,12 +8,25 @@
   "formatLabel": "محادثة في محل",
   "title": "في المحل: السعر والمقاس",
   "canDo": "تسأل عن السعر والمقاس، وتفرّق بين حاجة خلصت امبارح وحاجة لسه بتحصل دلوقتي",
-  "objectives": ["obj.w4.g1", "obj.w4.g2"],
-  "estimatedSeconds": 130,
+  "objectives": [
+    "obj.w4.g1",
+    "obj.w4.g2"
+  ],
+  "estimatedSeconds": 145,
   "captions": "en",
   "cast": [
-    { "id": "nadia", "name": "Nadia", "side": "left", "voice": "f" },
-    { "id": "omar", "name": "Omar", "side": "right", "voice": "m" }
+    {
+      "id": "nadia",
+      "name": "Nadia",
+      "side": "left",
+      "voice": "f"
+    },
+    {
+      "id": "omar",
+      "name": "Omar",
+      "side": "right",
+      "voice": "m"
+    }
   ],
   "scenes": [
     {
@@ -21,10 +34,21 @@
       "stage": 1,
       "background": "shop",
       "alt": "محل هدوم، نادية ورا الكاونتر وعمر قدامه",
-      "cast": ["nadia", "omar"],
+      "cast": [
+        "nadia",
+        "omar"
+      ],
       "beats": [
-        { "type": "text", "ar": "عمر في محل هدوم، عاجبه جاكيت ومحتاج يعرف سعره ومقاسه قبل ما يدفع.", "seconds": 4 },
-        { "type": "text", "ar": "بعد الدرس هتقدر تسأل عن السعر والمقاس، وتحكي عن حاجة اشتريتها امبارح.", "seconds": 5 }
+        {
+          "type": "text",
+          "ar": "عمر في محل هدوم، عاجبه جاكيت ومحتاج يعرف سعره ومقاسه قبل ما يدفع.",
+          "seconds": 4
+        },
+        {
+          "type": "text",
+          "ar": "بعد الدرس هتقدر تسأل عن السعر والمقاس، وتحكي عن حاجة اشتريتها امبارح.",
+          "seconds": 5
+        }
       ]
     },
     {
@@ -32,14 +56,47 @@
       "stage": 3,
       "background": "shop",
       "alt": "عمر بيسأل نادية عن السعر",
-      "cast": ["nadia", "omar"],
+      "cast": [
+        "nadia",
+        "omar"
+      ],
       "beats": [
-        { "type": "line", "speaker": "omar", "en": "How much does this shirt cost?", "ar": "القميص ده بكام؟" },
-        { "type": "line", "speaker": "nadia", "en": "This shirt is cheap.", "ar": "القميص ده رخيص." },
-        { "type": "line", "speaker": "omar", "en": "Can I try this jacket?", "ar": "أقدر أجرّب الجاكيت ده؟" },
-        { "type": "line", "speaker": "nadia", "en": "What size do you wear?", "ar": "بتلبس مقاس كام؟" },
-        { "type": "line", "speaker": "nadia", "en": "There is a ten percent discount.", "ar": "في خصم عشرة في المية." },
-        { "type": "line", "speaker": "omar", "en": "I paid by card.", "ar": "دفعت بالكارت." }
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "How much does this shirt cost?",
+          "ar": "القميص ده بكام؟"
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "This shirt is cheap.",
+          "ar": "القميص ده رخيص."
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "Can I try this jacket?",
+          "ar": "أقدر أجرّب الجاكيت ده؟"
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "What size do you wear?",
+          "ar": "بتلبس مقاس كام؟"
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "There is a ten percent discount.",
+          "ar": "في خصم عشرة في المية."
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "I paid by card.",
+          "ar": "دفعت بالكارت."
+        }
       ]
     },
     {
@@ -47,13 +104,37 @@
       "stage": 4,
       "background": "shop",
       "alt": "عمر بينادي على حاجة حصلت امبارح",
-      "cast": ["nadia", "omar"],
+      "cast": [
+        "nadia",
+        "omar"
+      ],
       "beats": [
-        { "type": "line", "speaker": "omar", "en": "Yesterday I went to the market.", "ar": "امبارح رحت السوق." },
-        { "type": "text", "ar": "الماضي البسيط بيحكي عن حاجة خلصت: went / bought / paid.", "seconds": 5 },
-        { "type": "line", "speaker": "nadia", "en": "We are staying at a small hotel.", "ar": "إحنا قاعدين في فندق صغير." },
-        { "type": "text", "ar": "المضارع المستمر بيحكي عن حاجة لسه بتحصل دلوقتي: are staying.", "seconds": 5 },
-        { "type": "slow", "note": "ركّز على are staying — الحاجة لسه بتحصل دلوقتي" }
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "Yesterday I went to the market.",
+          "ar": "امبارح رحت السوق."
+        },
+        {
+          "type": "text",
+          "ar": "الماضي البسيط بيحكي عن حاجة خلصت: went / bought / paid.",
+          "seconds": 5
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "We are staying at a small hotel.",
+          "ar": "إحنا قاعدين في فندق صغير."
+        },
+        {
+          "type": "text",
+          "ar": "المضارع المستمر بيحكي عن حاجة لسه بتحصل دلوقتي: are staying.",
+          "seconds": 5
+        },
+        {
+          "type": "slow",
+          "note": "ركّز على are staying — الحاجة لسه بتحصل دلوقتي"
+        }
       ]
     },
     {
@@ -61,7 +142,10 @@
       "stage": 5,
       "background": "shop",
       "alt": "أسئلة على اللي سمعناه",
-      "cast": ["nadia", "omar"],
+      "cast": [
+        "nadia",
+        "omar"
+      ],
       "beats": [
         {
           "type": "checkpoint",
@@ -70,16 +154,30 @@
           "prompt": "اسمع الجملة. بتتكلم عن إيه؟",
           "audioPrompt": "We are staying at a small hotel.",
           "audioSpeaker": "nadia",
-          "options": ["حاجة لسه بتحصل دلوقتي", "حاجة خلصت امبارح", "حاجة هتحصل بكرة"],
-          "correctAnswers": ["حاجة لسه بتحصل دلوقتي"],
-          "hints": ["are + staying = لسه بتحصل."],
-          "errorCategories": ["meaning"],
+          "options": [
+            "حاجة لسه بتحصل دلوقتي",
+            "حاجة خلصت امبارح",
+            "حاجة هتحصل بكرة"
+          ],
+          "correctAnswers": [
+            "حاجة لسه بتحصل دلوقتي"
+          ],
+          "hints": [
+            "are + staying = لسه بتحصل."
+          ],
+          "errorCategories": [
+            "meaning"
+          ],
           "feedback": {
             "correct": "صح: are staying = لسه قاعدين دلوقتي، مش خلصت.",
-            "wrongCategory": { "meaning": "are + الفعل + ing معناها لسه بتحصل دلوقتي." },
+            "wrongCategory": {
+              "meaning": "are + الفعل + ing معناها لسه بتحصل دلوقتي."
+            },
             "rule": "am / is / are + فعل + ing = حاجة لسه بتحصل."
           },
-          "masteryTargets": ["obj.w4.g2"],
+          "masteryTargets": [
+            "obj.w4.g2"
+          ],
           "evidence": "recognition"
         },
         {
@@ -87,10 +185,21 @@
           "checkpointId": "v-w4u1.c2",
           "kicker": "دورك",
           "prompt": "حوّل الجملة للماضي البسيط: We stay in a small hotel.",
-          "correctAnswers": ["We stayed in a small hotel"],
-          "acceptedVariants": ["we stayed in a small hotel.", "We stayed in a small hotel."],
-          "hints": ["stay → stayed، وباقي الجملة زي ما هو."],
-          "errorCategories": ["verb-form", "spelling", "word-order"],
+          "correctAnswers": [
+            "We stayed in a small hotel"
+          ],
+          "acceptedVariants": [
+            "we stayed in a small hotel.",
+            "We stayed in a small hotel."
+          ],
+          "hints": [
+            "stay → stayed، وباقي الجملة زي ما هو."
+          ],
+          "errorCategories": [
+            "verb-form",
+            "spelling",
+            "word-order"
+          ],
           "feedback": {
             "correct": "صح: We stayed in a small hotel. — stayed = ماضي stay.",
             "wrongCategory": {
@@ -100,7 +209,9 @@
             },
             "rule": "الفعل المنتظم + ed = الماضي."
           },
-          "masteryTargets": ["obj.w4.g1"],
+          "masteryTargets": [
+            "obj.w4.g1"
+          ],
           "evidence": "production"
         }
       ]
@@ -110,20 +221,50 @@
       "stage": 6,
       "background": "home",
       "alt": "عمر ونادية بيتكلموا عن الرحلة والفندق",
-      "cast": ["nadia", "omar"],
+      "cast": [
+        "nadia",
+        "omar"
+      ],
       "beats": [
-        { "type": "line", "speaker": "nadia", "en": "The hotel was clean and cheap.", "ar": "الفندق كان نضيف ورخيص." },
-        { "type": "line", "speaker": "omar", "en": "We had a nice trip to Luxor.", "ar": "كانت رحلة حلوة للأقصر." },
-        { "type": "line", "speaker": "nadia", "en": "Do not forget your passport.", "ar": "متنساش الباسبور بتاعك." },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "The hotel was clean and cheap.",
+          "ar": "الفندق كان نضيف ورخيص."
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "We had a nice trip to Luxor.",
+          "ar": "كانت رحلة حلوة للأقصر."
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "Do not forget your passport.",
+          "ar": "متنساش الباسبور بتاعك."
+        },
         {
           "type": "checkpoint",
           "checkpointId": "v-w4u1.c3",
           "kicker": "دورك",
           "prompt": "اكتب بالإنجليزي: «اشتريت تذكرتين».",
-          "correctAnswers": ["I bought two tickets"],
-          "acceptedVariants": ["I bought two train tickets", "i bought two tickets.", "I bought two tickets."],
-          "hints": ["buy ماضيها شاذ: bought."],
-          "errorCategories": ["verb-form", "plural", "spelling"],
+          "correctAnswers": [
+            "I bought two tickets"
+          ],
+          "acceptedVariants": [
+            "I bought two train tickets",
+            "i bought two tickets.",
+            "I bought two tickets."
+          ],
+          "hints": [
+            "buy ماضيها شاذ: bought."
+          ],
+          "errorCategories": [
+            "verb-form",
+            "plural",
+            "spelling"
+          ],
           "feedback": {
             "correct": "صح: I bought two tickets. — bought = ماضي buy.",
             "wrongCategory": {
@@ -133,7 +274,9 @@
             },
             "rule": "buy → bought، والأرقام اللي أكتر من واحد معاها جمع."
           },
-          "masteryTargets": ["obj.w4.g1"],
+          "masteryTargets": [
+            "obj.w4.g1"
+          ],
           "evidence": "production"
         }
       ]
@@ -143,17 +286,32 @@
       "stage": 7,
       "background": "shop",
       "alt": "آخر سؤال",
-      "cast": ["nadia", "omar"],
+      "cast": [
+        "nadia",
+        "omar"
+      ],
       "beats": [
         {
           "type": "checkpoint",
           "checkpointId": "v-w4u1.c4",
           "kicker": "دورك",
           "prompt": "حوّل للمضارع المستمر: We travel to Cairo.",
-          "correctAnswers": ["We are travelling to Cairo"],
-          "acceptedVariants": ["We are traveling to Cairo", "we are travelling to cairo.", "We are travelling to Cairo."],
-          "hints": ["we معاها are، والفعل بياخد ing."],
-          "errorCategories": ["verb-form", "agreement", "spelling"],
+          "correctAnswers": [
+            "We are travelling to Cairo"
+          ],
+          "acceptedVariants": [
+            "We are traveling to Cairo",
+            "we are travelling to cairo.",
+            "We are travelling to Cairo."
+          ],
+          "hints": [
+            "we معاها are، والفعل بياخد ing."
+          ],
+          "errorCategories": [
+            "verb-form",
+            "agreement",
+            "spelling"
+          ],
           "feedback": {
             "correct": "صح: We are travelling to Cairo. — are + travelling.",
             "wrongCategory": {
@@ -163,10 +321,13 @@
             },
             "rule": "we / you / they + are + فعل + ing."
           },
-          "masteryTargets": ["obj.w4.g2"],
+          "masteryTargets": [
+            "obj.w4.g2"
+          ],
           "evidence": "production"
         }
       ]
     }
-  ]
+  ],
+  "measuredSpokenSeconds": 46.4
 }
