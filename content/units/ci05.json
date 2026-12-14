@@ -1,0 +1,565 @@
+{
+ "unitId": "ci05",
+ "contentVersion": 1,
+ "reviewStatus": "needs-human-review",
+ "level": "B1",
+ "week": 1,
+ "day": 5,
+ "career": {
+  "track": "interviews",
+  "family": "close",
+  "outcome": "تتعامل مع سؤال الراتب بثلاث حركات، وتقول فترة إخطارك، وتسأل سؤالين عن الشغل"
+ },
+ "title": "الآخر: راتب، إخطار، وسؤالين",
+ "communicativeObjective": "تقفل المقابلة بمعلومة واضحة وسؤال، من غير ما تحرق التفاوض",
+ "learningObjectives": [
+  {
+   "id": "obj.iv.close",
+   "ar": "الراتب والإخطار: مدى، تثبيت، وموعد",
+   "skill": "speaking"
+  },
+  {
+   "id": "obj.iv.polite",
+   "ar": "الطلب المؤدب والحد الواضح",
+   "skill": "speaking"
+  }
+ ],
+ "prerequisiteIds": [],
+ "targetVocabularyIds": [
+  "the range",
+  "works for me",
+  "my notice",
+  "confirm",
+  "first month"
+ ],
+ "targetGrammarIds": [],
+ "skillTargets": {
+  "speaking": 2,
+  "listening": 2,
+  "writing": 1,
+  "vocab": 3
+ },
+ "estimatedMinutes": 13,
+ "stages": [
+  {
+   "stage": "situation",
+   "title": "الموقف",
+   "scene": "مكالمة تانية، مسؤول توظيف مختلف",
+   "lines": [
+    {
+     "en": "What salary are you looking for?",
+     "ar": "بتطلب راتب قد إيه؟"
+    },
+    {
+     "en": "Before I answer, can you tell me the range for this role?",
+     "ar": "قبل ما أجاوب، تقدر تقولي مدى الراتب للوظيفة دي؟"
+    },
+    {
+     "en": "Thirteen to sixteen, plus the night allowance.",
+     "ar": "من 13 لـ 16، وبدل ليل."
+    },
+    {
+     "en": "With the night allowance, fifteen works for me.",
+     "ar": "مع بدل الليل، 15 يناسبني."
+    },
+    {
+     "en": "And your notice period?",
+     "ar": "وفترة الإخطار؟"
+    },
+    {
+     "en": "One month. I can confirm the date by Thursday.",
+     "ar": "شهر. أقدر أأكد التاريخ يوم الخميس."
+    }
+   ],
+   "activities": [
+    {
+     "activityId": "ci05.s2.a1",
+     "activityType": "pick",
+     "skill": "listening",
+     "objectiveId": "obj.iv.close",
+     "prompt": "أول رد على سؤال الراتب",
+     "options": [
+      "Before I answer, can you tell me the range for this role?",
+      "I want fifteen thousand.",
+      "Anything, I just need the job."
+     ],
+     "correctAnswers": [
+      "Before I answer, can you tell me the range for this role?"
+     ],
+     "hints": [
+      "الحركة الأولى: رد السؤال بطلب المعلومة."
+     ],
+     "feedback": {
+      "correct": "صح. الرقم اللي بتقوله الأول بيفتح التفاوض.",
+      "wrongCategory": {
+       "meaning": "رقم من غير مداهم ممكن يكون أقل من اللي مستعدين يدفعوه، و«أي حاجة» بتحطك تحت المدى."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.iv.close"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "input",
+   "title": "المدخل",
+   "intro": "خمس جمل من إقفال مكالمة عمل. كل واحدة بتعمل حاجة.",
+   "items": [
+    {
+     "en": "Can you tell me the range for this role?",
+     "ar": "تقدر تقولي مدى الراتب للوظيفة؟",
+     "word": "the range"
+    },
+    {
+     "en": "With the night allowance, fifteen works for me.",
+     "ar": "مع بدل الليل، 15 يناسبني.",
+     "word": "works for me"
+    },
+    {
+     "en": "My notice is one month.",
+     "ar": "فترة إخطاري شهر.",
+     "word": "my notice"
+    },
+    {
+     "en": "I can confirm the date by Thursday.",
+     "ar": "أقدر أأكد التاريخ يوم الخميس.",
+     "word": "confirm"
+    },
+    {
+     "en": "What does a good first month look like?",
+     "ar": "أول شهر كويس شكله إيه؟",
+     "word": "first month"
+    }
+   ],
+   "extra": []
+  },
+  {
+   "stage": "noticing",
+   "title": "لاحظ",
+   "notes": [
+    {
+     "id": "note.iv.polite",
+     "title": "الطلب المؤدب: Can you… / I would…",
+     "rule": "الطلب المباشر بيقرأ أمر: «Tell me the range» أمر، و«Can you tell me the range?» سؤال. في التفاوض الشكل بيفرق في النتيجة، والطلب المؤدب مش ضعف.",
+     "pair": [
+      {
+       "en": "Can you tell me the range?",
+       "ar": "تقدر تقولي المدى؟"
+      },
+      {
+       "en": "I would like to know the training plan.",
+       "ar": "كنت عايز أعرف خطة التدريب."
+      }
+     ],
+     "arabic": "زي «ممكن تقولي» بدل «قولي».",
+     "error": "الغلط الشائع: طلب مباشر من غير can/could، فيقرأ إلحاح."
+    },
+    {
+     "id": "note.iv.close",
+     "title": "الرقم لازم يبقى مربوط بحاجة",
+     "rule": "«fifteen works for me» + «with the night allowance» + «I can start on the first» = اتفاق. رقم لوحده أمنية، ورقم مع سبب وموعد اتفاق.",
+     "pair": [
+      {
+       "en": "Fifteen works for me, with the night allowance.",
+       "ar": "15 يناسبني مع بدل الليل."
+      },
+      {
+       "en": "I can start on the first.",
+       "ar": "أقدر أبدأ أول الشهر."
+      }
+     ],
+     "arabic": "السبب بيسند الرقم، والموعد بيقفل الكلام.",
+     "error": "الغلط الشائع: رقم من غير سبب، أو «final number» في أول مكالمة."
+    }
+   ]
+  },
+  {
+   "stage": "guided",
+   "title": "تمرين موجّه",
+   "activities": [
+    {
+     "activityId": "ci05.s5.a1",
+     "activityType": "build",
+     "skill": "speaking",
+     "objectiveId": "obj.iv.polite",
+     "prompt": "رتّب الطلب المؤدب",
+     "tiles": [
+      "Can",
+      "you",
+      "tell",
+      "me",
+      "the",
+      "range",
+      "for",
+      "this",
+      "role"
+     ],
+     "correctAnswers": [
+      "Can you tell me the range for this role"
+     ],
+     "hints": [
+      "Can you + الفعل"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Can you tell me the range for this role?"
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.iv.polite"
+     ]
+    },
+    {
+     "activityId": "ci05.s5.a2",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.iv.polite",
+     "prompt": "اكتب بالإنجليزي: ممكن تقولي خطة التدريب؟",
+     "correctAnswers": [
+      "Can you tell me the training plan"
+     ],
+     "acceptedVariants": [
+      "Can you tell me the training plan?",
+      "could you tell me about the training plan"
+     ],
+     "hints": [
+      "Can you tell me…"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Can you tell me the training plan?"
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.iv.polite"
+     ]
+    },
+    {
+     "activityId": "ci05.s5.a3",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.iv.close",
+     "prompt": "أي سؤال إقفال بيسيب انطباع كويس؟",
+     "options": [
+      "What does a good first month look like?",
+      "How much holiday do I get?",
+      "When will I get a raise?"
+     ],
+     "correctAnswers": [
+      "What does a good first month look like?"
+     ],
+     "hints": [
+      "سؤال عن الشغل مش عن الحقوق"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "سؤال الحقوق مشروع، بس وقته بعد العرض. بدري كده بيقرأ إنك بتحسب قبل ما تشتغل."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.iv.close"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "retrieval2",
+   "title": "استرجاع نشط",
+   "intro": "اكتب انت.",
+   "activities": [
+    {
+     "activityId": "ci05.s6.a1",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.iv.close",
+     "prompt": "اكتب بالإنجليزي: فترة إخطاري شهر.",
+     "correctAnswers": [
+      "My notice is one month"
+     ],
+     "acceptedVariants": [
+      "My notice is one month.",
+      "my notice period is one month"
+     ],
+     "hints": [
+      "my notice is…"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "vocabulary": "notice = فترة الإخطار."
+      }
+     },
+     "errorCategories": [
+      "vocabulary"
+     ],
+     "masteryTargets": [
+      "obj.iv.close"
+     ]
+    },
+    {
+     "activityId": "ci05.s6.a2",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.iv.polite",
+     "prompt": "اكتب بالإنجليزي: كنت عايز أعرف مواعيد الشغل.",
+     "correctAnswers": [
+      "I would like to know the working hours"
+     ],
+     "acceptedVariants": [
+      "I would like to know the working hours.",
+      "i would like to know the shift times"
+     ],
+     "hints": [
+      "I would like to…"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "I would like to know…"
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.iv.polite"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "independent",
+   "title": "استخدم لوحدك",
+   "prompt": "اكتب 40-80 كلمة: الرد على سؤال الراتب (بحركة واحدة على الأقل)، فترة إخطارك، وسؤالين ليهم.",
+   "model": "Can you tell me the range for this role first? With the night allowance, fifteen works for me, and I can start on the first. My notice is one month, and I can confirm the date by Thursday. Two questions: what does a good first month look like, and who would I report to?",
+   "rubric": {
+    "objectiveId": "obj.iv.close",
+    "minWords": 40,
+    "maxWords": 80,
+    "requiredPhrases": [
+     "notice",
+     "?"
+    ],
+    "linkers": [
+     "and",
+     "but",
+     "so",
+     "then"
+    ],
+    "structures": [
+     {
+      "re": "\\b(can you|i would|works for me)\\b",
+      "label": "طلب مؤدب"
+     },
+     {
+      "re": "\\b\\d+|thirteen|fourteen|fifteen|sixteen\\b",
+      "label": "رقم"
+     }
+    ]
+   },
+   "checklist": [
+    "رديت على الراتب بحركة (مدى أو سبب)",
+    "قلت فترة الإخطار",
+    "سألت سؤالين",
+    "من غير تهديد ولا «final number»"
+   ],
+   "minWords": 40,
+   "timeWords": []
+  },
+  {
+   "stage": "mastery",
+   "title": "اختبار الإتقان",
+   "passMark": 4,
+   "intro": "نفس الشغل، جمل جديدة. النجاح من 4 من 5.",
+   "activities": [
+    {
+     "activityId": "ci05.s8.a1",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.iv.close",
+     "prompt": "المدى عندهم 13-16. أي رد أذكى؟",
+     "options": [
+      "With the night allowance, fifteen works for me.",
+      "I want eighteen.",
+      "Sixteen, that is my final number."
+     ],
+     "correctAnswers": [
+      "With the night allowance, fifteen works for me."
+     ],
+     "hints": [
+      "رقم جوّه المدى + سبب"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "فوق المدى بيقفل الباب، والرقم النهائي على أول مكالمة بيقفل التفاوض."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.iv.close"
+     ]
+    },
+    {
+     "activityId": "ci05.s8.a2",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.iv.polite",
+     "prompt": "اكتب بالإنجليزي: ممكن تقولي المدى؟",
+     "correctAnswers": [
+      "Can you tell me the range"
+     ],
+     "acceptedVariants": [
+      "Can you tell me the range?",
+      "could you tell me the range"
+     ],
+     "hints": [
+      "Can you…"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Can you tell me the range?"
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.iv.polite"
+     ]
+    },
+    {
+     "activityId": "ci05.s8.a3",
+     "activityType": "transform",
+     "skill": "grammar",
+     "objectiveId": "obj.iv.polite",
+     "prompt": "حوّل للطلب المؤدب: Tell me the salary.",
+     "correctAnswers": [
+      "Can you tell me the salary"
+     ],
+     "acceptedVariants": [
+      "Can you tell me the salary?",
+      "could you tell me the salary"
+     ],
+     "hints": [
+      "Tell me → Can you tell me"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Can you tell me the salary?"
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.iv.polite"
+     ]
+    },
+    {
+     "activityId": "ci05.s8.a4",
+     "activityType": "build",
+     "skill": "speaking",
+     "objectiveId": "obj.iv.close",
+     "prompt": "رتّب جملة الإخطار",
+     "tiles": [
+      "My",
+      "notice",
+      "is",
+      "one",
+      "month"
+     ],
+     "correctAnswers": [
+      "My notice is one month"
+     ],
+     "hints": [
+      "notice is…"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "My notice is one month."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.iv.close"
+     ]
+    },
+    {
+     "activityId": "ci05.s8.a5",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.iv.polite",
+     "prompt": "أي جملة طلب مؤدب؟",
+     "options": [
+      "I would like to know the shift times.",
+      "Give me the shift times.",
+      "Tell me about the shifts now."
+     ],
+     "correctAnswers": [
+      "I would like to know the shift times."
+     ],
+     "hints": [
+      "I would like…"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "التاني والتالت أمر، والطلب المباشر في التفاوض بيتقرأ إلحاح."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.iv.polite"
+     ]
+    }
+   ]
+  }
+ ],
+ "review": {
+  "wordIds": [
+   "the range",
+   "works for me",
+   "my notice",
+   "confirm",
+   "first month"
+  ],
+  "objectiveOffsets": {
+   "obj.iv.close": [
+    1,
+    3,
+    7
+   ],
+   "obj.iv.polite": [
+    1,
+    3,
+    7
+   ]
+  }
+ }
+}

@@ -1,0 +1,453 @@
+{
+ "note": "الاختبار النهائي لمقابلات الشغل: 25 دقيقة، ستة أجزاء بنفس ترتيب المقابلة الحقيقية. التصحيح ميكانيكي على النص المكتوب، وبيقول بالظبط إيه اللي مش بيقيسه.",
+ "exams": [
+  {
+   "id": "exam-interviews",
+   "track": "interviews",
+   "ar": "مقابلة تجريبية · 25 دقيقة",
+   "minutes": 25,
+   "passMark": 70,
+   "intro": "ستة أسئلة زي المقابلة بالظبط، والساعة شغالة. اكتب إجابتك زي ما هتقولها (لو على التليفون، اكتبها وبعدها قولها بصوت عالي وسجّلها في درس ci18).",
+   "verdicts": {
+    "advance": "عدّي: لو دي كانت مقابلة حقيقية، كنت هتكمّل للخطوة اللي بعدها.",
+    "hold": "معلّق: الشكل موجود، بس فيه حاجة واحدة ناقصة بتمنع القرار. شوف الجزء اللي تحت وشغله.",
+    "no": "لأ: مش دلوقتي. الأساس لسه مش مبني، والتدريب اللي فات مش كفاية. ارجع لأسبوع 1 وابدأ تاني."
+   },
+   "dimensions": [
+    {
+     "id": "structure",
+     "ar": "شكل الإجابة",
+     "hint": "هل كل جزء عمل الحركة اللي بيطلبها السؤال؟"
+    },
+    {
+     "id": "evidence",
+     "ar": "الدليل والأرقام",
+     "hint": "أرقام ومسمّيات وأفعال محددة، مش صفات."
+    },
+    {
+     "id": "length",
+     "ar": "الطول والوقت",
+     "hint": "إجابة أطول من اللازم بتخسر المستمع، وأقصر من اللازم بتبان مش جاهزة."
+    },
+    {
+     "id": "range",
+     "ar": "التراكيب",
+     "hint": "ماضي للأحداث اللي فاتت، وحاضر للشغل الحالي، وروابط بينهم."
+    },
+    {
+     "id": "accuracy",
+     "ar": "الدقة",
+     "hint": "زمن الفعل، الجمع، وأدوات التعريف."
+    },
+    {
+     "id": "questions",
+     "ar": "الأسئلة اللي انت سألتها",
+     "hint": "مقابلة من غير سؤال منك بتقرأ عدم اهتمام."
+    }
+   ],
+   "blocks": [
+    {
+     "id": "b1",
+     "ar": "الافتتاحية",
+     "them": {
+      "en": "So, tell me about yourself.",
+      "ar": "طيب، عرّفني بنفسك."
+     },
+     "ask": "حاضر ← ماضي ← ليه هنا. من 40 لـ 110 كلمة، وفيها رقم واحد على الأقل.",
+     "minWords": 40,
+     "maxWords": 110,
+     "checks": [
+      {
+       "id": "present",
+       "ar": "قلت انت بتعمل إيه دلوقتي",
+       "re": "\\b(i am|i work|i currently|right now|i have been)\\b"
+      },
+      {
+       "id": "past",
+       "ar": "حكيت خبرتك اللي فاتت بالماضي",
+       "re": "\\b(i worked|i was|i handled|i managed|i spent|i did|i have worked|i have handled)\\b"
+      },
+      {
+       "id": "why",
+       "ar": "ربطت للوظيفة دي",
+       "re": "\\b(this role|this job|your (company|team|account)|i want to|i am applying)\\b"
+      },
+      {
+       "id": "number",
+       "ar": "فيه رقم",
+       "re": "\\b(\\d+|one|two|three|four|five|six|seven|eight|nine|ten|twenty|thirty|forty)\\b"
+      }
+     ],
+     "model": "I work in customer support now, mostly chat and phone. Before that I spent two years on a billing queue, and I handled about forty tickets a day. I want this role because it is voice work on a UK account, and that is the direction I am building towards."
+    },
+    {
+     "id": "b2",
+     "ar": "سطر من الـ CV",
+     "them": {
+      "en": "Your CV says you were a team leader. What did you own?",
+      "ar": "الـ CV بيقول قائد فريق. كنت مسؤول عن إيه؟"
+     },
+     "ask": "الوظيفة كانت إيه، انت ملكت إيه بالظبط، وإيه اللي اتغير. من 30 لـ 90 كلمة.",
+     "minWords": 30,
+     "maxWords": 90,
+     "checks": [
+      {
+       "id": "what",
+       "ar": "قلت الوظيفة كانت إيه",
+       "re": "\\b(team leader|supervisor|agent|i led|i ran|i was responsible)\\b"
+      },
+      {
+       "id": "owned",
+       "ar": "حددت ملكيتك (كام واحد/إيه بالظبط)",
+       "re": "\\b(\\d+|eight|nine|ten|twelve|owned|my team|the queue|the report)\\b"
+      },
+      {
+       "id": "changed",
+       "ar": "قلت إيه اللي اتغير",
+       "re": "\\b(reduced|improved|increased|cut|went from|dropped|raised|from \\d)\\b"
+      }
+     ],
+     "model": "I was a team leader on a chat queue for one year. I owned the queue itself: eight agents, the daily report to the client, and the rota. We cut the average reply time from nine minutes to six in three months."
+    },
+    {
+     "id": "b3",
+     "ar": "حكاية STAR",
+     "them": {
+      "en": "Tell me about a difficult customer.",
+      "ar": "احكيلي عن عميل صعب."
+     },
+     "ask": "موقف، مهمتك، اللي عملته، والنتيجة. من 50 لـ 130 كلمة، والنتيجة في الآخر برقم أو أثر.",
+     "minWords": 50,
+     "maxWords": 130,
+     "checks": [
+      {
+       "id": "situation",
+       "ar": "قلت الموقف",
+       "re": "\\b(called|wrote|escalated|complained|was angry|shouting|a customer)\\b"
+      },
+      {
+       "id": "action",
+       "ar": "قلت انت عملت إيه",
+       "re": "\\b(i (asked|explained|checked|offered|told|read|opened|sent|escalated|apologised|apologized))\\b"
+      },
+      {
+       "id": "result",
+       "ar": "قلت النتيجة",
+       "re": "\\b(in the end|as a result|so he|so she|the customer (stayed|renewed|closed)|we kept|it was resolved|he renewed|she renewed)\\b"
+      }
+     ],
+     "model": "A customer called about a double charge and he was shouting. I let him finish, then I read the two charges back to him and opened a refund for the second one. I told him when it would land and I stayed on the line while he checked his app. In the end he stayed on the account and renewed the next month."
+    },
+    {
+     "id": "b4",
+     "ar": "الشغل نفسه",
+     "them": {
+      "en": "What do you think this job looks like day to day?",
+      "ar": "شايف الشغل ده شكله إيه يوم بيوم؟"
+     },
+     "ask": "مهام، أدوات، ومقياس واحد على الأقل. من 30 لـ 90 كلمة.",
+     "minWords": 30,
+     "maxWords": 90,
+     "checks": [
+      {
+       "id": "tasks",
+       "ar": "ذكرت مهام",
+       "re": "\\b(calls|tickets|queue|verify|read back|log|note|wrap)\\b"
+      },
+      {
+       "id": "tools",
+       "ar": "ذكرت أداة أو نظام",
+       "re": "\\b(crm|system|screen|tool|database|ticketing)\\b"
+      },
+      {
+       "id": "metric",
+       "ar": "ذكرت مقياس",
+       "re": "\\b(handling time|aht|quality score|resolution|first contact|csat|target|minutes)\\b"
+      }
+     ],
+     "model": "It is back to back calls on a queue, with a CRM open on one screen and the client script on the other. You verify the caller, fix the issue, and log it before the next call. The numbers that matter are handling time and first contact resolution, and quality is scored on the recording."
+    },
+    {
+     "id": "b5",
+     "ar": "السؤال الصعب",
+     "them": {
+      "en": "Why did you leave your last job?",
+      "ar": "ليه سبت شغلك اللي فات؟"
+     },
+     "ask": "سبب من غير لوم، ونظرة لقدام. من 25 لـ 70 كلمة.",
+     "minWords": 25,
+     "maxWords": 70,
+     "checks": [
+      {
+       "id": "reason",
+       "ar": "قلت سبب واضح",
+       "re": "\\b(because|the reason|there was no|the shift|the contract|i wanted to)\\b"
+      },
+      {
+       "id": "noblame",
+       "ar": "من غير لوم لحد",
+       "re": "^(?![\\s\\S]*\\b(they were (bad|terrible)|my manager was (bad|stupid)|the company was bad)\\b)"
+      },
+      {
+       "id": "forward",
+       "ar": "ربطتها بالخطوة الجاية",
+       "re": "\\b(i wanted|i am looking for|i want to move|next step|towards)\\b"
+      }
+     ],
+     "model": "The contract was a six-month project and it ended. I wanted to move into voice work, which that role did not have, so I am looking for a permanent account where I can build the calls."
+    },
+    {
+     "id": "b6",
+     "ar": "الإقفال",
+     "them": {
+      "en": "What salary are you looking for, and do you have any questions?",
+      "ar": "بتطلب راتب قد إيه، وعندك أسئلة؟"
+     },
+     "ask": "مدى أو سؤال عن مداهم، فترة الإخطار، وسؤال واحد على الأقل منهم. من 25 لـ 80 كلمة.",
+     "minWords": 25,
+     "maxWords": 80,
+     "checks": [
+      {
+       "id": "range",
+       "ar": "طلبت المدى أو قلت رقم مربوط بسبب",
+       "re": "\\b(range|between \\d|\\d{2},?000|the budget|with the (night )?allowance)\\b"
+      },
+      {
+       "id": "notice",
+       "ar": "قلت فترة الإخطار",
+       "re": "\\b(notice|one month|two weeks|start on|available from)\\b"
+      },
+      {
+       "id": "question",
+       "ar": "سألت سؤال",
+       "re": "\\?"
+      }
+     ],
+     "model": "Can you tell me the range for this role first? With the night allowance, I am looking at fifteen. My notice is one month, and I can confirm the date by Thursday. And two questions: what does a good first month look like, and who would I report to?"
+    }
+   ]
+  },
+  {
+   "id": "diag-interviews",
+   "track": "interviews",
+   "kind": "diag",
+   "ar": "اختبار البداية · 20 دقيقة",
+   "minutes": 20,
+   "passMark": 70,
+   "intro": "ستة أسئلة قصيرة، واحد لكل نوع سؤال في المقابلة. مش اختبار مستوى عام: ده بيقولنا انت جاهز لإيه من الستة، وإيه اللي ناقص.",
+   "verdicts": {
+    "advance": "جاهز تبدأ من الأسبوع 1 بسرعة: الستة أشكال موجودة، والمشكلة في التفاصيل.",
+    "hold": "فيه شكل أو اتنين ناقصين. ابدأ من الأسبوع 1 زي الكل، بس ركّز على الأجزاء اللي تحت.",
+    "no": "الأساس لسه مش مبني. القسم هيتفتح عند B1، وده مش عقاب: دي خريطة الطريق."
+   },
+   "dimensions": [
+    {
+     "id": "structure",
+     "ar": "شكل الإجابة",
+     "hint": "هل الجزء عمل الحركة اللي بيطلبها السؤال؟"
+    },
+    {
+     "id": "evidence",
+     "ar": "الدليل والأرقام",
+     "hint": "أرقام وأفعال محددة."
+    },
+    {
+     "id": "length",
+     "ar": "الطول",
+     "hint": "قصير ومفيد أحسن من طويل ومشتت."
+    },
+    {
+     "id": "range",
+     "ar": "التراكيب",
+     "hint": "ماضي للأحداث اللي فاتت، حاضر للشغل الحالي."
+    },
+    {
+     "id": "accuracy",
+     "ar": "الدقة",
+     "hint": "زمن الفعل والجمع."
+    },
+    {
+     "id": "questions",
+     "ar": "سؤال منك",
+     "hint": "الجزء اللي انت بتسأل فيه."
+    }
+   ],
+   "blocks": [
+    {
+     "id": "b1",
+     "ar": "عرّف نفسك",
+     "them": {
+      "en": "Tell me about yourself.",
+      "ar": "عرّفني بنفسك."
+     },
+     "ask": "جملتين أو تلاتة: بتعمل إيه دلوقتي، وإيه خبرتك، ورقم واحد.",
+     "minWords": 15,
+     "maxWords": 60,
+     "checks": [
+      {
+       "id": "present",
+       "ar": "قلت شغلك الحالي",
+       "re": "\\b(i am|i work|i study|i have)\\b"
+      },
+      {
+       "id": "past",
+       "ar": "قلت خبرة سابقة بالماضي",
+       "re": "\\b(i worked|i was|i handled|i did|i studied)\\b"
+      },
+      {
+       "id": "number",
+       "ar": "فيه رقم",
+       "re": "\\b(\\d+|one|two|three|four|five|six|ten|twenty)\\b"
+      }
+     ],
+     "model": "I work in customer support now, chat and phone. Before that I worked two years in a shop, and I handled the delivery orders myself."
+    },
+    {
+     "id": "b2",
+     "ar": "سطر من الـ CV",
+     "them": {
+      "en": "What did you own in your last job?",
+      "ar": "كنت مسؤول عن إيه في شغلك اللي فات؟"
+     },
+     "ask": "ملكيتك بالظبط، ورقم.",
+     "minWords": 12,
+     "maxWords": 60,
+     "checks": [
+      {
+       "id": "owned",
+       "ar": "حددت ملكيتك",
+       "re": "\\b(i owned|i was responsible for|i handled|i ran|i led|my job was)\\b"
+      },
+      {
+       "id": "number",
+       "ar": "فيه رقم",
+       "re": "\\b(\\d+|one|two|three|four|five|six|eight|ten)\\b"
+      },
+      {
+       "id": "changed",
+       "ar": "قلت إيه اللي اتغير",
+       "re": "\\b(reduced|improved|increased|cut|went from|dropped|faster|fewer)\\b"
+      }
+     ],
+     "model": "I was responsible for the shop's delivery orders: about thirty a day, and the calls to the courier. We cut the late deliveries from ten a week to two."
+    },
+    {
+     "id": "b3",
+     "ar": "حكاية",
+     "them": {
+      "en": "Tell me about a time something went wrong.",
+      "ar": "احكيلي عن مرة حاجة مشيت غلط."
+     },
+     "ask": "الموقف، اللي عملته، والنتيجة.",
+     "minWords": 20,
+     "maxWords": 80,
+     "checks": [
+      {
+       "id": "situation",
+       "ar": "قلت الموقف",
+       "re": "\\b(a customer|an order|the system|one day|last year|a delivery|a mistake)\\b"
+      },
+      {
+       "id": "action",
+       "ar": "قلت انت عملت إيه",
+       "re": "\\b(i (called|told|checked|fixed|asked|explained|sent|went|opened))\\b"
+      },
+      {
+       "id": "result",
+       "ar": "قلت النتيجة",
+       "re": "\\b(in the end|so|as a result|then it|we got|it worked|they stayed)\\b"
+      }
+     ],
+     "model": "One day a delivery went to the wrong address and the customer called angry. I called the courier, sent a second one the same day, and told the customer when it would arrive. In the end he kept the order and left a good review."
+    },
+    {
+     "id": "b4",
+     "ar": "الشغل نفسه",
+     "them": {
+      "en": "What do you think this job involves?",
+      "ar": "شايف الشغل ده فيه إيه؟"
+     },
+     "ask": "مهام، وأداة أو مقياس.",
+     "minWords": 12,
+     "maxWords": 60,
+     "checks": [
+      {
+       "id": "tasks",
+       "ar": "ذكرت مهام",
+       "re": "\\b(calls|tickets|queue|verify|customers|log|note)\\b"
+      },
+      {
+       "id": "metric",
+       "ar": "ذكرت مقياس أو أداة",
+       "re": "\\b(time|score|target|system|crm|resolution|minutes)\\b"
+      },
+      {
+       "id": "attitude",
+       "ar": "قلت حاجة عن الضغط",
+       "re": "\\b(fast|busy|pressure|back to back|under|calm)\\b"
+      }
+     ],
+     "model": "It is calls back to back on a queue, with a system open in front of you. You verify the customer, solve the problem and log it before the next call. It is fast, and the target is usually handling time and quality."
+    },
+    {
+     "id": "b5",
+     "ar": "الراتب والإخطار",
+     "them": {
+      "en": "What salary do you expect, and what is your notice?",
+      "ar": "بتطلب كام، وفترة الإخطار قد إيه؟"
+     },
+     "ask": "مدى أو رقم، وفترة إخطار.",
+     "minWords": 10,
+     "maxWords": 50,
+     "checks": [
+      {
+       "id": "range",
+       "ar": "طلبت مدى أو رقم بسبب",
+       "re": "\\b(range|between|\\d{4,6}|thousand|the budget)\\b"
+      },
+      {
+       "id": "notice",
+       "ar": "قلت فترة الإخطار",
+       "re": "\\b(notice|month|weeks|immediately|available)\\b"
+      },
+      {
+       "id": "polite",
+       "ar": "من غير طلب مباشر",
+       "re": "\\b(can you tell|i am looking|i would|may i)\\b"
+      }
+     ],
+     "model": "Can you tell me the range for the role first? I am looking at something between ten and thirteen, and my notice is one month."
+    },
+    {
+     "id": "b6",
+     "ar": "رد على رفض",
+     "them": {
+      "en": "Your English is not good enough for this account.",
+      "ar": "إنجليزيتك مش كفاية للحساب ده."
+     },
+     "ask": "رد من غير اعتذار عن نفسك، ودليل واحد.",
+     "minWords": 12,
+     "maxWords": 60,
+     "checks": [
+      {
+       "id": "ack",
+       "ar": "قبلت المعلومة",
+       "re": "\\b(i understand|i know|that is fair|i hear you)\\b"
+      },
+      {
+       "id": "evidence",
+       "ar": "جبت دليل",
+       "re": "\\b(i (have|worked|handled|can)|my last|two years|every day)\\b"
+      },
+      {
+       "id": "forward",
+       "ar": "ربطتها بالخطوة الجاية",
+       "re": "\\b(i am (working|practising|practicing)|i can|could i|i would like|give me)\\b"
+      }
+     ],
+     "model": "I understand, and that is fair. I have worked in English with customers every day for two years, and I am practising calls now. Could I do the written test as well, so you see both?"
+    }
+   ]
+  }
+ ]
+}

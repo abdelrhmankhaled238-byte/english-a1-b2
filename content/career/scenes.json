@@ -1,0 +1,254 @@
+{
+  "note": "مشاهد شغل بنفس شكل المحادثات المكتوبة في extra.json: كل دور فيه كلام الطرف التاني، و3 ردود، ولكل رد سببه. كل مشهد مكان واحد ومتحدثين، والسطور قصيرة، عشان يتقطع كليب بعدين من غير تصوير تاني.",
+  "scenes": [
+    {
+      "id": "sc-iv-open",
+      "track": "interviews",
+      "ar": "أول 3 دقايق: عرّف نفسك",
+      "place": "مكالمة فرصة عمل، مكتب صغير",
+      "level": "B1",
+      "clip": "مكتب واحد، متحدثين، كاميرا واحدة ثابتة",
+      "steps": [
+        {
+          "them": { "en": "Hi, this is Nadia from recruitment. Can you talk now?", "ar": "أهلاً، أنا نادية من فريق التوظيف. تقدر تتكلم دلوقتي؟" },
+          "shot": "المتصل بيسأل سؤال إجرائي، والمتقدم لسه واقف",
+          "opts": [
+            { "en": "Yes, I can talk now. Give me one second to close the door.", "ar": "أيوه أقدر أتكلم دلوقتي. ثانية واحدة أقفل الباب.", "ok": true, "why": "ردّيت على السؤال الإجرائي، وظبّطت الظرف، وكمّلت. ده اللي بيخلّي المتصل يكمّل." },
+            { "en": "Who is this, please?", "ar": "مين معايا، لو سمحت؟", "ok": false, "why": "السؤال مش غلط، بس هو قال اسمه وشركته. الرد ده بيخليك تبدو مش مركز، والفرصة بتتحول لمكالمة تانية." },
+            { "en": "Sorry, I am busy now.", "ar": "معلش، أنا مشغول دلوقتي.", "ok": false, "why": "صادق، بس من غير بديل. لو مشغول فعلاً، الحل: «Can I call you back in ten minutes?»" }
+          ]
+        },
+        {
+          "them": { "en": "Great. So, tell me about yourself.", "ar": "تمام. طيب عرّفني بنفسك." },
+          "shot": "السؤال المفتوح، والمتقدم عنده 90 ثانية",
+          "opts": [
+            { "en": "I have two years in customer support, chat and phone. I handle billing questions and about forty tickets a day.", "ar": "عندي سنتين في خدمة العملاء، شات وتليفون. بشتغل على أسئلة الفواتير، وحوالي 40 تيكت في اليوم.", "ok": true, "why": "حاضر ← ماضي ← أرقام. دي الخريطة اللي بيسمعها المسؤول بسرعة: إنت فين دلوقتي، وإيه اللي عملته، وبكام." },
+            { "en": "I am 24 years old. I live in Alexandria. I like football.", "ar": "أنا عندي 24 سنة. ساكن في إسكندرية. بحب الكورة.", "ok": false, "why": "ده مش «عن نفسك» في مقابلة، ده بطاقة. المسؤول مش عايز يعرفك، عايز يعرف لو تقدر تعمل الشغل." },
+            { "en": "I am a hard worker and I am a very motivated person.", "ar": "أنا شخص مجتهد ومتحمس جداً.", "ok": false, "why": "صفات من غير دليل. أي حد يقدر يقولها، فمش بتفرق. البديل: صفة + موقف حصل." }
+          ]
+        },
+        {
+          "them": { "en": "And why are you applying to us?", "ar": "وليه بتقدم عندنا؟" },
+          "shot": "السؤال اللي بيفرق بين نسخة متكررة وواحد قرأ عن الشغل",
+          "opts": [
+            { "en": "You train people for UK accounts, and I want voice work. I am ready for night shifts.", "ar": "إنتو بتدرّبوا على حسابات UK، وأنا عايز شغل صوت. ومستعد لشفتات الليل.", "ok": true, "why": "ربطت الشركة بحاجة فيها (حساب UK) بحاجة فيك (صوت + ليل). ده اللي بيسمّوه «إجابة عن الشركة دي»، مش عن أي شركة." },
+            { "en": "Because I need the money.", "ar": "عشان محتاج فلوس.", "ok": false, "why": "الحقيقة مش عيب، بس مش إجابة مقابلة. لو ده اللي عندك، حوّله: «I need a stable role with growth, and this is a career path, not a job.»" },
+            { "en": "Because your company is the best company in Egypt.", "ar": "لأن شركتكم أحسن شركة في مصر.", "ok": false, "why": "مدح فاضي. سهل يتقال لأي شركة، فبيقول للمسؤول إنك مش قاريء حاجة." }
+          ]
+        },
+        {
+          "them": { "en": "Your CV says team leader. What did you own exactly?", "ar": "الـ CV بيقول قائد فريق. إنت كنت مسؤول عن إيه بالظبط؟" },
+          "shot": "سؤال ملكية: بيختبر لو الكلمة في الـ CV ليها جسم",
+          "opts": [
+            { "en": "I owned the queue. Eight agents, and the daily report to the client.", "ar": "كنت مسؤول عن الطابور. 8 موظفين، والتقرير اليومي للعميل.", "ok": true, "why": "«Owned» بقت أرقام وحدود: كام واحد، وإيه اللي كان عليك انت. ده اللي بيوقف السؤال اللي بعده." },
+            { "en": "I was responsible for everything.", "ar": "كنت مسؤول عن كل حاجة.", "ok": false, "why": "«كل حاجة» معناها مفيش حاجة. المسؤول بيسأل تاني، وانت بتفقد المصداقية من غير ما تاخد بالك." },
+            { "en": "I was a team leader.", "ar": "كنت قائد فريق.", "ok": false, "why": "رددت السؤال بكلماته. ده بيقرأه على إنك مش عندك تفاصيل، أو إن اللقب أكبر من الشغل." }
+          ]
+        },
+        {
+          "them": { "en": "Okay. Do you have any questions for me?", "ar": "تمام. عندك أسئلة ليا؟" },
+          "shot": "آخر 20 ثانية، وهي اللي بتفضل في دماغ المسؤول",
+          "opts": [
+            { "en": "Yes: what does the first month of training cover?", "ar": "أيوه: أول شهر تدريب بيغطي إيه؟", "ok": true, "why": "سؤال عن الشغل نفسه، ومفيهوش مخاطرة. بيقول إنك بتفكر في أول شهر شغل، مش في أول راتب." },
+            { "en": "No, nothing.", "ar": "لأ، مفيش.", "ok": false, "why": "دليل محلي على التوظيف بيعدّها إشارة سلبية: معناها مش مهتم أو مش بيفكر. سؤال واحد على الأقل." },
+            { "en": "How much holiday do I get?", "ar": "أخد أجازة قد إيه؟", "ok": false, "why": "سؤال مشروع، بس وقته بعد العرض مش قبله. بدري كده بيقول إنك بتحسب قبل ما تشتغل." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sc-iv-interrupt",
+      "track": "interviews",
+      "ar": "لما يقطع عليك الكلام",
+      "place": "نفس المكالمة، بعد 6 دقايق",
+      "level": "B1+",
+      "clip": "نفس المكتب، إضاءة أهدى، المتصل بيقاطع",
+      "steps": [
+        {
+          "them": { "en": "Tell me about a time you handled an angry customer.", "ar": "احكيلي عن مرة اتعاملت مع عميل غضبان." },
+          "shot": "بداية حكاية STAR، والمتقدم بادئ يتكلم",
+          "opts": [
+            { "en": "A customer called about a double charge. He was shouting. I let him finish, then I read the two charges back to him.", "ar": "عميل اتصل بسبب خصم مكرر. كان بيزعق. سيبته يخلّص، وبعدها قريت عليه الخصمين.", "ok": true, "why": "S ← T في سطرين: الموقف والمهمة، وبعدها الفعل. ده اللي بيخلي المقاطعة تجي في مكان آمن." },
+            { "en": "I always stay calm with customers because I am a patient person.", "ar": "أنا دايماً هادي مع العملاء عشان أنا شخص صبور.", "ok": false, "why": "دي مش حكاية، دي صفة. من غير موقف، المسؤول مش هيقدر يقيّمك، وهيقطع عليك." },
+            { "en": "So, in my last job, we had many angry customers, because the system was bad, and the manager was not good, and...", "ar": "في شغلي اللي فات كان عندنا عملاء غضبانين كتير، عشان السيستم وحش، والمدير مش كويس، و...", "ok": false, "why": "بدأت بالخلفية بدل النتيجة، فالمستمع مش عارف رايح فين. أول 10 ثواني لازم يبقى فيها الموقف والنتيجة." }
+          ]
+        },
+        {
+          "them": { "en": "Sorry to interrupt. How long did that take?", "ar": "معلش بقطعك. ده أخد وقت قد إيه؟" },
+          "shot": "المقاطعة. الرد لازم يجاوب السؤال ويرجع للحكاية",
+          "opts": [
+            { "en": "Six minutes. He stayed on the line, and I found the second charge.", "ar": "ست دقايق. فضل على الخط، ولقيت الخصم التاني.", "ok": true, "why": "جاوبت السؤال الأول (6 دقايق)، وبعدين رجّعت الحكاية من غير ما تعتذر عن المقاطعة. ده شكل «تصليح الإجابة»." },
+            { "en": "Sorry, where was I? Let me start again.", "ar": "معلش، كنت بقول إيه؟ خليني أبدأ تاني.", "ok": false, "why": "الاعتذار والبداية من الأول بيوصل رسالة: مش ماسك إجابتك. خد رقم واحد وكمّل من مكانه." },
+            { "en": "That is not important. The important thing is the customer was happy.", "ar": "ده مش مهم. المهم إن العميل كان مبسوط.", "ok": false, "why": "قللت من سؤال المسؤول. لو سأل، يبقى مهم عنده. الرقم رخيص، اده." }
+          ]
+        },
+        {
+          "them": { "en": "And what did your manager say?", "ar": "ومديرك قال إيه؟" },
+          "shot": "سؤال بيختبر هل الحكاية حقيقية وهل انت مسؤول",
+          "opts": [
+            { "en": "He asked me to write it as an example for the team, and we used it in training.", "ar": "طلب مني أكتبها كمثال للفريق، واستخدمناها في التدريب.", "ok": true, "why": "دليل من طرف تالت على إن الشغل كان كويس. المسؤول بيدوّر على ده بالظبط." },
+            { "en": "He did not say anything.", "ar": "مقالش حاجة.", "ok": false, "why": "ممكن تكون حقيقية، بسها بتسيب الحكاية من غير أثر. لو مفيش رد، قول النتيجة بالأرقام بدلها." },
+            { "en": "He was always angry with us.", "ar": "كان دايماً متعصب علينا.", "ok": false, "why": "شكوى عن مديرك في مقابلة = إشارة خطر. حتى لو حقيقي، مش مكانها هنا." }
+          ]
+        },
+        {
+          "them": { "en": "You said he stayed. Did he buy again?", "ar": "قلت إنه فضل. اشترى تاني؟" },
+          "shot": "السؤال اللي بيحوّل الحكاية لنتيجة",
+          "opts": [
+            { "en": "Yes, he renewed the next month. That account is still with us.", "ar": "أيوه، جدّد الشهر اللي بعده. الحساب ده لسه معانا.", "ok": true, "why": "النتيجة قابلة للقياس (جدّد) وفيها امتداد (لسه معانا). ده الـ R في STAR." },
+            { "en": "I do not know, I left the company.", "ar": "معرفش، أنا سبت الشركة.", "ok": false, "why": "صادق، وده كويس، بس سيب فراغ. كمّلها: «I left before renewal, but my team lead kept the account.»" },
+            { "en": "Why do you ask?", "ar": "بتسأل ليه؟", "ok": false, "why": "بيقرأ دفاعي. المسؤول بيسأل عشان يتأكد إن الحكاية ليها نتيجة، مش عشان يشك فيك." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sc-iv-failure",
+      "track": "interviews",
+      "ar": "«احكيلي عن فشل»",
+      "place": "مقابلة في الشركة نفسها، قاعة اجتماعات",
+      "level": "B1+",
+      "clip": "قاعة صغيرة، طربيزة، متحدثين، ورقة على الطربيزة",
+      "steps": [
+        {
+          "them": { "en": "Tell me about a time you failed.", "ar": "احكيلي عن مرة فشلت فيها." },
+          "shot": "سؤال فخ: اللي بيجاوب «أنا مش بفشل» بيقع",
+          "opts": [
+            { "en": "I missed a client deadline last year. I told them a week late.", "ar": "فوّت ميعاد تسليم لعميل السنة اللي فاتت. قلتلهم متأخر بأسبوع.", "ok": true, "why": "فشل حقيقي ومحدد، ومن غير تبرير. ده اللي بيخلي اللي بعده مقنع." },
+            { "en": "I have never really failed. I am careful with my work.", "ar": "أنا عمري ما فشلت بجد. أنا حريص في شغلي.", "ok": false, "why": "أي مسؤول سمع الجملة دي 50 مرة. معناها إما مش صادق أو مش واخد شغل حقيقي." },
+            { "en": "My failure was that I work too hard.", "ar": "فشلي إني بشتغل بزيادة.", "ok": false, "why": "ده مدح متخفي، وبيتقرأ بسرعة على إنه جواب محفوظ." }
+          ]
+        },
+        {
+          "them": { "en": "What did you do next?", "ar": "عملت إيه بعد كده؟" },
+          "shot": "قلب الحكاية: الفعل بعد الغلط",
+          "opts": [
+            { "en": "I called the client the same day, took the blame in the meeting, and we split the delivery into two parts.", "ar": "اتصلت بالعميل نفس اليوم، أخدت المسؤولية في الاجتماع، وقسّمنا التسليم على مرحلتين.", "ok": true, "why": "تلات أفعال بترتيب: اعتذار، مسؤولية، حل. ده اللي بيخلي الفشل يتحول لخبرة." },
+            { "en": "I waited for my manager to decide.", "ar": "استنيت مديري يقرر.", "ok": false, "why": "الانتظار مش غلط دايماً، بس في حكاية فشل انت محتاج فعل منك انت." },
+            { "en": "I explained to everyone that it was not my fault.", "ar": "شرحت للكل إنه مش غلطي.", "ok": false, "why": "ده بيخلي الحكاية عن الدفاع مش عن التعلم، والمسؤول بيسمع «مش بيتحمل مسؤولية»." }
+          ]
+        },
+        {
+          "them": { "en": "What would you do differently?", "ar": "كنت هتعمل إيه بشكل مختلف؟" },
+          "shot": "السؤال اللي بيختبر هل اتعلمت فعلاً",
+          "opts": [
+            { "en": "I would tell the client about the risk two weeks earlier, when I first saw it.", "ar": "كنت هقول للعميل على الخطر قبلها بأسبوعين، أول ما شفته.", "ok": true, "why": "درس واحد محدد وقابل للتطبيق. مش «هكون أدق» العام." },
+            { "en": "I would work harder and check everything twice.", "ar": "كنت هشتغل أكتر وأراجع كل حاجة مرتين.", "ok": false, "why": "مجهود مش نظام. الدرس لازم يكون تغيير في طريقة، مش وعد بجهد أكبر." },
+            { "en": "Nothing. The client was unreasonable.", "ar": "ولا حاجة. العميل كان غير منطقي.", "ok": false, "why": "بيلغي الحكاية كلها، وبيرجّعك لنقطة البداية." }
+          ]
+        },
+        {
+          "them": { "en": "Why should we hire you and not the other candidate?", "ar": "ليه ناخدك انت مش المتقدم التاني؟" },
+          "shot": "آخر سؤال، وأسهل واحد يتقال فيه كلام فاضي",
+          "opts": [
+            { "en": "Because I have done this queue for two years, and I can start on the phones in week two.", "ar": "عشان أنا عملت الطابور ده سنتين، وأقدر أبدأ على التليفون في الأسبوع التاني.", "ok": true, "why": "مقارنة على حاجة ملموسة، ووعد واقعي. مش «أنا أحسن منه»." },
+            { "en": "Because I am better than the other candidates.", "ar": "عشان أنا أحسن من باقي المتقدمين.", "ok": false, "why": "مش عارف مين التانيين، فالجملة مش قابلة للتصديق. والمسؤول مش بيحب حد يقلل من حد." },
+            { "en": "I do not know, that is your decision.", "ar": "معرفش، ده قرارك.", "ok": false, "why": "سيب السؤال، والسؤال ده هو آخر انطباع." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sc-iv-salary",
+      "track": "interviews",
+      "ar": "الراتب: 3 حركات",
+      "place": "مكالمة تانية، مسؤول توظيف مختلف",
+      "level": "B1+",
+      "clip": "نفس المكتب، شخص مختلف، نبرة أهدى",
+      "steps": [
+        {
+          "them": { "en": "What salary are you looking for?", "ar": "بتطلب راتب قد إيه؟" },
+          "shot": "السؤال اللي بيفقد الناس فلوس",
+          "opts": [
+            { "en": "Before I answer, can you tell me the range for this role?", "ar": "قبل ما أجاوب، تقدر تقولي المدى المخصص للوظيفة دي؟", "ok": true, "why": "الحركة الأولى: رد السؤال. الرقم اللي بتقوله الأول هو اللي بيفتح التفاوض، والشركة عندها مدى جاهز." },
+            { "en": "I want 15,000 pounds.", "ar": "عايز 15 ألف جنيه.", "ok": false, "why": "مش غلط لو انت عارف السوق، بس ده أول رقم، ومن غير معلومة عن مداهم. ممكن يكون أقل من اللي هما مستعدين يدفعوه." },
+            { "en": "Anything, I just need the job.", "ar": "أي حاجة، أنا محتاج الشغل بس.", "ok": false, "why": "بيسيب الرقم عليهم، وممكن يحطك تحت المدى. كمان بيقرأ كضعف تفاوض." }
+          ]
+        },
+        {
+          "them": { "en": "Our range is 13 to 16. Does that work for you?", "ar": "المدى عندنا من 13 لـ 16. يناسبك؟" },
+          "shot": "الرقم بقى على الطربيزة",
+          "opts": [
+            { "en": "With the night allowance, 15 works for me. I can start on the first.", "ar": "مع بدل الليل، 15 يناسبني. أقدر أبدأ أول الشهر.", "ok": true, "why": "الحركة التانية: ثبّت رقم في المدى، واربطه بسبب (بدل الليل)، واقفل بموعد. ده اللي بيخلي الرقم اتفاق مش أمنية." },
+            { "en": "Can you give me 18?", "ar": "تقدروا تدوني 18؟", "ok": false, "why": "فوق المدى اللي قاله، فده بيقفل باب من غير سبب. لو عايز أكتر، اطلب حاجة تانية: بدل، أو مراجعة بعد 3 شهور." },
+            { "en": "16. That is my final number.", "ar": "16. ده رقمي النهائي.", "ok": false, "why": "أعلى رقم في مداهم على أول مكالمة، من غير أي مقابل. اللي بيفاوض بيفتح بمدى، مش برقم نهائي." }
+          ]
+        },
+        {
+          "them": { "en": "And what is your notice period?", "ar": "وفترة الإخطار عندك قد إيه؟" },
+          "shot": "سؤال إجرائي، غلطه بيكلّف",
+          "opts": [
+            { "en": "One month. If it helps, I can ask them to release me in two weeks.", "ar": "شهر. ولو ده بيساعد، أقدر أطلب منهم يخرجوني في أسبوعين.", "ok": true, "why": "رقم + استعداد. الشركة بتحب تعرف تاريخ بداية، مش بس رقم." },
+            { "en": "I can start tomorrow.", "ar": "أقدر أبدأ بكرة.", "ok": false, "why": "لو ده مش صح، هيبان في الأوراق. ولو صح، هو مش أحسن حاجة تقولها: بيوحي إنك سايب شغلك من غير إخطار." },
+            { "en": "I have to check with my manager.", "ar": "لازم أسأل مديري.", "ok": false, "why": "مقبول كأول رد، بس إنت المفروض عارف عقدك. قول «One month, and I will confirm the date by Thursday.»" }
+          ]
+        },
+        {
+          "them": { "en": "Good. Any questions for us?", "ar": "تمام. عندك أسئلة؟" },
+          "shot": "نفس السؤال اللي في أول مشهد، بس دلوقتي إنت في موقف أقوى",
+          "opts": [
+            { "en": "Two: what does a good first month look like, and who do I report to?", "ar": "اتنين: أول شهر كويس بيبقى شكله إيه، وأنا بتبع مين؟", "ok": true, "why": "سؤالين عن الشغل، واحد منهم عن المسؤولية. ده بيقول إنك بتشوف نفسك جوّه." },
+            { "en": "When will I get a raise?", "ar": "هاخد زيادة إمتى؟", "ok": false, "why": "بدري جداً. لو الراتب مهم، اسأل عن «review» بعد 6 شهور، مش زيادة دلوقتي." },
+            { "en": "Nothing, you answered everything.", "ar": "ولا حاجة، إنتو جاوبتوا على كل حاجة.", "ok": false, "why": "حتى لو صحيح، ده بيقفل المكالمة على فراغ. سؤال واحد على الأقل." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sc-iv-gap",
+      "track": "interviews",
+      "ar": "«مفيش خبرة» و«عندك أكسنت»",
+      "place": "مكالمة فرصة عمل، ليل",
+      "level": "B1+",
+      "clip": "مكتب، نور لمبة واحدة، نبرة أهدى",
+      "steps": [
+        {
+          "them": { "en": "You have no call-centre experience. Why should we take you?", "ar": "مفيش عندك خبرة كول سنتر. ليه ناخدك؟" },
+          "shot": "السؤال اللي بيوقف الناس اللي جايين من شغل تاني",
+          "opts": [
+            { "en": "That is true. But I have two years on chat support, and I hit the same targets on response time.", "ar": "ده صحيح. بس عندي سنتين دعم شات، وكنت بحقق نفس الأهداف في وقت الرد.", "ok": true, "why": "قبلت الحقيقة في نص جملة، وبعدها جبت اللي بيتحول. الإنكار هنا بيخسرك، والقبول السريع بيكسب ثقة." },
+            { "en": "Everyone starts somewhere.", "ar": "كل واحد بيبدأ من مكان.", "ok": false, "why": "جملة عامة، ومش بترد على السؤال. المسؤول مش بيدور على فلسفة." },
+            { "en": "I learn very fast.", "ar": "بتعلم بسرعة جداً.", "ok": false, "why": "بدون دليل. البديل: «I learned our ticket system in four days, and I trained two new agents on it.»" }
+          ]
+        },
+        {
+          "them": { "en": "Your English is good, but you have an accent. Our client is in the UK.", "ar": "إنجليزيتك كويسة، بس عندك أكسنت. عميلنا في إنجلترا." },
+          "shot": "سؤال صعب، والإجابة لازم تبقى صادقة ومن غير دفاع",
+          "opts": [
+            { "en": "I know. The client needs to understand me, not to hear a British accent. I can read back numbers and spell names clearly.", "ar": "عارف. العميل محتاج يفهمني، مش يسمع أكسنت بريطاني. أقدر أقرأ الأرقام وأتهجى الأسماء بوضوح.", "ok": true, "why": "ميّزت بين الوضوح والأكسنت، وجبت الدليل اللي الشغل بيقيسه فعلاً: الأرقام والأسماء." },
+            { "en": "My accent is fine, everyone understands me.", "ar": "أكسنتي كويس، كل الناس بتفهمني.", "ok": false, "why": "بترفض المعلومة. المسؤول بيسمعك دلوقتي، فلو مش واضح، الجملة دي بتتقلب عليك." },
+            { "en": "I am sorry for my bad English.", "ar": "آسف على إنجليزيتي الوحشة.", "ok": false, "why": "الاعتذار عن نفسك بيخلّي المسؤول يصدّق إن فيه مشكلة. اشتغل على الوضوح، ومتعتذرش عن مستواك." }
+          ]
+        },
+        {
+          "them": { "en": "Can you work night shifts and weekends?", "ar": "تقدر تشتغل شفتات ليل وآخر الأسبوع؟" },
+          "shot": "شرط حقيقي في الشغل، والإجابة بتحدد لو هيكمّلوا",
+          "opts": [
+            { "en": "Yes. I have transport at night, and I can do one weekend day.", "ar": "أيوه. عندي مواصلة بالليل، وأقدر أشتغل يوم في آخر الأسبوع.", "ok": true, "why": "أيوه + الظرف + حدودك. الحدود بتخلي الـ«أيوه» قابلة للتصديق." },
+            { "en": "Yes, no problem at all.", "ar": "أيوه، مفيش مشكلة خالص.", "ok": false, "why": "لو فيه مشكلة بعدين، بتفقد الشغل والثقة. الحدود اللي بتقولها من الأول بتحميك." },
+            { "en": "I prefer mornings.", "ar": "أنا أفضل الصبح.", "ok": false, "why": "ده مش جواب على سؤال «تقدر؟». لو مش تقدر، قول «I cannot do full nights, but I can do until 2 a.m.»" }
+          ]
+        },
+        {
+          "them": { "en": "Where do you see yourself in two years?", "ar": "شايف نفسك فين بعد سنتين؟" },
+          "shot": "آخر سؤال، والجواب بيقول هل هتفضل",
+          "opts": [
+            { "en": "On the same account, as a senior agent, maybe training new people.", "ar": "على نفس الحساب، كأجنت سينيور، وممكن أدرّب الجديد.", "ok": true, "why": "طموح جوّه الشغل نفسه. ده بيريح المسؤول من سؤال «هيسيبنا بعد 3 شهور؟»" },
+            { "en": "In your job.", "ar": "في وظيفتك.", "ok": false, "why": "ممكن تكون دعابة في مكان تاني، بس في مقابلة بتقرأ تهديد. حتى لو مازح، ضيّع المعنى." },
+            { "en": "I do not know yet.", "ar": "لسه معرفش.", "ok": false, "why": "صادق، بس بيقفل الحوار. حتى لو مش متأكد، اده اتجاه: «Towards quality or training, I like explaining things.»" }
+          ]
+        }
+      ]
+    }
+  ],
+  "shifts": [
+    {
+      "id": "shift-iv-screen",
+      "track": "interviews",
+      "ar": "شيفت مقابلة: 4 مشاهد ورا بعض",
+      "minutes": 12,
+      "scenes": ["sc-iv-open", "sc-iv-interrupt", "sc-iv-gap", "sc-iv-salary"],
+      "note": "زي المكالمة الحقيقية: مفيش وقفة بين المشاهد، والساعة شغالة. الدرجة في الآخر على اللي اخترته."
+    }
+  ]
+}

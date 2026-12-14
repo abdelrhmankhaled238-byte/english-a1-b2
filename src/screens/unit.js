@@ -119,6 +119,11 @@ function buildSteps(unit) {
 
 export function unitScreen(ctx, params) {
   const unitId = (params && params[0]) || 'w1u4';
+  /* A career lesson is the same unit file played by the same engine; only the way back differs.
+     #/unit/ci01/career/interviews goes back to the track it belongs to. */
+  const back = params && params[1] === 'career'
+    ? `#/career/${(params[2] || 'interviews')}`
+    : '#/learn/1';
   const host = el('div', { class: 'stack' });
   host.appendChild(el('p', { class: 'card-sub', text: 'بحمّل الوحدة…' }));
 
@@ -188,7 +193,7 @@ export function unitScreen(ctx, params) {
   function frame() {
     clear(host);
     host.appendChild(el('div', { class: 'row-between' }, [
-      el('button', { class: 'btn btn-ghost unit-back', onclick: () => ctx.go('#/learn/1') }, ['→ رجوع']),
+      el('button', { class: 'btn btn-ghost unit-back', onclick: () => ctx.go(back) }, ['→ رجوع']),
       el('p', { class: 'card-title unit-head', text: unit ? unit.title : 'الوحدة' })
     ]));
     host.appendChild(el('div', { class: 'stack', style: 'gap: var(--s2)' }, [bar, barLabel]));
@@ -844,7 +849,7 @@ export function unitScreen(ctx, params) {
     host.appendChild(el('div', { class: 'card stack', style: 'text-align:center' }, [
       el('p', { class: 'screen-title', text: 'خلصت الوحدة' }),
       el('p', { class: 'screen-sub', text: `${fmt.n(ok)} من ${fmt.n(answered.length)} صح في التمارين` }),
-      el('button', { class: 'btn btn-primary btn-block', style: 'margin-top: var(--s3)', onclick: () => ctx.go('#/learn/1') }, ['رجوع للخطة']),
+      el('button', { class: 'btn btn-primary btn-block', style: 'margin-top: var(--s3)', onclick: () => ctx.go(back) }, [params && params[1] === 'career' ? 'رجوع للمسار' : 'رجوع للخطة']),
       el('button', { class: 'btn btn-block', onclick: () => ctx.go('#/today') }, ['النهارده'])
     ]));
   }
@@ -859,7 +864,7 @@ export function unitScreen(ctx, params) {
         host.appendChild(el('div', { class: 'card stack' }, [
           el('p', { class: 'card-title', text: 'الوحدة مش موجودة' }),
           el('p', { class: 'card-sub', text: 'الملف مش محمّل. جرّب تفتحها تاني.' }),
-          el('button', { class: 'btn btn-primary btn-block', onclick: () => ctx.go('#/learn/1') }, ['رجوع للخطة'])
+          el('button', { class: 'btn btn-primary btn-block', onclick: () => ctx.go(back) }, ['رجوع للخطة'])
         ]));
         return;
       }
@@ -874,7 +879,7 @@ export function unitScreen(ctx, params) {
       host.appendChild(el('div', { class: 'card stack' }, [
         el('p', { class: 'card-title', text: 'الوحدة مش محمّلة' }),
         el('p', { class: 'card-sub', text: 'افتحها تاني، ولو المشكلة فضلت قولّي.' }),
-        el('button', { class: 'btn btn-primary btn-block', onclick: () => ctx.go('#/learn/1') }, ['رجوع للخطة'])
+        el('button', { class: 'btn btn-primary btn-block', onclick: () => ctx.go(back) }, ['رجوع للخطة'])
       ]));
     });
 

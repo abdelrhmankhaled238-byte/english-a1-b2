@@ -1,0 +1,563 @@
+{
+ "unitId": "ci10",
+ "contentVersion": 1,
+ "reviewStatus": "needs-human-review",
+ "level": "B1",
+ "week": 2,
+ "day": 4,
+ "career": {
+  "track": "interviews",
+  "family": "role",
+  "outcome": "تدافع عن رقم في الـ CV: مين قاسه، وإزاي، وفي أي فترة"
+ },
+ "title": "«إنت عرفت منين إنه اتحسن؟» — الأرقام تحت السؤال",
+ "communicativeObjective": "تشرح رقم شغل بمصدره وفترته، من غير ما تبالغ",
+ "learningObjectives": [
+  {
+   "id": "obj.iv.numbers",
+   "ar": "الأرقام: قراءتها، والدفاع عنها بمصدر",
+   "skill": "speaking"
+  },
+  {
+   "id": "obj.iv.role",
+   "ar": "كلام الشغل: مهام، أداة، ومقياس",
+   "skill": "speaking"
+  }
+ ],
+ "prerequisiteIds": [],
+ "targetVocabularyIds": [
+  "the system report",
+  "the volume was the same",
+  "what changed was",
+  "helped me test it",
+  "not alone"
+ ],
+ "targetGrammarIds": [],
+ "skillTargets": {
+  "speaking": 2,
+  "listening": 2,
+  "writing": 1,
+  "vocab": 3
+ },
+ "estimatedMinutes": 13,
+ "stages": [
+  {
+   "stage": "situation",
+   "title": "الموقف",
+   "scene": "مقابلة، والمسؤول بيسأل عن رقم في الـ CV",
+   "lines": [
+    {
+     "en": "You say you cut handling time by two minutes. How do you know?",
+     "ar": "بتقول إنك قللت وقت المكالمة دقيقتين. عرفت منين؟"
+    },
+    {
+     "en": "The system report, every week for three months.",
+     "ar": "تقرير السيستم، كل أسبوع لمدة 3 شهور."
+    },
+    {
+     "en": "Was it your change, or the volume?",
+     "ar": "كان تغييرك انت، ولا حجم الشغل؟"
+    },
+    {
+     "en": "The volume was the same. What changed was the script we used for billing calls.",
+     "ar": "حجم الشغل زي ما هو. اللي اتغير السكربت اللي استخدمناه لمكالمات الفواتير."
+    },
+    {
+     "en": "Who else was involved?",
+     "ar": "مين تاني كان معاك؟"
+    },
+    {
+     "en": "Two agents helped me test it. I did not do it alone.",
+     "ar": "اتنين ساعدوني في التجربة. معملتهاش لوحدي."
+    }
+   ],
+   "activities": [
+    {
+     "activityId": "ci10.s2.a1",
+     "activityType": "pick",
+     "skill": "listening",
+     "objectiveId": "obj.iv.numbers",
+     "prompt": "«عرفت منين؟» — أي رد بيثبت الرقم؟",
+     "options": [
+      "The system report, every week for three months.",
+      "Everyone told me it got faster.",
+      "I felt it was better."
+     ],
+     "correctAnswers": [
+      "The system report, every week for three months."
+     ],
+     "hints": [
+      "مصدر + فترة"
+     ],
+     "feedback": {
+      "correct": "صح. الرقم من غير مصدر بيتحول لمبالغة.",
+      "wrongCategory": {
+       "meaning": "الإحساس وكلام الناس مش قياس."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.iv.numbers"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "input",
+   "title": "المدخل",
+   "intro": "خمس جمل بتدافع عن رقم.",
+   "items": [
+    {
+     "en": "The system report, every week for three months.",
+     "ar": "تقرير السيستم، كل أسبوع 3 شهور.",
+     "word": "the system report"
+    },
+    {
+     "en": "The volume was the same.",
+     "ar": "حجم الشغل زي ما هو.",
+     "word": "the volume was the same"
+    },
+    {
+     "en": "What changed was the script.",
+     "ar": "اللي اتغير كان السكربت.",
+     "word": "what changed was"
+    },
+    {
+     "en": "Two agents helped me test it.",
+     "ar": "اتنين ساعدوني في التجربة.",
+     "word": "helped me test it"
+    },
+    {
+     "en": "I did not do it alone.",
+     "ar": "معملتهاش لوحدي.",
+     "word": "not alone"
+    }
+   ],
+   "extra": []
+  },
+  {
+   "stage": "noticing",
+   "title": "لاحظ",
+   "notes": [
+    {
+     "id": "note.iv.source",
+     "title": "كل رقم محتاج مصدر وفترة",
+     "rule": "رقم من غير مصدر بيتحول لمبالغة. «The system report, every week for three months» بيخلي الرقم حقيقي في دماغ اللي بيسمع.",
+     "pair": [
+      {
+       "en": "The system report, every week for three months.",
+       "ar": "تقرير السيستم، كل أسبوع 3 شهور."
+      },
+      {
+       "en": "I think it got much faster.",
+       "ar": "أظن إنه بقى أسرع بكتير."
+      }
+     ],
+     "arabic": "المصدر بيسند الرقم.",
+     "error": "الغلط الشائع: رقم كبير من غير أي مصدر."
+    },
+    {
+     "id": "note.iv.credit",
+     "title": "شارك الفريق من غير ما تشيل اسمك",
+     "rule": "«Two agents helped me test it» بتوريك إنك بتشتغل مع ناس. بس متقولش «كلنا عملناه» لأن كده اسمك بيختفي. الصيغة: أنا عملت كذا، وفريق ساعدني في كذا.",
+     "pair": [
+      {
+       "en": "Two agents helped me test it. I wrote the script.",
+       "ar": "اتنين ساعدوني في التجربة. أنا كتبت السكربت."
+      },
+      {
+       "en": "We all did it together.",
+       "ar": "كلنا عملناه مع بعض."
+      }
+     ],
+     "arabic": "اسمك في الجملة، والفريق معاك.",
+     "error": "الغلط الشائع: «we did it» طول الوقت، فمحدش يعرف انت عملت إيه."
+    }
+   ]
+  },
+  {
+   "stage": "guided",
+   "title": "تمرين موجّه",
+   "activities": [
+    {
+     "activityId": "ci10.s5.a1",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.iv.numbers",
+     "prompt": "اكتب بالإنجليزي: الرقم من تقرير السيستم.",
+     "correctAnswers": [
+      "The number comes from the system report"
+     ],
+     "acceptedVariants": [
+      "The number comes from the system report.",
+      "the figure is from the system report"
+     ],
+     "hints": [
+      "comes from"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "The number comes from the system report."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.iv.numbers"
+     ]
+    },
+    {
+     "activityId": "ci10.s5.a2",
+     "activityType": "build",
+     "skill": "speaking",
+     "objectiveId": "obj.iv.role",
+     "prompt": "رتّب جملة التغيير",
+     "tiles": [
+      "what",
+      "changed",
+      "was",
+      "the",
+      "script",
+      "we",
+      "used"
+     ],
+     "correctAnswers": [
+      "what changed was the script we used"
+     ],
+     "hints": [
+      "What changed was…"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "What changed was the script we used."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.iv.role"
+     ]
+    },
+    {
+     "activityId": "ci10.s5.a3",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.iv.role",
+     "prompt": "«كان تغييرك ولا حجم الشغل؟» — أي رد؟",
+     "options": [
+      "The volume was the same. What changed was the script.",
+      "I think it was my change.",
+      "Both, probably."
+     ],
+     "correctAnswers": [
+      "The volume was the same. What changed was the script."
+     ],
+     "hints": [
+      "عزل السبب"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "«أظن» و«يمكن» بتخلي الرقم مش مسؤول."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.iv.role"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "retrieval2",
+   "title": "استرجاع نشط",
+   "intro": "اكتب انت.",
+   "activities": [
+    {
+     "activityId": "ci10.s6.a1",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.iv.numbers",
+     "prompt": "اكتب بالإنجليزي: حجم الشغل كان زي ما هو.",
+     "correctAnswers": [
+      "The volume was the same"
+     ],
+     "acceptedVariants": [
+      "The volume was the same.",
+      "the call volume was the same"
+     ],
+     "hints": [
+      "the same"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "verb-form": "was the same."
+      }
+     },
+     "errorCategories": [
+      "verb-form"
+     ],
+     "masteryTargets": [
+      "obj.iv.numbers"
+     ]
+    },
+    {
+     "activityId": "ci10.s6.a2",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.iv.role",
+     "prompt": "اكتب بالإنجليزي: اتنين ساعدوني.",
+     "correctAnswers": [
+      "Two agents helped me"
+     ],
+     "acceptedVariants": [
+      "Two agents helped me.",
+      "two colleagues helped me"
+     ],
+     "hints": [
+      "helped me"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "verb-form": "helped."
+      }
+     },
+     "errorCategories": [
+      "verb-form"
+     ],
+     "masteryTargets": [
+      "obj.iv.role"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "independent",
+   "title": "استخدم لوحدك",
+   "prompt": "اكتب 40-80 كلمة: رقم من شغلك، ومصدره، وفترته، واللي اتغير بالظبط، ومين ساعدك.",
+   "model": "On my queue we cut handling time from seven minutes to five. The number comes from the system report, every week for three months. The volume was the same; what changed was the billing script, which I rewrote with two agents who helped me test it.",
+   "rubric": {
+    "objectiveId": "obj.iv.numbers",
+    "minWords": 40,
+    "maxWords": 80,
+    "requiredPhrases": [
+     "the"
+    ],
+    "linkers": [
+     "and",
+     "because",
+     "which",
+     "so"
+    ],
+    "structures": [
+     {
+      "re": "\\b(from \\w+ to \\w+|cut|reduced|went down)\\b",
+      "label": "قبل/بعد"
+     },
+     {
+      "re": "\\b(report|system|week|month|same)\\b",
+      "label": "مصدر"
+     }
+    ]
+   },
+   "checklist": [
+    "رقم قبل ورقم بعد",
+    "المصدر",
+    "الفترة",
+    "مين شارك"
+   ],
+   "minWords": 40,
+   "timeWords": []
+  },
+  {
+   "stage": "mastery",
+   "title": "اختبار الإتقان",
+   "passMark": 4,
+   "intro": "نفس الشغل، جمل جديدة. النجاح من 4 من 5.",
+   "activities": [
+    {
+     "activityId": "ci10.s8.a1",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.iv.numbers",
+     "prompt": "أي إجابة بتخلي الرقم مصدّق؟",
+     "options": [
+      "It comes from the weekly system report over three months.",
+      "I am sure it was about two minutes.",
+      "My manager told me it was better."
+     ],
+     "correctAnswers": [
+      "It comes from the weekly system report over three months."
+     ],
+     "hints": [
+      "مصدر + فترة"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "«أظن» وكلام المدير مش قياس."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.iv.numbers"
+     ]
+    },
+    {
+     "activityId": "ci10.s8.a2",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.iv.numbers",
+     "prompt": "اكتب بالإنجليزي: الرقم من التقرير الأسبوعي.",
+     "correctAnswers": [
+      "The number comes from the weekly report"
+     ],
+     "acceptedVariants": [
+      "The number comes from the weekly report.",
+      "the figure comes from the weekly report"
+     ],
+     "hints": [
+      "comes from"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "verb-form": "comes from."
+      }
+     },
+     "errorCategories": [
+      "verb-form"
+     ],
+     "masteryTargets": [
+      "obj.iv.numbers"
+     ]
+    },
+    {
+     "activityId": "ci10.s8.a3",
+     "activityType": "transform",
+     "skill": "writing",
+     "objectiveId": "obj.iv.role",
+     "prompt": "حوّل للصيغة اللي بتعزل السبب: I changed the script.",
+     "correctAnswers": [
+      "What changed was the script"
+     ],
+     "acceptedVariants": [
+      "What changed was the script.",
+      "what changed was the billing script"
+     ],
+     "hints": [
+      "What changed was…"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "What changed was the script."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.iv.role"
+     ]
+    },
+    {
+     "activityId": "ci10.s8.a4",
+     "activityType": "build",
+     "skill": "speaking",
+     "objectiveId": "obj.iv.role",
+     "prompt": "رتّب الجملة",
+     "tiles": [
+      "two",
+      "agents",
+      "helped",
+      "me",
+      "test",
+      "it"
+     ],
+     "correctAnswers": [
+      "two agents helped me test it"
+     ],
+     "hints": [
+      "helped me + الفعل"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "two agents helped me test it."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.iv.role"
+     ]
+    },
+    {
+     "activityId": "ci10.s8.a5",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.iv.numbers",
+     "prompt": "المسؤول قال «الرقم ده كبير». أي رد أحسن؟",
+     "options": [
+      "That is fair. It is the queue average, not my own number.",
+      "No, it is correct.",
+      "Maybe I remember it wrong."
+     ],
+     "correctAnswers": [
+      "That is fair. It is the queue average, not my own number."
+     ],
+     "hints": [
+      "قبول + توضيح"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "الدفاع أو التراجع بيضيّعوا الرقم."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.iv.numbers"
+     ]
+    }
+   ]
+  }
+ ],
+ "review": {
+  "wordIds": [
+   "the system report",
+   "the volume was the same",
+   "what changed was",
+   "helped me test it",
+   "not alone"
+  ],
+  "objectiveOffsets": {
+   "obj.iv.numbers": [
+    1,
+    3,
+    7
+   ],
+   "obj.iv.role": [
+    1,
+    3,
+    7
+   ]
+  }
+ }
+}

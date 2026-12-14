@@ -1,0 +1,577 @@
+{
+ "unitId": "ci07",
+ "contentVersion": 1,
+ "reviewStatus": "needs-human-review",
+ "level": "B1",
+ "week": 2,
+ "day": 1,
+ "career": {
+  "track": "interviews",
+  "family": "intro",
+  "outcome": "تحكي تعريفك وفيه فراغ أو تغيير مسار، من غير ما تدافع أو تلف وتدور"
+ },
+ "title": "تعريف فيه فراغ: تغيير مسار أو فترة بعيد عن الشغل",
+ "communicativeObjective": "تشرح فراغ أو تغيير مسار في 20 ثانية وترجع للشغل",
+ "learningObjectives": [
+  {
+   "id": "obj.iv.gap",
+   "ar": "قبول النقص من غير اعتذار عن نفسك",
+   "skill": "speaking"
+  },
+  {
+   "id": "obj.iv.intro",
+   "ar": "بنية «عرّف نفسك»: حاضر ← ماضي ← ليه هنا",
+   "skill": "speaking"
+  },
+  {
+   "id": "obj.iv.tense",
+   "ar": "خبرة اللي فاتت في الماضي، والشغل الحالي في الحاضر",
+   "skill": "grammar"
+  }
+ ],
+ "prerequisiteIds": [],
+ "targetVocabularyIds": [
+  "out of work",
+  "i took care of",
+  "i have been",
+  "i came back and i stayed",
+  "the short version"
+ ],
+ "targetGrammarIds": [
+  "obj.iv.tense"
+ ],
+ "skillTargets": {
+  "speaking": 2,
+  "listening": 2,
+  "writing": 1,
+  "vocab": 3
+ },
+ "estimatedMinutes": 13,
+ "stages": [
+  {
+   "stage": "situation",
+   "title": "الموقف",
+   "scene": "مكالمة فرصة عمل، والـ CV فيه سنة فاضية",
+   "lines": [
+    {
+     "en": "I see a gap between 2023 and 2024. What were you doing?",
+     "ar": "شايف فراغ بين 2023 و2024. كنت بتعمل إيه؟"
+    },
+    {
+     "en": "I was out of work for eight months. I took care of my father and I studied.",
+     "ar": "كنت بدون شغل 8 شهور. كنت براعي والدي وبدأت أدرس."
+    },
+    {
+     "en": "And then you went back to support?",
+     "ar": "وبعدها رجعت للدعم؟"
+    },
+    {
+     "en": "Yes. I started part time in a shop, and after four months I moved to a full-time queue.",
+     "ar": "أيوه. بدأت بارت تايم في محل، وبعد 4 شهور انتقلت لطابور فُل تايم."
+    },
+    {
+     "en": "Why should that not worry us?",
+     "ar": "ليه ده ما يقلقناش؟"
+    },
+    {
+     "en": "Because I came back and I stayed. I have been on the queue for a year and a half.",
+     "ar": "عشان رجعت وفضلت. أنا على الطابور سنة ونص."
+    }
+   ],
+   "activities": [
+    {
+     "activityId": "ci07.s2.a1",
+     "activityType": "pick",
+     "skill": "listening",
+     "objectiveId": "obj.iv.gap",
+     "prompt": "المسؤول سأل عن الفراغ. أي رد بيقفله؟",
+     "options": [
+      "I was out of work for eight months. I took care of my father, and then I came back part time.",
+      "That is personal, I prefer not to say.",
+      "It was the company's fault, they treated us badly."
+     ],
+     "correctAnswers": [
+      "I was out of work for eight months. I took care of my father, and then I came back part time."
+     ],
+     "hints": [
+      "حقيقة قصيرة + رجوع للشغل"
+     ],
+     "feedback": {
+      "correct": "صح. الحقيقة القصيرة بتحمي، والرجوع للشغل بيسدّ الموضوع.",
+      "wrongCategory": {
+       "meaning": "«مش عايز أقول» بتقرأ إن فيه حاجة مخبية، واللوم بيرجّع الشك عليك."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.iv.gap"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "input",
+   "title": "المدخل",
+   "intro": "خمس جمل بتشرح فراغ أو تغيير مسار من غير دفاع.",
+   "items": [
+    {
+     "en": "I was out of work for eight months.",
+     "ar": "كنت بدون شغل 8 شهور.",
+     "word": "out of work"
+    },
+    {
+     "en": "I took care of my family, and then I came back part time.",
+     "ar": "راعيت عيلتي، وبعدها رجعت بارت تايم.",
+     "word": "i took care of"
+    },
+    {
+     "en": "I have been on the queue for a year and a half.",
+     "ar": "أنا على الطابور سنة ونص.",
+     "word": "i have been"
+    },
+    {
+     "en": "I came back and I stayed.",
+     "ar": "رجعت وفضلت.",
+     "word": "i came back and i stayed"
+    },
+    {
+     "en": "That is the short version. Do you want the details?",
+     "ar": "دي النسخة القصيرة. تحب التفاصيل؟",
+     "word": "the short version"
+    }
+   ],
+   "extra": []
+  },
+  {
+   "stage": "noticing",
+   "title": "لاحظ",
+   "notes": [
+    {
+     "id": "note.iv.gap2",
+     "title": "الفراغ: حقيقة قصيرة + رجوع",
+     "rule": "الفراغ بيتشرح في جملة، وبعدها رجوع فوري للشغل. التفاصيل الكتير بتخلي المسؤول يسأل أكتر، والقصة الطويلة بتحوّل المقابلة لتحقيق.",
+     "pair": [
+      {
+       "en": "I was out of work for eight months. I took care of my father, and then I came back part time.",
+       "ar": "كنت بدون شغل 8 شهور. راعيت والدي، وبعدها رجعت بارت تايم."
+      },
+      {
+       "en": "It is a long story, the company was bad and my manager...",
+       "ar": "قصة طويلة، الشركة كانت وحشة ومديري..."
+      }
+     ],
+     "arabic": "جملة حقيقة، وبعدها شغل.",
+     "error": "الغلط الشائع: تشرح الفراغ 3 دقايق وتنسى إنك في مقابلة شغل."
+    },
+    {
+     "id": "note.iv.havebeen",
+     "title": "have been: من امتى وانت هناك",
+     "rule": "«I have been on the queue for a year and a half» معناها بدأت قبل سنة ونص وانت لسه. «I am on the queue for a year and a half» غلط.",
+     "pair": [
+      {
+       "en": "I have been in this role for two years.",
+       "ar": "أنا في الوظيفة دي من سنتين."
+      },
+      {
+       "en": "I worked there for two years, and then I left.",
+       "ar": "اشتغلت هناك سنتين وبعدها سبت."
+      }
+     ],
+     "arabic": "«من سنتين لحد دلوقتي» = have been.",
+     "error": "الغلط الشائع: «I am there for two years» بدل «I have been there for two years»."
+    }
+   ]
+  },
+  {
+   "stage": "guided",
+   "title": "تمرين موجّه",
+   "activities": [
+    {
+     "activityId": "ci07.s5.a1",
+     "activityType": "build",
+     "skill": "speaking",
+     "objectiveId": "obj.iv.gap",
+     "prompt": "رتّب جملة الفراغ",
+     "tiles": [
+      "I",
+      "was",
+      "out",
+      "of",
+      "work",
+      "for",
+      "eight",
+      "months"
+     ],
+     "correctAnswers": [
+      "I was out of work for eight months"
+     ],
+     "hints": [
+      "out of work = بدون شغل"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "I was out of work for eight months."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.iv.gap"
+     ]
+    },
+    {
+     "activityId": "ci07.s5.a2",
+     "activityType": "type_sentence",
+     "skill": "grammar",
+     "objectiveId": "obj.iv.gap",
+     "prompt": "اكتب بالإنجليزي: أنا على الطابور سنة ونص.",
+     "correctAnswers": [
+      "I have been on the queue for a year and a half"
+     ],
+     "acceptedVariants": [
+      "I have been on the queue for a year and a half.",
+      "i have been on this queue for 18 months"
+     ],
+     "hints": [
+      "have been + for"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "verb-form": "من الماضي لحد دلوقتي: have been."
+      }
+     },
+     "errorCategories": [
+      "verb-form"
+     ],
+     "masteryTargets": [
+      "obj.iv.gap"
+     ]
+    },
+    {
+     "activityId": "ci07.s5.a3",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.iv.intro",
+     "prompt": "إزاي ترجّع الكلام للشغل بعد الفراغ؟",
+     "options": [
+      "And then I came back part time, and after four months I moved to a full-time queue.",
+      "Anyway, that is my life story.",
+      "Do you have more questions about my family?"
+     ],
+     "correctAnswers": [
+      "And then I came back part time, and after four months I moved to a full-time queue."
+     ],
+     "hints": [
+      "«And then» بترجّع الكلام للشغل"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "التاني بيقفل الحوار، والتالت بيسيب المقابلة في الفراغ."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.iv.intro"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "retrieval2",
+   "title": "استرجاع نشط",
+   "intro": "اكتب انت.",
+   "activities": [
+    {
+     "activityId": "ci07.s6.a1",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.iv.gap",
+     "prompt": "اكتب بالإنجليزي: كنت بدون شغل 6 شهور.",
+     "correctAnswers": [
+      "I was out of work for six months"
+     ],
+     "acceptedVariants": [
+      "I was out of work for six months.",
+      "i was out of work for 6 months"
+     ],
+     "hints": [
+      "out of work"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "verb-form": "was out of work."
+      }
+     },
+     "errorCategories": [
+      "verb-form"
+     ],
+     "masteryTargets": [
+      "obj.iv.gap"
+     ]
+    },
+    {
+     "activityId": "ci07.s6.a2",
+     "activityType": "type_sentence",
+     "skill": "grammar",
+     "objectiveId": "obj.iv.tense",
+     "prompt": "اكتب بالإنجليزي: أنا في الوظيفة دي من سنتين.",
+     "correctAnswers": [
+      "I have been in this role for two years"
+     ],
+     "acceptedVariants": [
+      "I have been in this role for two years.",
+      "i have been in this job for two years"
+     ],
+     "hints": [
+      "have been + for"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "verb-form": "have been in this role."
+      }
+     },
+     "errorCategories": [
+      "verb-form"
+     ],
+     "masteryTargets": [
+      "obj.iv.tense"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "independent",
+   "title": "استخدم لوحدك",
+   "prompt": "اكتب 50-90 كلمة: تعريفك وفيه فراغ أو تغيير مسار. حقيقة قصيرة، وبعدها رجوع للشغل، وفي الآخر ليه ده مش مشكلة.",
+   "model": "I was out of work for eight months in 2023. I took care of my father and I studied on my own. Then I started part time in a shop, and after four months I moved to a full-time support queue. I have been on that queue for a year and a half, and I am the senior agent on my shift now.",
+   "rubric": {
+    "objectiveId": "obj.iv.gap",
+    "minWords": 50,
+    "maxWords": 90,
+    "requiredPhrases": [
+     "i",
+     "then"
+    ],
+    "linkers": [
+     "then",
+     "after",
+     "and",
+     "because"
+    ],
+    "structures": [
+     {
+      "re": "\\b(i have been|i worked|i started)\\b",
+      "label": "زمن الشغل"
+     },
+     {
+      "re": "\\b(months|years|year and a half|\\d+)\\b",
+      "label": "مدة"
+     }
+    ]
+   },
+   "checklist": [
+    "الفراغ في جملة واحدة",
+    "رجعت للشغل فوراً",
+    "فيه مدة أو رقم",
+    "من غير لوم لحد"
+   ],
+   "minWords": 50,
+   "timeWords": []
+  },
+  {
+   "stage": "mastery",
+   "title": "اختبار الإتقان",
+   "passMark": 4,
+   "intro": "نفس الشغل، جمل جديدة. النجاح من 4 من 5.",
+   "activities": [
+    {
+     "activityId": "ci07.s8.a1",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.iv.gap",
+     "prompt": "أي رد على «ليه الفراغ ده؟» بيسيب انطباع قوي؟",
+     "options": [
+      "I was out of work for eight months. I took care of my father, then I came back part time.",
+      "I could not find any job, nobody wanted me.",
+      "I was travelling and enjoying life."
+     ],
+     "correctAnswers": [
+      "I was out of work for eight months. I took care of my father, then I came back part time."
+     ],
+     "hints": [
+      "حقيقة + رجوع"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "التاني بيقلل منك، والتالت ممكن يقرأ استهتار."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.iv.gap"
+     ]
+    },
+    {
+     "activityId": "ci07.s8.a2",
+     "activityType": "type_sentence",
+     "skill": "grammar",
+     "objectiveId": "obj.iv.tense",
+     "prompt": "اكتب بالإنجليزي: أنا هنا من سنة.",
+     "correctAnswers": [
+      "I have been here for one year"
+     ],
+     "acceptedVariants": [
+      "I have been here for one year.",
+      "i have been here for a year"
+     ],
+     "hints": [
+      "have been + for"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "verb-form": "have been here."
+      }
+     },
+     "errorCategories": [
+      "verb-form"
+     ],
+     "masteryTargets": [
+      "obj.iv.tense"
+     ]
+    },
+    {
+     "activityId": "ci07.s8.a3",
+     "activityType": "transform",
+     "skill": "writing",
+     "objectiveId": "obj.iv.gap",
+     "prompt": "حوّل لصيغة الرجوع: I stopped working in 2023.",
+     "correctAnswers": [
+      "I stopped working in 2023, and then I came back"
+     ],
+     "acceptedVariants": [
+      "I stopped working in 2023, and then I came back.",
+      "i stopped working in 2023 then i came back"
+     ],
+     "hints": [
+      "and then = الرجوع"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "الجملة لازم تكمّل للرجوع."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.iv.gap"
+     ]
+    },
+    {
+     "activityId": "ci07.s8.a4",
+     "activityType": "build",
+     "skill": "speaking",
+     "objectiveId": "obj.iv.gap",
+     "prompt": "رتّب الرجوع",
+     "tiles": [
+      "then",
+      "I",
+      "came",
+      "back",
+      "part",
+      "time"
+     ],
+     "correctAnswers": [
+      "then I came back part time"
+     ],
+     "hints": [
+      "then + الفعل"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "then I came back part time."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.iv.gap"
+     ]
+    },
+    {
+     "activityId": "ci07.s8.a5",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.iv.intro",
+     "prompt": "آخر سؤال: «ليه ده ما يقلقناش؟» — أي رد؟",
+     "options": [
+      "Because I came back and I stayed. I have been on the queue for a year and a half.",
+      "Because everyone has problems.",
+      "I promise it will never happen again."
+     ],
+     "correctAnswers": [
+      "Because I came back and I stayed. I have been on the queue for a year and a half."
+     ],
+     "hints": [
+      "دليل من بعد الفراغ"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "الوعود مش دليل، والعموميات مش إجابة."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.iv.intro"
+     ]
+    }
+   ]
+  }
+ ],
+ "review": {
+  "wordIds": [
+   "out of work",
+   "i took care of",
+   "i have been",
+   "i came back and i stayed",
+   "the short version"
+  ],
+  "objectiveOffsets": {
+   "obj.iv.gap": [
+    1,
+    3,
+    7
+   ],
+   "obj.iv.intro": [
+    1,
+    3,
+    7
+   ],
+   "obj.iv.tense": [
+    1,
+    3,
+    7
+   ]
+  }
+ }
+}

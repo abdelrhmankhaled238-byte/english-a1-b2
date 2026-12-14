@@ -1,0 +1,553 @@
+{
+ "unitId": "ci12",
+ "contentVersion": 1,
+ "reviewStatus": "needs-human-review",
+ "level": "B1",
+ "week": 2,
+ "day": 6,
+ "career": {
+  "track": "interviews",
+  "family": "repair",
+  "outcome": "تصلّح معلومة قلتها غلط في المكالمة من غير ما تفقد الثقة"
+ },
+ "title": "صلّح رقم قلته غلط",
+ "communicativeObjective": "تصلّح رقم أو معلومة في نص الكلام بجملة واحدة",
+ "learningObjectives": [
+  {
+   "id": "obj.iv.repair",
+   "ar": "تصليح إجابة في نص الكلام",
+   "skill": "speaking"
+  },
+  {
+   "id": "obj.iv.gap",
+   "ar": "قبول النقص من غير اعتذار عن نفسك",
+   "skill": "speaking"
+  }
+ ],
+ "prerequisiteIds": [],
+ "targetVocabularyIds": [
+  "let me correct that",
+  "not sixty",
+  "on mondays",
+  "you are right"
+ ],
+ "targetGrammarIds": [],
+ "skillTargets": {
+  "speaking": 2,
+  "listening": 2,
+  "writing": 1,
+  "vocab": 3
+ },
+ "estimatedMinutes": 13,
+ "stages": [
+  {
+   "stage": "situation",
+   "title": "الموقف",
+   "scene": "مكالمة، وانت لسه قايل رقم غلط",
+   "lines": [
+    {
+     "en": "So you handled sixty calls a day?",
+     "ar": "يعني كنت بتشتغل 60 مكالمة في اليوم؟"
+    },
+    {
+     "en": "Sorry, let me correct that. It was forty, not sixty.",
+     "ar": "معلش، خليني أصحح. كان 40، مش 60."
+    },
+    {
+     "en": "That is a big difference.",
+     "ar": "ده فرق كبير."
+    },
+    {
+     "en": "It is. Forty a day, and sixty on the Monday shift.",
+     "ar": "أيوه. 40 في اليوم، و60 في شيفت الاتنين."
+    },
+    {
+     "en": "Okay, that makes sense.",
+     "ar": "تمام، ده منطقي."
+    }
+   ],
+   "activities": [
+    {
+     "activityId": "ci12.s2.a1",
+     "activityType": "pick",
+     "skill": "listening",
+     "objectiveId": "obj.iv.repair",
+     "prompt": "قلت 60 وانت كنت بتشتغل 40. تعمل إيه؟",
+     "options": [
+      "Sorry, let me correct that. It was forty, not sixty.",
+      "No, sixty is right.",
+      "It does not matter."
+     ],
+     "correctAnswers": [
+      "Sorry, let me correct that. It was forty, not sixty."
+     ],
+     "hints": [
+      "تصحيح في سطر واحد"
+     ],
+     "feedback": {
+      "correct": "صح. التصحيح السريع بيبني ثقة أكتر من رقم مثالي.",
+      "wrongCategory": {
+       "meaning": "السكوت أو التبرير بيخلّي الرقم الغلط يفضل في دماغ المسؤول."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.iv.repair"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "input",
+   "title": "المدخل",
+   "intro": "أربع جمل لتصحيح معلومة.",
+   "items": [
+    {
+     "en": "Sorry, let me correct that.",
+     "ar": "معلش، خليني أصحح.",
+     "word": "let me correct that"
+    },
+    {
+     "en": "It was forty, not sixty.",
+     "ar": "كان 40، مش 60.",
+     "word": "not sixty"
+    },
+    {
+     "en": "Forty a day, and sixty on Mondays.",
+     "ar": "40 في اليوم، و60 يوم الاتنين.",
+     "word": "on mondays"
+    },
+    {
+     "en": "That is a big difference, you are right.",
+     "ar": "ده فرق كبير، معاك حق.",
+     "word": "you are right"
+    }
+   ],
+   "extra": []
+  },
+  {
+   "stage": "noticing",
+   "title": "لاحظ",
+   "notes": [
+    {
+     "id": "note.iv.correct",
+     "title": "التصحيح في سطر واحد",
+     "rule": "«Sorry, let me correct that» + الرقم الصح. مفيش تبرير ومفيش قصة. التصحيح السريع بيقرأ دقة، والتبرير بيقرأ ارتباك.",
+     "pair": [
+      {
+       "en": "Sorry, let me correct that. It was forty, not sixty.",
+       "ar": "معلش، خليني أصحح. كان 40، مش 60."
+      },
+      {
+       "en": "Actually I meant something else, because the system...",
+       "ar": "في الحقيقة كنت أقصد حاجة تانية، عشان السيستم..."
+      }
+     ],
+     "arabic": "جملة تصحيح واحدة وبعدها الرقم الصح.",
+     "error": "الغلط الشائع: تبرير طويل بعد الغلطة."
+    },
+    {
+     "id": "note.iv.detail",
+     "title": "بعد التصحيح، اده تفصيل يفسّر الفرق",
+     "rule": "لو الفرق كبير، اشرحه في نص جملة: «forty a day, and sixty on Mondays». ده بيخلي الرقم الجديد مصدّق.",
+     "pair": [
+      {
+       "en": "Forty a day, and sixty on the Monday shift.",
+       "ar": "40 في اليوم، و60 في شيفت الاتنين."
+      },
+      {
+       "en": "It depends on the day.",
+       "ar": "بيختلف حسب اليوم."
+      }
+     ],
+     "arabic": "التفصيل بيسند التصحيح.",
+     "error": "الغلط الشائع: تصحيح من غير تفسير، فيفضل الشك."
+    }
+   ]
+  },
+  {
+   "stage": "guided",
+   "title": "تمرين موجّه",
+   "activities": [
+    {
+     "activityId": "ci12.s5.a1",
+     "activityType": "build",
+     "skill": "speaking",
+     "objectiveId": "obj.iv.repair",
+     "prompt": "رتّب جملة التصحيح",
+     "tiles": [
+      "Sorry",
+      "let",
+      "me",
+      "correct",
+      "that",
+      "it",
+      "was",
+      "forty"
+     ],
+     "correctAnswers": [
+      "Sorry let me correct that it was forty"
+     ],
+     "hints": [
+      "Sorry, let me correct that…"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Sorry, let me correct that. It was forty."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.iv.repair"
+     ]
+    },
+    {
+     "activityId": "ci12.s5.a2",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.iv.repair",
+     "prompt": "اكتب بالإنجليزي: كان 40، مش 60.",
+     "correctAnswers": [
+      "It was forty, not sixty"
+     ],
+     "acceptedVariants": [
+      "It was forty, not sixty.",
+      "it was 40 not 60"
+     ],
+     "hints": [
+      "not + الرقم الصح"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "It was forty, not sixty."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.iv.repair"
+     ]
+    },
+    {
+     "activityId": "ci12.s5.a3",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.iv.gap",
+     "prompt": "بعد التصحيح، أي جملة بتقفل الموضوع؟",
+     "options": [
+      "Forty a day, and sixty on the Monday shift.",
+      "I am sorry, I am not good with numbers.",
+      "Forget what I said."
+     ],
+     "correctAnswers": [
+      "Forty a day, and sixty on the Monday shift."
+     ],
+     "hints": [
+      "تفصيل يفسّر"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "الاعتذار عن نفسك بيسيب الشك، و«انسى اللي قلته» بيضيّع المعلومة."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.iv.gap"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "retrieval2",
+   "title": "استرجاع نشط",
+   "intro": "اكتب انت.",
+   "activities": [
+    {
+     "activityId": "ci12.s6.a1",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.iv.repair",
+     "prompt": "اكتب بالإنجليزي: خليني أصحح.",
+     "correctAnswers": [
+      "Let me correct that"
+     ],
+     "acceptedVariants": [
+      "Let me correct that.",
+      "let me correct myself"
+     ],
+     "hints": [
+      "Let me correct that."
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "vocabulary": "correct = يصحح."
+      }
+     },
+     "errorCategories": [
+      "vocabulary"
+     ],
+     "masteryTargets": [
+      "obj.iv.repair"
+     ]
+    },
+    {
+     "activityId": "ci12.s6.a2",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.iv.repair",
+     "prompt": "اكتب بالإنجليزي: معاك حق، ده فرق كبير.",
+     "correctAnswers": [
+      "You are right, that is a big difference"
+     ],
+     "acceptedVariants": [
+      "You are right, that is a big difference.",
+      "you are right that is a big difference"
+     ],
+     "hints": [
+      "You are right"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "You are right, that is a big difference."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.iv.repair"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "independent",
+   "title": "استخدم لوحدك",
+   "prompt": "اكتب 30-60 كلمة: رقم قلته غلط، إزاي صححته، والتفصيل اللي فسّر الفرق.",
+   "model": "I said sixty calls a day, and that was wrong. Sorry, let me correct that: it was forty a day, and sixty on the Monday shift. You are right that it is a big difference, so I wanted to fix it before we moved on.",
+   "rubric": {
+    "objectiveId": "obj.iv.repair",
+    "minWords": 30,
+    "maxWords": 60,
+    "requiredPhrases": [
+     "let me correct"
+    ],
+    "linkers": [
+     "and",
+     "so",
+     "but"
+    ],
+    "structures": [
+     {
+      "re": "\\b(let me correct|i said .* wrong|not \\w+)\\b",
+      "label": "تصحيح"
+     },
+     {
+      "re": "\\b\\d+\\b",
+      "label": "رقم"
+     }
+    ]
+   },
+   "checklist": [
+    "التصحيح في سطر",
+    "الرقم الصح",
+    "تفصيل يفسّر الفرق",
+    "من غير تبرير طويل"
+   ],
+   "minWords": 30,
+   "timeWords": []
+  },
+  {
+   "stage": "mastery",
+   "title": "اختبار الإتقان",
+   "passMark": 4,
+   "intro": "نفس الشغل، جمل جديدة. النجاح من 4 من 5.",
+   "activities": [
+    {
+     "activityId": "ci12.s8.a1",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.iv.repair",
+     "prompt": "أي تصحيح أحسن؟",
+     "options": [
+      "Sorry, let me correct that. It was forty, not sixty.",
+      "No, I said forty, you heard wrong.",
+      "It is not important."
+     ],
+     "correctAnswers": [
+      "Sorry, let me correct that. It was forty, not sixty."
+     ],
+     "hints": [
+      "تصحيح + رقم"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "لوم اللي بيسمع أو التقليل بيكسروا الثقة."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.iv.repair"
+     ]
+    },
+    {
+     "activityId": "ci12.s8.a2",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.iv.repair",
+     "prompt": "اكتب بالإنجليزي: كان 30، مش 40.",
+     "correctAnswers": [
+      "It was thirty, not forty"
+     ],
+     "acceptedVariants": [
+      "It was thirty, not forty.",
+      "it was 30 not 40"
+     ],
+     "hints": [
+      "not + الرقم الصح"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "It was thirty, not forty."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.iv.repair"
+     ]
+    },
+    {
+     "activityId": "ci12.s8.a3",
+     "activityType": "transform",
+     "skill": "writing",
+     "objectiveId": "obj.iv.gap",
+     "prompt": "حوّل للتصحيح المؤدب: I said the wrong number.",
+     "correctAnswers": [
+      "Sorry, let me correct that, I said the wrong number"
+     ],
+     "acceptedVariants": [
+      "Sorry, let me correct that, I said the wrong number.",
+      "i said the wrong number let me correct that"
+     ],
+     "hints": [
+      "Sorry + let me correct"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "الاعتذار القصير + التصحيح."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.iv.gap"
+     ]
+    },
+    {
+     "activityId": "ci12.s8.a4",
+     "activityType": "build",
+     "skill": "speaking",
+     "objectiveId": "obj.iv.repair",
+     "prompt": "رتّب التفصيل",
+     "tiles": [
+      "forty",
+      "a",
+      "day",
+      "and",
+      "sixty",
+      "on",
+      "mondays"
+     ],
+     "correctAnswers": [
+      "forty a day and sixty on mondays"
+     ],
+     "hints": [
+      "a day / on Mondays"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "forty a day and sixty on Mondays."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.iv.repair"
+     ]
+    },
+    {
+     "activityId": "ci12.s8.a5",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.iv.gap",
+     "prompt": "المسؤول قال «ده فرق كبير». أي رد؟",
+     "options": [
+      "You are right. It is forty a day, and sixty on the Monday shift.",
+      "I am not good with numbers.",
+      "It is close enough."
+     ],
+     "correctAnswers": [
+      "You are right. It is forty a day, and sixty on the Monday shift."
+     ],
+     "hints": [
+      "قبول + تفسير"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "«قريب كفاية» بتضيّع المصداقية."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.iv.gap"
+     ]
+    }
+   ]
+  }
+ ],
+ "review": {
+  "wordIds": [
+   "let me correct that",
+   "not sixty",
+   "on mondays",
+   "you are right"
+  ],
+  "objectiveOffsets": {
+   "obj.iv.repair": [
+    1,
+    3,
+    7
+   ],
+   "obj.iv.gap": [
+    1,
+    3,
+    7
+   ]
+  }
+ }
+}

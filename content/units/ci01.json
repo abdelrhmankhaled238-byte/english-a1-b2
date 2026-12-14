@@ -1,0 +1,589 @@
+{
+ "unitId": "ci01",
+ "contentVersion": 1,
+ "reviewStatus": "needs-human-review",
+ "level": "B1",
+ "week": 1,
+ "day": 1,
+ "career": {
+  "track": "interviews",
+  "family": "intro",
+  "outcome": "تعرّف بنفسك في أول دقيقة من مكالمة فرصة عمل: حاضر، ماضي، وليه هنا، ورقم واحد"
+ },
+ "title": "عرّف نفسك: 90 ثانية بشكل يفهمه مسؤول مستعجل",
+ "communicativeObjective": "تعرّف نفسك في 90 ثانية بشكل مسؤول مستعجل يقدر يكمّل عليه",
+ "learningObjectives": [
+  {
+   "id": "obj.iv.intro",
+   "ar": "بنية «عرّف نفسك»: حاضر ← ماضي ← ليه هنا",
+   "skill": "speaking"
+  },
+  {
+   "id": "obj.iv.tense",
+   "ar": "خبرة اللي فاتت في الماضي، والشغل الحالي في الحاضر",
+   "skill": "grammar"
+  }
+ ],
+ "prerequisiteIds": [],
+ "targetVocabularyIds": [
+  "i work in",
+  "before that",
+  "i handle",
+  "i am applying",
+  "the direction i am building towards",
+  "right now"
+ ],
+ "targetGrammarIds": [
+  "obj.iv.tense"
+ ],
+ "skillTargets": {
+  "speaking": 2,
+  "listening": 2,
+  "writing": 1,
+  "vocab": 3
+ },
+ "estimatedMinutes": 13,
+ "stages": [
+  {
+   "stage": "situation",
+   "title": "الموقف",
+   "scene": "مكالمة فرصة عمل، أول 3 دقايق",
+   "lines": [
+    {
+     "en": "Hi, this is Nadia from recruitment. Is now a good time?",
+     "ar": "أهلاً، أنا نادية من فريق التوظيف. الوقت مناسب؟"
+    },
+    {
+     "en": "Yes, I can talk now.",
+     "ar": "أيوه، أقدر أتكلم دلوقتي."
+    },
+    {
+     "en": "Good. So, tell me about yourself.",
+     "ar": "تمام. عرّفني بنفسك."
+    },
+    {
+     "en": "I work in customer support now, mostly chat.",
+     "ar": "بشتغل في خدمة العملاء دلوقتي، أغلبها شات."
+    },
+    {
+     "en": "Before that, I spent two years on a billing queue.",
+     "ar": "قبل كده قضيت سنتين على طابور الفواتير."
+    },
+    {
+     "en": "I handle about forty tickets a day.",
+     "ar": "بشتغل حوالي 40 تيكت في اليوم."
+    },
+    {
+     "en": "And I am applying because I want voice work on an English account.",
+     "ar": "وبقدّم عشان عايز شغل صوت على حساب إنجليزي."
+    },
+    {
+     "en": "That is clear. How long have you been in this role?",
+     "ar": "واضح. بقالك قد إيه في الوظيفة دي؟"
+    }
+   ],
+   "activities": [
+    {
+     "activityId": "ci01.s2.a1",
+     "activityType": "pick",
+     "skill": "listening",
+     "objectiveId": "obj.iv.intro",
+     "prompt": "المسؤول قال «tell me about yourself». أي رد يبدأ صح؟",
+     "options": [
+      "I work in customer support now, and before that I spent two years on a billing queue.",
+      "I am 24 years old, I live in Alexandria, and I like football.",
+      "I am a hard worker and a very motivated person."
+     ],
+     "correctAnswers": [
+      "I work in customer support now, and before that I spent two years on a billing queue."
+     ],
+     "hints": [
+      "اللي بيسأل عايز يعرف شغلك، مش سيرتك."
+     ],
+     "feedback": {
+      "correct": "صح: حاضر ← ماضي ← ليه هنا.",
+      "wrongCategory": {
+       "meaning": "ده وصف شخصي مش شغل. أول 15 ثانية بتقرر لو المسؤول هيكمّل يسمع."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.iv.intro"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "input",
+   "title": "المدخل",
+   "intro": "ست جمل من تعريف شغل حقيقي. اسمع واقرا معناها، وخد بالك من الفعل: حاضر ولا ماضي.",
+   "items": [
+    {
+     "en": "I work in customer support now.",
+     "ar": "بشتغل في خدمة العملاء دلوقتي.",
+     "word": "i work in"
+    },
+    {
+     "en": "Before that, I spent two years on a billing queue.",
+     "ar": "قبل كده قضيت سنتين على طابور الفواتير.",
+     "word": "before that"
+    },
+    {
+     "en": "I handle about forty tickets a day.",
+     "ar": "بشتغل حوالي 40 تيكت في اليوم.",
+     "word": "i handle"
+    },
+    {
+     "en": "I am applying because I want voice work.",
+     "ar": "بقدّم عشان عايز شغل صوت.",
+     "word": "i am applying"
+    },
+    {
+     "en": "That is the direction I am building towards.",
+     "ar": "ده الاتجاه اللي ببنيه.",
+     "word": "the direction i am building towards"
+    },
+    {
+     "en": "Right now I am the senior agent on my shift.",
+     "ar": "دلوقتي أنا الأجنت الأقدم في الشيفت بتاعي.",
+     "word": "right now"
+    }
+   ],
+   "extra": [
+    {
+     "en": "I have been in this role for two years.",
+     "ar": "أنا في الوظيفة دي من سنتين.",
+     "note": "have been = من سنتين لحد دلوقتي"
+    }
+   ]
+  },
+  {
+   "stage": "noticing",
+   "title": "لاحظ",
+   "notes": [
+    {
+     "id": "note.iv.tense",
+     "title": "حاضر للشغل الحالي، ماضي للي قبله",
+     "rule": "الشغل اللي بتعمله دلوقتي بالحاضر (I work / I handle)، وأي شغل قبله بالماضي (I worked / I spent). لو خلطت، المسؤول مش هيعرف انت فين دلوقتي.",
+     "pair": [
+      {
+       "en": "I work in a shop and I handle the deliveries.",
+       "ar": "بشتغل في محل وبعمل التوصيل."
+      },
+      {
+       "en": "Before that, I worked in a call centre for one year.",
+       "ar": "قبل كده اشتغلت في كول سنتر سنة."
+      }
+     ],
+     "arabic": "زي «بشتغل» و«اشتغلت» بالظبط.",
+     "error": "الغلط الشائع: «I work there for two years» — يا «I worked there for two years» يا «I have worked there for two years»."
+    },
+    {
+     "id": "note.iv.evidence",
+     "title": "الرقم بيسند الكلام",
+     "rule": "«I am hard-working» مش دليل. «I handle forty tickets a day» دليل. رقم واحد على الأقل في التعريف بيخلي الباقي مصدّق.",
+     "pair": [
+      {
+       "en": "I am good under pressure.",
+       "ar": "أنا كويس تحت الضغط."
+      },
+      {
+       "en": "I close about forty tickets a day and my reply time is six minutes.",
+       "ar": "أقفل حوالي 40 تيكت في اليوم ووقت الرد بتاعي 6 دقايق."
+      }
+     ],
+     "arabic": "الصفة بتتنسي، الرقم بيفضل في دماغ اللي بيسمع.",
+     "error": "الغلط الشائع: تعريف كله صفات من غير رقم واحد."
+    }
+   ]
+  },
+  {
+   "stage": "guided",
+   "title": "تمرين موجّه",
+   "activities": [
+    {
+     "activityId": "ci01.s5.a1",
+     "activityType": "build",
+     "skill": "speaking",
+     "objectiveId": "obj.iv.intro",
+     "prompt": "رتّب جملة التعريف الصح",
+     "tiles": [
+      "I",
+      "work",
+      "in",
+      "customer",
+      "support",
+      "now"
+     ],
+     "correctAnswers": [
+      "I work in customer support now"
+     ],
+     "hints": [
+      "ابدأ بالفاعل والفعل في الحاضر"
+     ],
+     "feedback": {
+      "correct": "صح: I work in customer support now.",
+      "wrongCategory": {
+       "word-order": "الحاضر للشغل الحالي: I work…"
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.iv.intro"
+     ]
+    },
+    {
+     "activityId": "ci01.s5.a2",
+     "activityType": "type_sentence",
+     "skill": "grammar",
+     "objectiveId": "obj.iv.tense",
+     "prompt": "اكتب بالإنجليزي: اشتغلت سنتين في خدمة العملاء.",
+     "correctAnswers": [
+      "I worked in customer support for two years"
+     ],
+     "acceptedVariants": [
+      "I worked in customer support for two years.",
+      "i worked in customer support for two years"
+     ],
+     "hints": [
+      "خبرة خلصت = ماضي: I worked"
+     ],
+     "feedback": {
+      "correct": "صح. الماضي للخبرة اللي فاتت.",
+      "wrongCategory": {
+       "verb-form": "«اشتغلت» حاجة خلصت، فالماضي: I worked، مش I work."
+      }
+     },
+     "errorCategories": [
+      "verb-form",
+      "tense"
+     ],
+     "masteryTargets": [
+      "obj.iv.tense"
+     ]
+    },
+    {
+     "activityId": "ci01.s5.a3",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.iv.tense",
+     "prompt": "المسؤول سأل: «And before that?» — أي رد يكمّل التعريف؟",
+     "options": [
+      "Before that, I spent two years on a billing queue.",
+      "Before that, I am working in a shop.",
+      "Before that, I will work in a bank."
+     ],
+     "correctAnswers": [
+      "Before that, I spent two years on a billing queue."
+     ],
+     "hints": [
+      "«Before that» = حاجة قبل دلوقتي، فماضي."
+     ],
+     "feedback": {
+      "correct": "صح. التعريف بيمشي لورا بالترتيب.",
+      "wrongCategory": {
+       "meaning": "«Before that» بتتكلم عن حاجة خلصت، فالفعل ماضي."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.iv.tense"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "retrieval2",
+   "title": "استرجاع نشط",
+   "intro": "اكتب انت، من غير اختيارات.",
+   "activities": [
+    {
+     "activityId": "ci01.s6.a1",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.iv.intro",
+     "prompt": "اكتب بالإنجليزي: بشتغل في محل.",
+     "correctAnswers": [
+      "I work in a shop"
+     ],
+     "acceptedVariants": [
+      "I work in a shop.",
+      "i work in a shop"
+     ],
+     "hints": [
+      "حاضر: I work"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "verb-form": "الشغل الحالي بالحاضر."
+      }
+     },
+     "errorCategories": [
+      "verb-form"
+     ],
+     "masteryTargets": [
+      "obj.iv.intro"
+     ]
+    },
+    {
+     "activityId": "ci01.s6.a2",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.iv.tense",
+     "prompt": "اكتب بالإنجليزي: اشتغلت سنة في كول سنتر.",
+     "correctAnswers": [
+      "I worked in a call centre for one year"
+     ],
+     "acceptedVariants": [
+      "I worked in a call centre for one year.",
+      "i worked in a call center for one year"
+     ],
+     "hints": [
+      "ماضي + مدة"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "verb-form": "الماضي: I worked."
+      }
+     },
+     "errorCategories": [
+      "verb-form"
+     ],
+     "masteryTargets": [
+      "obj.iv.tense"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "independent",
+   "title": "استخدم لوحدك",
+   "prompt": "اكتب تعريفك بنفسك في 90 ثانية (60-110 كلمة): حاضر ← ماضي ← ليه هنا، وفيه رقم واحد على الأقل. ده اللي هتقوله في أول دقيقة من أي مقابلة.",
+   "model": "I work in customer support now, mostly on chat. I handle about forty tickets a day, and I am the senior agent on my shift. Before that, I spent two years on a billing queue, where I learned to explain charges in plain words. I am applying because I want to move to voice work on an English account, and this role trains for that from the first month.",
+   "rubric": {
+    "objectiveId": "obj.iv.intro",
+    "minWords": 60,
+    "maxWords": 110,
+    "requiredPhrases": [
+     "i work",
+     "before that"
+    ],
+    "linkers": [
+     "before that",
+     "because",
+     "and",
+     "where",
+     "now"
+    ],
+    "structures": [
+     {
+      "re": "\\b(i worked|i spent|i handled|i was)\\b",
+      "label": "ماضي للخبرة"
+     },
+     {
+      "re": "\\b\\d+\\b",
+      "label": "رقم"
+     }
+    ]
+   },
+   "checklist": [
+    "قلت شغلك الحالي",
+    "حكيت الخبرة اللي فاتت بالماضي",
+    "حطيت رقم",
+    "قلت ليه بتقدّم هنا"
+   ],
+   "minWords": 60,
+   "timeWords": []
+  },
+  {
+   "stage": "mastery",
+   "title": "اختبار الإتقان",
+   "passMark": 4,
+   "intro": "نفس الشغل، جمل جديدة. النجاح من 4 من 5.",
+   "activities": [
+    {
+     "activityId": "ci01.s8.a1",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.iv.intro",
+     "prompt": "أي تعريف بيمشي في مقابلة؟",
+     "options": [
+      "I work on a billing queue now, and I handle forty tickets a day.",
+      "I am very motivated and I learn fast.",
+      "I want to work because I need money."
+     ],
+     "correctAnswers": [
+      "I work on a billing queue now, and I handle forty tickets a day."
+     ],
+     "hints": [
+      "شغل + رقم"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "التاني والتالت مش فيهم شغل ولا دليل."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.iv.intro"
+     ]
+    },
+    {
+     "activityId": "ci01.s8.a2",
+     "activityType": "type_sentence",
+     "skill": "grammar",
+     "objectiveId": "obj.iv.tense",
+     "prompt": "اكتب بالإنجليزي: قضيت سنتين في محل.",
+     "correctAnswers": [
+      "I spent two years in a shop"
+     ],
+     "acceptedVariants": [
+      "I spent two years in a shop.",
+      "i spent two years in a shop"
+     ],
+     "hints": [
+      "spent = قضيت"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "verb-form": "الماضي: spent."
+      }
+     },
+     "errorCategories": [
+      "verb-form"
+     ],
+     "masteryTargets": [
+      "obj.iv.tense"
+     ]
+    },
+    {
+     "activityId": "ci01.s8.a3",
+     "activityType": "transform",
+     "skill": "grammar",
+     "objectiveId": "obj.iv.tense",
+     "prompt": "حوّل للماضي مع before that: I work in a bank.",
+     "correctAnswers": [
+      "Before that, I worked in a bank"
+     ],
+     "acceptedVariants": [
+      "Before that, I worked in a bank.",
+      "before that, i worked in a bank"
+     ],
+     "hints": [
+      "Before that + ماضي"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "verb-form": "بعد Before that الفعل ماضي."
+      }
+     },
+     "errorCategories": [
+      "verb-form"
+     ],
+     "masteryTargets": [
+      "obj.iv.tense"
+     ]
+    },
+    {
+     "activityId": "ci01.s8.a4",
+     "activityType": "build",
+     "skill": "speaking",
+     "objectiveId": "obj.iv.intro",
+     "prompt": "رتّب جملة فيها رقم",
+     "tiles": [
+      "I",
+      "handle",
+      "about",
+      "thirty",
+      "calls",
+      "a",
+      "day"
+     ],
+     "correctAnswers": [
+      "I handle about thirty calls a day"
+     ],
+     "hints": [
+      "الفاعل، الفعل، الرقم"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "I handle about thirty calls a day."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.iv.intro"
+     ]
+    },
+    {
+     "activityId": "ci01.s8.a5",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.iv.intro",
+     "prompt": "أي جملة فيها دليل مش صفة؟",
+     "options": [
+      "I handled forty tickets a day and my reply time was six minutes.",
+      "I am a very hard worker.",
+      "I am good with people."
+     ],
+     "correctAnswers": [
+      "I handled forty tickets a day and my reply time was six minutes."
+     ],
+     "hints": [
+      "دليل = رقم أو فعل حصل"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "الصفتين التانيين أي حد يقدر يقولهم."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.iv.intro"
+     ]
+    }
+   ]
+  }
+ ],
+ "review": {
+  "wordIds": [
+   "i work in",
+   "before that",
+   "i handle",
+   "i am applying",
+   "the direction i am building towards",
+   "right now"
+  ],
+  "objectiveOffsets": {
+   "obj.iv.intro": [
+    1,
+    3,
+    7
+   ],
+   "obj.iv.tense": [
+    1,
+    3,
+    7
+   ]
+  }
+ }
+}

@@ -1,0 +1,570 @@
+{
+ "unitId": "ci18",
+ "contentVersion": 1,
+ "reviewStatus": "needs-human-review",
+ "level": "B1",
+ "week": 3,
+ "day": 6,
+ "career": {
+  "track": "interviews",
+  "family": "star",
+  "outcome": "تعدّي الأسئلة الستة ورا بعض بصوت مسموع، وتسمع نفسك وتقيّم نفسك"
+ },
+ "title": "المقابلة كاملة: سجّل صوتك على الأسئلة الستة",
+ "communicativeObjective": "تنفّذ مقابلة كاملة بالترتيب، وتسمع تسجيلك وتلاقي حاجتين تصلحهم",
+ "learningObjectives": [
+  {
+   "id": "obj.iv.intro",
+   "ar": "بنية «عرّف نفسك»: حاضر ← ماضي ← ليه هنا",
+   "skill": "speaking"
+  },
+  {
+   "id": "obj.iv.star",
+   "ar": "حكاية STAR: موقف، فعل، ونتيجة",
+   "skill": "speaking"
+  },
+  {
+   "id": "obj.iv.result",
+   "ar": "النتيجة في الآخر برقم أو أثر",
+   "skill": "writing"
+  }
+ ],
+ "prerequisiteIds": [],
+ "targetVocabularyIds": [
+  "one question at a time",
+  "under ninety seconds",
+  "listen to my recording",
+  "one thing"
+ ],
+ "targetGrammarIds": [],
+ "skillTargets": {
+  "speaking": 2,
+  "listening": 2,
+  "writing": 1,
+  "vocab": 3
+ },
+ "estimatedMinutes": 13,
+ "stages": [
+  {
+   "stage": "situation",
+   "title": "الموقف",
+   "scene": "مقابلة كاملة، 6 أسئلة ورا بعض",
+   "lines": [
+    {
+     "en": "Tell me about yourself.",
+     "ar": "عرّفني بنفسك."
+    },
+    {
+     "en": "I work in customer support now, and before that I spent two years on a billing queue.",
+     "ar": "بشتغل في الدعم دلوقتي، وقبل كده قضيت سنتين على طابور الفواتير."
+    },
+    {
+     "en": "Tell me about a difficult customer.",
+     "ar": "احكيلي عن عميل صعب."
+    },
+    {
+     "en": "A customer called about a double charge and he was shouting.",
+     "ar": "عميل اتصل بسبب خصم مكرر وكان بيزعق."
+    },
+    {
+     "en": "Why should we hire you?",
+     "ar": "ليه ناخدك؟"
+    },
+    {
+     "en": "Because I have done this queue for two years, and I can start on the phones in week two.",
+     "ar": "عشان عملت الطابور ده سنتين، وأقدر أبدأ على التليفون في الأسبوع التاني."
+    }
+   ],
+   "activities": [
+    {
+     "activityId": "ci18.s2.a1",
+     "activityType": "pick",
+     "skill": "listening",
+     "objectiveId": "obj.iv.intro",
+     "prompt": "إيه أول حاجة تعملها قبل ما تبدأ المقابلة الكاملة؟",
+     "options": [
+      "I open the six questions, and I record one answer at a time.",
+      "I read all six answers first.",
+      "I write everything and read it out."
+     ],
+     "correctAnswers": [
+      "I open the six questions, and I record one answer at a time."
+     ],
+     "hints": [
+      "سؤال واحد في المرة"
+     ],
+     "feedback": {
+      "correct": "صح. المقابلة الحقيقية سؤال ورا سؤال، والقراءة من الورق بتتسمع.",
+      "wrongCategory": {
+       "meaning": "قراءة إجابة مكتوبة بتتسمع من أول جملة، وهي أسرع حاجة بتضيّع الانطباع."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.iv.intro"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "input",
+   "title": "المدخل",
+   "intro": "أربع جمل بتخليك ماسك المقابلة الكاملة.",
+   "items": [
+    {
+     "en": "I answer one question at a time.",
+     "ar": "بجاوب سؤال واحد في المرة.",
+     "word": "one question at a time"
+    },
+    {
+     "en": "I keep each answer under ninety seconds.",
+     "ar": "بخلي كل إجابة أقل من 90 ثانية.",
+     "word": "under ninety seconds"
+    },
+    {
+     "en": "I listen to my recording before the next one.",
+     "ar": "بسمع تسجيلي قبل اللي بعده.",
+     "word": "listen to my recording"
+    },
+    {
+     "en": "I fix one thing, not everything.",
+     "ar": "بصلّح حاجة واحدة، مش كل حاجة.",
+     "word": "one thing"
+    }
+   ],
+   "extra": []
+  },
+  {
+   "stage": "noticing",
+   "title": "لاحظ",
+   "notes": [
+    {
+     "id": "note.iv.record",
+     "title": "سجّل واسمعلك: أسرع تصحيح",
+     "rule": "التسجيل بيوريك حاجتين مبيشوفهمش حد غيرك: السرعة والنبرة. اسمع إجابة واحدة، واختار حاجة واحدة تصلحها، وبعدها كمّل.",
+     "pair": [
+      {
+       "en": "I listen to my recording before the next one.",
+       "ar": "بسمع تسجيلي قبل اللي بعده."
+      },
+      {
+       "en": "I fix everything at once.",
+       "ar": "بصلح كل حاجة مرة واحدة."
+      }
+     ],
+     "arabic": "حاجة واحدة كل مرة بتثبت، وكل حاجة مرة واحدة بتبلخبط.",
+     "error": "الغلط الشائع: تسجيل طويل وتصحيح كل حاجة، فمفيش حاجة بتتحسن."
+    },
+    {
+     "id": "note.iv.length",
+     "title": "90 ثانية كفاية",
+     "rule": "إجابة أطول من دقيقتين بتخسر اللي بيسمع. 60-90 ثانية، وبعدها سكوت وسؤال. اللي عايز أكتر هيسأل.",
+     "pair": [
+      {
+       "en": "I keep each answer under ninety seconds.",
+       "ar": "بخلي كل إجابة أقل من 90 ثانية."
+      },
+      {
+       "en": "I keep talking until he stops me.",
+       "ar": "بفضل أتكلم لحد ما يوقفني."
+      }
+     ],
+     "arabic": "الوقت جزء من الإجابة.",
+     "error": "الغلط الشائع: تحكي 4 دقايق في أول سؤال."
+    }
+   ]
+  },
+  {
+   "stage": "guided",
+   "title": "تمرين موجّه",
+   "activities": [
+    {
+     "activityId": "ci18.s5.a1",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.iv.intro",
+     "prompt": "اكتب بالإنجليزي: بجاوب سؤال واحد في المرة.",
+     "correctAnswers": [
+      "I answer one question at a time"
+     ],
+     "acceptedVariants": [
+      "I answer one question at a time.",
+      "i answer one question at a time"
+     ],
+     "hints": [
+      "one … at a time"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "I answer one question at a time."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.iv.intro"
+     ]
+    },
+    {
+     "activityId": "ci18.s5.a2",
+     "activityType": "build",
+     "skill": "speaking",
+     "objectiveId": "obj.iv.star",
+     "prompt": "رتّب حكاية STAR",
+     "tiles": [
+      "a",
+      "customer",
+      "called",
+      "about",
+      "a",
+      "double",
+      "charge"
+     ],
+     "correctAnswers": [
+      "a customer called about a double charge"
+     ],
+     "hints": [
+      "الموقف الأول"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "A customer called about a double charge."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.iv.star"
+     ]
+    },
+    {
+     "activityId": "ci18.s5.a3",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.iv.result",
+     "prompt": "آخر سؤال: «ليه ناخدك؟» — أي رد؟",
+     "options": [
+      "Because I have done this queue for two years, and I can start in week two.",
+      "Because I am a hard worker.",
+      "Because I need the job."
+     ],
+     "correctAnswers": [
+      "Because I have done this queue for two years, and I can start in week two."
+     ],
+     "hints": [
+      "دليل + وعد"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "الصفة والحاجة الشخصية مش إجابة مقارنة."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.iv.result"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "retrieval2",
+   "title": "استرجاع نشط",
+   "intro": "اكتب انت.",
+   "activities": [
+    {
+     "activityId": "ci18.s6.a1",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.iv.star",
+     "prompt": "اكتب بالإنجليزي: في الآخر فضل على الحساب.",
+     "correctAnswers": [
+      "In the end he stayed on the account"
+     ],
+     "acceptedVariants": [
+      "In the end he stayed on the account.",
+      "in the end he stayed"
+     ],
+     "hints": [
+      "In the end"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "In the end he stayed on the account."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.iv.star"
+     ]
+    },
+    {
+     "activityId": "ci18.s6.a2",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.iv.intro",
+     "prompt": "اكتب بالإنجليزي: أنا بشتغل في الدعم دلوقتي.",
+     "correctAnswers": [
+      "I work in customer support now"
+     ],
+     "acceptedVariants": [
+      "I work in customer support now.",
+      "i work in support now"
+     ],
+     "hints": [
+      "حاضر للشغل الحالي"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "verb-form": "I work."
+      }
+     },
+     "errorCategories": [
+      "verb-form"
+     ],
+     "masteryTargets": [
+      "obj.iv.intro"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "independent",
+   "title": "استخدم لوحدك",
+   "prompt": "اكتب 70-110 كلمة: إجابتك على سؤالين من الستة ورا بعض، زي ما هتقولهم بصوت عالي: عرّف نفسك، وحكاية عميل صعب.",
+   "model": "I work in customer support now, mostly chat, and I handle about forty tickets a day. Before that I spent two years on a billing queue. About the difficult customer: a customer called about a double charge and he was shouting. I let him finish, read the two charges back to him, and opened a refund. In the end he stayed on the account and renewed the next month.",
+   "rubric": {
+    "objectiveId": "obj.iv.star",
+    "minWords": 70,
+    "maxWords": 110,
+    "requiredPhrases": [
+     "i work",
+     "in the end"
+    ],
+    "linkers": [
+     "and",
+     "before that",
+     "in the end",
+     "then"
+    ],
+    "structures": [
+     {
+      "re": "\\b(i work|i handle)\\b",
+      "label": "حاضر"
+     },
+     {
+      "re": "\\b(i (let|read|opened|called)|he (stayed|renewed))\\b",
+      "label": "أفعال الحكاية"
+     }
+    ]
+   },
+   "checklist": [
+    "تعريف بحاضر وماضي",
+    "حكاية STAR كاملة",
+    "النتيجة في الآخر",
+    "كل إجابة تحت 90 ثانية"
+   ],
+   "minWords": 70,
+   "timeWords": []
+  },
+  {
+   "stage": "mastery",
+   "title": "اختبار الإتقان",
+   "passMark": 4,
+   "intro": "نفس الشغل، جمل جديدة. النجاح من 4 من 5.",
+   "activities": [
+    {
+     "activityId": "ci18.s8.a1",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.iv.intro",
+     "prompt": "أي تعريف بيمشي في أول دقيقة؟",
+     "options": [
+      "I work in support now, and before that I spent two years on a billing queue.",
+      "I am 24 and I live in Alexandria.",
+      "I am hard-working and motivated."
+     ],
+     "correctAnswers": [
+      "I work in support now, and before that I spent two years on a billing queue."
+     ],
+     "hints": [
+      "شغل + ترتيب"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "البطاقة والصفات مش تعريف شغل."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.iv.intro"
+     ]
+    },
+    {
+     "activityId": "ci18.s8.a2",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.iv.star",
+     "prompt": "اكتب بالإنجليزي: قريت الخصمين عليه.",
+     "correctAnswers": [
+      "I read the two charges back to him"
+     ],
+     "acceptedVariants": [
+      "I read the two charges back to him.",
+      "i read the two charges back"
+     ],
+     "hints": [
+      "read … back"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "I read the two charges back to him."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.iv.star"
+     ]
+    },
+    {
+     "activityId": "ci18.s8.a3",
+     "activityType": "transform",
+     "skill": "writing",
+     "objectiveId": "obj.iv.result",
+     "prompt": "حوّل لنتيجة: The customer was angry at first.",
+     "correctAnswers": [
+      "In the end the customer renewed"
+     ],
+     "acceptedVariants": [
+      "In the end the customer renewed.",
+      "in the end he renewed the account"
+     ],
+     "hints": [
+      "النتيجة أثر"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "الغضب موقف مش نتيجة."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.iv.result"
+     ]
+    },
+    {
+     "activityId": "ci18.s8.a4",
+     "activityType": "build",
+     "skill": "speaking",
+     "objectiveId": "obj.iv.intro",
+     "prompt": "رتّب الجملة",
+     "tiles": [
+      "I",
+      "can",
+      "start",
+      "on",
+      "the",
+      "phones",
+      "in",
+      "week",
+      "two"
+     ],
+     "correctAnswers": [
+      "I can start on the phones in week two"
+     ],
+     "hints": [
+      "can + الفعل"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "I can start on the phones in week two."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.iv.intro"
+     ]
+    },
+    {
+     "activityId": "ci18.s8.a5",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.iv.star",
+     "prompt": "سمعت تسجيلك ولقيت إجابتك طويلة. تعمل إيه؟",
+     "options": [
+      "I cut one sentence and record it again.",
+      "I accept it, it is fine.",
+      "I write the answer and read it next time."
+     ],
+     "correctAnswers": [
+      "I cut one sentence and record it again."
+     ],
+     "hints": [
+      "تصحيح واحد"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "القراءة من الورق بتتسمع، والقبول بيسيب المشكلة."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.iv.star"
+     ]
+    }
+   ]
+  }
+ ],
+ "review": {
+  "wordIds": [
+   "one question at a time",
+   "under ninety seconds",
+   "listen to my recording",
+   "one thing"
+  ],
+  "objectiveOffsets": {
+   "obj.iv.intro": [
+    1,
+    3,
+    7
+   ],
+   "obj.iv.star": [
+    1,
+    3,
+    7
+   ],
+   "obj.iv.result": [
+    1,
+    3,
+    7
+   ]
+  }
+ }
+}

@@ -1,0 +1,573 @@
+{
+ "unitId": "ci03",
+ "contentVersion": 1,
+ "reviewStatus": "needs-human-review",
+ "level": "B1",
+ "week": 1,
+ "day": 3,
+ "career": {
+  "track": "interviews",
+  "family": "star",
+  "outcome": "تحكي موقف شغل في أربع حركات، والنتيجة في الآخر برقم أو أثر"
+ },
+ "title": "حكاية STAR: موقف، فعل، نتيجة",
+ "communicativeObjective": "تحكي موقف شغل بترتيب STAR بحيث المسؤول يقدر يقيّمك منه",
+ "learningObjectives": [
+  {
+   "id": "obj.iv.star",
+   "ar": "حكاية STAR: موقف، فعل، ونتيجة",
+   "skill": "speaking"
+  },
+  {
+   "id": "obj.iv.result",
+   "ar": "النتيجة في الآخر برقم أو أثر",
+   "skill": "writing"
+  }
+ ],
+ "prerequisiteIds": [],
+ "targetVocabularyIds": [
+  "let him finish",
+  "read back",
+  "opened a refund",
+  "when it would land",
+  "in the end"
+ ],
+ "targetGrammarIds": [],
+ "skillTargets": {
+  "speaking": 2,
+  "listening": 2,
+  "writing": 1,
+  "vocab": 3
+ },
+ "estimatedMinutes": 13,
+ "stages": [
+  {
+   "stage": "situation",
+   "title": "الموقف",
+   "scene": "مكالمة فرصة عمل، بعد 6 دقايق",
+   "lines": [
+    {
+     "en": "Tell me about a difficult customer.",
+     "ar": "احكيلي عن عميل صعب."
+    },
+    {
+     "en": "A customer called about a double charge.",
+     "ar": "عميل اتصل بسبب خصم مكرر."
+    },
+    {
+     "en": "He was shouting when I picked up.",
+     "ar": "كان بيزعق وأنا رديت."
+    },
+    {
+     "en": "I let him finish, then I read the two charges back to him.",
+     "ar": "سيبته يخلّص، وبعدها قريت عليه الخصمين."
+    },
+    {
+     "en": "And what happened in the end?",
+     "ar": "وإيه اللي حصل في الآخر؟"
+    },
+    {
+     "en": "I opened a refund and told him when it would land. He renewed the next month.",
+     "ar": "فتحت استرداد وقولتله هيوصل إمتى. جدّد الشهر اللي بعده."
+    }
+   ],
+   "activities": [
+    {
+     "activityId": "ci03.s2.a1",
+     "activityType": "pick",
+     "skill": "listening",
+     "objectiveId": "obj.iv.star",
+     "prompt": "أي بداية لحكاية شغل بتشتغل؟",
+     "options": [
+      "A customer called about a double charge, and he was shouting.",
+      "In my last company the system was old and the management was not good, and...",
+      "I am very patient with customers."
+     ],
+     "correctAnswers": [
+      "A customer called about a double charge, and he was shouting."
+     ],
+     "hints": [
+      "ابدأ بالموقف نفسه، مش بالخلفية ولا بصفة."
+     ],
+     "feedback": {
+      "correct": "صح. الموقف في السطر الأول.",
+      "wrongCategory": {
+       "meaning": "الخلفية بتبلّع أول 20 ثانية، والصفة مش حكاية."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.iv.star"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "input",
+   "title": "المدخل",
+   "intro": "خمس جمل من حكاية شغل حقيقية. كل واحدة حركة في الحكاية.",
+   "items": [
+    {
+     "en": "I let him finish before I answered.",
+     "ar": "سيبته يخلّص قبل ما أرد.",
+     "word": "let him finish"
+    },
+    {
+     "en": "I read the two charges back to him.",
+     "ar": "قريت عليه الخصمين.",
+     "word": "read back"
+    },
+    {
+     "en": "I opened a refund for the second charge.",
+     "ar": "فتحت استرداد للخصم التاني.",
+     "word": "opened a refund"
+    },
+    {
+     "en": "I told him when it would land.",
+     "ar": "قولتله الفلوس هتوصل إمتى.",
+     "word": "when it would land"
+    },
+    {
+     "en": "In the end he stayed on the account.",
+     "ar": "في الآخر فضل على الحساب.",
+     "word": "in the end"
+    }
+   ],
+   "extra": [
+    {
+     "en": "He renewed the next month.",
+     "ar": "جدّد الشهر اللي بعده.",
+     "note": "renewed = جدّد"
+    }
+   ]
+  },
+  {
+   "stage": "noticing",
+   "title": "لاحظ",
+   "notes": [
+    {
+     "id": "note.iv.star",
+     "title": "STAR: موقف، مهمة، فعل، نتيجة",
+     "rule": "S الموقف في سطر، T المهمة في نص سطر، A اللي عملته انت (أفعال)، R النتيجة. من غير A و R الحكاية بتبقى حكاية، مش دليل شغل.",
+     "pair": [
+      {
+       "en": "He was shouting, so I let him finish and read the charges back.",
+       "ar": "كان بيزعق، فسيبته يخلّص وقريت عليه الخصمين."
+      },
+      {
+       "en": "In the end he renewed the next month.",
+       "ar": "في الآخر جدّد الشهر اللي بعده."
+      }
+     ],
+     "arabic": "الموقف بيشد، والفعل هو اللي بيتقيّم.",
+     "error": "الغلط الشائع: تحكي الموقف وتنسى النتيجة، فالمسؤول يسأل «وبعدين؟»."
+    },
+    {
+     "id": "note.iv.readback",
+     "title": "read back: أهم عادة في الشغل الصوتي",
+     "rule": "«read back» معناها تقرا المعلومة على العميل: رقم، مبلغ، عنوان. دي بتقلل الغلط وبتطمّن اللي على الخط، وهي أول حاجة بيتدرّب عليها أي أجنت.",
+     "pair": [
+      {
+       "en": "I read the two charges back to him.",
+       "ar": "قريت عليه الخصمين."
+      },
+      {
+       "en": "Let me read that back: forty-two, seven-one-nine.",
+       "ar": "خليني أقرا عليك: 42، 719."
+      }
+     ],
+     "arabic": "زي ما بتقول «أقولك تاني: …» في التليفون.",
+     "error": "الغلط الشائع: تسمع الرقم وتكمّل من غير ما تقرا عليه."
+    }
+   ]
+  },
+  {
+   "stage": "guided",
+   "title": "تمرين موجّه",
+   "activities": [
+    {
+     "activityId": "ci03.s5.a1",
+     "activityType": "build",
+     "skill": "speaking",
+     "objectiveId": "obj.iv.star",
+     "prompt": "رتّب بداية الحكاية",
+     "tiles": [
+      "A",
+      "customer",
+      "called",
+      "about",
+      "a",
+      "double",
+      "charge"
+     ],
+     "correctAnswers": [
+      "A customer called about a double charge"
+     ],
+     "hints": [
+      "الموقف الأول"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "A customer called about a double charge."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.iv.star"
+     ]
+    },
+    {
+     "activityId": "ci03.s5.a2",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.iv.star",
+     "prompt": "اكتب بالإنجليزي: قريت المبلغين عليه.",
+     "correctAnswers": [
+      "I read the two charges back to him"
+     ],
+     "acceptedVariants": [
+      "I read the two charges back to him.",
+      "i read the two amounts back to him"
+     ],
+     "hints": [
+      "read … back to him"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "read the two charges back to him."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.iv.star"
+     ]
+    },
+    {
+     "activityId": "ci03.s5.a3",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.iv.result",
+     "prompt": "أي جملة نتيجة؟",
+     "options": [
+      "He renewed the next month.",
+      "I was very patient with him.",
+      "The customer was angry."
+     ],
+     "correctAnswers": [
+      "He renewed the next month."
+     ],
+     "hints": [
+      "النتيجة أثر أو رقم بعد الحكاية"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "التانية صفة والتالتة موقف، مش نتيجة."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.iv.result"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "retrieval2",
+   "title": "استرجاع نشط",
+   "intro": "اكتب انت، من دماغك.",
+   "activities": [
+    {
+     "activityId": "ci03.s6.a1",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.iv.star",
+     "prompt": "اكتب بالإنجليزي: سيبته يخلّص.",
+     "correctAnswers": [
+      "I let him finish"
+     ],
+     "acceptedVariants": [
+      "I let him finish.",
+      "i let him finish"
+     ],
+     "hints": [
+      "let + الفاعل + الفعل"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "verb-form": "let him finish، من غير to."
+      }
+     },
+     "errorCategories": [
+      "verb-form"
+     ],
+     "masteryTargets": [
+      "obj.iv.star"
+     ]
+    },
+    {
+     "activityId": "ci03.s6.a2",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.iv.result",
+     "prompt": "اكتب بالإنجليزي: في الآخر جدّد.",
+     "correctAnswers": [
+      "In the end he renewed"
+     ],
+     "acceptedVariants": [
+      "In the end he renewed.",
+      "in the end he renewed the contract"
+     ],
+     "hints": [
+      "In the end + النتيجة"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "In the end he renewed."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.iv.result"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "independent",
+   "title": "استخدم لوحدك",
+   "prompt": "اكتب حكاية STAR واحدة (60-100 كلمة) عن موقف حصل معاك فعلاً: الموقف في سطر، اللي عملته انت، والنتيجة في الآخر برقم أو أثر.",
+   "model": "A customer called about a double charge and he was shouting. I let him finish, then I read the two charges back to him and opened a refund for the second one. I told him when it would land and stayed on the line while he checked his app. In the end he stayed on the account and renewed the next month.",
+   "rubric": {
+    "objectiveId": "obj.iv.star",
+    "minWords": 60,
+    "maxWords": 100,
+    "requiredPhrases": [
+     "i",
+     "in the end"
+    ],
+    "linkers": [
+     "then",
+     "so",
+     "while",
+     "in the end",
+     "after that"
+    ],
+    "structures": [
+     {
+      "re": "\\b(i (asked|read|opened|told|called|let|checked|offered))\\b",
+      "label": "فعل عملته"
+     },
+     {
+      "re": "\\b(in the end|as a result|he renewed|she renewed|they stayed)\\b",
+      "label": "نتيجة"
+     }
+    ]
+   },
+   "checklist": [
+    "بدأت بالموقف",
+    "حكيت اللي عملته انت بأفعال",
+    "النتيجة في الآخر",
+    "فيها رقم أو أثر"
+   ],
+   "minWords": 60,
+   "timeWords": []
+  },
+  {
+   "stage": "mastery",
+   "title": "اختبار الإتقان",
+   "passMark": 4,
+   "intro": "نفس الشغل، جمل جديدة. النجاح من 4 من 5.",
+   "activities": [
+    {
+     "activityId": "ci03.s8.a1",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.iv.star",
+     "prompt": "أي حكاية ليها فعل ونتيجة؟",
+     "options": [
+      "A caller was shouting, so I read the charges back and opened a refund.",
+      "A caller was shouting and it was a very hard day.",
+      "I am patient with angry customers."
+     ],
+     "correctAnswers": [
+      "A caller was shouting, so I read the charges back and opened a refund."
+     ],
+     "hints": [
+      "أفعال + أثر"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "التاني موقف من غير فعل، والتالت صفة."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.iv.star"
+     ]
+    },
+    {
+     "activityId": "ci03.s8.a2",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.iv.star",
+     "prompt": "اكتب بالإنجليزي: فتحت استرداد.",
+     "correctAnswers": [
+      "I opened a refund"
+     ],
+     "acceptedVariants": [
+      "I opened a refund.",
+      "i opened a refund for the second charge"
+     ],
+     "hints": [
+      "opened a refund"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "verb-form": "opened a refund."
+      }
+     },
+     "errorCategories": [
+      "verb-form"
+     ],
+     "masteryTargets": [
+      "obj.iv.star"
+     ]
+    },
+    {
+     "activityId": "ci03.s8.a3",
+     "activityType": "transform",
+     "skill": "writing",
+     "objectiveId": "obj.iv.result",
+     "prompt": "حوّل لصيغة النتيجة: The customer was happy.",
+     "correctAnswers": [
+      "In the end the customer renewed"
+     ],
+     "acceptedVariants": [
+      "In the end the customer renewed.",
+      "in the end he renewed"
+     ],
+     "hints": [
+      "النتيجة أثر ملموس مش شعور"
+     ],
+     "feedback": {
+      "correct": "صح. الأثر أقوى من «كان مبسوط».",
+      "wrongCategory": {
+       "meaning": "«كان مبسوط» شعور، والنتيجة الأثر: جدّد، فضل، دفع."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.iv.result"
+     ]
+    },
+    {
+     "activityId": "ci03.s8.a4",
+     "activityType": "build",
+     "skill": "speaking",
+     "objectiveId": "obj.iv.star",
+     "prompt": "رتّب الفعل",
+     "tiles": [
+      "I",
+      "read",
+      "the",
+      "two",
+      "charges",
+      "back",
+      "to",
+      "him"
+     ],
+     "correctAnswers": [
+      "I read the two charges back to him"
+     ],
+     "hints": [
+      "read … back to him"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "I read the two charges back to him."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.iv.star"
+     ]
+    },
+    {
+     "activityId": "ci03.s8.a5",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.iv.result",
+     "prompt": "المسؤول سأل «وبعدين؟» — أي رد بيقفل الحكاية؟",
+     "options": [
+      "He renewed the next month, and the account is still open.",
+      "I think he was happy.",
+      "I do not remember, it was a long time ago."
+     ],
+     "correctAnswers": [
+      "He renewed the next month, and the account is still open."
+     ],
+     "hints": [
+      "نتيجة فيها امتداد"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "«أظن» و«مش فاكر» بتسيب الحكاية مفتوحة."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.iv.result"
+     ]
+    }
+   ]
+  }
+ ],
+ "review": {
+  "wordIds": [
+   "let him finish",
+   "read back",
+   "opened a refund",
+   "when it would land",
+   "in the end"
+  ],
+  "objectiveOffsets": {
+   "obj.iv.star": [
+    1,
+    3,
+    7
+   ],
+   "obj.iv.result": [
+    1,
+    3,
+    7
+   ]
+  }
+ }
+}

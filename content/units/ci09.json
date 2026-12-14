@@ -1,0 +1,565 @@
+{
+ "unitId": "ci09",
+ "contentVersion": 1,
+ "reviewStatus": "needs-human-review",
+ "level": "B1",
+ "week": 2,
+ "day": 3,
+ "career": {
+  "track": "interviews",
+  "family": "star",
+  "outcome": "تحكي غلطة عملتها، وتاخد المسؤولية، وتطلع منها بدرس واحد محدد"
+ },
+ "title": "حكاية فشل من غير ما تخسر نفسك",
+ "communicativeObjective": "تحكي فشل بشكل بيبني ثقة بدل ما يهدمها",
+ "learningObjectives": [
+  {
+   "id": "obj.iv.star",
+   "ar": "حكاية STAR: موقف، فعل، ونتيجة",
+   "skill": "speaking"
+  },
+  {
+   "id": "obj.iv.result",
+   "ar": "النتيجة في الآخر برقم أو أثر",
+   "skill": "writing"
+  }
+ ],
+ "prerequisiteIds": [],
+ "targetVocabularyIds": [
+  "missed a deadline",
+  "took the blame",
+  "the same day",
+  "split",
+  "two weeks earlier"
+ ],
+ "targetGrammarIds": [],
+ "skillTargets": {
+  "speaking": 2,
+  "listening": 2,
+  "writing": 1,
+  "vocab": 3
+ },
+ "estimatedMinutes": 13,
+ "stages": [
+  {
+   "stage": "situation",
+   "title": "الموقف",
+   "scene": "مقابلة داخلية، سؤال الفشل",
+   "lines": [
+    {
+     "en": "Tell me about a time you failed.",
+     "ar": "احكيلي عن مرة فشلت فيها."
+    },
+    {
+     "en": "I missed a client deadline last year.",
+     "ar": "فوّت ميعاد تسليم لعميل السنة اللي فاتت."
+    },
+    {
+     "en": "What happened?",
+     "ar": "حصل إيه؟"
+    },
+    {
+     "en": "I told the client the work was finished when only half of it was tested.",
+     "ar": "قولت للعميل الشغل خلص وانا لسه مختبرتش غير نصه."
+    },
+    {
+     "en": "And then?",
+     "ar": "وبعدها؟"
+    },
+    {
+     "en": "I called him the same day, took the blame in the meeting, and we split the delivery in two.",
+     "ar": "اتصلت بيه نفس اليوم، أخدت المسؤولية في الاجتماع، وقسّمنا التسليم على مرحلتين."
+    }
+   ],
+   "activities": [
+    {
+     "activityId": "ci09.s2.a1",
+     "activityType": "pick",
+     "skill": "listening",
+     "objectiveId": "obj.iv.star",
+     "prompt": "أي بداية لحكاية فشل بتشتغل؟",
+     "options": [
+      "I missed a client deadline last year, and I told them a week late.",
+      "I have never really failed, I am careful with my work.",
+      "My failure is that I work too hard."
+     ],
+     "correctAnswers": [
+      "I missed a client deadline last year, and I told them a week late."
+     ],
+     "hints": [
+      "فشل محدد + قبول"
+     ],
+     "feedback": {
+      "correct": "صح. الفشل المحدد هو اللي بيبني اللي بعده.",
+      "wrongCategory": {
+       "meaning": "«عمري ما فشلت» و«بشتغل زيادة» بيتقروا جواب محفوظ."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.iv.star"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "input",
+   "title": "المدخل",
+   "intro": "خمس جمل من حكاية فشل بتتحوّل لخبرة.",
+   "items": [
+    {
+     "en": "I missed a client deadline.",
+     "ar": "فوّت ميعاد تسليم لعميل.",
+     "word": "missed a deadline"
+    },
+    {
+     "en": "I took the blame in the meeting.",
+     "ar": "أخدت المسؤولية في الاجتماع.",
+     "word": "took the blame"
+    },
+    {
+     "en": "I called the client the same day.",
+     "ar": "اتصلت بالعميل نفس اليوم.",
+     "word": "the same day"
+    },
+    {
+     "en": "We split the delivery into two parts.",
+     "ar": "قسّمنا التسليم على مرحلتين.",
+     "word": "split"
+    },
+    {
+     "en": "I would tell the client about the risk two weeks earlier.",
+     "ar": "كنت هقول للعميل على الخطر قبلها بأسبوعين.",
+     "word": "two weeks earlier"
+    }
+   ],
+   "extra": []
+  },
+  {
+   "stage": "noticing",
+   "title": "لاحظ",
+   "notes": [
+    {
+     "id": "note.iv.fail",
+     "title": "الفشل: غلطة محددة، مسؤولية، درس واحد",
+     "rule": "حكاية الفشل بتنجح لما تكون غلطة واحدة واضحة، وانت بتاخد المسؤولية، وبتطلع منها بدرس واحد قابل للتطبيق. الدرس العام («هكون أدق») مش درس.",
+     "pair": [
+      {
+       "en": "I would tell the client about the risk two weeks earlier.",
+       "ar": "كنت هقول للعميل على الخطر قبلها بأسبوعين."
+      },
+      {
+       "en": "I would work harder and check everything twice.",
+       "ar": "كنت هشتغل أكتر وأراجع كل حاجة مرتين."
+      }
+     ],
+     "arabic": "الدرس تغيير في طريقة، مش وعد بجهد.",
+     "error": "الغلط الشائع: فشل مش فشل («بشتغل زيادة») أو لوم العميل."
+    },
+    {
+     "id": "note.iv.blame",
+     "title": "المسؤولية مش اعتراف بالعجز",
+     "rule": "«I took the blame» بتخلّي الحكاية عنك انت، وده اللي بيتقيّم. لوم المدير أو العميل بيحوّل الحكاية لشكوى.",
+     "pair": [
+      {
+       "en": "I took the blame in the meeting.",
+       "ar": "أخدت المسؤولية في الاجتماع."
+      },
+      {
+       "en": "It was not my fault, the client was unreasonable.",
+       "ar": "مش غلطي، العميل كان غير منطقي."
+      }
+     ],
+     "arabic": "المسؤولية بتكسب ثقة، والدفاع بيخسرها.",
+     "error": "الغلط الشائع: حكاية فشل كلها لوم لحد تاني."
+    }
+   ]
+  },
+  {
+   "stage": "guided",
+   "title": "تمرين موجّه",
+   "activities": [
+    {
+     "activityId": "ci09.s5.a1",
+     "activityType": "build",
+     "skill": "speaking",
+     "objectiveId": "obj.iv.star",
+     "prompt": "رتّب بداية الفشل",
+     "tiles": [
+      "I",
+      "missed",
+      "a",
+      "client",
+      "deadline",
+      "last",
+      "year"
+     ],
+     "correctAnswers": [
+      "I missed a client deadline last year"
+     ],
+     "hints": [
+      "missed + الحاجة + الوقت"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "I missed a client deadline last year."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.iv.star"
+     ]
+    },
+    {
+     "activityId": "ci09.s5.a2",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.iv.star",
+     "prompt": "اكتب بالإنجليزي: أخدت المسؤولية في الاجتماع.",
+     "correctAnswers": [
+      "I took the blame in the meeting"
+     ],
+     "acceptedVariants": [
+      "I took the blame in the meeting.",
+      "i took responsibility in the meeting"
+     ],
+     "hints": [
+      "took the blame"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "verb-form": "took = الماضي."
+      }
+     },
+     "errorCategories": [
+      "verb-form"
+     ],
+     "masteryTargets": [
+      "obj.iv.star"
+     ]
+    },
+    {
+     "activityId": "ci09.s5.a3",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.iv.result",
+     "prompt": "أي درس قابل للتطبيق؟",
+     "options": [
+      "I would tell the client about the risk two weeks earlier.",
+      "I would be more careful next time.",
+      "Nothing, the client was wrong."
+     ],
+     "correctAnswers": [
+      "I would tell the client about the risk two weeks earlier."
+     ],
+     "hints": [
+      "درس بتوقيت وفعل"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "«هكون حريص» وعد، و«العميل غلط» مش درس."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.iv.result"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "retrieval2",
+   "title": "استرجاع نشط",
+   "intro": "اكتب انت.",
+   "activities": [
+    {
+     "activityId": "ci09.s6.a1",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.iv.star",
+     "prompt": "اكتب بالإنجليزي: اتصلت بالعميل نفس اليوم.",
+     "correctAnswers": [
+      "I called the client the same day"
+     ],
+     "acceptedVariants": [
+      "I called the client the same day.",
+      "i called the customer the same day"
+     ],
+     "hints": [
+      "the same day"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "I called the client the same day."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.iv.star"
+     ]
+    },
+    {
+     "activityId": "ci09.s6.a2",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.iv.result",
+     "prompt": "اكتب بالإنجليزي: قسّمنا التسليم على مرحلتين.",
+     "correctAnswers": [
+      "We split the delivery into two parts"
+     ],
+     "acceptedVariants": [
+      "We split the delivery into two parts.",
+      "we split the delivery in two"
+     ],
+     "hints": [
+      "split … into"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-form": "split (ماضي زي الحاضر)."
+      }
+     },
+     "errorCategories": [
+      "verb-form"
+     ],
+     "masteryTargets": [
+      "obj.iv.result"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "independent",
+   "title": "استخدم لوحدك",
+   "prompt": "اكتب 60-100 كلمة: حكاية فشل واحدة. الغلطة، اللي عملته بعدها، النتيجة، والدرس اللي هتطبقه.",
+   "model": "I missed a client deadline last year. I told the client the work was finished when only half of it was tested. I called him the same day and took the blame in the meeting, and we split the delivery into two parts. In the end we delivered two weeks late but he stayed. What I would do differently is tell the client about the risk as soon as I saw it.",
+   "rubric": {
+    "objectiveId": "obj.iv.star",
+    "minWords": 60,
+    "maxWords": 100,
+    "requiredPhrases": [
+     "i"
+    ],
+    "linkers": [
+     "and",
+     "then",
+     "in the end",
+     "because",
+     "as soon as"
+    ],
+    "structures": [
+     {
+      "re": "\\b(i (missed|told|called|took|split))\\b",
+      "label": "أفعال الماضي"
+     },
+     {
+      "re": "\\b(i would|what i would do)\\b",
+      "label": "الدرس"
+     }
+    ]
+   },
+   "checklist": [
+    "غلطة واحدة محددة",
+    "أخدت المسؤولية",
+    "قلت النتيجة",
+    "درس واحد بتوقيت"
+   ],
+   "minWords": 60,
+   "timeWords": []
+  },
+  {
+   "stage": "mastery",
+   "title": "اختبار الإتقان",
+   "passMark": 4,
+   "intro": "نفس الشغل، جمل جديدة. النجاح من 4 من 5.",
+   "activities": [
+    {
+     "activityId": "ci09.s8.a1",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.iv.star",
+     "prompt": "أي حكاية فشل بتكسب ثقة؟",
+     "options": [
+      "I told the client the work was done when it was not, and I called him the same day.",
+      "I once forgot a meeting, but it was not important.",
+      "My team failed because the manager was bad."
+     ],
+     "correctAnswers": [
+      "I told the client the work was done when it was not, and I called him the same day."
+     ],
+     "hints": [
+      "غلطة + فعل بعدها"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "التاني فشل صغير ومش مقنع، والتالت لوم."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.iv.star"
+     ]
+    },
+    {
+     "activityId": "ci09.s8.a2",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.iv.star",
+     "prompt": "اكتب بالإنجليزي: وريت العميل الخطر بدري.",
+     "correctAnswers": [
+      "I told the client about the risk early"
+     ],
+     "acceptedVariants": [
+      "I told the client about the risk early.",
+      "i told the client about the risk earlier"
+     ],
+     "hints": [
+      "told + about"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "verb-form": "told."
+      }
+     },
+     "errorCategories": [
+      "verb-form"
+     ],
+     "masteryTargets": [
+      "obj.iv.star"
+     ]
+    },
+    {
+     "activityId": "ci09.s8.a3",
+     "activityType": "transform",
+     "skill": "writing",
+     "objectiveId": "obj.iv.result",
+     "prompt": "حوّل للدرس: I did not tell the client early.",
+     "correctAnswers": [
+      "I would tell the client earlier"
+     ],
+     "acceptedVariants": [
+      "I would tell the client earlier.",
+      "i would tell the client about the risk earlier"
+     ],
+     "hints": [
+      "I would + الفعل"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "verb-form": "I would tell."
+      }
+     },
+     "errorCategories": [
+      "verb-form"
+     ],
+     "masteryTargets": [
+      "obj.iv.result"
+     ]
+    },
+    {
+     "activityId": "ci09.s8.a4",
+     "activityType": "build",
+     "skill": "speaking",
+     "objectiveId": "obj.iv.star",
+     "prompt": "رتّب المسؤولية",
+     "tiles": [
+      "I",
+      "took",
+      "the",
+      "blame",
+      "in",
+      "the",
+      "meeting"
+     ],
+     "correctAnswers": [
+      "I took the blame in the meeting"
+     ],
+     "hints": [
+      "took the blame"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "I took the blame in the meeting."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.iv.star"
+     ]
+    },
+    {
+     "activityId": "ci09.s8.a5",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.iv.result",
+     "prompt": "«وإيه اللي اتعلمته؟» — أي رد؟",
+     "options": [
+      "I learned to say the real status early, even when it is bad news.",
+      "I learned that clients are difficult.",
+      "I learned nothing, it was a normal mistake."
+     ],
+     "correctAnswers": [
+      "I learned to say the real status early, even when it is bad news."
+     ],
+     "hints": [
+      "درس في سلوك"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "التاني والتالت مش دروس."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.iv.result"
+     ]
+    }
+   ]
+  }
+ ],
+ "review": {
+  "wordIds": [
+   "missed a deadline",
+   "took the blame",
+   "the same day",
+   "split",
+   "two weeks earlier"
+  ],
+  "objectiveOffsets": {
+   "obj.iv.star": [
+    1,
+    3,
+    7
+   ],
+   "obj.iv.result": [
+    1,
+    3,
+    7
+   ]
+  }
+ }
+}

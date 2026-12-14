@@ -1,0 +1,571 @@
+{
+ "unitId": "ci08",
+ "contentVersion": 1,
+ "reviewStatus": "needs-human-review",
+ "level": "B1",
+ "week": 2,
+ "day": 2,
+ "career": {
+  "track": "interviews",
+  "family": "cv",
+  "outcome": "تتحمل سؤال متابعة على سطر في الـ CV وتفضل محدّد: مثال، رقم، وحدود"
+ },
+ "title": "السؤال اللي بعد سطر الـ CV: «يعني إيه بالظبط؟»",
+ "communicativeObjective": "تجاوب على سؤال متابعة على الـ CV بمثال محدد مش بكلام عام",
+ "learningObjectives": [
+  {
+   "id": "obj.iv.cv",
+   "ar": "سطر الـ CV: الوظيفة، الملكية، واللي اتغير برقم",
+   "skill": "speaking"
+  },
+  {
+   "id": "obj.iv.nouns",
+   "ar": "الجمع وأدوات التعريف في مسميات الشغل",
+   "skill": "grammar"
+  }
+ ],
+ "prerequisiteIds": [],
+ "targetVocabularyIds": [
+  "instead of",
+  "went out in",
+  "showed her the numbers",
+  "i tested it",
+  "the process i owned"
+ ],
+ "targetGrammarIds": [
+  "obj.iv.nouns"
+ ],
+ "skillTargets": {
+  "speaking": 2,
+  "listening": 2,
+  "writing": 1,
+  "vocab": 3
+ },
+ "estimatedMinutes": 13,
+ "stages": [
+  {
+   "stage": "situation",
+   "title": "الموقف",
+   "scene": "مقابلة داخلية، والمسؤول بيقرا الـ CV سطر سطر",
+   "lines": [
+    {
+     "en": "You wrote that you improved the process. What process?",
+     "ar": "كتبت إنك حسّنت العملية. أي عملية؟"
+    },
+    {
+     "en": "The refund process on the chat queue.",
+     "ar": "عملية الاسترداد على طابور الشات."
+    },
+    {
+     "en": "What did you actually change?",
+     "ar": "غيّرت إيه بالظبط؟"
+    },
+    {
+     "en": "I made one form instead of three, and the refund went out in one day instead of four.",
+     "ar": "عملت فورم واحد بدل تلاتة، والاسترداد بقى بيطلع في يوم بدل 4."
+    },
+    {
+     "en": "Who agreed to that?",
+     "ar": "مين وافق على ده؟"
+    },
+    {
+     "en": "My team lead, after I showed her the numbers for two weeks.",
+     "ar": "الليدر بتاعي، بعد ما وريتها الأرقام بتاعة أسبوعين."
+    }
+   ],
+   "activities": [
+    {
+     "activityId": "ci08.s2.a1",
+     "activityType": "pick",
+     "skill": "listening",
+     "objectiveId": "obj.iv.cv",
+     "prompt": "«كتبت إنك حسّنت العملية» — أي رد بيثبت إنك عملتها؟",
+     "options": [
+      "I made one form instead of three, and the refund went out in one day instead of four.",
+      "I improved a lot of processes in the company.",
+      "Everyone in the team was doing it, not only me."
+     ],
+     "correctAnswers": [
+      "I made one form instead of three, and the refund went out in one day instead of four."
+     ],
+     "hints": [
+      "قبل/بعد برقم"
+     ],
+     "feedback": {
+      "correct": "صح. ده اللي بيمنع السؤال اللي بعده.",
+      "wrongCategory": {
+       "meaning": "«حسّنت كتير» من غير مثال بيفتح أسئلة، و«كل الفريق» بيشيل اسمك من الشغل."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.iv.cv"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "input",
+   "title": "المدخل",
+   "intro": "خمس جمل من سؤال متابعة على الـ CV.",
+   "items": [
+    {
+     "en": "I made one form instead of three.",
+     "ar": "عملت فورم واحد بدل تلاتة.",
+     "word": "instead of"
+    },
+    {
+     "en": "The refund went out in one day instead of four.",
+     "ar": "الاسترداد بقى في يوم بدل 4.",
+     "word": "went out in"
+    },
+    {
+     "en": "My team lead agreed after I showed her the numbers.",
+     "ar": "الليدر وافقت بعد ما وريتها الأرقام.",
+     "word": "showed her the numbers"
+    },
+    {
+     "en": "I tested it for two weeks with four agents.",
+     "ar": "جربته أسبوعين مع 4 موظفين.",
+     "word": "i tested it"
+    },
+    {
+     "en": "That is the process I owned.",
+     "ar": "دي العملية اللي كنت مسؤول عنها.",
+     "word": "the process i owned"
+    }
+   ],
+   "extra": []
+  },
+  {
+   "stage": "noticing",
+   "title": "لاحظ",
+   "notes": [
+    {
+     "id": "note.iv.beforeafter",
+     "title": "قبل/بعد: أقوى شكل للسطر في الـ CV",
+     "rule": "أي تحسين بيتشرح «قبل كده، وبعد كده»: one form instead of three، one day instead of four. الشكل ده بيخلي المسؤول يشوف الشغل من غير ما يسأل تاني.",
+     "pair": [
+      {
+       "en": "The refund went out in one day instead of four.",
+       "ar": "الاسترداد بقى في يوم بدل 4."
+      },
+      {
+       "en": "I improved the process a lot.",
+       "ar": "حسّنت العملية كتير."
+      }
+     ],
+     "arabic": "رقمين ورا بعض بيحكوا الحكاية كلها.",
+     "error": "الغلط الشائع: تحسين من غير رقم قبل ورقم بعد."
+    },
+    {
+     "id": "note.iv.agree",
+     "title": "مين وافق؟ السؤال اللي بيختبر الشغل الحقيقي",
+     "rule": "لو انت عملت تغيير في شركة، فيه حد وافق. ذكر الموافقة بيثبت إن الشغل حصل فعلاً، ومش اختراع.",
+     "pair": [
+      {
+       "en": "My team lead agreed after I showed her the numbers.",
+       "ar": "الليدر وافقت بعد ما وريتها الأرقام."
+      },
+      {
+       "en": "I changed it by myself.",
+       "ar": "غيّرتها لوحدي."
+      }
+     ],
+     "arabic": "الموافقة دليل إن ده شغل مؤسسة، مش مبادرة فرد.",
+     "error": "الغلط الشائع: تقول «غيرتها لوحدي» في شغل محتاج موافقة."
+    }
+   ]
+  },
+  {
+   "stage": "guided",
+   "title": "تمرين موجّه",
+   "activities": [
+    {
+     "activityId": "ci08.s5.a1",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.iv.cv",
+     "prompt": "اكتب بالإنجليزي: فورم واحد بدل تلاتة.",
+     "correctAnswers": [
+      "One form instead of three"
+     ],
+     "acceptedVariants": [
+      "One form instead of three.",
+      "i made one form instead of three"
+     ],
+     "hints": [
+      "instead of"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "one form instead of three."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.iv.cv"
+     ]
+    },
+    {
+     "activityId": "ci08.s5.a2",
+     "activityType": "build",
+     "skill": "speaking",
+     "objectiveId": "obj.iv.cv",
+     "prompt": "رتّب جملة قبل/بعد",
+     "tiles": [
+      "the",
+      "refund",
+      "went",
+      "out",
+      "in",
+      "one",
+      "day",
+      "instead",
+      "of",
+      "four"
+     ],
+     "correctAnswers": [
+      "the refund went out in one day instead of four"
+     ],
+     "hints": [
+      "instead of في الآخر"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "the refund went out in one day instead of four."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.iv.cv"
+     ]
+    },
+    {
+     "activityId": "ci08.s5.a3",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.iv.cv",
+     "prompt": "«مين وافق على ده؟» — أي رد بيثبت الشغل؟",
+     "options": [
+      "My team lead, after I showed her the numbers for two weeks.",
+      "Nobody, I just did it.",
+      "I do not remember."
+     ],
+     "correctAnswers": [
+      "My team lead, after I showed her the numbers for two weeks."
+     ],
+     "hints": [
+      "حد + دليل"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "«محدش» في تغيير مؤسسي بيقرأ إهمال، و«مش فاكر» بتضيّع الشغل."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.iv.cv"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "retrieval2",
+   "title": "استرجاع نشط",
+   "intro": "اكتب انت.",
+   "activities": [
+    {
+     "activityId": "ci08.s6.a1",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.iv.cv",
+     "prompt": "اكتب بالإنجليزي: جربته أسبوعين.",
+     "correctAnswers": [
+      "I tested it for two weeks"
+     ],
+     "acceptedVariants": [
+      "I tested it for two weeks.",
+      "i tested it for 2 weeks"
+     ],
+     "hints": [
+      "tested it for"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "verb-form": "tested it for two weeks."
+      }
+     },
+     "errorCategories": [
+      "verb-form"
+     ],
+     "masteryTargets": [
+      "obj.iv.cv"
+     ]
+    },
+    {
+     "activityId": "ci08.s6.a2",
+     "activityType": "type_sentence",
+     "skill": "grammar",
+     "objectiveId": "obj.iv.nouns",
+     "prompt": "اكتب بالإنجليزي: الاسترداد بقى في يوم.",
+     "correctAnswers": [
+      "The refund went out in one day"
+     ],
+     "acceptedVariants": [
+      "The refund went out in one day.",
+      "the refund goes out in one day"
+     ],
+     "hints": [
+      "the refund"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "article": "the refund لأنك بتتكلم عن واحد معروف."
+      }
+     },
+     "errorCategories": [
+      "article"
+     ],
+     "masteryTargets": [
+      "obj.iv.nouns"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "independent",
+   "title": "استخدم لوحدك",
+   "prompt": "اكتب 40-80 كلمة: سطر في الـ CV بتاعك، وبعده سؤال متابعة «يعني إيه بالظبط؟». جاوب بقبل/بعد، ومين وافق.",
+   "model": "I improved the refund process on the chat queue. I made one form instead of three, and the refund went out in one day instead of four. I tested it for two weeks with four agents, and my team lead agreed after she saw the numbers.",
+   "rubric": {
+    "objectiveId": "obj.iv.cv",
+    "minWords": 40,
+    "maxWords": 80,
+    "requiredPhrases": [
+     "instead of"
+    ],
+    "linkers": [
+     "and",
+     "after",
+     "so",
+     "because"
+    ],
+    "structures": [
+     {
+      "re": "\\b(instead of|from \\w+ to \\w+)\\b",
+      "label": "قبل/بعد"
+     },
+     {
+      "re": "\\b\\d+\\b",
+      "label": "رقم"
+     }
+    ]
+   },
+   "checklist": [
+    "فيه قبل/بعد",
+    "فيه رقمين",
+    "قلت مين وافق",
+    "من غير «حسّنت كتير»"
+   ],
+   "minWords": 40,
+   "timeWords": []
+  },
+  {
+   "stage": "mastery",
+   "title": "اختبار الإتقان",
+   "passMark": 4,
+   "intro": "نفس الشغل، جمل جديدة. النجاح من 4 من 5.",
+   "activities": [
+    {
+     "activityId": "ci08.s8.a1",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.iv.cv",
+     "prompt": "أي جملة فيها قبل/بعد؟",
+     "options": [
+      "Reply time went from nine minutes to six.",
+      "I improved the reply time a lot.",
+      "The reply time was good."
+     ],
+     "correctAnswers": [
+      "Reply time went from nine minutes to six."
+     ],
+     "hints": [
+      "رقم قبل ورقم بعد"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "التاني والتالت من غير رقمين."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.iv.cv"
+     ]
+    },
+    {
+     "activityId": "ci08.s8.a2",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.iv.cv",
+     "prompt": "اكتب بالإنجليزي: تلات فورمات بدل واحد (أو واحد بدل تلاتة).",
+     "correctAnswers": [
+      "One form instead of three"
+     ],
+     "acceptedVariants": [
+      "One form instead of three.",
+      "three forms instead of one"
+     ],
+     "hints": [
+      "instead of"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "one form instead of three."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.iv.cv"
+     ]
+    },
+    {
+     "activityId": "ci08.s8.a3",
+     "activityType": "transform",
+     "skill": "writing",
+     "objectiveId": "obj.iv.cv",
+     "prompt": "حوّل للقبل/بعد: The refund was slow.",
+     "correctAnswers": [
+      "The refund went out in one day instead of four"
+     ],
+     "acceptedVariants": [
+      "The refund went out in one day instead of four.",
+      "the refund went out in a day instead of four days"
+     ],
+     "hints": [
+      "قبل/بعد"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "لازم رقمين: واحد قبل وواحد بعد."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.iv.cv"
+     ]
+    },
+    {
+     "activityId": "ci08.s8.a4",
+     "activityType": "build",
+     "skill": "speaking",
+     "objectiveId": "obj.iv.cv",
+     "prompt": "رتّب الموافقة",
+     "tiles": [
+      "my",
+      "team",
+      "lead",
+      "agreed",
+      "after",
+      "she",
+      "saw",
+      "the",
+      "numbers"
+     ],
+     "correctAnswers": [
+      "my team lead agreed after she saw the numbers"
+     ],
+     "hints": [
+      "after + الجملة"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "my team lead agreed after she saw the numbers."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.iv.cv"
+     ]
+    },
+    {
+     "activityId": "ci08.s8.a5",
+     "activityType": "pick",
+     "skill": "grammar",
+     "objectiveId": "obj.iv.nouns",
+     "prompt": "أي جملة مظبوطة؟",
+     "options": [
+      "I tested it with four agents for two weeks.",
+      "I tested it with four agent for two week.",
+      "I tested it with the four agents for the two weeks."
+     ],
+     "correctAnswers": [
+      "I tested it with four agents for two weeks."
+     ],
+     "hints": [
+      "عدد + جمع"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "plural": "agents وweeks بالجمع."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.iv.nouns"
+     ]
+    }
+   ]
+  }
+ ],
+ "review": {
+  "wordIds": [
+   "instead of",
+   "went out in",
+   "showed her the numbers",
+   "i tested it",
+   "the process i owned"
+  ],
+  "objectiveOffsets": {
+   "obj.iv.cv": [
+    1,
+    3,
+    7
+   ],
+   "obj.iv.nouns": [
+    1,
+    3,
+    7
+   ]
+  }
+ }
+}

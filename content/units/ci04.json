@@ -1,0 +1,565 @@
+{
+ "unitId": "ci04",
+ "contentVersion": 1,
+ "reviewStatus": "needs-human-review",
+ "level": "B1",
+ "week": 1,
+ "day": 4,
+ "career": {
+  "track": "interviews",
+  "family": "role",
+  "outcome": "تتكلم عن الشغل نفسه بمهامه وأدواته ومقياسه، وتقرا رقم أو اسم بصوت واضح"
+ },
+ "title": "الشغل نفسه: مهام، أداة، ومقياس",
+ "communicativeObjective": "توصف الشغل يوم بيوم بمهام وأداة ومقياس، وده اللي بيفرقك عن أي متقدم قاريء إعلان",
+ "learningObjectives": [
+  {
+   "id": "obj.iv.role",
+   "ar": "كلام الشغل: مهام، أداة، ومقياس",
+   "skill": "speaking"
+  },
+  {
+   "id": "obj.iv.numbers",
+   "ar": "الأرقام: قراءتها، والدفاع عنها بمصدر",
+   "skill": "speaking"
+  }
+ ],
+ "prerequisiteIds": [],
+ "targetVocabularyIds": [
+  "verify",
+  "log the call",
+  "first contact resolution",
+  "let me read that back",
+  "back to back"
+ ],
+ "targetGrammarIds": [],
+ "skillTargets": {
+  "speaking": 2,
+  "listening": 2,
+  "writing": 1,
+  "vocab": 3
+ },
+ "estimatedMinutes": 13,
+ "stages": [
+  {
+   "stage": "situation",
+   "title": "الموقف",
+   "scene": "مقابلة، السؤال عن الشغل نفسه",
+   "lines": [
+    {
+     "en": "What do you think this job looks like day to day?",
+     "ar": "شايف الشغل ده شكله إيه يوم بيوم؟"
+    },
+    {
+     "en": "Calls back to back on a queue. The CRM on one screen and the script on the other.",
+     "ar": "مكالمات ورا بعض على طابور. الـ CRM على شاشة والسكربت على التانية."
+    },
+    {
+     "en": "You verify the caller, fix the issue, and log it before the next one.",
+     "ar": "بتتأكد من المتصل، بتحل المشكلة، وبتسجلها قبل اللي بعدها."
+    },
+    {
+     "en": "What is measured?",
+     "ar": "بيتقاس إيه؟"
+    },
+    {
+     "en": "Handling time, first contact resolution, and quality on the recording.",
+     "ar": "وقت المكالمة، الحل من أول مرة، والجودة على التسجيل."
+    },
+    {
+     "en": "Can you read a reference back to me?",
+     "ar": "تقدر تقرا عليا رقم مرجعي؟"
+    }
+   ],
+   "activities": [
+    {
+     "activityId": "ci04.s2.a1",
+     "activityType": "pick",
+     "skill": "listening",
+     "objectiveId": "obj.iv.role",
+     "prompt": "أي إجابة عن «الشغل شكله إيه» بتوريك إنك شفت شغل زي ده؟",
+     "options": [
+      "Calls on a queue, a CRM, and a target on handling time.",
+      "It is a good job with a good salary.",
+      "I will learn everything in the training."
+     ],
+     "correctAnswers": [
+      "Calls on a queue, a CRM, and a target on handling time."
+     ],
+     "hints": [
+      "مهمة + أداة + مقياس"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "التاني والتالت أي حد يقدر يقولهم قبل ما يشوف الشغل."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.iv.role"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "input",
+   "title": "المدخل",
+   "intro": "خمس جمل من كلام الشغل. دي اللي بتفرق بين واحد قاريء إعلان وواحد شاف شغل.",
+   "items": [
+    {
+     "en": "I verify the caller before I open the account.",
+     "ar": "بتأكد من المتصل قبل ما أفتح الحساب.",
+     "word": "verify"
+    },
+    {
+     "en": "I log the call before the next one comes in.",
+     "ar": "بسجل المكالمة قبل اللي بعدها.",
+     "word": "log the call"
+    },
+    {
+     "en": "The target is handling time and first contact resolution.",
+     "ar": "الهدف وقت المكالمة والحل من أول مرة.",
+     "word": "first contact resolution"
+    },
+    {
+     "en": "Let me read that back: four-oh-two, seven-one-nine.",
+     "ar": "خليني أقرا عليك: 402، 719.",
+     "word": "let me read that back"
+    },
+    {
+     "en": "The calls come back to back.",
+     "ar": "المكالمات ورا بعض.",
+     "word": "back to back"
+    }
+   ],
+   "extra": []
+  },
+  {
+   "stage": "noticing",
+   "title": "لاحظ",
+   "notes": [
+    {
+     "id": "note.iv.metric",
+     "title": "الشغل بيتقاس بحاجة",
+     "rule": "أي شغل خدمة بيتقاس: handling time، first contact resolution، quality score. لو ذكرت مقياس واحد صح، بتبان إنك شفت الشغل قبل كده، وده بيفرق عن أي متقدم تاني.",
+     "pair": [
+      {
+       "en": "The target is handling time.",
+       "ar": "الهدف وقت المكالمة."
+      },
+      {
+       "en": "Quality is scored on the recording.",
+       "ar": "الجودة بتتقاس على التسجيل."
+      }
+     ],
+     "arabic": "زي ما تقول «الشغل بيتقاس بالوقت والجودة».",
+     "error": "الغلط الشائع: تقول «الشغل كويس» من غير مقياس واحد."
+    },
+    {
+     "id": "note.iv.readback2",
+     "title": "الأرقام والأسماء بتتقري مجموعات",
+     "rule": "الرقم بيتقري مجموعات صغيرة: 402 719 33 → four-oh-two, seven-one-nine, three-three. والاسم بيتّهجى: B for Bravo, P for Papa.",
+     "pair": [
+      {
+       "en": "Four-oh-two, seven-one-nine, three-three.",
+       "ar": "أربعة-صفر-اتنين، سبعة-واحد-تسعة، تلاتة-تلاتة."
+      },
+      {
+       "en": "That is P for Papa, A for Alpha.",
+       "ar": "P لـ Papa، وA لـ Alpha."
+      }
+     ],
+     "arabic": "لو قريت الرقم كله مرة واحدة بسرعة، العميل مش هيلحقه.",
+     "error": "الغلط الشائع: قراءة الرقم كله في نفس واحد."
+    }
+   ]
+  },
+  {
+   "stage": "guided",
+   "title": "تمرين موجّه",
+   "activities": [
+    {
+     "activityId": "ci04.s5.a1",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.iv.role",
+     "prompt": "اكتب بالإنجليزي: بتأكد من المتصل قبل ما أفتح الحساب.",
+     "correctAnswers": [
+      "I verify the caller before I open the account"
+     ],
+     "acceptedVariants": [
+      "I verify the caller before I open the account.",
+      "i verify the customer before i open the account"
+     ],
+     "hints": [
+      "verify + before"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "I verify the caller before I open the account."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.iv.role"
+     ]
+    },
+    {
+     "activityId": "ci04.s5.a2",
+     "activityType": "build",
+     "skill": "speaking",
+     "objectiveId": "obj.iv.role",
+     "prompt": "رتّب جملة التسجيل",
+     "tiles": [
+      "I",
+      "log",
+      "the",
+      "call",
+      "before",
+      "the",
+      "next",
+      "one"
+     ],
+     "correctAnswers": [
+      "I log the call before the next one"
+     ],
+     "hints": [
+      "log the call"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "I log the call before the next one."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.iv.role"
+     ]
+    },
+    {
+     "activityId": "ci04.s5.a3",
+     "activityType": "pick",
+     "skill": "listening",
+     "objectiveId": "obj.iv.numbers",
+     "prompt": "إزاي تقرا 402 719 33؟",
+     "options": [
+      "Four-oh-two, seven-one-nine, three-three.",
+      "Four hundred and two thousand, seven hundred and nineteen, thirty-three.",
+      "Four, two, seven, one, nine, three."
+     ],
+     "correctAnswers": [
+      "Four-oh-two, seven-one-nine, three-three."
+     ],
+     "hints": [
+      "مجموعات صغيرة"
+     ],
+     "feedback": {
+      "correct": "صح. ده اللي العميل يلحق يكتبه.",
+      "wrongCategory": {
+       "meaning": "القراءة كرقم كبير أو أرقام منفردة بتضيّع اللي بيكتب."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.iv.numbers"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "retrieval2",
+   "title": "استرجاع نشط",
+   "intro": "اكتب انت.",
+   "activities": [
+    {
+     "activityId": "ci04.s6.a1",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.iv.role",
+     "prompt": "اكتب بالإنجليزي: بسجل المكالمة.",
+     "correctAnswers": [
+      "I log the call"
+     ],
+     "acceptedVariants": [
+      "I log the call.",
+      "i log every call"
+     ],
+     "hints": [
+      "log the call"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "verb-form": "log = يسجل."
+      }
+     },
+     "errorCategories": [
+      "verb-form"
+     ],
+     "masteryTargets": [
+      "obj.iv.role"
+     ]
+    },
+    {
+     "activityId": "ci04.s6.a2",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.iv.role",
+     "prompt": "اكتب بالإنجليزي: الهدف وقت المكالمة.",
+     "correctAnswers": [
+      "The target is handling time"
+     ],
+     "acceptedVariants": [
+      "The target is handling time.",
+      "the target is average handling time"
+     ],
+     "hints": [
+      "handling time"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "vocabulary": "handling time = وقت المكالمة."
+      }
+     },
+     "errorCategories": [
+      "vocabulary"
+     ],
+     "masteryTargets": [
+      "obj.iv.role"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "independent",
+   "title": "استخدم لوحدك",
+   "prompt": "اكتب 50-90 كلمة: الشغل ده شكله إيه عندك؟ مهمة، أداة، ومقياس. ده اللي هتقوله لما يسألوك «إيه فكرتك عن الشغل؟»",
+   "model": "It is calls back to back on a queue, with the CRM on one screen and the client script on the other. You verify the caller, solve the problem, and log the call before the next one. The numbers that matter are handling time and first contact resolution, and quality is scored on the recording.",
+   "rubric": {
+    "objectiveId": "obj.iv.role",
+    "minWords": 50,
+    "maxWords": 90,
+    "requiredPhrases": [
+     "the target",
+     "call"
+    ],
+    "linkers": [
+     "and",
+     "before",
+     "so",
+     "then"
+    ],
+    "structures": [
+     {
+      "re": "\\b(verify|log|handle|resolve|open)\\b",
+      "label": "مهمة"
+     },
+     {
+      "re": "\\b(handling time|resolution|quality|target|score)\\b",
+      "label": "مقياس"
+     }
+    ]
+   },
+   "checklist": [
+    "ذكرت مهمة",
+    "ذكرت أداة أو نظام",
+    "ذكرت مقياس واحد",
+    "من غير كلام عن الراتب"
+   ],
+   "minWords": 50,
+   "timeWords": []
+  },
+  {
+   "stage": "mastery",
+   "title": "اختبار الإتقان",
+   "passMark": 4,
+   "intro": "نفس الشغل، جمل جديدة. النجاح من 4 من 5.",
+   "activities": [
+    {
+     "activityId": "ci04.s8.a1",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.iv.role",
+     "prompt": "أي إجابة فيها شغل حقيقي؟",
+     "options": [
+      "You verify the caller, fix the issue, and log it in the CRM.",
+      "You sit with nice people and answer some questions.",
+      "You work hard and the manager likes you."
+     ],
+     "correctAnswers": [
+      "You verify the caller, fix the issue, and log it in the CRM."
+     ],
+     "hints": [
+      "أفعال + أداة"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "التاني والتالت مش فيهم شغل محدد."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.iv.role"
+     ]
+    },
+    {
+     "activityId": "ci04.s8.a2",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.iv.role",
+     "prompt": "اكتب بالإنجليزي: بفتح الحساب بعد ما أتأكد من المتصل.",
+     "correctAnswers": [
+      "I open the account after I verify the caller"
+     ],
+     "acceptedVariants": [
+      "I open the account after I verify the caller.",
+      "i verify the caller and then i open the account"
+     ],
+     "hints": [
+      "after + جملة"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "after I verify the caller."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.iv.role"
+     ]
+    },
+    {
+     "activityId": "ci04.s8.a3",
+     "activityType": "transform",
+     "skill": "speaking",
+     "objectiveId": "obj.iv.numbers",
+     "prompt": "اكتب الرقم 615 بصيغة القراءة الصحيحة (مجموعات).",
+     "correctAnswers": [
+      "six-one-five"
+     ],
+     "acceptedVariants": [
+      "six-one-five.",
+      "six one five"
+     ],
+     "hints": [
+      "كل رقم لوحده"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "الرقم بيتقري رقم رقم أو مجموعات، مش «ستميتة وخمستاشر»."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.iv.numbers"
+     ]
+    },
+    {
+     "activityId": "ci04.s8.a4",
+     "activityType": "build",
+     "skill": "speaking",
+     "objectiveId": "obj.iv.role",
+     "prompt": "رتّب المقياس",
+     "tiles": [
+      "The",
+      "target",
+      "is",
+      "first",
+      "contact",
+      "resolution"
+     ],
+     "correctAnswers": [
+      "The target is first contact resolution"
+     ],
+     "hints": [
+      "first contact resolution"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "The target is first contact resolution."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.iv.role"
+     ]
+    },
+    {
+     "activityId": "ci04.s8.a5",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.iv.role",
+     "prompt": "المسؤول سأل «إيه أصعب حاجة في الشغل ده؟» — أي رد جاهز؟",
+     "options": [
+      "A caller who cannot explain the problem, and a queue behind him.",
+      "The night shift is hard.",
+      "I do not know, I never worked in a call centre."
+     ],
+     "correctAnswers": [
+      "A caller who cannot explain the problem, and a queue behind him."
+     ],
+     "hints": [
+      "صعوبة في الشغل نفسه"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "التاني مش عن الشغل ده، والتالت بيسيب السؤال."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.iv.role"
+     ]
+    }
+   ]
+  }
+ ],
+ "review": {
+  "wordIds": [
+   "verify",
+   "log the call",
+   "first contact resolution",
+   "let me read that back",
+   "back to back"
+  ],
+  "objectiveOffsets": {
+   "obj.iv.role": [
+    1,
+    3,
+    7
+   ],
+   "obj.iv.numbers": [
+    1,
+    3,
+    7
+   ]
+  }
+ }
+}

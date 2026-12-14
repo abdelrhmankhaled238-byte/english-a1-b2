@@ -3,7 +3,7 @@
    a mission is a thing he does outside the app and scores himself on. Both are marked done in
    the old app's own b2real shape, which migration already carries. */
 import { el, clear, toast, fmt, icon } from '../ui.js';
-import * as audio from '../audio.js';
+import { sceneView, sceneStepLabel } from '../scene-view.js';
 
 const voice = (ctx) => ctx.state.voice || 'f';
 
@@ -104,43 +104,15 @@ export function scenarioScreen(ctx, params) {
         ]));
         return;
       }
-      const step = steps[i];
-      body.appendChild(el('p', { class: 'screen-sub', text: `${s.ar || ''} · ${fmt.n(i + 1)} من ${fmt.n(steps.length)}` }));
-      body.appendChild(el('div', { class: 'card stack' }, [
-        el('p', { dir: 'ltr', style: 'font-size: var(--fs-body); font-weight: 600', text: step.them.en || '' }),
-        el('p', { class: 'card-sub', text: step.them.ar || '' }),
-        el('button', { class: 'btn btn-ghost', style: 'justify-content:flex-start', onclick: () => audio.play(step.them.en, { voice: voice(ctx) }) }, [icon('speaker'), ' اسمع الجملة'])
-      ]));
-      body.appendChild(el('p', { class: 'card-title', text: 'ردك إيه؟' }));
-      const opts = (step.opts || []).filter((o) => o && o.en);
-      const wrap = el('div', { class: 'stack', style: 'gap: var(--s2)' });
-      opts.forEach((o, n) => {
-        const on = picked === n;
-        wrap.appendChild(el('button', {
-          class: 'answer' + (on ? (o.ok ? ' ok' : ' no') : ''),
-          dir: 'ltr',
-          onclick: () => {
-            if (picked !== null) return;
-            picked = n;
-            if (o.ok) said.push(o.en);
-            draw();
-          }
-        }, [o.en]));
-      });
-      body.appendChild(wrap);
-      if (picked !== null) {
-        const o = opts[picked];
-        body.appendChild(el('div', { class: 'card stack', style: 'gap: var(--s2)' }, [
-          el('p', { dir: 'ltr', style: 'font-weight: 600', text: o.en }),
-          el('p', { class: 'card-sub', text: o.ar || '' }),
-          el('p', { class: 'card-sub', text: o.why || '' }),
-          el('button', { class: 'btn btn-ghost', style: 'justify-content:flex-start', onclick: () => audio.play(o.en, { voice: voice(ctx) }) }, [icon('speaker'), ' اسمع ردك'])
-        ]));
-        const actions = el('div', { class: 'row', style: 'gap: var(--s2)' });
-        if (!o.ok) actions.appendChild(el('button', { class: 'btn', onclick: () => { picked = null; draw(); } }, ['جرّب رد تاني']));
-        actions.appendChild(el('button', { class: 'btn btn-primary', onclick: () => { picked = null; i += 1; draw(); } }, ['التالي']));
-        body.appendChild(actions);
-      }
+      body.appendChild(sceneView(ctx, {
+        step: steps[i],
+        picked,
+        counter: sceneStepLabel(s, i, steps.length),
+        voice: voice(ctx),
+        onPick: (n, o) => { picked = n; if (o.ok) said.push(o.en); draw(); },
+        onRetry: () => { picked = null; draw(); },
+        onNext: () => { picked = null; i += 1; draw(); }
+      }));
     };
     draw();
   }).catch(() => {

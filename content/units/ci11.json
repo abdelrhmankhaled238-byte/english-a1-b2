@@ -1,0 +1,563 @@
+{
+ "unitId": "ci11",
+ "contentVersion": 1,
+ "reviewStatus": "needs-human-review",
+ "level": "B1",
+ "week": 2,
+ "day": 5,
+ "career": {
+  "track": "interviews",
+  "family": "close",
+  "outcome": "ترد على عرض أقل من غير ما تقفل الباب، وتطلب حاجة تانية بدل الفلوس"
+ },
+ "title": "لما العرض يبقى أقل من اللي طلبته",
+ "communicativeObjective": "تفاوض على عرض أقل بثلاث حركات: وضّح، اطلب بديل، اقفل بموعد",
+ "learningObjectives": [
+  {
+   "id": "obj.iv.close",
+   "ar": "الراتب والإخطار: مدى، تثبيت، وموعد",
+   "skill": "speaking"
+  },
+  {
+   "id": "obj.iv.polite",
+   "ar": "الطلب المؤدب والحد الواضح",
+   "skill": "speaking"
+  }
+ ],
+ "prerequisiteIds": [],
+ "targetVocabularyIds": [
+  "on top of that",
+  "review it",
+  "in writing",
+  "the total",
+  "happy to accept"
+ ],
+ "targetGrammarIds": [],
+ "skillTargets": {
+  "speaking": 2,
+  "listening": 2,
+  "writing": 1,
+  "vocab": 3
+ },
+ "estimatedMinutes": 13,
+ "stages": [
+  {
+   "stage": "situation",
+   "title": "الموقف",
+   "scene": "مكالمة عرض عمل، الرقم أقل من اللي طلبته",
+   "lines": [
+    {
+     "en": "We can offer thirteen, not fifteen.",
+     "ar": "نقدر نعرض 13، مش 15."
+    },
+    {
+     "en": "Thank you. Is there a night allowance on top of that?",
+     "ar": "شكراً. فيه بدل ليل فوق ده؟"
+    },
+    {
+     "en": "Yes, about eight hundred.",
+     "ar": "أيوه، حوالي 800."
+    },
+    {
+     "en": "So the total is close to fourteen. Can we review it after the probation?",
+     "ar": "يبقى الإجمالي قريب من 14. ممكن نراجعه بعد فترة التجربة؟"
+    },
+    {
+     "en": "We review salaries at six months.",
+     "ar": "بنراجع الرواتب بعد 6 شهور."
+    },
+    {
+     "en": "Then I am happy to accept, and I would like that in writing.",
+     "ar": "يبقى أنا موافق، وحابب ده يكون مكتوب."
+    }
+   ],
+   "activities": [
+    {
+     "activityId": "ci11.s2.a1",
+     "activityType": "pick",
+     "skill": "listening",
+     "objectiveId": "obj.iv.close",
+     "prompt": "العرض 13 وانت طالب 15. أي رد بيسيب الباب مفتوح؟",
+     "options": [
+      "Is there a night allowance on top of that?",
+      "That is too low, I cannot accept.",
+      "Okay, thirteen is fine."
+     ],
+     "correctAnswers": [
+      "Is there a night allowance on top of that?"
+     ],
+     "hints": [
+      "سؤال بيوسّع الرقم قبل القرار"
+     ],
+     "feedback": {
+      "correct": "صح. البدل والحوافز جزء من الرقم، ومحدش قالك عليه.",
+      "wrongCategory": {
+       "meaning": "«مرفوض» بيقفل، و«ماشي» بيبيع من غير ما تسأل."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.iv.close"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "input",
+   "title": "المدخل",
+   "intro": "خمس جمل من تفاوض على عرض.",
+   "items": [
+    {
+     "en": "Is there a night allowance on top of that?",
+     "ar": "فيه بدل ليل فوق ده؟",
+     "word": "on top of that"
+    },
+    {
+     "en": "Can we review it after the probation?",
+     "ar": "ممكن نراجعه بعد فترة التجربة؟",
+     "word": "review it"
+    },
+    {
+     "en": "I would like that in writing.",
+     "ar": "حابب ده يكون مكتوب.",
+     "word": "in writing"
+    },
+    {
+     "en": "The total is close to fourteen.",
+     "ar": "الإجمالي قريب من 14.",
+     "word": "the total"
+    },
+    {
+     "en": "I am happy to accept.",
+     "ar": "أنا موافق.",
+     "word": "happy to accept"
+    }
+   ],
+   "extra": []
+  },
+  {
+   "stage": "noticing",
+   "title": "لاحظ",
+   "notes": [
+    {
+     "id": "note.iv.total",
+     "title": "الرقم مش الراتب: بدلات وحوافز",
+     "rule": "العرض بيتقيّم بالإجمالي: راتب + بدل ليل + مواصلات + تأمين. اسأل عن البدلات قبل ما تقرر، لأنها بتغيّر الرقم من غير ما تتفاوض.",
+     "pair": [
+      {
+       "en": "Is there a night allowance on top of that?",
+       "ar": "فيه بدل ليل فوق ده؟"
+      },
+      {
+       "en": "That is too low.",
+       "ar": "ده قليل."
+      }
+     ],
+     "arabic": "اسأل عن البدل قبل ما ترفض.",
+     "error": "الغلط الشائع: مقارنة الراتب الأساسي بس، ونسيان البدلات."
+    },
+    {
+     "id": "note.iv.writing",
+     "title": "in writing: اللي مش مكتوب مش اتفاق",
+     "rule": "«I would like that in writing» جملة محترمة بتحمي الرقم اللي اتفقتوا عليه. في الشغل المصري ده مش وقاحة، ده احتراف.",
+     "pair": [
+      {
+       "en": "I would like that in writing.",
+       "ar": "حابب ده يكون مكتوب."
+      },
+      {
+       "en": "Send me the offer and I will sign.",
+       "ar": "ابعتلي العرض وأنا هوقع."
+      }
+     ],
+     "arabic": "الكتابة بتحمي الطرفين.",
+     "error": "الغلط الشائع: الاتفاق على رقم في مكالمة من غير ورق."
+    }
+   ]
+  },
+  {
+   "stage": "guided",
+   "title": "تمرين موجّه",
+   "activities": [
+    {
+     "activityId": "ci11.s5.a1",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.iv.close",
+     "prompt": "اكتب بالإنجليزي: فيه بدل ليل فوق ده؟",
+     "correctAnswers": [
+      "Is there a night allowance on top of that"
+     ],
+     "acceptedVariants": [
+      "Is there a night allowance on top of that?",
+      "is there a night shift allowance on top of that"
+     ],
+     "hints": [
+      "on top of that"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Is there … on top of that?"
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.iv.close"
+     ]
+    },
+    {
+     "activityId": "ci11.s5.a2",
+     "activityType": "build",
+     "skill": "speaking",
+     "objectiveId": "obj.iv.polite",
+     "prompt": "رتّب الطلب المؤدب",
+     "tiles": [
+      "can",
+      "we",
+      "review",
+      "it",
+      "after",
+      "the",
+      "probation"
+     ],
+     "correctAnswers": [
+      "can we review it after the probation"
+     ],
+     "hints": [
+      "Can we…"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Can we review it after the probation?"
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.iv.polite"
+     ]
+    },
+    {
+     "activityId": "ci11.s5.a3",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.iv.close",
+     "prompt": "أي جملة بتقفل الاتفاق؟",
+     "options": [
+      "I am happy to accept, and I would like that in writing.",
+      "I will think about it.",
+      "Send me anything."
+     ],
+     "correctAnswers": [
+      "I am happy to accept, and I would like that in writing."
+     ],
+     "hints": [
+      "قبول + شرط واضح"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "«هفكر» بتسيب العرض في الهوا."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.iv.close"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "retrieval2",
+   "title": "استرجاع نشط",
+   "intro": "اكتب انت.",
+   "activities": [
+    {
+     "activityId": "ci11.s6.a1",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.iv.close",
+     "prompt": "اكتب بالإنجليزي: أنا موافق.",
+     "correctAnswers": [
+      "I am happy to accept"
+     ],
+     "acceptedVariants": [
+      "I am happy to accept.",
+      "i am happy to accept the offer"
+     ],
+     "hints": [
+      "happy to accept"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "verb-form": "I am happy to…"
+      }
+     },
+     "errorCategories": [
+      "verb-form"
+     ],
+     "masteryTargets": [
+      "obj.iv.close"
+     ]
+    },
+    {
+     "activityId": "ci11.s6.a2",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.iv.polite",
+     "prompt": "اكتب بالإنجليزي: حابب ده يكون مكتوب.",
+     "correctAnswers": [
+      "I would like that in writing"
+     ],
+     "acceptedVariants": [
+      "I would like that in writing.",
+      "i would like it in writing"
+     ],
+     "hints": [
+      "I would like…"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "I would like that in writing."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.iv.polite"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "independent",
+   "title": "استخدم لوحدك",
+   "prompt": "اكتب 40-80 كلمة: عرض أقل من اللي طلبته. اسأل عن البدلات، اطلب مراجعة بموعد، واقفل بشرط مكتوب.",
+   "model": "Thank you for the offer. Is there a night allowance on top of the thirteen? If the total is close to fourteen, can we review it after the probation? I am happy to accept at that point, and I would like the review date in writing.",
+   "rubric": {
+    "objectiveId": "obj.iv.close",
+    "minWords": 40,
+    "maxWords": 80,
+    "requiredPhrases": [
+     "?"
+    ],
+    "linkers": [
+     "and",
+     "if",
+     "so",
+     "then"
+    ],
+    "structures": [
+     {
+      "re": "\\b(can we|is there|i would like)\\b",
+      "label": "طلب مؤدب"
+     },
+     {
+      "re": "\\b\\d+|thirteen|fourteen|fifteen\\b",
+      "label": "رقم"
+     }
+    ]
+   },
+   "checklist": [
+    "سألت عن البدلات",
+    "طلبت مراجعة بموعد",
+    "قلت شرط مكتوب",
+    "من غير تهديد ولا رفض فوري"
+   ],
+   "minWords": 40,
+   "timeWords": []
+  },
+  {
+   "stage": "mastery",
+   "title": "اختبار الإتقان",
+   "passMark": 4,
+   "intro": "نفس الشغل، جمل جديدة. النجاح من 4 من 5.",
+   "activities": [
+    {
+     "activityId": "ci11.s8.a1",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.iv.close",
+     "prompt": "العرض 13 وطلبك 15. أي رد أحسن؟",
+     "options": [
+      "Is there a night allowance on top of that?",
+      "That is too low.",
+      "Okay, I accept."
+     ],
+     "correctAnswers": [
+      "Is there a night allowance on top of that?"
+     ],
+     "hints": [
+      "اسأل قبل ما تقرر"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "الرفض بيقفل، والقبول الفوري بيبيع."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.iv.close"
+     ]
+    },
+    {
+     "activityId": "ci11.s8.a2",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.iv.polite",
+     "prompt": "اكتب بالإنجليزي: ممكن نراجع الراتب بعد 6 شهور؟",
+     "correctAnswers": [
+      "Can we review the salary after six months"
+     ],
+     "acceptedVariants": [
+      "Can we review the salary after six months?",
+      "could we review the salary after 6 months"
+     ],
+     "hints": [
+      "Can we…"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Can we review the salary after six months?"
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.iv.polite"
+     ]
+    },
+    {
+     "activityId": "ci11.s8.a3",
+     "activityType": "transform",
+     "skill": "grammar",
+     "objectiveId": "obj.iv.polite",
+     "prompt": "حوّل لطلب مؤدب: Send me the offer.",
+     "correctAnswers": [
+      "Can you send me the offer"
+     ],
+     "acceptedVariants": [
+      "Can you send me the offer?",
+      "could you send me the offer"
+     ],
+     "hints": [
+      "Send → Can you send"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Can you send me the offer?"
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.iv.polite"
+     ]
+    },
+    {
+     "activityId": "ci11.s8.a4",
+     "activityType": "build",
+     "skill": "speaking",
+     "objectiveId": "obj.iv.close",
+     "prompt": "رتّب الإقفال",
+     "tiles": [
+      "I",
+      "would",
+      "like",
+      "that",
+      "in",
+      "writing"
+     ],
+     "correctAnswers": [
+      "I would like that in writing"
+     ],
+     "hints": [
+      "in writing"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "I would like that in writing."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.iv.close"
+     ]
+    },
+    {
+     "activityId": "ci11.s8.a5",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.iv.polite",
+     "prompt": "أي جملة بتحافظ على العلاقة؟",
+     "options": [
+      "Thank you for the offer. Can we review the date?",
+      "That is not what I asked for.",
+      "You said fifteen before."
+     ],
+     "correctAnswers": [
+      "Thank you for the offer. Can we review the date?"
+     ],
+     "hints": [
+      "شكر + سؤال"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "التاني والتالت بيتقروا هجوم."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.iv.polite"
+     ]
+    }
+   ]
+  }
+ ],
+ "review": {
+  "wordIds": [
+   "on top of that",
+   "review it",
+   "in writing",
+   "the total",
+   "happy to accept"
+  ],
+  "objectiveOffsets": {
+   "obj.iv.close": [
+    1,
+    3,
+    7
+   ],
+   "obj.iv.polite": [
+    1,
+    3,
+    7
+   ]
+  }
+ }
+}

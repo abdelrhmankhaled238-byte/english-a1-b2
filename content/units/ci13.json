@@ -1,0 +1,562 @@
+{
+ "unitId": "ci13",
+ "contentVersion": 1,
+ "reviewStatus": "needs-human-review",
+ "level": "B1",
+ "week": 3,
+ "day": 1,
+ "career": {
+  "track": "interviews",
+  "family": "role",
+  "outcome": "تعدّي مكالمة الفرصة الأولى: تعريف، أسئلة بسكربت، وقراءة بياناتك عليهم صح"
+ },
+ "title": "مكالمة الفرصة الأولى: 12 دقيقة بسكربت",
+ "communicativeObjective": "تعدّي مكالمة فرصة أولى منظمة من غير ما تضيّع معلومة",
+ "learningObjectives": [
+  {
+   "id": "obj.iv.numbers",
+   "ar": "الأرقام: قراءتها، والدفاع عنها بمصدر",
+   "skill": "speaking"
+  },
+  {
+   "id": "obj.iv.role",
+   "ar": "كلام الشغل: مهام، أداة، ومقياس",
+   "skill": "speaking"
+  }
+ ],
+ "prerequisiteIds": [],
+ "targetVocabularyIds": [
+  "confirm",
+  "read that back",
+  "that is correct",
+  "the second part is wrong",
+  "available from"
+ ],
+ "targetGrammarIds": [],
+ "skillTargets": {
+  "speaking": 2,
+  "listening": 2,
+  "writing": 1,
+  "vocab": 3
+ },
+ "estimatedMinutes": 13,
+ "stages": [
+  {
+   "stage": "situation",
+   "title": "الموقف",
+   "scene": "مكالمة فرصة أولى في بي بي أو، والأسئلة بسكربت",
+   "lines": [
+    {
+     "en": "I will ask five questions and write the answers. Ready?",
+     "ar": "هسأل خمس أسئلة وأكتب الإجابات. جاهز؟"
+    },
+    {
+     "en": "Ready.",
+     "ar": "جاهز."
+    },
+    {
+     "en": "Can you confirm your full name and your area?",
+     "ar": "تقدر تأكد اسمك الكامل ومنطقتك؟"
+    },
+    {
+     "en": "Ahmed Mostafa, El Hadara, Alexandria.",
+     "ar": "أحمد مصطفى، الحضرة، إسكندرية."
+    },
+    {
+     "en": "Let me read that back: El Hadara, A-L-E-X-A-N-D-R-I-A.",
+     "ar": "خليني أقرا عليك: الحضرة، إسكندرية."
+    },
+    {
+     "en": "That is correct.",
+     "ar": "صح."
+    }
+   ],
+   "activities": [
+    {
+     "activityId": "ci13.s2.a1",
+     "activityType": "pick",
+     "skill": "listening",
+     "objectiveId": "obj.iv.numbers",
+     "prompt": "المسؤول بيقرا بياناتك عليه. تعمل إيه؟",
+     "options": [
+      "I listen to the whole line, then say «that is correct» or correct the part that is wrong.",
+      "I say yes before he finishes.",
+      "I spell everything again from the start."
+     ],
+     "correctAnswers": [
+      "I listen to the whole line, then say «that is correct» or correct the part that is wrong."
+     ],
+     "hints": [
+      "اسمع للآخر، وبعدها أكد أو صحح"
+     ],
+     "feedback": {
+      "correct": "صح. التأكيد قبل ما يخلّص بيضيّع غلطة في البيانات.",
+      "wrongCategory": {
+       "meaning": "«أيوه» بسرعة بتحوّل القراءة لإجراء شكلي، وده اللي بيعمل مشاكل في العقد بعدين."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.iv.numbers"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "input",
+   "title": "المدخل",
+   "intro": "خمس جمل من مكالمة فرصة أولى.",
+   "items": [
+    {
+     "en": "Can you confirm your full name and your area?",
+     "ar": "تقدر تأكد اسمك الكامل ومنطقتك؟",
+     "word": "confirm"
+    },
+    {
+     "en": "Let me read that back.",
+     "ar": "خليني أقرا عليك.",
+     "word": "read that back"
+    },
+    {
+     "en": "That is correct.",
+     "ar": "ده صح.",
+     "word": "that is correct"
+    },
+    {
+     "en": "Sorry, the second part is wrong.",
+     "ar": "معلش، الجزء التاني غلط.",
+     "word": "the second part is wrong"
+    },
+    {
+     "en": "I am available from the first of next month.",
+     "ar": "أنا متاح من أول الشهر الجاي.",
+     "word": "available from"
+    }
+   ],
+   "extra": []
+  },
+  {
+   "stage": "noticing",
+   "title": "لاحظ",
+   "notes": [
+    {
+     "id": "note.iv.confirm",
+     "title": "confirm وread back: إجراء مش مجاملة",
+     "rule": "المسؤول بيكتب اللي بتقوله. لو قال «let me read that back»، اسمع للآخر وبعدها «that is correct» أو صحّح الجزء الغلط بس.",
+     "pair": [
+      {
+       "en": "That is correct.",
+       "ar": "ده صح."
+      },
+      {
+       "en": "Sorry, the second part is wrong: it is Hadara, not Hadayek.",
+       "ar": "معلش، الجزء التاني غلط: الحضرة، مش الحدائق."
+      }
+     ],
+     "arabic": "زي ما بتأكد عنوان في طلب.",
+     "error": "الغلط الشائع: «أيوه» قبل ما يخلّص، فتعدّي غلطة."
+    },
+    {
+     "id": "note.iv.spell",
+     "title": "الاسم والإيميل بيتّهجوا بالحرف الأول من كلمة",
+     "rule": "لو قالك «can you spell that»، اتهجى بالكلمات: M for Mike, O for Oscar. الإيميل كمان: dot، underscore، at.",
+     "pair": [
+      {
+       "en": "M for Mike, O for Oscar, S for Sierra.",
+       "ar": "M لـ Mike، O لـ Oscar، S لـ Sierra."
+      },
+      {
+       "en": "Ahmed dot mostafa at gmail dot com.",
+       "ar": "ahmed.mostafa@gmail.com"
+      }
+     ],
+     "arabic": "الحرف لوحده بيتلخبط، والكلمة بتوضحه.",
+     "error": "الغلط الشائع: تقول الحروف بسرعة من غير كلمات."
+    }
+   ]
+  },
+  {
+   "stage": "guided",
+   "title": "تمرين موجّه",
+   "activities": [
+    {
+     "activityId": "ci13.s5.a1",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.iv.numbers",
+     "prompt": "اكتب بالإنجليزي: خليني أقرا عليك البيانات.",
+     "correctAnswers": [
+      "Let me read that back"
+     ],
+     "acceptedVariants": [
+      "Let me read that back.",
+      "let me read the details back"
+     ],
+     "hints": [
+      "read back"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Let me read that back."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.iv.numbers"
+     ]
+    },
+    {
+     "activityId": "ci13.s5.a2",
+     "activityType": "build",
+     "skill": "speaking",
+     "objectiveId": "obj.iv.numbers",
+     "prompt": "رتّب التأكيد",
+     "tiles": [
+      "that",
+      "is",
+      "correct",
+      "the",
+      "area",
+      "is",
+      "right"
+     ],
+     "correctAnswers": [
+      "that is correct the area is right"
+     ],
+     "hints": [
+      "that is correct"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "That is correct, the area is right."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.iv.numbers"
+     ]
+    },
+    {
+     "activityId": "ci13.s5.a3",
+     "activityType": "pick",
+     "skill": "listening",
+     "objectiveId": "obj.iv.numbers",
+     "prompt": "إزاي تتهجى الاسم في مكالمة؟",
+     "options": [
+      "M for Mike, O for Oscar, S for Sierra.",
+      "M, O, S.",
+      "Em, oh, ess."
+     ],
+     "correctAnswers": [
+      "M for Mike, O for Oscar, S for Sierra."
+     ],
+     "hints": [
+      "حرف + كلمة"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "الحروف لوحدها بتتلخبط على الخط."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.iv.numbers"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "retrieval2",
+   "title": "استرجاع نشط",
+   "intro": "اكتب انت.",
+   "activities": [
+    {
+     "activityId": "ci13.s6.a1",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.iv.numbers",
+     "prompt": "اكتب بالإنجليزي: أنا متاح من أول الشهر الجاي.",
+     "correctAnswers": [
+      "I am available from the first of next month"
+     ],
+     "acceptedVariants": [
+      "I am available from the first of next month.",
+      "i am available from the 1st of next month"
+     ],
+     "hints": [
+      "available from"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "I am available from…"
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.iv.numbers"
+     ]
+    },
+    {
+     "activityId": "ci13.s6.a2",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.iv.numbers",
+     "prompt": "اكتب بالإنجليزي: الجزء التاني غلط.",
+     "correctAnswers": [
+      "The second part is wrong"
+     ],
+     "acceptedVariants": [
+      "The second part is wrong.",
+      "the second part is not correct"
+     ],
+     "hints": [
+      "the second part"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "The second part is wrong."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.iv.numbers"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "independent",
+   "title": "استخدم لوحدك",
+   "prompt": "اكتب 40-70 كلمة: ردك على مكالمة فرصة أولى. أكد بياناتك، اتهجى اسمك، قول توفرك، واسأل سؤال واحد عن الخطوة الجاية.",
+   "model": "Yes, I can confirm. My full name is Ahmed Mostafa, A for Alpha, and my area is El Hadara, Alexandria. That is correct. I am available from the first of next month. Can I ask what the next step is and when you will call?",
+   "rubric": {
+    "objectiveId": "obj.iv.role",
+    "minWords": 40,
+    "maxWords": 70,
+    "requiredPhrases": [
+     "?"
+    ],
+    "linkers": [
+     "and",
+     "then",
+     "so"
+    ],
+    "structures": [
+     {
+      "re": "\\b(for [A-Z]|spell|confirm|available)\\b",
+      "label": "تأكيد وتهجئة"
+     },
+     {
+      "re": "\\b(next step|when|time|month)\\b",
+      "label": "سؤال عن الخطوة"
+     }
+    ]
+   },
+   "checklist": [
+    "أكدت الاسم والمنطقة",
+    "تهجيت",
+    "قلت توفرك",
+    "سألت عن الخطوة الجاية"
+   ],
+   "minWords": 40,
+   "timeWords": []
+  },
+  {
+   "stage": "mastery",
+   "title": "اختبار الإتقان",
+   "passMark": 4,
+   "intro": "نفس الشغل، جمل جديدة. النجاح من 4 من 5.",
+   "activities": [
+    {
+     "activityId": "ci13.s8.a1",
+     "activityType": "pick",
+     "skill": "listening",
+     "objectiveId": "obj.iv.numbers",
+     "prompt": "المسؤول قرا عنوانك غلط. أي رد؟",
+     "options": [
+      "Sorry, the second part is wrong: it is Hadara, not Hadayek.",
+      "Yes, correct.",
+      "You wrote it wrong."
+     ],
+     "correctAnswers": [
+      "Sorry, the second part is wrong: it is Hadara, not Hadayek."
+     ],
+     "hints": [
+      "تصحيح الجزء الغلط"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "«أيوه» بتعدّي الغلطة، ولومه بيوقف التعاون."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.iv.numbers"
+     ]
+    },
+    {
+     "activityId": "ci13.s8.a2",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.iv.numbers",
+     "prompt": "اكتب بالإنجليزي: خليني أقرا الإيميل عليك.",
+     "correctAnswers": [
+      "Let me read the email back to you"
+     ],
+     "acceptedVariants": [
+      "Let me read the email back to you.",
+      "let me read the email back"
+     ],
+     "hints": [
+      "read … back to you"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Let me read the email back to you."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.iv.numbers"
+     ]
+    },
+    {
+     "activityId": "ci13.s8.a3",
+     "activityType": "transform",
+     "skill": "writing",
+     "objectiveId": "obj.iv.role",
+     "prompt": "حوّل لسؤال مؤدب: Tell me the next step.",
+     "correctAnswers": [
+      "Can you tell me the next step"
+     ],
+     "acceptedVariants": [
+      "Can you tell me the next step?",
+      "could you tell me the next step"
+     ],
+     "hints": [
+      "Can you tell me…"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Can you tell me the next step?"
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.iv.role"
+     ]
+    },
+    {
+     "activityId": "ci13.s8.a4",
+     "activityType": "build",
+     "skill": "speaking",
+     "objectiveId": "obj.iv.numbers",
+     "prompt": "رتّب التهجئة",
+     "tiles": [
+      "A",
+      "for",
+      "Alpha",
+      "H",
+      "for",
+      "Hotel"
+     ],
+     "correctAnswers": [
+      "A for Alpha H for Hotel"
+     ],
+     "hints": [
+      "حرف + كلمة"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "A for Alpha, H for Hotel."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.iv.numbers"
+     ]
+    },
+    {
+     "activityId": "ci13.s8.a5",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.iv.role",
+     "prompt": "آخر سؤال في المكالمة. أي سؤال أحسن؟",
+     "options": [
+      "What is the next step, and when will you call?",
+      "Did I pass?",
+      "How much is the salary?"
+     ],
+     "correctAnswers": [
+      "What is the next step, and when will you call?"
+     ],
+     "hints": [
+      "سؤال عن الإجراء"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "«عدّيت؟» بيحط المسؤول في موقف محرج، والراتب مكانه مكالمة تانية."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.iv.role"
+     ]
+    }
+   ]
+  }
+ ],
+ "review": {
+  "wordIds": [
+   "confirm",
+   "read that back",
+   "that is correct",
+   "the second part is wrong",
+   "available from"
+  ],
+  "objectiveOffsets": {
+   "obj.iv.numbers": [
+    1,
+    3,
+    7
+   ],
+   "obj.iv.role": [
+    1,
+    3,
+    7
+   ]
+  }
+ }
+}

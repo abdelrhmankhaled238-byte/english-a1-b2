@@ -1,0 +1,564 @@
+{
+ "unitId": "ci14",
+ "contentVersion": 1,
+ "reviewStatus": "needs-human-review",
+ "level": "B1",
+ "week": 3,
+ "day": 2,
+ "career": {
+  "track": "interviews",
+  "family": "role",
+  "outcome": "تفهم أسئلة مقابلة بأكسنتات مختلفة وبسرعة طبيعية، وتلتقط التفاصيل (رقم، وقت، اسم)"
+ },
+ "title": "تفهم اللي بيتقال بسرعة طبيعية وبأكسنت مختلف",
+ "communicativeObjective": "تفهم كلام مقابلة حقيقي بسرعة طبيعية، مش كلام مسجّل واضح",
+ "learningObjectives": [
+  {
+   "id": "obj.iv.listen",
+   "ar": "فهم الكلام بسرعة طبيعية وبأكسنتات مختلفة",
+   "skill": "listening"
+  },
+  {
+   "id": "obj.iv.role",
+   "ar": "كلام الشغل: مهام، أداة، ومقياس",
+   "skill": "speaking"
+  }
+ ],
+ "prerequisiteIds": [],
+ "targetVocabularyIds": [
+  "d'you see yourself",
+  "the rota",
+  "notice period",
+  "two weeks early",
+  "one last thing"
+ ],
+ "targetGrammarIds": [],
+ "skillTargets": {
+  "speaking": 2,
+  "listening": 2,
+  "writing": 1,
+  "vocab": 3
+ },
+ "estimatedMinutes": 13,
+ "stages": [
+  {
+   "stage": "situation",
+   "title": "الموقف",
+   "scene": "تلات مكالمات بأكسنتات مختلفة",
+   "lines": [
+    {
+     "en": "So where d'you see yourself in a couple years?",
+     "ar": "فين شايف نفسك بعد سنتين؟ (أكسنت بريطاني)"
+    },
+    {
+     "en": "On the same account, as a senior agent.",
+     "ar": "على نفس الحساب، كأجنت سينيور."
+    },
+    {
+     "en": "And you're okay with the rota, yeah? Nights and weekends.",
+     "ar": "ومعاك الجدول، أيوه؟ ليالي وآخر الأسبوع. (أكسنت بريطاني)"
+    },
+    {
+     "en": "Yes, I am fine with nights. I need the rota two weeks early.",
+     "ar": "أيوه، الليالي تمام. محتاج الجدول قبلها بأسبوعين."
+    },
+    {
+     "en": "Okay. One last thing, what's your notice period?",
+     "ar": "تمام. آخر حاجة، فترة إخطارك قد إيه؟"
+    },
+    {
+     "en": "One month.",
+     "ar": "شهر."
+    }
+   ],
+   "activities": [
+    {
+     "activityId": "ci14.s2.a1",
+     "activityType": "pick",
+     "skill": "listening",
+     "objectiveId": "obj.iv.listen",
+     "prompt": "المتصل قال «d'you see yourself». يعني إيه؟",
+     "options": [
+      "Where do you see yourself",
+      "Do you see yourself",
+      "What do you see yourself"
+     ],
+     "correctAnswers": [
+      "Where do you see yourself"
+     ],
+     "hints": [
+      "«d'you» = do you، وفي السؤال ده بتبقى where do you…"
+     ],
+     "feedback": {
+      "correct": "صح. الأكسنت بيبلع الحروف، والسؤال نفسه هو اللي بيفضل.",
+      "wrongCategory": {
+       "meaning": "لو مسكت الكلمة اللي بلعها الأكسنت، بتفقد السؤال. امسك شكل السؤال."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.iv.listen"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "input",
+   "title": "المدخل",
+   "intro": "خمس جمل زي ما بتتقال على الخط فعلاً.",
+   "items": [
+    {
+     "en": "Where d'you see yourself in a couple years?",
+     "ar": "فين شايف نفسك بعد سنتين؟",
+     "word": "d'you see yourself"
+    },
+    {
+     "en": "You're okay with the rota, yeah?",
+     "ar": "معاك الجدول، أيوه؟",
+     "word": "the rota"
+    },
+    {
+     "en": "What's your notice period?",
+     "ar": "فترة إخطارك قد إيه؟",
+     "word": "notice period"
+    },
+    {
+     "en": "I need the rota two weeks early.",
+     "ar": "محتاج الجدول قبلها بأسبوعين.",
+     "word": "two weeks early"
+    },
+    {
+     "en": "One last thing.",
+     "ar": "آخر حاجة.",
+     "word": "one last thing"
+    }
+   ],
+   "extra": []
+  },
+  {
+   "stage": "noticing",
+   "title": "لاحظ",
+   "notes": [
+    {
+     "id": "note.iv.listen",
+     "title": "الأكسنت بيبلع الحروف، والسؤال بيفضل",
+     "rule": "«d'you» و«what's» و«you're» بتتقال مدموجة. امسك شكل السؤال: where / what / are you okay with. التفاصيل بتيجي بعد كده.",
+     "pair": [
+      {
+       "en": "Where d'you see yourself?",
+       "ar": "فين شايف نفسك؟"
+      },
+      {
+       "en": "You're okay with nights, yeah?",
+       "ar": "الليالي تمام معاك؟"
+      }
+     ],
+     "arabic": "زي ما بنقول «إنت شايف نفسك فين» بسرعة.",
+     "error": "الغلط الشائع: توقف عند كلمة مش مفهومة وتفقد السؤال كله."
+    },
+    {
+     "id": "note.iv.askagain",
+     "title": "اطلب التكرار بطريقة محترمة",
+     "rule": "لو مش سامع: «Sorry, could you say that again?» أو «Do you mean the night shift?». السؤال المحدد أحسن من «معلش إيه؟».",
+     "pair": [
+      {
+       "en": "Sorry, could you say that again a bit slower?",
+       "ar": "معلش، تقدر تقولها تاني أهدى؟"
+      },
+      {
+       "en": "Do you mean the night shift or the weekend shift?",
+       "ar": "تقصد شيفت الليل ولا آخر الأسبوع؟"
+      }
+     ],
+     "arabic": "الطلب المحدد بيوضح إنك سمعت، مش إنك ضايع.",
+     "error": "الغلط الشائع: تقول «أيوه» وانت مش فاهم."
+    }
+   ]
+  },
+  {
+   "stage": "guided",
+   "title": "تمرين موجّه",
+   "activities": [
+    {
+     "activityId": "ci14.s5.a1",
+     "activityType": "pick",
+     "skill": "listening",
+     "objectiveId": "obj.iv.listen",
+     "prompt": "«You're okay with the rota, yeah?» — بيسأل عن إيه؟",
+     "options": [
+      "The shift schedule",
+      "The salary",
+      "The training"
+     ],
+     "correctAnswers": [
+      "The shift schedule"
+     ],
+     "hints": [
+      "rota = الجدول"
+     ],
+     "feedback": {
+      "correct": "صح. rota هي جدول الشيفتات.",
+      "wrongCategory": {
+       "meaning": "rota كلمة شغل بمعنى جدول."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.iv.listen"
+     ]
+    },
+    {
+     "activityId": "ci14.s5.a2",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.iv.listen",
+     "prompt": "اكتب بالإنجليزي: معلش، تقدر تقولها تاني أهدى؟",
+     "correctAnswers": [
+      "Sorry, could you say that again a bit slower"
+     ],
+     "acceptedVariants": [
+      "Sorry, could you say that again a bit slower?",
+      "sorry can you say that again more slowly"
+     ],
+     "hints": [
+      "could you say that again"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Sorry, could you say that again?"
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.iv.listen"
+     ]
+    },
+    {
+     "activityId": "ci14.s5.a3",
+     "activityType": "build",
+     "skill": "speaking",
+     "objectiveId": "obj.iv.role",
+     "prompt": "رتّب جملة الجدول",
+     "tiles": [
+      "I",
+      "need",
+      "the",
+      "rota",
+      "two",
+      "weeks",
+      "early"
+     ],
+     "correctAnswers": [
+      "I need the rota two weeks early"
+     ],
+     "hints": [
+      "two weeks early"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "I need the rota two weeks early."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.iv.role"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "retrieval2",
+   "title": "استرجاع نشط",
+   "intro": "اكتب انت.",
+   "activities": [
+    {
+     "activityId": "ci14.s6.a1",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.iv.listen",
+     "prompt": "اكتب بالإنجليزي: تقصد شيفت الليل؟",
+     "correctAnswers": [
+      "Do you mean the night shift"
+     ],
+     "acceptedVariants": [
+      "Do you mean the night shift?",
+      "do you mean the night shift or the weekend"
+     ],
+     "hints": [
+      "Do you mean…"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Do you mean the night shift?"
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.iv.listen"
+     ]
+    },
+    {
+     "activityId": "ci14.s6.a2",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.iv.role",
+     "prompt": "اكتب بالإنجليزي: الليالي تمام معايا.",
+     "correctAnswers": [
+      "I am fine with nights"
+     ],
+     "acceptedVariants": [
+      "I am fine with nights.",
+      "i am okay with nights"
+     ],
+     "hints": [
+      "fine with + اسم"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-form": "fine with nights."
+      }
+     },
+     "errorCategories": [
+      "word-form"
+     ],
+     "masteryTargets": [
+      "obj.iv.role"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "independent",
+   "title": "استخدم لوحدك",
+   "prompt": "اكتب 40-70 كلمة: رد على متصل قال «you're okay with the rota, yeah?». وضّح موقفك، واطلب حاجة واحدة، واسأل سؤال عن الجدول.",
+   "model": "Yes, I am fine with the rota, including nights. I need the rota two weeks early so I can plan my transport. Do you mean the night shift starts at ten or at midnight?",
+   "rubric": {
+    "objectiveId": "obj.iv.listen",
+    "minWords": 40,
+    "maxWords": 70,
+    "requiredPhrases": [
+     "?"
+    ],
+    "linkers": [
+     "and",
+     "so",
+     "or",
+     "because"
+    ],
+    "structures": [
+     {
+      "re": "\\b(do you mean|rota|night|fine with)\\b",
+      "label": "مصطلح الشغل"
+     },
+     {
+      "re": "\\b(\\d+|two weeks|ten|midnight)\\b",
+      "label": "تفصيل"
+     }
+    ]
+   },
+   "checklist": [
+    "رديت على الجدول",
+    "طلبت حاجة واحدة",
+    "سألت سؤال يوضّح",
+    "من غير «أيوه» من غير فهم"
+   ],
+   "minWords": 40,
+   "timeWords": []
+  },
+  {
+   "stage": "mastery",
+   "title": "اختبار الإتقان",
+   "passMark": 4,
+   "intro": "نفس الشغل، جمل جديدة. النجاح من 4 من 5.",
+   "activities": [
+    {
+     "activityId": "ci14.s8.a1",
+     "activityType": "pick",
+     "skill": "listening",
+     "objectiveId": "obj.iv.listen",
+     "prompt": "«One last thing, what's your notice period?» — بيسأل عن إيه؟",
+     "options": [
+      "How long you must work after you resign",
+      "How long the training is",
+      "When you can start"
+     ],
+     "correctAnswers": [
+      "How long you must work after you resign"
+     ],
+     "hints": [
+      "notice period"
+     ],
+     "feedback": {
+      "correct": "صح. فترة الإخطار.",
+      "wrongCategory": {
+       "meaning": "notice period = الفترة اللي لازم تشتغلها بعد الاستقالة."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.iv.listen"
+     ]
+    },
+    {
+     "activityId": "ci14.s8.a2",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.iv.listen",
+     "prompt": "اكتب بالإنجليزي: ممكن تقولها تاني؟",
+     "correctAnswers": [
+      "Could you say that again"
+     ],
+     "acceptedVariants": [
+      "Could you say that again?",
+      "can you say that again"
+     ],
+     "hints": [
+      "Could you…"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Could you say that again?"
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.iv.listen"
+     ]
+    },
+    {
+     "activityId": "ci14.s8.a3",
+     "activityType": "transform",
+     "skill": "writing",
+     "objectiveId": "obj.iv.role",
+     "prompt": "حوّل لسؤال محدد: I did not hear the time.",
+     "correctAnswers": [
+      "Do you mean ten or midnight"
+     ],
+     "acceptedVariants": [
+      "Do you mean ten or midnight?",
+      "do you mean ten or twelve"
+     ],
+     "hints": [
+      "Do you mean… or…?"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "السؤال المحدد أحسن من «إيه؟»."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.iv.role"
+     ]
+    },
+    {
+     "activityId": "ci14.s8.a4",
+     "activityType": "build",
+     "skill": "speaking",
+     "objectiveId": "obj.iv.role",
+     "prompt": "رتّب جملة التوفر",
+     "tiles": [
+      "I",
+      "am",
+      "fine",
+      "with",
+      "nights",
+      "and",
+      "weekends"
+     ],
+     "correctAnswers": [
+      "I am fine with nights and weekends"
+     ],
+     "hints": [
+      "fine with + اسمين"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "I am fine with nights and weekends."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.iv.role"
+     ]
+    },
+    {
+     "activityId": "ci14.s8.a5",
+     "activityType": "pick",
+     "skill": "listening",
+     "objectiveId": "obj.iv.listen",
+     "prompt": "مش فاهم كلمة في نص السؤال. تعمل إيه؟",
+     "options": [
+      "I ask about the part I understood: «Do you mean the night shift?»",
+      "I say yes and hope it is right.",
+      "I stop talking."
+     ],
+     "correctAnswers": [
+      "I ask about the part I understood: «Do you mean the night shift?»"
+     ],
+     "hints": [
+      "اسأل عن الجزء اللي فهمته"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "السؤال عن الجزء المفهوم بيوصلك للسؤال كله."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.iv.listen"
+     ]
+    }
+   ]
+  }
+ ],
+ "review": {
+  "wordIds": [
+   "d'you see yourself",
+   "the rota",
+   "notice period",
+   "two weeks early",
+   "one last thing"
+  ],
+  "objectiveOffsets": {
+   "obj.iv.listen": [
+    1,
+    3,
+    7
+   ],
+   "obj.iv.role": [
+    1,
+    3,
+    7
+   ]
+  }
+ }
+}

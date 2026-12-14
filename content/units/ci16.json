@@ -1,0 +1,563 @@
+{
+ "unitId": "ci16",
+ "contentVersion": 1,
+ "reviewStatus": "needs-human-review",
+ "level": "B1",
+ "week": 3,
+ "day": 4,
+ "career": {
+  "track": "interviews",
+  "family": "role",
+  "outcome": "تجاوب على سؤال في الشغل انت مش متأكد منه: تقول اللي تعرفه، وتقول إزاي هتعرفه"
+ },
+ "title": "السؤال اللي مش جاهز له",
+ "communicativeObjective": "تتعامل مع سؤال تقني أو شغل مش جاهز له من غير ما تخترع",
+ "learningObjectives": [
+  {
+   "id": "obj.iv.gap",
+   "ar": "قبول النقص من غير اعتذار عن نفسك",
+   "skill": "speaking"
+  },
+  {
+   "id": "obj.iv.role",
+   "ar": "كلام الشغل: مهام، أداة، ومقياس",
+   "skill": "speaking"
+  }
+ ],
+ "prerequisiteIds": [],
+ "targetVocabularyIds": [
+  "i have not used",
+  "ticketing systems",
+  "sla",
+  "learned the last one"
+ ],
+ "targetGrammarIds": [],
+ "skillTargets": {
+  "speaking": 2,
+  "listening": 2,
+  "writing": 1,
+  "vocab": 3
+ },
+ "estimatedMinutes": 13,
+ "stages": [
+  {
+   "stage": "situation",
+   "title": "الموقف",
+   "scene": "مقابلة داخلية، سؤال تقني عن النظام",
+   "lines": [
+    {
+     "en": "Do you know our CRM? It is Zendesk.",
+     "ar": "تعرف الـ CRM بتاعنا؟ اسمه Zendesk."
+    },
+    {
+     "en": "I have not used Zendesk. I used two other ticketing systems.",
+     "ar": "مشتغلتش على Zendesk. اشتغلت على نظامين تانيين للتيكتات."
+    },
+    {
+     "en": "How different can it be?",
+     "ar": "إيه الفرق الكبير؟"
+    },
+    {
+     "en": "The fields change. The queue, the SLA clock and the wrap-up note are the same.",
+     "ar": "الحقول بتختلف. الطابور وساعة الـ SLA وملاحظة الإغلاق نفس الحاجة."
+    },
+    {
+     "en": "So you could learn it in a week?",
+     "ar": "يعني تقدر تتعلمه في أسبوع؟"
+    },
+    {
+     "en": "I learned the last one in four days, and I trained two agents on it.",
+     "ar": "اتعلمت الأخير في 4 أيام، ودرّبت عليه اتنين."
+    }
+   ],
+   "activities": [
+    {
+     "activityId": "ci16.s2.a1",
+     "activityType": "pick",
+     "skill": "listening",
+     "objectiveId": "obj.iv.gap",
+     "prompt": "مش عارف النظام. أي رد أحسن؟",
+     "options": [
+      "I have not used Zendesk. I used two other ticketing systems.",
+      "Yes, I know Zendesk very well.",
+      "I can learn anything fast."
+     ],
+     "correctAnswers": [
+      "I have not used Zendesk. I used two other ticketing systems."
+     ],
+     "hints": [
+      "قبول + اللي تعرفه"
+     ],
+     "feedback": {
+      "correct": "صح. القبول بيفتح باب المقارنة، والاختراع بيتكشف في أول يوم شغل.",
+      "wrongCategory": {
+       "meaning": "«أعرف أي حاجة بسرعة» وعد من غير دليل، والاختراع أخطر حاجة في مقابلة."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.iv.gap"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "input",
+   "title": "المدخل",
+   "intro": "أربع جمل بتحوّل «معرفش» لإجابة شغل.",
+   "items": [
+    {
+     "en": "I have not used Zendesk.",
+     "ar": "مشتغلتش على Zendesk.",
+     "word": "i have not used"
+    },
+    {
+     "en": "I used two other ticketing systems.",
+     "ar": "اشتغلت على نظامين تانيين.",
+     "word": "ticketing systems"
+    },
+    {
+     "en": "The queue and the SLA clock are the same.",
+     "ar": "الطابور وساعة الـ SLA نفس الحاجة.",
+     "word": "sla"
+    },
+    {
+     "en": "I learned the last one in four days.",
+     "ar": "اتعلمت الأخير في 4 أيام.",
+     "word": "learned the last one"
+    }
+   ],
+   "extra": []
+  },
+  {
+   "stage": "noticing",
+   "title": "لاحظ",
+   "notes": [
+    {
+     "id": "note.iv.unknown",
+     "title": "«معرفش» + اللي تعرفه + إزاي هتعرفه",
+     "rule": "أي سؤال مش جاهز له بيتجاوب في تلات حركات: قول إنك مش عارف، قول أقرب حاجة تعرفها، وقول إزاي هتعرف الجديدة (بدليل من قبل).",
+     "pair": [
+      {
+       "en": "I have not used Zendesk, but I learned the last system in four days.",
+       "ar": "مشتغلتش على Zendesk، بس اتعلمت الأخير في 4 أيام."
+      },
+      {
+       "en": "I do not know that system.",
+       "ar": "مش عارف النظام ده."
+      }
+     ],
+     "arabic": "«معرفش» لوحدها ناقصة، ومعاها بديل بتبقى قوية.",
+     "error": "الغلط الشائع: الاختراع، أو «معرفش» من غير أي إضافة."
+    },
+    {
+     "id": "note.iv.terms",
+     "title": "مصطلحات الشغل بتحكي إنك شفت شغل",
+     "rule": "SLA، queue، wrap-up note، escalation. لو استخدمت واحد صح في سياقه، بتبان إنك شفت شغل قبل كده.",
+     "pair": [
+      {
+       "en": "The SLA clock starts when the ticket opens.",
+       "ar": "ساعة الـ SLA بتبدأ لما التيكت يتفتح."
+      },
+      {
+       "en": "I write the wrap-up note before the next call.",
+       "ar": "بكتب ملاحظة الإغلاق قبل المكالمة اللي بعدها."
+      }
+     ],
+     "arabic": "مصطلح في مكانه = خبرة.",
+     "error": "الغلط الشائع: تحشو مصطلحات مش فاهمها، فيبان في السؤال اللي بعدها."
+    }
+   ]
+  },
+  {
+   "stage": "guided",
+   "title": "تمرين موجّه",
+   "activities": [
+    {
+     "activityId": "ci16.s5.a1",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.iv.gap",
+     "prompt": "اكتب بالإنجليزي: مشتغلتش على النظام ده.",
+     "correctAnswers": [
+      "I have not used this system"
+     ],
+     "acceptedVariants": [
+      "I have not used this system.",
+      "i have not worked with this system"
+     ],
+     "hints": [
+      "have not used"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "verb-form": "have not used."
+      }
+     },
+     "errorCategories": [
+      "verb-form"
+     ],
+     "masteryTargets": [
+      "obj.iv.gap"
+     ]
+    },
+    {
+     "activityId": "ci16.s5.a2",
+     "activityType": "build",
+     "skill": "speaking",
+     "objectiveId": "obj.iv.gap",
+     "prompt": "رتّب الإجابة",
+     "tiles": [
+      "I",
+      "have",
+      "not",
+      "used",
+      "it",
+      "but",
+      "I",
+      "learned",
+      "the",
+      "last",
+      "one",
+      "fast"
+     ],
+     "correctAnswers": [
+      "I have not used it but I learned the last one fast"
+     ],
+     "hints": [
+      "قبول + but + دليل"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "I have not used it, but I learned the last one fast."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.iv.gap"
+     ]
+    },
+    {
+     "activityId": "ci16.s5.a3",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.iv.role",
+     "prompt": "أي مصطلح في مكانه؟",
+     "options": [
+      "The SLA clock starts when the ticket opens.",
+      "I like SLA very much.",
+      "SLA is a good system."
+     ],
+     "correctAnswers": [
+      "The SLA clock starts when the ticket opens."
+     ],
+     "hints": [
+      "مصطلح في سياقه"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "التاني والتالت حشو، وبيبان في السؤال اللي بعده."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.iv.role"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "retrieval2",
+   "title": "استرجاع نشط",
+   "intro": "اكتب انت.",
+   "activities": [
+    {
+     "activityId": "ci16.s6.a1",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.iv.gap",
+     "prompt": "اكتب بالإنجليزي: اتعلمت النظام الأخير في 4 أيام.",
+     "correctAnswers": [
+      "I learned the last system in four days"
+     ],
+     "acceptedVariants": [
+      "I learned the last system in four days.",
+      "i learned the last one in 4 days"
+     ],
+     "hints": [
+      "learned … in four days"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "verb-form": "learned."
+      }
+     },
+     "errorCategories": [
+      "verb-form"
+     ],
+     "masteryTargets": [
+      "obj.iv.gap"
+     ]
+    },
+    {
+     "activityId": "ci16.s6.a2",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.iv.role",
+     "prompt": "اكتب بالإنجليزي: بكتب ملاحظة الإغلاق قبل المكالمة اللي بعدها.",
+     "correctAnswers": [
+      "I write the wrap-up note before the next call"
+     ],
+     "acceptedVariants": [
+      "I write the wrap-up note before the next call.",
+      "i write the wrap up note before the next call"
+     ],
+     "hints": [
+      "wrap-up note"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "vocabulary": "wrap-up note = ملاحظة الإغلاق."
+      }
+     },
+     "errorCategories": [
+      "vocabulary"
+     ],
+     "masteryTargets": [
+      "obj.iv.role"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "independent",
+   "title": "استخدم لوحدك",
+   "prompt": "اكتب 40-80 كلمة: سؤال في الشغل انت مش متأكد منه. جاوب بالثلاث حركات: مش عارف، اللي تعرفه، وإزاي هتعرف.",
+   "model": "I have not used Zendesk. I used two other ticketing systems, and the queue and the SLA clock work the same way. I learned the last one in four days and trained two agents on it, so I can be ready on this one inside a week.",
+   "rubric": {
+    "objectiveId": "obj.iv.gap",
+    "minWords": 40,
+    "maxWords": 80,
+    "requiredPhrases": [
+     "i"
+    ],
+    "linkers": [
+     "and",
+     "but",
+     "so",
+     "because"
+    ],
+    "structures": [
+     {
+      "re": "\\b(i have not|i have never|i do not know)\\b",
+      "label": "قبول"
+     },
+     {
+      "re": "\\b(i learned|i can|i will)\\b",
+      "label": "إزاي هتعرف"
+     }
+    ]
+   },
+   "checklist": [
+    "قلت إنك مش عارف",
+    "قلت أقرب حاجة تعرفها",
+    "قلت إزاي هتعرف بدليل",
+    "من غير اختراع"
+   ],
+   "minWords": 40,
+   "timeWords": []
+  },
+  {
+   "stage": "mastery",
+   "title": "اختبار الإتقان",
+   "passMark": 4,
+   "intro": "نفس الشغل، جمل جديدة. النجاح من 4 من 5.",
+   "activities": [
+    {
+     "activityId": "ci16.s8.a1",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.iv.gap",
+     "prompt": "مش عارف النظام. أي رد أحسن؟",
+     "options": [
+      "I have not used it. I learned the last system in four days.",
+      "I know it well.",
+      "I can learn anything fast."
+     ],
+     "correctAnswers": [
+      "I have not used it. I learned the last system in four days."
+     ],
+     "hints": [
+      "قبول + دليل"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "الاختراع بيتكشف، والوعد من غير دليل مش مقنع."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.iv.gap"
+     ]
+    },
+    {
+     "activityId": "ci16.s8.a2",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.iv.gap",
+     "prompt": "اكتب بالإنجليزي: مشتغلتش على النظام ده، بس أقدر أتعلمه.",
+     "correctAnswers": [
+      "I have not used this system, but I can learn it"
+     ],
+     "acceptedVariants": [
+      "I have not used this system, but I can learn it.",
+      "i have not used it but i can learn it"
+     ],
+     "hints": [
+      "but I can…"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "I have not used this system, but I can learn it."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.iv.gap"
+     ]
+    },
+    {
+     "activityId": "ci16.s8.a3",
+     "activityType": "transform",
+     "skill": "writing",
+     "objectiveId": "obj.iv.role",
+     "prompt": "حوّل لسؤال يوضّح: I do not understand the SLA.",
+     "correctAnswers": [
+      "Can you explain how the SLA works here"
+     ],
+     "acceptedVariants": [
+      "Can you explain how the SLA works here?",
+      "could you explain how the sla works"
+     ],
+     "hints": [
+      "Can you explain…"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Can you explain how the SLA works here?"
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.iv.role"
+     ]
+    },
+    {
+     "activityId": "ci16.s8.a4",
+     "activityType": "build",
+     "skill": "speaking",
+     "objectiveId": "obj.iv.role",
+     "prompt": "رتّب المصطلح",
+     "tiles": [
+      "the",
+      "sla",
+      "clock",
+      "starts",
+      "when",
+      "the",
+      "ticket",
+      "opens"
+     ],
+     "correctAnswers": [
+      "the sla clock starts when the ticket opens"
+     ],
+     "hints": [
+      "SLA clock"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "The SLA clock starts when the ticket opens."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.iv.role"
+     ]
+    },
+    {
+     "activityId": "ci16.s8.a5",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.iv.role",
+     "prompt": "المسؤول قال «تقدر تتعلمه في أسبوع؟» — أي رد؟",
+     "options": [
+      "I learned the last one in four days, and I trained two agents on it.",
+      "Yes, easily.",
+      "I think so, maybe."
+     ],
+     "correctAnswers": [
+      "I learned the last one in four days, and I trained two agents on it."
+     ],
+     "hints": [
+      "دليل من قبل"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "«easily» و«maybe» مش دليل."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.iv.role"
+     ]
+    }
+   ]
+  }
+ ],
+ "review": {
+  "wordIds": [
+   "i have not used",
+   "ticketing systems",
+   "sla",
+   "learned the last one"
+  ],
+  "objectiveOffsets": {
+   "obj.iv.gap": [
+    1,
+    3,
+    7
+   ],
+   "obj.iv.role": [
+    1,
+    3,
+    7
+   ]
+  }
+ }
+}
