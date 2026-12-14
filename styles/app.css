@@ -335,6 +335,9 @@ bdi.num { white-space: nowrap; }
    buttons on top of the prompt and the answer. Measured at 390x844: content 410 in a 356 box, so
    the frame grows to 440 while the sheet is open and returns the moment it closes. */
 .vid-frame.is-checkpoint.is-sheet-open { min-height: 440px; }
+/* The recorded state is taller again (two listen buttons and «سجّل تاني»). Simulated at 390x844 with
+   the block's own classes: content 503 in a 356 box, so the frame grows to 550 while it is open. */
+.vid-frame.is-checkpoint.is-compare-open { min-height: 550px; }
 .vid-cp.has-speak { gap: var(--s2); }
 .vid-cp.has-speak .vid-cp-feedback .pill { font-size: var(--fs-micro); }
 .vid-cp { overflow-x: hidden; }

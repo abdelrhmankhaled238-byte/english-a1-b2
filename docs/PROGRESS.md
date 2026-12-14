@@ -6,6 +6,57 @@ runs.
 
 ---
 
+## Speaking rollout to all 66 lessons, and the checker rule behind it — integrating agent, 14 Dec 2026
+
+### Done, and tested on the deployed build
+
+- **130 `speak` blocks on 65 lessons** (2 each; `v-w1u4` keeps its pilot untouched). The picks are the
+  first production checkpoint whose answer is a real sentence (3+ words) and the transfer checkpoint,
+  so a lesson never carries three speaking prompts. 16 lessons open with a gap-fill answer («will
+  miss», «would», «unless»), so their first pick falls to the next sentence-like production item.
+- **`speaker` and `voice` are read, not invented:** the speaker is whoever said the last line before
+  the checkpoint (it is always on stage in that scene), and the voice is that cast member's own
+  (hana/nadia/mona f, omar m). `model` is always `correctAnswers[0]`.
+- **100 sentences had no clip.** They are recorded in both voices with the shipped Piper settings
+  (`tools/make-lines.sh`, hfc_female-medium / ryan-high, mp3 22050 Hz mono 24 kbps): 200 clips, 6 KB
+  average, 1.1 MB total. `content/audio-index.json` is rebuilt from the files on disk. One clip was
+  read back with a speech-to-text pass to confirm the audio says the sentence.
+- **The checker now enforces the rollout** (`tools/check-videos.mjs`, `speak=N` in every line): it
+  fails when a `speak.model` has no clip in its voice, when the clip is listed but missing on disk,
+  when the voice is not the speaker's, when the speaker is not on stage, when the model is not
+  `correctAnswers[0]`, when the item is not `production` evidence, and when a lesson carries more
+  than two blocks. Proven by a negative test in a scratch copy: a made-up model, a swapped voice and
+  an unknown speaker each failed the run (exit 1).
+- **390x844 on the deployed build** (`v-w1u5`, `v-w2u1`): the block sits inside the checkpoint card,
+  «سجّل صوتك» and «كمّل» are both inside the frame, the intro sheet replaces the block copy, and the
+  refused-microphone path ends on «مش لاقي ميكروفون. تقدر تكمّل الدرس عادي.» with «كمّل» still there.
+
+### Two layout defects found by that test, and fixed
+
+- `.is-hidden` is declared before the speak rules, and `.speak-row{display:flex}` has the same weight
+  and comes later, so hiding the record button behind the intro sheet did nothing: the card showed
+  the button and the sheet at once and kept an empty compare row reserved. Explicit
+  `.speak-*.is-hidden` rules fixed it.
+- With the sheet open the card's content was 410 px in a 356 px box and «كمّل» sat 26 px below the
+  frame. The frame now grows to 440 for the sheet and 550 for the recorded state, and drops back on
+  either close or a beat change. Measured after the fix: content 416 in a 416 box, «كمّل» 34 px above
+  the frame edge.
+
+### Not done, or limited
+
+- **A real recording is still unverified anywhere.** `getUserMedia` → `MediaRecorder` → playback of
+  the blob is code-complete and the sheet, the refusal and «كمّل» are verified, but the cloud browser
+  refuses mic capture, so only his phone can confirm it. The recorded-state frame height was set by
+  simulating that state's own DOM and measuring it, not by recording.
+- **A deploy reaches a browser that is not yet controlled by the worker with up to 10 minutes of
+  stale modules**: GitHub Pages sets `max-age=600` on JS, and only `main.js` carries a `?v=` stamp.
+  It bit this test (the new block ran from a cached `speech-practice.js` until the entry expired).
+  Once the worker controls the page, `networkFirst` bypasses it. Not fixed; a module-wide stamp
+  would need the import graph rewritten by a build step.
+- Per-unit environments: not started.
+
+---
+
 ## Handover: where the speaking rollout starts — integrating agent, 14 Dec 2026
 
 For whoever takes the shared surfaces next. Read this before touching a lesson file.

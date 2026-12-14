@@ -79,13 +79,20 @@ export function mountSpeaking(host, opts) {
 
   const renderRecorded = (ms) => {
     compare.classList.remove('is-hidden');
+    /* The comparison is the tallest state the card has: two listen buttons and «سجّل تاني» on top of
+       everything else. The frame grows for it, and drops back when he records again. */
+    if (frameEl) frameEl.classList.add('is-compare-open');
     compare.textContent = '';
     compare.appendChild(el('p', { class: 'speak-head', text: `سمعت نفسك (${secondsLabel(ms)}) جانب الجملة` }));
     const grid = el('div', { class: 'speak-row' });
     grid.appendChild(el('button', { class: 'btn btn-block', onclick: playModel }, [icon ? icon('speaker') : null, ' الجملة الأصلية']));
     grid.appendChild(el('button', { class: 'btn btn-block', onclick: playMine }, [icon ? icon('speaker') : null, ' صوتك']));
     compare.appendChild(grid);
-    compare.appendChild(el('button', { class: 'btn btn-ghost btn-block', onclick: () => { compare.classList.add('is-hidden'); start(); } }, ['سجّل تاني']));
+    compare.appendChild(el('button', { class: 'btn btn-ghost btn-block', onclick: () => {
+      compare.classList.add('is-hidden');
+      if (frameEl) frameEl.classList.remove('is-compare-open');
+      start();
+    } }, ['سجّل تاني']));
   };
 
   const stopTracks = () => {
@@ -196,7 +203,7 @@ export function mountSpeaking(host, opts) {
     destroy() {
       destroyed = true;
       /* The frame is taller while the intro sheet is open; a beat change must not leave it that way. */
-      if (frameEl) frameEl.classList.remove('is-sheet-open');
+      if (frameEl) { frameEl.classList.remove('is-sheet-open'); frameEl.classList.remove('is-compare-open'); }
       if (timerId) clearTimeout(timerId);
       recording = false;
       stopTracks();
