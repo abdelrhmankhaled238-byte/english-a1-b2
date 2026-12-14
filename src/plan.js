@@ -1,14 +1,36 @@
-/* What a day contains. One list, used by the today screen, the learn screen and the session. */
+/* What a day contains. One list, used by the today screen, the learn screen and the session.
+   The list is then ordered and cut by what the last seven days say about him (focusFor in
+   stats.js): the skill he keeps getting wrong moves to the front and survives a short day, a
+   skill he is clean at moves back. It applies to the day he is on and the days after it, never
+   to a day he has already finished, so his history stays what it was. */
 import { dayKey } from './data.js';
+import { focusFor, weakObjectives } from './stats.js';
 
 /* Minutes and weak skills from ظبط خطتك do real work here, the way the old app's
    missionPlan did: the daily minutes decide how many tasks today's plan holds, and a weak
    skill pulls its own task to the front. */
 const TASK_MINS = { words: 12, exercise: 8, lesson: 15, grammar: 12, listen: 10, speak: 10 };
-const TASK_PRIORITY = ['words', 'exercise', 'listen', 'lesson', 'grammar', 'speak'];
 const SKILL_TASK = { vocab: 'words', grammar: 'grammar', listening: 'listen', speaking: 'speak', reading: 'lesson' };
+const TASK_SKILL = { words: 'vocab', exercise: 'vocab', lesson: 'reading', grammar: 'grammar', listen: 'listening', speak: 'speaking', weekreview: 'vocab' };
 
-export function tasksFor(day, course, onb) {
+/* A weak objective whose skill has no task in this day's list (grammar on a day without a lesson)
+   still gets a place in it: the unit that teaches it. It is marked optional, so the day can close
+   without it and the plan can never hold him hostage to a task he did not do. */
+function focusObjective(state, tasks) {
+  if (!state) return null;
+  const covered = new Set(tasks.map((task) => TASK_SKILL[task.id]));
+  return weakObjectives(state).find((row) => row.unitId && row.skill && !covered.has(row.skill)) || null;
+}
+
+/* The weights only apply to the day he is on and the days after it. */
+function liveWeights(state, day, course) {
+  if (!state || !day) return null;
+  const here = currentDay(state, course);
+  if (!here || day.global < here.global) return null;
+  return focusFor(state).weights;
+}
+
+export function tasksFor(day, course, onb, state) {
   const words = day.words.map((id) => course.words[id]).filter(Boolean);
   const lesson = day.lesson;
   const list = [
@@ -29,30 +51,59 @@ export function tasksFor(day, course, onb) {
   if (!onb || typeof onb !== 'object') return list;
 
   let out = list.slice();
+  const live = liveWeights(state, day, course);
+  const weights = { ...(live || {}) };
+  const w = (task) => {
+    const value = weights[TASK_SKILL[task.id]];
+    return value === undefined ? 1 : value;
+  };
+  /* an onboarding answer is the fallback, not the live estimate: it only lifts a skill nothing
+     in the last seven days has anything to say about */
+  (Array.isArray(onb.weak) ? onb.weak : []).forEach((skill) => {
+    const taskId = SKILL_TASK[skill];
+    const task = out.find((t) => t.id === taskId);
+    if (task && w(task) === 1) weights[skill] = 1.4;
+  });
+  const place = (task) => out.findIndex((t) => t.id === task.id);
+
   const mins = Number(onb.mins) || 0;
   if (mins > 0) {
     const total = out.reduce((sum, t) => sum + (TASK_MINS[t.id] || 10), 0);
     if (mins < total) {
-      const picked = [];
-      let sum = 0;
-      TASK_PRIORITY.forEach((id) => {
-        const task = out.find((t) => t.id === id);
-        if (!task || sum >= mins) return;
-        picked.push(task);
-        sum += TASK_MINS[id] || 10;
-      });
-      if (!picked.length) picked.push(out[0]);
-      out = out.filter((t) => picked.includes(t));
+      /* the day's words are never cut; the rest of the short day is filled by weight first, then
+         by the old priority, so a weak skill is what he meets in a fifteen-minute day */
+      const wordsTask = out.find((t) => t.id === 'words');
+      const keep = wordsTask ? [wordsTask] : [];
+      let sum = wordsTask ? (TASK_MINS.words || 12) : 0;
+      out.filter((t) => t !== wordsTask)
+        .slice()
+        .sort((a, b) => (w(b) - w(a)) || (place(a) - place(b)))
+        .forEach((task) => {
+          if (sum >= mins) return;
+          keep.push(task);
+          sum += TASK_MINS[task.id] || 10;
+        });
+      out = out.filter((t) => keep.includes(t));
     }
   }
 
-  const weak = Array.isArray(onb.weak) ? onb.weak : [];
-  const firstId = weak.map((skill) => SKILL_TASK[skill]).find((id) => out.some((t) => t.id === id));
-  if (firstId) {
-    const first = out.find((t) => t.id === firstId);
-    out = [first, ...out.filter((t) => t !== first)];
+  const objective = live ? focusObjective(state, out) : null;
+  if (objective) {
+    out.push({
+      id: 'focus',
+      kind: 'focus',
+      optional: true,
+      title: 'مهارة محتاجة شغل',
+      sub: `وحدة «${objective.title || objective.unitId}»`,
+      route: `#/unit/${objective.unitId}`
+    });
   }
-  return out;
+
+  /* order: the weakest skill first, the rest in the plan's own order */
+  return out
+    .map((task, index) => ({ task, index }))
+    .sort((a, b) => (w(b.task) - w(a.task)) || (a.index - b.index))
+    .map((row) => row.task);
 }
 
 export function doneKey(day, taskId) {
@@ -72,7 +123,7 @@ export function markDone(state, day, taskId, points = 5) {
 }
 
 export function dayDone(state, day, course) {
-  const list = tasksFor(day, course, state.onb);
+  const list = tasksFor(day, course, state.onb, state).filter((task) => !task.optional);
   const done = list.filter((t) => isDone(state, day, t.id)).length;
   return { done, total: list.length };
 }
@@ -141,7 +192,7 @@ export function wordsInSchedule(state, course, week) {
 export function advanceIfDone(state, course) {
   const day = currentDay(state, course);
   if (!day) return false;
-  const list = tasksFor(day, course, state.onb);
+  const list = tasksFor(day, course, state.onb, state).filter((task) => !task.optional);
   if (!list.length || !list.every((task) => isDone(state, day, task.id))) return false;
   if (day.global >= course.days.length) {
     state.finishedAt = state.finishedAt || Date.now();

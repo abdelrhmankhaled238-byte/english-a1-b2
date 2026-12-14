@@ -44,7 +44,7 @@ export function learnScreen(ctx, params) {
 
   ctx.course.weeks.forEach((week) => {
     const done = week.days.reduce((sum, day) => sum + dayDone(ctx.state, day, ctx.course).done, 0);
-    const total = week.days.reduce((sum, day) => sum + tasksFor(day, ctx.course).length, 0);
+    const total = week.days.reduce((sum, day) => sum + tasksFor(day, ctx.course, ctx.state.onb, ctx.state).length, 0);
     const lock = weekState(ctx.state, ctx.course, week.n);
     host.appendChild(el('button', { class: 'card card-tight', style: 'text-align:right; width:100%', onclick: () => (lock.open ? ctx.go(`#/learn/${week.n}`) : toast(lock.reason, 6000)) }, [
       el('div', { class: 'row-between' }, [
@@ -180,15 +180,15 @@ export function dayScreen(ctx, params) {
   ]));
   const card = el('div', { class: 'card' });
   const rows = el('div', { class: 'rows' });
-  tasksFor(day, ctx.course, ctx.state.onb).forEach((task, i) => {
+  tasksFor(day, ctx.course, ctx.state.onb, ctx.state).forEach((task, i) => {
     const done = isDone(ctx.state, day, task.id);
     rows.appendChild(el('button', {
       class: 'rowitem',
-      onclick: () => ctx.go(`#/session/${task.kind}/w${day.week}d${day.n}`)
+      onclick: () => ctx.go(task.route || `#/session/${task.kind}/w${day.week}d${day.n}`)
     }, [
       el('span', { class: 'rowitem-n' + (done ? ' done' : ''), }, done ? [icon('check', 16)] : [fmt.n(i + 1)]),,
       el('span', { class: 'rowitem-main' }, [el('b', { text: task.title }), el('small', { text: task.sub })]),
-      el('span', { class: 'pill', text: done ? 'خلصت' : 'ابدأ' })
+      el('span', { class: 'pill' + (task.optional ? ' good' : ''), text: task.optional ? 'ركّز' : done ? 'خلصت' : 'ابدأ' })
     ]));
   });
   card.appendChild(rows);

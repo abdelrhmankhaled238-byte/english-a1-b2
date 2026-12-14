@@ -336,3 +336,9 @@ bdi.num { white-space: nowrap; }
 .vid-cp { overflow-x: hidden; }
 .speak-block, .speak-row, .speak-sheet, .speak-compare { min-width: 0; max-width: 100%; }
 .speak-block .btn, .speak-sheet .btn { white-space: normal; }
+
+/* Weekly report (src/screens/progress.js): one line per error, the sentence in English, and the
+   line that names what the plan changed. */
+.rep-line { font-size: var(--fs-small); color: var(--ink-2); line-height: 1.55; }
+.rep-en { direction: ltr; text-align: left; font-size: var(--fs-small); font-weight: 600; color: var(--ink); background: var(--surface-2); border-radius: var(--r-sm); padding: var(--s2) var(--s3); word-break: break-word; }
+.rep-was { color: var(--bad); font-weight: 600; }

@@ -8,7 +8,7 @@ import { loadIndex } from './audio.js';
 import { todayScreen, streakOf } from './screens/today.js';
 import { learnScreen, dayScreen } from './screens/learn.js';
 import { drillScreen } from './screens/drill.js';
-import { progressScreen } from './screens/progress.js';
+import { progressScreen, reportScreen } from './screens/progress.js';
 import { accountScreen } from './screens/account.js';
 import { notebookScreen } from './screens/notebook.js';
 import { sessionScreen } from './screens/session.js';
@@ -63,6 +63,7 @@ function screenFor({ head, rest }) {
     case 'day': return dayScreen(ctx, rest);
     case 'drill': return drillScreen(ctx);
     case 'progress': return progressScreen(ctx);
+    case 'report': return reportScreen(ctx);
     case 'account': return accountScreen(ctx);
     case 'notebook': return notebookScreen(ctx);
     case 'session': return sessionScreen(ctx, rest);
@@ -128,6 +129,7 @@ function tabFor(head) {
   if (head === 'checkpoint') return 'learn';
   if (['scenarios', 'missions', 'scenario', 'mission'].includes(head)) return 'learn';
   if (head === 'milestones') return 'progress';
+  if (head === 'report') return 'progress';
   if (['cloze', 'match', 'builder'].includes(head)) return 'drill';
   if (head === 'lessons') return 'learn';
   if (head === 'diary') return 'drill';
@@ -145,6 +147,7 @@ function header(activeTab) {
     learn: ['اتعلم', 'المنهج كله'],
     drill: ['اتمرن', 'مراجعة وتمارين'],
     progress: ['تقدمي', 'اللي اتحسن'],
+    report: ['تقرير الأسبوع', 'آخر 7 أيام'],
     account: ['حسابي', 'الإعدادات']
   };
   const [title, sub] = titles[activeTab] || titles.today;
@@ -194,7 +197,7 @@ function render() {
     return;
   }
   root.classList.remove('app-welcome');
-  root.appendChild(header(active));
+  root.appendChild(header(route.head === 'report' ? 'report' : active));
   const main = el('main', { class: 'main' });
   try {
     [].concat(screenFor(route)).forEach((node) => node && main.appendChild(node));

@@ -5,6 +5,7 @@ import { dueObjectives } from './review.js';
 import { VIDEOS } from '../videos.js';
 import { fmt, ratio } from '../ui.js';
 import { challenges, recommendations } from '../challenges.js';
+import { weeklyReport } from '../stats.js';
 import { unitForDay } from '../units.js';
 
 
@@ -18,7 +19,7 @@ export function todayScreen(ctx) {
   const xpToday = state.days[new Date().toISOString().slice(0, 10)] || 0;
   const streak = streakOf(state.days);
 
-  const plan = tasksFor(day, course, state.onb);
+  const plan = tasksFor(day, course, state.onb, state);
   const startTask = plan.find((t) => !isDone(state, day, t.id)) || plan[0];
   const atEnd = day.global >= course.days.length;
   const finished = atEnd && done === total;
@@ -97,6 +98,27 @@ export function todayScreen(ctx) {
     ...tips.map((line) => el('p', { class: 'card-sub', text: line }))
   ]);
 
+  /* The week, one tap from here. Everything on it is read from what the app already recorded, so
+     it costs no network and no request on the way in. */
+  const weekly = weeklyReport(state);
+  const weakest = weekly.skills.slice().sort((a, b) => a.acc - b.acc)[0];
+  const topError = weekly.recurring[0];
+  const weekBits = [];
+  if (weekly.days.active) weekBits.push(`${fmt.n(weekly.days.active)} أيام شغل`);
+  if (topError) weekBits.push(`أكتر غلطة: ${topError.ar} (${fmt.n(topError.count)})`);
+  if (weakest && weakest.acc < 0.8) weekBits.push(`أضعف مهارة: ${weakest.ar}`);
+  const weekCard = el('button', {
+    class: 'card row-between',
+    style: 'text-align:right; width:100%',
+    onclick: () => ctx.go('#/report')
+  }, [
+    el('div', { class: 'stack' }, [
+      el('p', { class: 'card-title', text: 'تقرير الأسبوع' }),
+      el('p', { class: 'card-sub', text: weekBits.length ? weekBits.join(' · ') : 'لسه مفيش نشاط الأسبوع ده. خلّص يومين وأنا أوريك اللي بيتكرر.' })
+    ]),
+    el('span', { class: 'pill', text: 'افتح' })
+  ]);
+
   const unitToday = unitForDay(day.week, day.n);
   const unitCard = unitToday ? el('div', { class: 'card stack' }, [
     el('div', { class: 'row-between' }, [
@@ -112,6 +134,7 @@ export function todayScreen(ctx) {
   return [
     ...(setupBanner ? [setupBanner] : []),
     ...(unitCard ? [unitCard] : []),
+    weekCard,
     ...(videoCard ? [videoCard] : []),
     chCard,
     whyCard,
@@ -130,7 +153,7 @@ export function todayScreen(ctx) {
       el('div', { class: 'row', style: 'margin-top: var(--s4); gap: var(--s2)' }, [
         el('button', {
           class: 'btn btn-primary btn-block',
-          onclick: () => ctx.go(`#/session/${startTask.kind}/w${day.week}d${day.n}`)
+          onclick: () => ctx.go(startTask.route || `#/session/${startTask.kind}/w${day.week}d${day.n}`)
         }, [isDone(state, day, startTask.id) ? 'راجع تاني' : 'ابدأ النهارده']),
         el('button', { class: 'btn', onclick: () => ctx.go('#/learn') }, ['الخطة'])
       ])
@@ -161,14 +184,14 @@ export function todayScreen(ctx) {
       ]),
       el('div', { class: 'rows' }, plan.map((task, i) => el('button', {
         class: 'rowitem',
-        onclick: () => ctx.go(`#/session/${task.kind}/w${day.week}d${day.n}`)
+        onclick: () => ctx.go(task.route || `#/session/${task.kind}/w${day.week}d${day.n}`)
       }, [
         el('span', { class: 'rowitem-n' + (isDone(state, day, task.id) ? ' done' : ''), }, isDone(state, day, task.id) ? [icon('check', 16)] : [fmt.n(i + 1)]),,
         el('span', { class: 'rowitem-main' }, [
           el('b', { text: task.title }),
           el('small', { text: task.sub })
         ]),
-        el('span', { class: 'pill', text: isDone(state, day, task.id) ? 'خلصت' : 'ابدأ' })
+        el('span', { class: 'pill' + (task.optional ? ' good' : ''), text: task.optional ? 'ركّز' : isDone(state, day, task.id) ? 'خلصت' : 'ابدأ' })
       ])))
     ]),
 

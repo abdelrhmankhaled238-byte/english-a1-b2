@@ -796,6 +796,8 @@ export function unitScreen(ctx, params) {
       row[kind] = 'pass';
       row.at = Date.now();
       row.unitId = unitId;
+      /* the skill the objective belongs to, so the weekly report can weight the right task */
+      if (activity.skill) row.skill = activity.skill;
       state.mastery[id] = row;
     });
   }
