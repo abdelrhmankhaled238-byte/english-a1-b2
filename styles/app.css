@@ -334,6 +334,10 @@ bdi.num { white-space: nowrap; }
 .vid-cp.has-speak { gap: var(--s2); }
 .vid-cp.has-speak .vid-cp-feedback .pill { font-size: var(--fs-micro); }
 .vid-cp { overflow-x: hidden; }
+/* .is-hidden is declared before the speak rules, and a single class of the same weight declared
+   later wins: .speak-row{display:flex} kept the record button on screen behind the intro sheet and
+   kept an empty compare row reserved. These put the hiding back in charge. */
+.speak-block.is-hidden, .speak-row.is-hidden, .speak-sheet.is-hidden, .speak-compare.is-hidden { display: none; }
 .speak-block, .speak-row, .speak-sheet, .speak-compare { min-width: 0; max-width: 100%; }
 .speak-block .btn, .speak-sheet .btn { white-space: normal; }
 

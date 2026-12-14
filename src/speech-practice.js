@@ -156,8 +156,11 @@ export function mountSpeaking(host, opts) {
     head.classList.add('is-hidden');
     note.classList.add('is-hidden');
     const sheet = el('div', { class: 'speak-sheet' });
+    /* One short line, not a paragraph: the sheet opens inside the checkpoint card, and the card has
+       to keep «تمام، سجّل» and «مش دلوقتي» inside a 380 px frame on a 390x844 phone. The long form
+       stays in the block's own note, which is hidden while the sheet is open. */
     sheet.appendChild(el('p', { class: 'speak-head', text: 'هنسجل صوتك هنا' }));
-    sheet.appendChild(el('p', { class: 'speak-note', text: 'الميكروفون بيتفتح لما تدوس زرار التسجيل، والتسجيل بيفضل على جهازك. مش بنبعته لأي حاجة، وممكن تقفله في أي وقت.' }));
+    sheet.appendChild(el('p', { class: 'speak-note', text: 'التسجيل بيفضل على جهازك. مش بنبعته لأي حاجة، وتقدر تقفله في أي وقت.' }));
     const sheetRow = el('div', { class: 'speak-row' });
     sheetRow.appendChild(el('button', { class: 'btn btn-primary btn-block', onclick: () => {
       if (opts.onIntroSeen) opts.onIntroSeen();
