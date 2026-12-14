@@ -1,0 +1,364 @@
+{
+  "videoId": "v-w3u3",
+  "unitId": "w3u3",
+  "level": "A1",
+  "title": "البيت والمدينة: أقدر أعمل إيه هنا؟",
+  "format": "conversation",
+  "formatLabel": "محادثة في الشارع",
+  "captions": "both",
+  "contentVersion": 1,
+  "estimatedSeconds": 90,
+  "objectives": [
+    "obj.w3.g1",
+    "obj.w3.g2",
+    "obj.w3.words3"
+  ],
+  "canDo": "تسأل لو ينفع تعمل حاجة، وتفهم اللي مسموح واللي ممنوع، وتعرف المكان فين",
+  "reviewStatus": "needs-human-review",
+  "cast": [
+    {
+      "id": "hana",
+      "name": "Hana",
+      "side": "left",
+      "voice": "f"
+    },
+    {
+      "id": "omar",
+      "name": "Omar",
+      "side": "right",
+      "voice": "m"
+    }
+  ],
+  "scenes": [
+    {
+      "sceneId": "s1",
+      "stage": 1,
+      "background": "street",
+      "alt": "شارع فيه يافطة ممنوع الوقوف وعربية واقفة",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "عمر عايز يركن العربية، وفيه يافطة ممنوع الوقوف جانب البنك.",
+          "seconds": 4
+        },
+        {
+          "type": "text",
+          "ar": "بعد الدرس ده هتسأل: Can I park here? وهتفهم: You can't park here.",
+          "seconds": 5
+        }
+      ]
+    },
+    {
+      "sceneId": "s2",
+      "stage": 3,
+      "background": "street",
+      "alt": "عمر جانب العربية بيبص على اليافطة",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "Can I park here?",
+          "ar": "أقدر أركن هنا؟",
+          "blind": true,
+          "mood": "think",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "167998211798401265532",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "You can't park here.",
+          "ar": "مش مسموح تركن هنا.",
+          "mood": "think",
+          "gesture": "point",
+          "listenGesture": "think",
+          "env": "0000005991116630011994014664420000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s3",
+      "stage": 4,
+      "background": "street",
+      "alt": "يافطة ممنوع الوقوف واضحة",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w3u3.c1",
+          "kicker": "وقفة",
+          "prompt": "اسأل إذا كان ينفع تركن هنا.",
+          "correctAnswers": [
+            "Can I park here"
+          ],
+          "acceptedVariants": [
+            "can i park here",
+            "Can I park here?",
+            "Can I park here"
+          ],
+          "hints": [
+            "السؤال بالسماح: Can I + الفعل."
+          ],
+          "errorCategories": [
+            "question-form",
+            "word-order"
+          ],
+          "feedback": {
+            "correct": "صح: Can I park here? — سؤال بالسماح.",
+            "wrongCategory": {
+              "question-form": "السؤال بيبدأ بـ Can I، مش I can.",
+              "word-order": "الترتيب: Can + I + park + here?"
+            },
+            "rule": "Can I + الفعل + المكان؟ للسماح."
+          },
+          "masteryTargets": [
+            "obj.w3.g1"
+          ],
+          "evidence": "production"
+        }
+      ]
+    },
+    {
+      "sceneId": "s4",
+      "stage": 5,
+      "background": "street",
+      "alt": "بنك وعلى يمينه مدخل جراج",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "There is a car park behind the bank.",
+          "ar": "فيه جراج ورا البنك.",
+          "mood": "smile",
+          "gesture": "point",
+          "listenGesture": "smile",
+          "env": "00000033777751260117970116995010442244553415644431010000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "branch",
+          "branchId": "v-w3u3.b1",
+          "kicker": "اختار",
+          "prompt": "فيه يافطة ممنوع الوقوف، ومش متأكد فين تركن. تبدأ بإيه؟",
+          "options": [
+            {
+              "label": "There is a car park behind the bank.",
+              "goto": "s4a",
+              "why": "إنت مش متأكد، فالقول على إنه حقيقة ممكن يوديك مكان غلط."
+            },
+            {
+              "label": "Can I park here?",
+              "goto": "s4b",
+              "why": "سؤال واحد بسيط بيخلي اللي جانبك يقولك المكان الصح على طول."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "s4a",
+      "stage": 5,
+      "background": "street",
+      "alt": "هانا بتهز راسها وبتصحّح الكلام",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "قولت على حاجة مش متأكد منها: هي صحّحتلك، بس ضيّعت وقت في مكان مش أكيد.",
+          "seconds": 5
+        },
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "There is a car park behind the bank.",
+          "ar": "فيه جراج ورا البنك.",
+          "mood": "think",
+          "gesture": "point",
+          "listenGesture": "think",
+          "env": "00000033777751260117970116995010442244553415644431010000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s4b",
+      "stage": 5,
+      "background": "street",
+      "alt": "هانا بتشاور على الجراج",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "سألت: الرد جالك على طول، وانتقلت للمكان الصح من غير تخمين.",
+          "seconds": 4
+        },
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "There is a car park behind the bank.",
+          "ar": "فيه جراج ورا البنك.",
+          "mood": "smile",
+          "gesture": "point",
+          "listenGesture": "smile",
+          "env": "00000033777751260117970116995010442244553415644431010000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s5",
+      "stage": 6,
+      "background": "street",
+      "alt": "بنك على ناصية الشارع",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "The bank is on the right.",
+          "ar": "البنك على اليمين.",
+          "mood": "smile",
+          "gesture": "point",
+          "listenGesture": "smile",
+          "env": "4514997411035168885575698630000",
+          "envVoice": "m"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w3u3.c2",
+          "kicker": "وقفة",
+          "prompt": "قول إن البنك على اليمين.",
+          "correctAnswers": [
+            "The bank is on the right"
+          ],
+          "acceptedVariants": [
+            "the bank is on the right",
+            "The bank is on the right.",
+            "The bank is on right"
+          ],
+          "hints": [
+            "on the right = على اليمين، والـ the موجودة."
+          ],
+          "errorCategories": [
+            "preposition",
+            "article"
+          ],
+          "feedback": {
+            "correct": "صح: The bank is on the right.",
+            "wrongCategory": {
+              "preposition": "on the right، مش in the right.",
+              "article": "on the right، والـ the ثابتة."
+            },
+            "rule": "on the right / on the left."
+          },
+          "masteryTargets": [
+            "obj.w3.g2"
+          ],
+          "evidence": "production"
+        }
+      ]
+    },
+    {
+      "sceneId": "s6",
+      "stage": 7,
+      "background": "home",
+      "alt": "شباك مقفول وأوضة حرانة",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w3u3.c3",
+          "kicker": "توقّع",
+          "prompt": "إيه الجملة اللي بتقول إن الحاجة ممنوعة؟",
+          "options": [
+            "You can't park here.",
+            "Can I park here?",
+            "There is a car park behind the bank."
+          ],
+          "correctAnswers": [
+            "You can't park here."
+          ],
+          "hints": [
+            "دور على can't."
+          ],
+          "errorCategories": [
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: You can't park here. — دي المنع.",
+            "wrongCategory": {
+              "meaning": "التانية سؤال، والتالتة بتقول مكان."
+            },
+            "rule": "can't = مش مسموح / مش قادر."
+          },
+          "masteryTargets": [
+            "obj.w3.g1"
+          ],
+          "evidence": "recognition"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w3u3.c4",
+          "kicker": "موقف جديد",
+          "prompt": "صاحبك عايز يركن جانب بيتك ومش متأكد. اسأله بأدب إذا كان ينفع يركن هنا.",
+          "correctAnswers": [
+            "Can I park here"
+          ],
+          "acceptedVariants": [
+            "can i park here",
+            "Can I park here?",
+            "Can I park here"
+          ],
+          "hints": [
+            "نفس سؤال السماح، بس إنت اللي بتسأل دلوقتي."
+          ],
+          "errorCategories": [
+            "question-form"
+          ],
+          "feedback": {
+            "correct": "صح: Can I park here? — نفس المهارة في موقف جديد.",
+            "wrongCategory": {
+              "question-form": "السؤال بيبدأ بـ Can I."
+            },
+            "rule": "Can I + الفعل + here? للسؤال عن السماح."
+          },
+          "masteryTargets": [
+            "obj.w3.g1"
+          ],
+          "evidence": "production",
+          "transfer": true
+        }
+      ]
+    }
+  ]
+}
