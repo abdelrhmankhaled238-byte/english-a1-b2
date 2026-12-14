@@ -124,7 +124,11 @@ True of every lesson in this manifest until they are fixed, and not lesson defec
 6. **`reviewStatus: needs-human-review`** on every lesson file: no teacher has read the dialogue yet.
 7. **Deploy lag.** The service worker fetches code with `cache: 'reload'` and the shell is cache-busted per
    release (`?v=`), but a browser that visited in the previous few minutes can still show the older shell for
-   one load. A reload fixes it.
+   one load. A reload fixes it. This bit the verification session: the checkpoint frame fix
+   (`min-height: 340px` so a card with three options and a replay button is never cut off) was confirmed by
+   injecting the rule into the loaded page — frame 340 px, card 316 px, all three options visible — but not on
+   a fresh load of the delivered stylesheet. **First thing in the next stretch: load the page fresh and
+   confirm the checkpoint frame and the progress row look right, then delete this paragraph.**
 
 ---
 
