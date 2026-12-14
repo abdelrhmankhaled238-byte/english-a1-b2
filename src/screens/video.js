@@ -185,6 +185,19 @@ const WEEK_PROPS = {
 const UNIT_TONES = ['#0c6b60', '#8a5a2b', '#3a5f8a', '#7a4a6a', '#4f7a3a', '#9c4a3a', '#4a6a7a'];
 const TONE_FALLBACK = '#0c6b60';
 
+/* Where an object can stand in each place, worked out from that template's own furniture so nothing
+   is ever drawn behind a plant, a desk or a counter. Two slots per place, wall line first. */
+const PROP_SLOTS = {
+  classroom: [[6, 104], [336, 104]],   /* board ends at y104, desks start at y150, plant at 342/166 */
+  shop: [[8, 52], [210, 52]],          /* counter is the whole floor from y150, shelf starts at x268 */
+  office: [[188, 54], [150, 210]],     /* desk 30-180, window 246-358, plant 26-54 at y156-222 */
+  home: [[6, 108], [336, 108]],        /* wall panels end at y86, the table is centred from y150 */
+  street: [[10, 14], [334, 14]],       /* houses start at y64, so the sky is the only free wall */
+  hospital: [[196, 24], [340, 120]],   /* curtain from x226, bed 22-172 from y150, drip stand at 178 */
+  airport: [[186, 30], [200, 126]],    /* board 30-178, window 238-360, desk 0-140 from y146 */
+  restaurant: [[10, 118], [336, 118]]  /* menu board 116-202, lamps at y40-64, table from y166 */
+};
+
 /* The unit's stage dressing: accent + objects, derived from the unit id alone so it is the same on
    every load and needs no lesson file to change. */
 export function unitStage(unitId) {
@@ -532,11 +545,12 @@ function build(host, ctx, lesson, videoId) {
        people, so nothing the learner reads ever changes */
     bg.appendChild(svg('rect', { x: 0, y: 0, width: 390, height: 260, fill: stageUnit.tone, opacity: '0.05' }));
     bg.appendChild(svg('rect', { x: 0, y: 0, width: 390, height: 9, fill: stageUnit.tone, opacity: '0.9' }));
-    const propAt = [10, 334];
+    const propAt = PROP_SLOTS[scene.background] || PROP_SLOTS.home;
     stageUnit.props.forEach((name, i) => {
       const draw = PROPS[name];
       if (!draw) return;
-      const g2 = svg('g', { transform: `translate(${propAt[i] || 10} ${150})`, opacity: '0.95' });
+      const slot = propAt[i] || propAt[0];
+      const g2 = svg('g', { transform: `translate(${slot[0]} ${slot[1]})`, opacity: '0.95' });
       draw(g2);
       bg.appendChild(g2);
     });
