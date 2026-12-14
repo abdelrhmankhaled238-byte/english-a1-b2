@@ -6,6 +6,46 @@ runs.
 
 ---
 
+## Handover: where the speaking rollout starts — integrating agent, 14 Dec 2026
+
+For whoever takes the shared surfaces next. Read this before touching a lesson file.
+
+### Where it starts
+
+- The pilot is `content/videos/v-w1u4.json` only. Everything below it is untouched, so the rollout is
+  the other 65 lessons.
+- Start with the 20 remaining A1 lessons of weeks 1-3 (`v-w1u1`, `w1u2`, `w1u3`, `w1u5`, `w1u6`,
+  `w1u7`, then all of `w2u1-w2u7` and `w3u1-w3u7`): they are the ones he will actually reach first,
+  and they are the shortest, so a defect shows up cheaply. Then A2, B1, B2.
+- Per lesson the change is one field on a checkpoint beat, nothing else:
+  `"speak": { "model": "<the target sentence>", "voice": "f" | "m", "speaker": "<cast id>" }`.
+  `src/speech-practice.js` and its precache entry are already shipped; no code change is needed.
+
+### Which checkpoints get a spoken model
+
+- Only beats with `"evidence": "production"` — the ones he has to say himself. Never on `recognition`
+  (the «توقّع» predictions) or on a multiple-choice beat.
+- Two per lesson, at most: the first production checkpoint (the immediate check on the line just
+  taught) and the transfer checkpoint in the last scene. In the pilot that is `c2` and `c4`; `c3` was
+  deliberately left without one so the block does not nag him three times in a row.
+- `model` must be the sentence the checkpoint already asks for — `correctAnswers[0]`, not a new
+  sentence. `voice` and `speaker` must be the character he is speaking to in that scene, taken from the
+  lesson's own `cast` (f for Hana and Mona, m for Omar in the current cast).
+- Prefer a `model` that already exists as a spoken line in the same lesson, so its clip is on disk and
+  the model is heard in the lesson's own voice. If the target sentence is not a spoken line, the block
+  falls back to the device voice and the pilot's voice match is lost.
+
+### How to verify it, in order
+
+1. `node tools/check-videos.mjs` must exit 0. It does **not** yet check that `speak.model` has a clip —
+   worth adding before a 65-lesson rollout, as a missing clip only shows as a silent fallback.
+2. Play one lesson per week on the deployed build at 390x844: the block sits inside the checkpoint card,
+   the card stays 356/356, «سجّل صوتك» and «كمّل» are both visible, the sheet replaces the card copy
+   instead of stacking, and a refused microphone ends in the honest line while «كمّل» still works.
+3. Still unverified anywhere: a real recording (getUserMedia → MediaRecorder → playback of the blob).
+   The cloud browser refuses mic capture, so only his phone can confirm it. Do not write it as working
+   in this file until he has done it.
+
 ## Story continuity, third branches and checkpoint cleanup, weeks 1-6 — A1/A2 content agent, 14 Dec 2026
 
 ### Done, and tested where it runs
