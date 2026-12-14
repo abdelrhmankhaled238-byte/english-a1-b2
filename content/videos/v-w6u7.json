@@ -1,0 +1,446 @@
+{
+  "videoId": "v-w6u7",
+  "contentVersion": 1,
+  "reviewStatus": "needs-human-review",
+  "unitId": "w6u7",
+  "level": "A2",
+  "format": "conversation",
+  "formatLabel": "محادثة عن قرار",
+  "title": "السنة الجاية: هتفضل ولا لأ؟",
+  "canDo": "تحكي عن مدة شغلك، وتقول قرارك للسنة الجاية، وتفرّق will من going to",
+  "objectives": [
+    "obj.w6.g1",
+    "obj.w6.g2"
+  ],
+  "estimatedSeconds": 156,
+  "measuredSpokenSeconds": 21.1,
+  "captions": "en",
+  "cast": [
+    {
+      "id": "nadia",
+      "name": "Nadia",
+      "side": "left",
+      "voice": "f"
+    },
+    {
+      "id": "omar",
+      "name": "Omar",
+      "side": "right",
+      "voice": "m"
+    },
+    {
+      "id": "mona",
+      "name": "Mona",
+      "side": "left",
+      "voice": "f"
+    }
+  ],
+  "scenes": [
+    {
+      "sceneId": "s1",
+      "stage": 1,
+      "background": "office",
+      "alt": "مكتب، نادية قدام عمر على ترابيزة واحدة",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "نادية بتسأل عمر عن شغله: بقاله قد إيه، وهيفضل السنة الجاية ولا لأ. وعمر لسه متردد.",
+          "seconds": 4
+        },
+        {
+          "type": "text",
+          "ar": "بعد الدرس هتقدر تحكي عن مدة شغلك، وتقول قرارك للسنة الجاية، وتفرّق will من going to.",
+          "seconds": 5
+        }
+      ]
+    },
+    {
+      "sceneId": "s2",
+      "stage": 3,
+      "background": "office",
+      "alt": "عمر ونادية قاعدين على مكتب واحد",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "I have worked here for three years.",
+          "ar": "بشتغل هنا بقالي تلات سنين.",
+          "blind": true,
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "think",
+          "env": "00697559711599301103557620043003764344421100",
+          "envVoice": "m"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w6u7.c1",
+          "kicker": "توقّع",
+          "prompt": "قبل ما تسمع: عمر قال إنه بيشتغل هنا بقاله تلات سنين. نادية هتقول إيه عن نفسها؟",
+          "options": [
+            "I have lived here since 2020.",
+            "I paid by card.",
+            "This shirt is cheap."
+          ],
+          "correctAnswers": [
+            "I have lived here since 2020."
+          ],
+          "hints": [
+            "هي هتقول مدة إقامتها بالمضارع التام كمان."
+          ],
+          "errorCategories": [
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: I have lived here since 2020. — نفس الزمن، since + نقطة بداية.",
+            "wrongCategory": {
+              "meaning": "التاني عن دفع والتالت عن سعر. الاتنين مش كلام في مكتب."
+            },
+            "rule": "for + مدة، since + نقطة بداية، والاتنين مع المضارع التام."
+          },
+          "masteryTargets": [
+            "obj.w6.words7"
+          ],
+          "evidence": "recognition"
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "I have lived here since 2020.",
+          "ar": "أنا ساكنة هنا من 2020.",
+          "mood": "neutral",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "000000017996773599621118886311554000125517983156321589723553200000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "I will call you soon.",
+          "ar": "هكلمك قريب.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "think",
+          "env": "01898861159852331139664220",
+          "envVoice": "m"
+        },
+        {
+          "type": "branch",
+          "branchId": "v-w6u7.b1",
+          "kicker": "اختار",
+          "prompt": "نادية بتسألك هتفضل السنة الجاية ولا لأ. ترد بإيه؟",
+          "options": [
+            {
+              "label": "Maybe I will join the course.",
+              "goto": "s2b",
+              "why": "قولتلها خطتك، فسألتك عن الكورس اللي هتنضم له."
+            },
+            {
+              "label": "It will probably rain tomorrow.",
+              "goto": "s2a",
+              "why": "ردك عن الجو مش عن قرارك، ونادية سابت السؤال ومشيت."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "s2a",
+      "stage": 3,
+      "background": "office",
+      "alt": "نادية بتقفل اللابتوب وعمر بيبص من الشباك",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "ردك عن الجو مش عن قرارك. نادية سابت السؤال ومشيت، والقرار فضل مفتوح.",
+          "seconds": 4
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "It will probably rain tomorrow.",
+          "ar": "غالبًا هتمطر بكرة.",
+          "mood": "neutral",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "0000000188337401899197388734766741567765543200000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s2b",
+      "stage": 3,
+      "background": "office",
+      "alt": "عمر بيشرح خطته لنادية",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "قولتلها خطتك، فسألتك عن الكورس اللي هتنضم له، والقرار بقى واضح.",
+          "seconds": 4
+        }
+      ]
+    },
+    {
+      "sceneId": "s3",
+      "stage": 4,
+      "background": "office",
+      "alt": "عمر ونادية بيتكلموا عن الخطط",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "I have lived here for ten years.",
+          "ar": "أنا ساكن هنا من عشر سنين.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "think",
+          "env": "018875762469842111456610361014964555676421000",
+          "envVoice": "m"
+        },
+        {
+          "type": "text",
+          "ar": "for + مدة، since + نقطة: for ten years / since 2020. والزمن مضارع تام.",
+          "seconds": 7
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "We will travel next year.",
+          "ar": "هنعمل رحلة السنة الجاية.",
+          "mood": "smile",
+          "gesture": "open",
+          "listenGesture": "smile",
+          "env": "00000003894981389739998811012777653100000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "text",
+          "ar": "will = قرار في اللحظة أو توقع. going to = خطة اتقررت قبل كده.",
+          "seconds": 7
+        },
+        {
+          "type": "slow",
+          "note": "اسمع will travel — قرار، مش خطة قديمة"
+        }
+      ]
+    },
+    {
+      "sceneId": "s4",
+      "stage": 5,
+      "background": "office",
+      "alt": "وقفة أسئلة على اللي سمعناه",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w6u7.c2",
+          "kicker": "دورك",
+          "prompt": "اكتب بالإنجليزي: «بشتغل هنا بقالي تلات سنين».",
+          "correctAnswers": [
+            "I have worked here for three years"
+          ],
+          "acceptedVariants": [
+            "i have worked here for three years.",
+            "I have worked here for three years."
+          ],
+          "hints": [
+            "have + worked، و for + المدة."
+          ],
+          "errorCategories": [
+            "meaning",
+            "spelling",
+            "word-order"
+          ],
+          "feedback": {
+            "correct": "صح: I have worked here for three years. — have worked for.",
+            "wrongCategory": {
+              "meaning": "لسه شغال، فمضارع تام مش ماضي.",
+              "spelling": "work → worked (بس زوّد ed).",
+              "word-order": "I + have worked + here + for three years."
+            },
+            "rule": "have / has + التصريف التالت، و for + مدة."
+          },
+          "masteryTargets": [
+            "obj.w6.g1"
+          ],
+          "evidence": "production"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w6u7.c3",
+          "kicker": "دورك",
+          "prompt": "اكتب بالإنجليزي: «هنعمل رحلة السنة الجاية».",
+          "correctAnswers": [
+            "We will travel next year"
+          ],
+          "acceptedVariants": [
+            "we will travel next year.",
+            "We will travel next year.",
+            "We'll travel next year"
+          ],
+          "hints": [
+            "we + will + الفعل زي ما هو."
+          ],
+          "errorCategories": [
+            "meaning",
+            "spelling",
+            "word-order"
+          ],
+          "feedback": {
+            "correct": "صح: We will travel next year. — will + travel.",
+            "wrongCategory": {
+              "meaning": "قرار للمستقبل، فمحتاج will.",
+              "spelling": "بعد will الفعل بيفضل زي ما هو: travel.",
+              "word-order": "We + will + travel + next year."
+            },
+            "rule": "will + فعل أساسي = قرار أو توقع."
+          },
+          "masteryTargets": [
+            "obj.w6.g2"
+          ],
+          "evidence": "production"
+        }
+      ]
+    },
+    {
+      "sceneId": "s5",
+      "stage": 6,
+      "background": "home",
+      "alt": "منى وعمر في البيت بيتكلموا عن السفر والهدف",
+      "cast": [
+        "mona",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "mona",
+          "en": "My goal is to speak English fluently.",
+          "ar": "هدفي إني أتكلم إنجليزي بطلاقة.",
+          "mood": "smile",
+          "gesture": "open",
+          "listenGesture": "smile",
+          "env": "000000007999526999866520132001652010489834521100576333332210000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "I hope to travel next year.",
+          "ar": "أتمنى أسافر السنة الجاية.",
+          "mood": "smile",
+          "gesture": "raise",
+          "listenGesture": "smile",
+          "env": "0288459710142116871346851102465310",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "mona",
+          "en": "Have you ever been to Italy?",
+          "ar": "روحت إيطاليا قبل كده؟",
+          "mood": "neutral",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "0000000048556679849737768513434535456410000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "I have never seen snow.",
+          "ar": "عمري ما شفت تلج.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "think",
+          "env": "017976842599386211666511348875311",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "mona",
+          "en": "I am going to study English every day.",
+          "ar": "هدرس إنجليزي كل يوم.",
+          "mood": "neutral",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "0000000266688356732300157434321379835531112551343155443210000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s6",
+      "stage": 7,
+      "background": "home",
+      "alt": "سؤال في موقف جديد عن خطة اتقررت",
+      "cast": [
+        "mona",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w6u7.c4",
+          "kicker": "موقف جديد",
+          "prompt": "صاحبك قرر يدرس إنجليزي كل يوم. اكتب جملة تقول إنه هيدرس إنجليزي كل يوم (going to).",
+          "correctAnswers": [
+            "He is going to study English every day"
+          ],
+          "acceptedVariants": [
+            "He's going to study English every day",
+            "he is going to study english every day.",
+            "He is going to study English every day."
+          ],
+          "hints": [
+            "he + is going to + الفعل."
+          ],
+          "errorCategories": [
+            "agreement",
+            "meaning",
+            "word-order"
+          ],
+          "feedback": {
+            "correct": "صح: He is going to study English every day. — خطة اتقررت.",
+            "wrongCategory": {
+              "agreement": "he معاها is، مش are.",
+              "meaning": "خطة اتقررت، فبتتقال بـ going to.",
+              "word-order": "He + is going to + study + English every day."
+            },
+            "rule": "he / she / it + is going to + فعل = خطة."
+          },
+          "masteryTargets": [
+            "obj.w6.g2"
+          ],
+          "evidence": "production",
+          "transfer": true
+        }
+      ]
+    }
+  ]
+}

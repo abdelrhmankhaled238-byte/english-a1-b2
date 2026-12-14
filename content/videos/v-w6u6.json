@@ -1,0 +1,447 @@
+{
+  "videoId": "v-w6u6",
+  "contentVersion": 1,
+  "reviewStatus": "needs-human-review",
+  "unitId": "w6u6",
+  "level": "A2",
+  "format": "conversation",
+  "formatLabel": "محادثة أخبار",
+  "title": "الأخبار: لسه واصل ولا لسه؟",
+  "canDo": "تسأل حد عمل حاجة ولا لأ، وتقول لسه حالاً أو ولا مرة",
+  "objectives": [
+    "obj.w6.g1",
+    "obj.w6.g2"
+  ],
+  "estimatedSeconds": 156,
+  "measuredSpokenSeconds": 21.3,
+  "captions": "en",
+  "cast": [
+    {
+      "id": "hana",
+      "name": "Hana",
+      "side": "left",
+      "voice": "f"
+    },
+    {
+      "id": "omar",
+      "name": "Omar",
+      "side": "right",
+      "voice": "m"
+    },
+    {
+      "id": "mona",
+      "name": "Mona",
+      "side": "left",
+      "voice": "f"
+    }
+  ],
+  "scenes": [
+    {
+      "sceneId": "s1",
+      "stage": 1,
+      "background": "home",
+      "alt": "كافيه، هانا قاعد وعمر داخل بشنطة سفر",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "عمر لسه راجع من السفر وواصل الكافيه، وهانا بتسأله أسئلة سريعة: أكل، سافر فين، وعمل إيه.",
+          "seconds": 4
+        },
+        {
+          "type": "text",
+          "ar": "بعد الدرس هتقدر تسأل حد عمل حاجة ولا لأ، وتقول لسه حالاً أو ولا مرة، وتفرّق for من since.",
+          "seconds": 5
+        }
+      ]
+    },
+    {
+      "sceneId": "s2",
+      "stage": 3,
+      "background": "home",
+      "alt": "هانا بتسأل وعمر بيحط الشنطة",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "Have you eaten yet?",
+          "ar": "أكلت لسه؟",
+          "blind": true,
+          "mood": "smile",
+          "gesture": "open",
+          "listenGesture": "smile",
+          "env": "00000001883665546996467201000000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w6u6.c1",
+          "kicker": "توقّع",
+          "prompt": "قبل ما تسمع: هانا سألت عمر إذا كان أكل. عمر لسه واصل من السفر. هيرد بإيه؟",
+          "options": [
+            "I have just arrived.",
+            "I paid by card.",
+            "This shirt is cheap."
+          ],
+          "correctAnswers": [
+            "I have just arrived."
+          ],
+          "hints": [
+            "لسه واصل معناها لسه مأكلش."
+          ],
+          "errorCategories": [
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: I have just arrived. — لسه واصل، فأكل لأ.",
+            "wrongCategory": {
+              "meaning": "التاني عن دفع والتالت عن سعر. الاتنين مش رد على سؤال أكل."
+            },
+            "rule": "just = حالاً، و yet في السؤال والنفي."
+          },
+          "masteryTargets": [
+            "obj.w6.words6"
+          ],
+          "evidence": "recognition"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "I have just arrived.",
+          "ar": "أنا لسه واصل.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "think",
+          "env": "029965992217411687999963100",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "Have you ever been to Italy?",
+          "ar": "روحت إيطاليا قبل كده؟",
+          "mood": "smile",
+          "gesture": "open",
+          "listenGesture": "smile",
+          "env": "0000000048556679849737768513434535456410000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "I have lived here since 2020.",
+          "ar": "أنا ساكن هنا من 2020.",
+          "mood": "neutral",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "0078883469511126896113554100145420998641234212983321",
+          "envVoice": "m"
+        },
+        {
+          "type": "branch",
+          "branchId": "v-w6u6.b1",
+          "kicker": "اختار",
+          "prompt": "هانا بتسألك عن إيطاليا. ترد بإيه؟",
+          "options": [
+            {
+              "label": "I have never seen snow.",
+              "goto": "s2b",
+              "why": "قولتلها حاجة جديدة عنك، فالحكاية كملت وسألتك تاني."
+            },
+            {
+              "label": "I have lived here since 2020.",
+              "goto": "s2a",
+              "why": "جاوبت عن سكنك مش عن السفر، وهانا سابت السؤال."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "s2a",
+      "stage": 3,
+      "background": "home",
+      "alt": "هانا بتبص على موبايلها وعمر ساكت",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "جاوبت عن سكنك بدل السفر، وهانا سابت السؤال وبدأت تحكي عن نفسها.",
+          "seconds": 4
+        },
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "I have lived here since 2020.",
+          "ar": "أنا ساكنة هنا من 2020.",
+          "mood": "neutral",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "000000017996773599621118886311554000125517983156321589723553200000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s2b",
+      "stage": 3,
+      "background": "home",
+      "alt": "عمر بيحكي لهانا عن الثلج",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "قولتلها حاجة جديدة عنك، فالحكاية كملت وسألتك عن السفر تاني.",
+          "seconds": 4
+        }
+      ]
+    },
+    {
+      "sceneId": "s3",
+      "stage": 4,
+      "background": "home",
+      "alt": "هانا وعمر قاعدين بيتكلموا",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "I have lived here for ten years.",
+          "ar": "أنا ساكن هنا من عشر سنين.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "think",
+          "env": "018875762469842111456610361014964555676421000",
+          "envVoice": "m"
+        },
+        {
+          "type": "text",
+          "ar": "for + مدة (for ten years)، since + نقطة بداية (since 2020). الاتنين مع المضارع التام.",
+          "seconds": 7
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "Have you ever been to Alexandria?",
+          "ar": "روحت إسكندرية قبل كده؟",
+          "mood": "smile",
+          "gesture": "open",
+          "listenGesture": "smile",
+          "env": "002864659915516955523301677696211787641568841",
+          "envVoice": "m"
+        },
+        {
+          "type": "text",
+          "ar": "ever في السؤال، never في النفي: Have you ever…? / I have never…",
+          "seconds": 7
+        },
+        {
+          "type": "slow",
+          "note": "اسمع since 2020 — نقطة بداية، مش مدة"
+        }
+      ]
+    },
+    {
+      "sceneId": "s4",
+      "stage": 5,
+      "background": "home",
+      "alt": "وقفة أسئلة على اللي سمعناه",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w6u6.c2",
+          "kicker": "دورك",
+          "prompt": "اكتب بالإنجليزي: «أنا لسه واصل».",
+          "correctAnswers": [
+            "I have just arrived"
+          ],
+          "acceptedVariants": [
+            "i have just arrived.",
+            "I have just arrived.",
+            "I've just arrived"
+          ],
+          "hints": [
+            "have + just + التصريف التالت: arrived."
+          ],
+          "errorCategories": [
+            "meaning",
+            "spelling",
+            "word-order"
+          ],
+          "feedback": {
+            "correct": "صح: I have just arrived. — just بين have والفعل.",
+            "wrongCategory": {
+              "meaning": "لسه حالاً، فمضارع تام مع just.",
+              "spelling": "arrive → arrived (الـ e بتتشال).",
+              "word-order": "I + have + just + arrived."
+            },
+            "rule": "have + just + التصريف التالت = لسه حصل حالاً."
+          },
+          "masteryTargets": [
+            "obj.w6.g1"
+          ],
+          "evidence": "production"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w6u6.c3",
+          "kicker": "دورك",
+          "prompt": "اكتب بالإنجليزي: «غالبًا هتمطر بكرة».",
+          "correctAnswers": [
+            "It will probably rain tomorrow"
+          ],
+          "acceptedVariants": [
+            "it will probably rain tomorrow.",
+            "It will probably rain tomorrow.",
+            "It'll probably rain tomorrow"
+          ],
+          "hints": [
+            "will + probably + الفعل."
+          ],
+          "errorCategories": [
+            "meaning",
+            "spelling",
+            "word-order"
+          ],
+          "feedback": {
+            "correct": "صح: It will probably rain tomorrow. — will + probably + rain.",
+            "wrongCategory": {
+              "meaning": "توقع للمستقبل، فمحتاج will.",
+              "spelling": "بعد will الفعل بيفضل زي ما هو: rain.",
+              "word-order": "It + will + probably + rain + tomorrow."
+            },
+            "rule": "will + probably + فعل = توقع."
+          },
+          "masteryTargets": [
+            "obj.w6.g2"
+          ],
+          "evidence": "production"
+        }
+      ]
+    },
+    {
+      "sceneId": "s5",
+      "stage": 6,
+      "background": "office",
+      "alt": "منى وعمر في المكتب بيتكلموا عن الدراسة",
+      "cast": [
+        "mona",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "mona",
+          "en": "I have decided to study abroad.",
+          "ar": "قررت أدرس برة.",
+          "mood": "smile",
+          "gesture": "open",
+          "listenGesture": "smile",
+          "env": "000000018875562144006764751132001894776314687798632100000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "My English has improved a lot.",
+          "ar": "إنجليزيتي اتحسنت كتير.",
+          "mood": "smile",
+          "gesture": "raise",
+          "listenGesture": "smile",
+          "env": "016995477679731589512344311975379774499872000",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "mona",
+          "en": "I am going to study English every day.",
+          "ar": "هدرس إنجليزي كل يوم.",
+          "mood": "neutral",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "0000000266688356732300157434321379835531112551343155443210000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "It will probably rain tomorrow.",
+          "ar": "غالبًا هتمطر بكرة.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "think",
+          "env": "01966951119993761565418876562134698764311",
+          "envVoice": "m"
+        }
+      ]
+    },
+    {
+      "sceneId": "s6",
+      "stage": 7,
+      "background": "office",
+      "alt": "سؤال في موقف جديد عن حد لسه واصل",
+      "cast": [
+        "mona",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w6u6.c4",
+          "kicker": "موقف جديد",
+          "prompt": "صاحبك لسه راجع من السفر حالاً. اكتب جملة تقول إنه لسه واصل.",
+          "correctAnswers": [
+            "He has just arrived"
+          ],
+          "acceptedVariants": [
+            "He's just arrived",
+            "he has just arrived.",
+            "He has just arrived."
+          ],
+          "hints": [
+            "he + has + just + arrived."
+          ],
+          "errorCategories": [
+            "agreement",
+            "meaning",
+            "word-order"
+          ],
+          "feedback": {
+            "correct": "صح: He has just arrived. — has + just + arrived.",
+            "wrongCategory": {
+              "agreement": "he معاها has، مش have.",
+              "meaning": "لسه حالاً، فمضارع تام مع just.",
+              "word-order": "He + has + just + arrived."
+            },
+            "rule": "he / she / it + has + just + التصريف التالت."
+          },
+          "masteryTargets": [
+            "obj.w6.g1"
+          ],
+          "evidence": "production",
+          "transfer": true
+        }
+      ]
+    }
+  ]
+}

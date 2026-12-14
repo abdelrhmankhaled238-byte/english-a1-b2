@@ -1,0 +1,446 @@
+{
+  "videoId": "v-w6u1",
+  "contentVersion": 1,
+  "reviewStatus": "needs-human-review",
+  "unitId": "w6u1",
+  "level": "A2",
+  "format": "conversation",
+  "formatLabel": "محادثة في الشغل",
+  "title": "أول يوم في شركة جديدة",
+  "canDo": "تسأل عن الخبرة، وتقول حاجة بدأت في الماضي ولسه مستمرة، وتتكلم عن خططك",
+  "objectives": [
+    "obj.w6.g1",
+    "obj.w6.g2"
+  ],
+  "estimatedSeconds": 156,
+  "measuredSpokenSeconds": 21,
+  "captions": "en",
+  "cast": [
+    {
+      "id": "hana",
+      "name": "Hana",
+      "side": "left",
+      "voice": "f"
+    },
+    {
+      "id": "omar",
+      "name": "Omar",
+      "side": "right",
+      "voice": "m"
+    },
+    {
+      "id": "mona",
+      "name": "Mona",
+      "side": "left",
+      "voice": "f"
+    }
+  ],
+  "scenes": [
+    {
+      "sceneId": "s1",
+      "stage": 1,
+      "background": "office",
+      "alt": "مكتب فيه مكاتب وشباك، هانا واقفة وعمر داخل بشنطة",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "عمر أول يوم في شركة جديدة. هانا زميلته، وهو لسه مش عارف المدير ولا الاجتماعات إمتى.",
+          "seconds": 4
+        },
+        {
+          "type": "text",
+          "ar": "بعد الدرس هتقدر تسأل عن الخبرة، وتقول حاجة بدأت في الماضي ولسه مستمرة، وتتكلم عن خططك.",
+          "seconds": 5
+        }
+      ]
+    },
+    {
+      "sceneId": "s2",
+      "stage": 3,
+      "background": "office",
+      "alt": "هانا بتسلّم على عمر في المكتب",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "Have you ever been to Alexandria?",
+          "ar": "روحت إسكندرية قبل كده؟",
+          "blind": true,
+          "mood": "smile",
+          "gesture": "open",
+          "listenGesture": "smile",
+          "env": "00000000493456796583688961454567655312655525566410000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "I have lived here for ten years.",
+          "ar": "أنا ساكن هنا من عشر سنين.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "think",
+          "env": "018875762469842111456610361014964555676421000",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "We have a meeting at ten.",
+          "ar": "عندنا اجتماع الساعة عشرة.",
+          "mood": "neutral",
+          "gesture": "point",
+          "listenGesture": "think",
+          "env": "00000000698589599988598552011587555200000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w6u1.c1",
+          "kicker": "توقّع",
+          "prompt": "قبل ما تسمع: هانا قالت إن الاجتماع الساعة عشرة، وعمر بيسأل عن المدير. هتقول إيه؟",
+          "options": [
+            "The manager is in a meeting.",
+            "I paid by card.",
+            "This shirt is cheap."
+          ],
+          "correctAnswers": [
+            "The manager is in a meeting."
+          ],
+          "hints": [
+            "الاجتماع عشرة يعني المدير مشغول دلوقتي."
+          ],
+          "errorCategories": [
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: The manager is in a meeting. — سبب إنه مش موجود دلوقتي.",
+            "wrongCategory": {
+              "meaning": "التاني عن دفع والتالت عن سعر. الاتنين مش كلام في مكتب."
+            },
+            "rule": "في الشغل: الاجتماعات بتشرح مين مشغول."
+          },
+          "masteryTargets": [
+            "obj.w6.words1"
+          ],
+          "evidence": "recognition"
+        },
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "The manager is in a meeting.",
+          "ar": "المدير في اجتماع.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "think",
+          "env": "000000013699979869825787337776769977554310000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "branch",
+          "branchId": "v-w6u1.b1",
+          "kicker": "اختار",
+          "prompt": "المدير مشغول، والاجتماع عشرة. تعمل إيه في الساعة اللي فاضلة؟",
+          "options": [
+            {
+              "label": "I will read the report first.",
+              "goto": "s2b",
+              "why": "قرأت التقرير قبل الاجتماع، فدخلت فاهم والمدير لاحظ."
+            },
+            {
+              "label": "He is looking for a new job.",
+              "goto": "s2a",
+              "why": "كلام عن وظيفة تانية في أول يوم؟ الكلام وصل للمدير قبل ما تبدأ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "s2a",
+      "stage": 3,
+      "background": "office",
+      "alt": "هانا بتبص لعمر باستغراب",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "هانا فهمت إنك بتدور على شغل تاني من أول يوم. الكلام وصل للمدير قبل ما تبدأ.",
+          "seconds": 4
+        },
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "He is looking for a new job.",
+          "ar": "هو بيدور على شغل جديد.",
+          "mood": "surprise",
+          "gesture": "point",
+          "listenGesture": "surprise",
+          "env": "0000000036841454125951255543344553247787632110000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s2b",
+      "stage": 3,
+      "background": "office",
+      "alt": "عمر قاعد بيقرا تقرير قبل الاجتماع",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "قرأت التقرير قبل الاجتماع، فدخلت فاهم، والمدير لاحظ الفرق.",
+          "seconds": 4
+        }
+      ]
+    },
+    {
+      "sceneId": "s3",
+      "stage": 4,
+      "background": "office",
+      "alt": "عمر وهانا قاعدين بيتكلموا عن الخبرة",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "My colleague helped me with the report.",
+          "ar": "زميلي ساعدني في التقرير.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "think",
+          "env": "016984169975722698111243442363661027752000",
+          "envVoice": "m"
+        },
+        {
+          "type": "text",
+          "ar": "الماضي البسيط لوقت محدد خلص: helped me yesterday. المضارع التام لحاجة بدأت ولسه: I have worked here.",
+          "seconds": 7
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "I have worked here for three years.",
+          "ar": "بشتغل هنا بقالي تلات سنين.",
+          "mood": "neutral",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "00697559711599301103557620043003764344421100",
+          "envVoice": "m"
+        },
+        {
+          "type": "text",
+          "ar": "have / has + التصريف التالت: I have worked / she has lived. و for + مدة، since + نقطة بداية.",
+          "seconds": 7
+        },
+        {
+          "type": "slow",
+          "note": "اسمع have worked — الحاجة بدأت ولسه مستمرة"
+        }
+      ]
+    },
+    {
+      "sceneId": "s4",
+      "stage": 5,
+      "background": "office",
+      "alt": "وقفة أسئلة على اللي سمعناه",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w6u1.c2",
+          "kicker": "دورك",
+          "prompt": "اكتب بالإنجليزي: «أنا ساكن هنا من عشر سنين».",
+          "correctAnswers": [
+            "I have lived here for ten years"
+          ],
+          "acceptedVariants": [
+            "i have lived here for ten years.",
+            "I have lived here for ten years."
+          ],
+          "hints": [
+            "have + lived، و for + المدة."
+          ],
+          "errorCategories": [
+            "meaning",
+            "spelling",
+            "word-order"
+          ],
+          "feedback": {
+            "correct": "صح: I have lived here for ten years. — have lived = بدأت ولسه.",
+            "wrongCategory": {
+              "meaning": "الحاجة لسه مستمرة، فمحتاج المضارع التام مش الماضي.",
+              "spelling": "live → lived، والـ e بتتشال قبل ed.",
+              "word-order": "I + have lived + here + for ten years."
+            },
+            "rule": "have / has + التصريف التالت، و for + مدة."
+          },
+          "masteryTargets": [
+            "obj.w6.g1"
+          ],
+          "evidence": "production"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w6u1.c3",
+          "kicker": "دورك",
+          "prompt": "اكتب بالإنجليزي: «هبدأ أدرس إنجليزي كل يوم».",
+          "correctAnswers": [
+            "I am going to study English every day"
+          ],
+          "acceptedVariants": [
+            "I'm going to study English every day",
+            "i am going to study english every day.",
+            "I am going to study English every day."
+          ],
+          "hints": [
+            "going to + الفعل للخطة اللي اتقررت."
+          ],
+          "errorCategories": [
+            "meaning",
+            "spelling",
+            "word-order"
+          ],
+          "feedback": {
+            "correct": "صح: I am going to study English every day. — خطة اتقررت.",
+            "wrongCategory": {
+              "meaning": "دي خطة للمستقبل، فمحتاج going to.",
+              "spelling": "study → study (بعد to الفعل مصدر، من غير ing).",
+              "word-order": "I + am going to + study + English every day."
+            },
+            "rule": "going to + فعل = خطة اتقررت قبل كده."
+          },
+          "masteryTargets": [
+            "obj.w6.g2"
+          ],
+          "evidence": "production"
+        }
+      ]
+    },
+    {
+      "sceneId": "s5",
+      "stage": 6,
+      "background": "home",
+      "alt": "منى وعمر في البيت بيتكلموا عن الشغل",
+      "cast": [
+        "mona",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "mona",
+          "en": "He has five years of experience.",
+          "ar": "عنده خمس سنين خبرة.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "think",
+          "env": "000000006953674000366665377761324211035566544430000000000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "She works for a big company.",
+          "ar": "هي بتشتغل في شركة كبيرة.",
+          "mood": "neutral",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "0012566499831111047874147921017741332111",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "The salary is good but the hours are long.",
+          "ar": "المرتب حلو بس الساعات طويلة.",
+          "mood": "concern",
+          "gesture": "raise",
+          "listenGesture": "concern",
+          "env": "00551019986766665105951341678899863377646888753210",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "mona",
+          "en": "I will call you soon.",
+          "ar": "هكلمك قريب.",
+          "mood": "smile",
+          "gesture": "open",
+          "listenGesture": "smile",
+          "env": "000000017756761399755200454433210000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s6",
+      "stage": 7,
+      "background": "home",
+      "alt": "سؤال في موقف جديد عن حد بيدور على شغل",
+      "cast": [
+        "mona",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w6u1.c4",
+          "kicker": "موقف جديد",
+          "prompt": "صاحبك ساب شغله ولسه بيدور على شغل جديد دلوقتي. اكتب جملة تقول إنه بيدور على شغل جديد (مضارع مستمر).",
+          "correctAnswers": [
+            "He is looking for a new job"
+          ],
+          "acceptedVariants": [
+            "He's looking for a new job",
+            "he is looking for a new job.",
+            "He is looking for a new job."
+          ],
+          "hints": [
+            "he معاها is، و look بياخد ing."
+          ],
+          "errorCategories": [
+            "agreement",
+            "spelling",
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: He is looking for a new job. — is + looking = لسه بيدور.",
+            "wrongCategory": {
+              "agreement": "he معاها is، مش are.",
+              "spelling": "look → looking (بس زوّد ing).",
+              "meaning": "عشان تبان لسه بيدور، لازم is + فعل + ing."
+            },
+            "rule": "he / she / it + is + فعل + ing = حاجة لسه بتحصل."
+          },
+          "masteryTargets": [
+            "obj.w6.g2"
+          ],
+          "evidence": "production",
+          "transfer": true
+        }
+      ]
+    }
+  ]
+}

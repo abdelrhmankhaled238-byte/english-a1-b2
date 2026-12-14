@@ -1,0 +1,446 @@
+{
+  "videoId": "v-w6u3",
+  "contentVersion": 1,
+  "reviewStatus": "needs-human-review",
+  "unitId": "w6u3",
+  "level": "A2",
+  "format": "conversation",
+  "formatLabel": "محادثة عن الامتحان",
+  "title": "الكورس والامتحان",
+  "canDo": "تحكي عن كورس وامتحان، وتشجّع حد خايف، وتتكلم عن اللي جاي",
+  "objectives": [
+    "obj.w6.g1",
+    "obj.w6.g2"
+  ],
+  "estimatedSeconds": 156,
+  "measuredSpokenSeconds": 21.4,
+  "captions": "en",
+  "cast": [
+    {
+      "id": "hana",
+      "name": "Hana",
+      "side": "left",
+      "voice": "f"
+    },
+    {
+      "id": "omar",
+      "name": "Omar",
+      "side": "right",
+      "voice": "m"
+    },
+    {
+      "id": "nadia",
+      "name": "Nadia",
+      "side": "left",
+      "voice": "f"
+    }
+  ],
+  "scenes": [
+    {
+      "sceneId": "s1",
+      "stage": 1,
+      "background": "classroom",
+      "alt": "فصل فيه سبورة، هانا قدام كتب وعمر قاعد جانبها",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "هانا بتاخد كورس إنجليزي وامتحانها قرب، وخايفة. عمر بيحاول يساعدها.",
+          "seconds": 4
+        },
+        {
+          "type": "text",
+          "ar": "بعد الدرس هتقدر تحكي عن كورس وامتحان، وتشجّع حد خايف، وتتكلم عن اللي جاي.",
+          "seconds": 5
+        }
+      ]
+    },
+    {
+      "sceneId": "s2",
+      "stage": 3,
+      "background": "classroom",
+      "alt": "هانا بتقرا في كتاب وعمر بيسمع",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "I am taking an English course.",
+          "ar": "أنا باخد كورس إنجليزي.",
+          "blind": true,
+          "mood": "neutral",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "0000000167789712551189756699356321013899531000000000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w6u3.c1",
+          "kicker": "توقّع",
+          "prompt": "قبل ما تسمع: هانا بتاخد كورس إنجليزي وامتحانها قرب. هتقول إيه عن الامتحان؟",
+          "options": [
+            "The exam starts at nine.",
+            "I paid by card.",
+            "This shirt is cheap."
+          ],
+          "correctAnswers": [
+            "The exam starts at nine."
+          ],
+          "hints": [
+            "أول حاجة بتتقال عن الامتحان هي الميعاد."
+          ],
+          "errorCategories": [
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: The exam starts at nine. — الميعاد هو أهم معلومة.",
+            "wrongCategory": {
+              "meaning": "التاني عن دفع والتالت عن سعر. الاتنين مش كلام عن امتحان."
+            },
+            "rule": "الامتحان: الميعاد الأول، بعدين الاستعداد."
+          },
+          "masteryTargets": [
+            "obj.w6.words3"
+          ],
+          "evidence": "recognition"
+        },
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "The exam starts at nine.",
+          "ar": "الامتحان يبدأ الساعة تسعة.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "think",
+          "env": "000000014999316997551018840351567775544200000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "I hope I pass the exam.",
+          "ar": "أتمنى أنجح في الامتحان.",
+          "mood": "smile",
+          "gesture": "open",
+          "listenGesture": "smile",
+          "env": "017753999612575201278761000245775211677543110",
+          "envVoice": "m"
+        },
+        {
+          "type": "branch",
+          "branchId": "v-w6u3.b1",
+          "kicker": "اختار",
+          "prompt": "هانا خايفة من الامتحان. تقولها إيه؟",
+          "options": [
+            {
+              "label": "You need more practice.",
+              "goto": "s2b",
+              "why": "قولتلها محتاجة تدريب، فبدأت تحل معاك من بكرة."
+            },
+            {
+              "label": "He failed the driving test.",
+              "goto": "s2a",
+              "why": "افتكرتها بامتحان سواقة فاشل، فخافت أكتر بدل ما تتشجع."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "s2a",
+      "stage": 3,
+      "background": "classroom",
+      "alt": "هانا بتحط الكتاب على المكتب وبتتنهد",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "افتكرتها بحكاية فشل، فخافت أكتر. الخوف مش نصيحة.",
+          "seconds": 4
+        },
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "He failed the driving test.",
+          "ar": "هو رسب في امتحان السواقة.",
+          "mood": "concern",
+          "gesture": "think",
+          "listenGesture": "concern",
+          "env": "00000001993026788526313555753655311477652000010000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s2b",
+      "stage": 3,
+      "background": "classroom",
+      "alt": "هانا وعمر بيحلوا أسئلة مع بعض",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "قولتلها محتاجة تدريب، فبدأت تحل معاك من بكرة.",
+          "seconds": 4
+        }
+      ]
+    },
+    {
+      "sceneId": "s3",
+      "stage": 4,
+      "background": "classroom",
+      "alt": "عمر وهانا بيتكلموا عن المعلمة",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "She teaches maths at a school.",
+          "ar": "هي بتدرّس رياضة في مدرسة.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "think",
+          "env": "001357312898125512799841001046664111059775310",
+          "envVoice": "m"
+        },
+        {
+          "type": "text",
+          "ar": "الروتين = مضارع بسيط: she teaches. والنتيجة اللي ظهرت = مضارع تام: has improved.",
+          "seconds": 7
+        },
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "My English has improved a lot.",
+          "ar": "إنجليزيتي اتحسنت كتير.",
+          "mood": "smile",
+          "gesture": "open",
+          "listenGesture": "smile",
+          "env": "0000000189974696756751135525552128984227558996530100000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "text",
+          "ar": "has + التصريف التالت مع she / he / it: she has improved. النتيجة باينة دلوقتي.",
+          "seconds": 7
+        },
+        {
+          "type": "slow",
+          "note": "اسمع has improved — النتيجة ظاهرة دلوقتي"
+        }
+      ]
+    },
+    {
+      "sceneId": "s4",
+      "stage": 5,
+      "background": "classroom",
+      "alt": "وقفة أسئلة على اللي سمعناه",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w6u3.c2",
+          "kicker": "دورك",
+          "prompt": "اكتب بالإنجليزي: «إنجليزيتي اتحسنت كتير».",
+          "correctAnswers": [
+            "My English has improved a lot"
+          ],
+          "acceptedVariants": [
+            "my english has improved a lot.",
+            "My English has improved a lot."
+          ],
+          "hints": [
+            "has + improved، والنتيجة باينة دلوقتي."
+          ],
+          "errorCategories": [
+            "agreement",
+            "meaning",
+            "spelling"
+          ],
+          "feedback": {
+            "correct": "صح: My English has improved a lot. — has improved.",
+            "wrongCategory": {
+              "agreement": "English مفرد، فبتاخد has مش have.",
+              "meaning": "النتيجة ظهرت دلوقتي، فمضارع تام مش ماضي.",
+              "spelling": "improve → improved (الـ e بتتشال)."
+            },
+            "rule": "he / she / it + has + التصريف التالت."
+          },
+          "masteryTargets": [
+            "obj.w6.g1"
+          ],
+          "evidence": "production"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w6u3.c3",
+          "kicker": "دورك",
+          "prompt": "اكتب بالإنجليزي: «هنعمل رحلة السنة الجاية».",
+          "correctAnswers": [
+            "We will travel next year"
+          ],
+          "acceptedVariants": [
+            "we will travel next year.",
+            "We will travel next year.",
+            "We'll travel next year"
+          ],
+          "hints": [
+            "will + الفعل زي ما هو، و next year في الآخر."
+          ],
+          "errorCategories": [
+            "meaning",
+            "spelling",
+            "word-order"
+          ],
+          "feedback": {
+            "correct": "صح: We will travel next year. — will + travel.",
+            "wrongCategory": {
+              "meaning": "قرار للمستقبل، فمحتاج will.",
+              "spelling": "بعد will الفعل بيفضل زي ما هو: travel.",
+              "word-order": "We + will + travel + next year."
+            },
+            "rule": "will + فعل أساسي = قرار أو توقع للمستقبل."
+          },
+          "masteryTargets": [
+            "obj.w6.g2"
+          ],
+          "evidence": "production"
+        }
+      ]
+    },
+    {
+      "sceneId": "s5",
+      "stage": 6,
+      "background": "office",
+      "alt": "نادية وعمر في المكتب بيتكلموا عن كورسات ولغات",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "I want to learn a new language.",
+          "ar": "عايزة أتعلم لغة جديدة.",
+          "mood": "smile",
+          "gesture": "open",
+          "listenGesture": "smile",
+          "env": "00000001997796211766767777788556665155421221000000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "I have lived here for ten years.",
+          "ar": "أنا ساكن هنا من عشر سنين.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "think",
+          "env": "018875762469842111456610361014964555676421000",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "It will probably rain tomorrow.",
+          "ar": "غالبًا هتمطر بكرة.",
+          "mood": "neutral",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "0000000188337401899197388734766741567765543200000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "We will travel next year.",
+          "ar": "هنعمل رحلة السنة الجاية.",
+          "mood": "smile",
+          "gesture": "raise",
+          "listenGesture": "smile",
+          "env": "01885593127995484586111035765421",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "Have you ever been to Italy?",
+          "ar": "روحت إيطاليا قبل كده؟",
+          "mood": "smile",
+          "gesture": "open",
+          "listenGesture": "smile",
+          "env": "0000000048556679849737768513434535456410000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s6",
+      "stage": 7,
+      "background": "office",
+      "alt": "سؤال في موقف جديد عن قرار سفر",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w6u3.c4",
+          "kicker": "موقف جديد",
+          "prompt": "صاحبك قرر يسافر السنة الجاية. اكتب جملة تقول إنه هيسافر السنة الجاية (will).",
+          "correctAnswers": [
+            "He will travel next year"
+          ],
+          "acceptedVariants": [
+            "He'll travel next year",
+            "he will travel next year.",
+            "He will travel next year."
+          ],
+          "hints": [
+            "he + will + الفعل من غير s."
+          ],
+          "errorCategories": [
+            "agreement",
+            "meaning",
+            "word-order"
+          ],
+          "feedback": {
+            "correct": "صح: He will travel next year. — will + travel.",
+            "wrongCategory": {
+              "agreement": "بعد will الفعل من غير s: travel، مش travels.",
+              "meaning": "قرار للمستقبل، فمحتاج will.",
+              "word-order": "He + will + travel + next year."
+            },
+            "rule": "will + فعل أساسي، وكل الضمائر بتاخد will."
+          },
+          "masteryTargets": [
+            "obj.w6.g2"
+          ],
+          "evidence": "production",
+          "transfer": true
+        }
+      ]
+    }
+  ]
+}

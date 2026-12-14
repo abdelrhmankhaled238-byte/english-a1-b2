@@ -1,0 +1,446 @@
+{
+  "videoId": "v-w6u2",
+  "contentVersion": 1,
+  "reviewStatus": "needs-human-review",
+  "unitId": "w6u2",
+  "level": "A2",
+  "format": "conversation",
+  "formatLabel": "محادثة قبل مقابلة",
+  "title": "قبل المقابلة: إيه اللي عملته؟",
+  "canDo": "تحكي عن حاجة عملتها إمتى، وتقول خططك للمستقبل",
+  "objectives": [
+    "obj.w6.g1",
+    "obj.w6.g2"
+  ],
+  "estimatedSeconds": 156,
+  "measuredSpokenSeconds": 20.9,
+  "captions": "en",
+  "cast": [
+    {
+      "id": "nadia",
+      "name": "Nadia",
+      "side": "left",
+      "voice": "f"
+    },
+    {
+      "id": "omar",
+      "name": "Omar",
+      "side": "right",
+      "voice": "m"
+    },
+    {
+      "id": "hana",
+      "name": "Hana",
+      "side": "left",
+      "voice": "f"
+    }
+  ],
+  "scenes": [
+    {
+      "sceneId": "s1",
+      "stage": 1,
+      "background": "office",
+      "alt": "مكتب، نادية على الكمبيوتر وعمر داخل بأوراق",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "عمر عنده مقابلة شغل بكرة، ومحتاج يخلّص تقرير النهارده ويستعد. نادية زميلته بتساعده.",
+          "seconds": 4
+        },
+        {
+          "type": "text",
+          "ar": "بعد الدرس هتقدر تحكي عن حاجة عملتها إمتى، وتقول خططك للمستقبل: will ولا going to.",
+          "seconds": 5
+        }
+      ]
+    },
+    {
+      "sceneId": "s2",
+      "stage": 3,
+      "background": "office",
+      "alt": "عمر قاعد قدام اللابتوب ونادية واقفة",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "I must finish the report today.",
+          "ar": "لازم أخلص التقرير النهارده.",
+          "blind": true,
+          "mood": "concern",
+          "gesture": "raise",
+          "listenGesture": "concern",
+          "env": "02897587211089565210458921199501517876421",
+          "envVoice": "m"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w6u2.c1",
+          "kicker": "توقّع",
+          "prompt": "قبل ما تسمع: عمر لازم يخلص التقرير النهارده، ونادية بعتتله حاجة. هتقول إيه؟",
+          "options": [
+            "I sent you an email yesterday.",
+            "I paid by card.",
+            "The train arrives at six."
+          ],
+          "correctAnswers": [
+            "I sent you an email yesterday."
+          ],
+          "hints": [
+            "في الشغل، الزميل بيقولك إنه بعتلك حاجة."
+          ],
+          "errorCategories": [
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: I sent you an email yesterday. — الإيميل هو اللي فيه التفاصيل.",
+            "wrongCategory": {
+              "meaning": "التاني عن دفع والتالت عن قطر. الاتنين مش كلام في مكتب."
+            },
+            "rule": "في الشغل: الإيميل الأول، بعدين التقرير، بعدين الاجتماع."
+          },
+          "masteryTargets": [
+            "obj.w6.words2"
+          ],
+          "evidence": "recognition"
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "I sent you an email yesterday.",
+          "ar": "بعتلك إيميل امبارح.",
+          "mood": "neutral",
+          "gesture": "point",
+          "listenGesture": "think",
+          "env": "000000006751038520566542257997675343101242454320000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "I applied for a job last week.",
+          "ar": "قدمت على شغل الأسبوع اللي فات.",
+          "mood": "neutral",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "01899941189987214862128998113899721002431000",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "I am going to study English every day.",
+          "ar": "هدرس إنجليزي كل يوم.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "think",
+          "env": "0179766429996434100498455665457742384475157765310",
+          "envVoice": "m"
+        },
+        {
+          "type": "branch",
+          "branchId": "v-w6u2.b1",
+          "kicker": "اختار",
+          "prompt": "نادية بعتتلك إيميل امبارح فيه تفاصيل المقابلة. تعمل إيه؟",
+          "options": [
+            {
+              "label": "I will read it now.",
+              "goto": "s2b",
+              "why": "فتحت الإيميل على طول، فعرفت تفاصيل المقابلة قبل ما تبدأ يومك."
+            },
+            {
+              "label": "I must finish the report today.",
+              "goto": "s2a",
+              "why": "أجّلت الإيميل، والتفاصيل اللي فيه وصلت بعد ما المقابلة عدت."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "s2a",
+      "stage": 3,
+      "background": "office",
+      "alt": "نادية بتحكي لعمر عن مقابلة فاتته تفاصيلها",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "أجّلت الإيميل للتقرير، والتفاصيل اللي فيه وصلت بعد ما المقابلة عدت.",
+          "seconds": 4
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "She has a job interview tomorrow.",
+          "ar": "عندها مقابلة شغل بكرة.",
+          "mood": "concern",
+          "gesture": "point",
+          "listenGesture": "concern",
+          "env": "0000000011367348723742267995554134243114455544320000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s2b",
+      "stage": 3,
+      "background": "office",
+      "alt": "عمر بيقرا الإيميل على اللابتوب",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "فتحت الإيميل على طول، فعرفت تفاصيل المقابلة قبل ما تبدأ يومك.",
+          "seconds": 4
+        }
+      ]
+    },
+    {
+      "sceneId": "s3",
+      "stage": 4,
+      "background": "office",
+      "alt": "عمر ونادية بيتكلموا عن الخبرة",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "My colleague helped me with the report.",
+          "ar": "زميلي ساعدني في التقرير.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "think",
+          "env": "016984169975722698111243442363661027752000",
+          "envVoice": "m"
+        },
+        {
+          "type": "text",
+          "ar": "وقت محدد خلص = ماضي بسيط: helped me yesterday / sent it last week.",
+          "seconds": 7
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "I have lived here for ten years.",
+          "ar": "أنا ساكن هنا من عشر سنين.",
+          "mood": "neutral",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "018875762469842111456610361014964555676421000",
+          "envVoice": "m"
+        },
+        {
+          "type": "text",
+          "ar": "بدأت ولسه = مضارع تام: have / has + التصريف التالت. for + مدة، since + نقطة.",
+          "seconds": 7
+        },
+        {
+          "type": "slow",
+          "note": "اسمع have lived — بدأت في الماضي ولسه مستمرة"
+        }
+      ]
+    },
+    {
+      "sceneId": "s4",
+      "stage": 5,
+      "background": "office",
+      "alt": "وقفة أسئلة على اللي سمعناه",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w6u2.c2",
+          "kicker": "دورك",
+          "prompt": "اكتب بالإنجليزي: «أنا ساكن هنا من عشر سنين».",
+          "correctAnswers": [
+            "I have lived here for ten years"
+          ],
+          "acceptedVariants": [
+            "i have lived here for ten years.",
+            "I have lived here for ten years."
+          ],
+          "hints": [
+            "have + lived، و for + المدة."
+          ],
+          "errorCategories": [
+            "meaning",
+            "spelling",
+            "word-order"
+          ],
+          "feedback": {
+            "correct": "صح: I have lived here for ten years. — have lived.",
+            "wrongCategory": {
+              "meaning": "لسه مستمرة، فمحتاج المضارع التام.",
+              "spelling": "live → lived (الـ e بتتشال).",
+              "word-order": "I + have lived + here + for ten years."
+            },
+            "rule": "have / has + التصريف التالت، و for + مدة."
+          },
+          "masteryTargets": [
+            "obj.w6.g1"
+          ],
+          "evidence": "production"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w6u2.c3",
+          "kicker": "دورك",
+          "prompt": "اكتب بالإنجليزي: «هدرس إنجليزي كل يوم».",
+          "correctAnswers": [
+            "I am going to study English every day"
+          ],
+          "acceptedVariants": [
+            "I'm going to study English every day",
+            "i am going to study english every day.",
+            "I am going to study English every day."
+          ],
+          "hints": [
+            "خطة اتقررت = going to + الفعل."
+          ],
+          "errorCategories": [
+            "meaning",
+            "spelling",
+            "word-order"
+          ],
+          "feedback": {
+            "correct": "صح: I am going to study English every day. — going to لخطة.",
+            "wrongCategory": {
+              "meaning": "خطة، فمحتاج going to مش will.",
+              "spelling": "بعد to الفعل مصدر: study، مش studying.",
+              "word-order": "I + am going to + study + English every day."
+            },
+            "rule": "going to + فعل = خطة اتقررت قبل كده."
+          },
+          "masteryTargets": [
+            "obj.w6.g2"
+          ],
+          "evidence": "production"
+        }
+      ]
+    },
+    {
+      "sceneId": "s5",
+      "stage": 6,
+      "background": "home",
+      "alt": "هانا وعمر في البيت بيتكلموا عن الجامعة والكورسات",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "My sister studies at the university.",
+          "ar": "أختي بتدرس في الجامعة.",
+          "mood": "neutral",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "00000000799991018401782017938851740354776526640142543210000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "He has five years of experience.",
+          "ar": "عنده خمس سنين خبرة.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "think",
+          "env": "004899511058998411487623526621110699967653211000",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "Maybe I will join the course.",
+          "ar": "يمكن أنضم للكورس.",
+          "mood": "neutral",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "0000000046779389887445324676775115998421000000000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "I will call you soon.",
+          "ar": "هكلمك قريب.",
+          "mood": "smile",
+          "gesture": "raise",
+          "listenGesture": "smile",
+          "env": "01898861159852331139664220",
+          "envVoice": "m"
+        }
+      ]
+    },
+    {
+      "sceneId": "s6",
+      "stage": 7,
+      "background": "home",
+      "alt": "سؤال في موقف جديد عن قرار للمستقبل",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w6u2.c4",
+          "kicker": "موقف جديد",
+          "prompt": "صاحبك قرر يقدم على كورس. اكتب جملة تقول إنه هيقدم الشهر الجاي (will).",
+          "correctAnswers": [
+            "He will apply next month"
+          ],
+          "acceptedVariants": [
+            "He'll apply next month",
+            "he will apply next month.",
+            "He will apply next month."
+          ],
+          "hints": [
+            "will + الفعل زي ما هو."
+          ],
+          "errorCategories": [
+            "meaning",
+            "spelling",
+            "word-order"
+          ],
+          "feedback": {
+            "correct": "صح: He will apply next month. — will + apply.",
+            "wrongCategory": {
+              "meaning": "قرار للمستقبل، فمحتاج will.",
+              "spelling": "apply بعد will بيفضل زي ما هو.",
+              "word-order": "He + will + apply + next month."
+            },
+            "rule": "will + فعل أساسي = قرار أو توقع للمستقبل."
+          },
+          "masteryTargets": [
+            "obj.w6.g2"
+          ],
+          "evidence": "production",
+          "transfer": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,446 @@
+{
+  "videoId": "v-w6u4",
+  "contentVersion": 1,
+  "reviewStatus": "needs-human-review",
+  "unitId": "w6u4",
+  "level": "A2",
+  "format": "conversation",
+  "formatLabel": "محادثة بعد تمرين",
+  "title": "بعد التمرين: الغلطات والتحسن",
+  "canDo": "تحكي عن غلطة عملتها، وتقول إيه اللي اتحسن، وتخطط لللي جاي",
+  "objectives": [
+    "obj.w6.g1",
+    "obj.w6.g2"
+  ],
+  "estimatedSeconds": 155,
+  "measuredSpokenSeconds": 19.8,
+  "captions": "en",
+  "cast": [
+    {
+      "id": "mona",
+      "name": "Mona",
+      "side": "left",
+      "voice": "f"
+    },
+    {
+      "id": "omar",
+      "name": "Omar",
+      "side": "right",
+      "voice": "m"
+    },
+    {
+      "id": "hana",
+      "name": "Hana",
+      "side": "left",
+      "voice": "f"
+    }
+  ],
+  "scenes": [
+    {
+      "sceneId": "s1",
+      "stage": 1,
+      "background": "classroom",
+      "alt": "فصل، منى واقفة عند السبورة وعمر قاعد بكراسة فيها تصحيحات",
+      "cast": [
+        "mona",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "عمر خلّص تمرين إنجليزي وفيه غلطات، ومحتاج يفهم إيه اللي اتحسن وإيه اللي لسه محتاج شغل.",
+          "seconds": 4
+        },
+        {
+          "type": "text",
+          "ar": "بعد الدرس هتقدر تحكي عن غلطة، وتقول إيه اللي اتحسن، وتخطط لللي جاي.",
+          "seconds": 5
+        }
+      ]
+    },
+    {
+      "sceneId": "s2",
+      "stage": 3,
+      "background": "classroom",
+      "alt": "عمر بيمسك الكراسة ومنى بتبص عليها",
+      "cast": [
+        "mona",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "I made a few mistakes.",
+          "ar": "عملت كام غلطة.",
+          "blind": true,
+          "mood": "concern",
+          "gesture": "raise",
+          "listenGesture": "concern",
+          "env": "0099868866116875541106851000000",
+          "envVoice": "m"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w6u4.c1",
+          "kicker": "توقّع",
+          "prompt": "قبل ما تسمع: عمر قال إنه عمل كام غلطة في التمرين. منى المدرّسة هتقول إيه؟",
+          "options": [
+            "You need more practice.",
+            "I paid by card.",
+            "The train arrives at six."
+          ],
+          "correctAnswers": [
+            "You need more practice."
+          ],
+          "hints": [
+            "الغلطات معناها تدريب أكتر، مش فشل."
+          ],
+          "errorCategories": [
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: You need more practice. — الغلطة بتتعالج بالتدريب.",
+            "wrongCategory": {
+              "meaning": "التاني عن دفع والتالت عن قطر. الاتنين مش رد مدرّسة."
+            },
+            "rule": "الغلطة = تدريب أكتر، مش نهاية."
+          },
+          "masteryTargets": [
+            "obj.w6.words4"
+          ],
+          "evidence": "recognition"
+        },
+        {
+          "type": "line",
+          "speaker": "mona",
+          "en": "You need more practice.",
+          "ar": "محتاج تدريب أكتر.",
+          "mood": "neutral",
+          "gesture": "point",
+          "listenGesture": "think",
+          "env": "0000000069999966999740136651113432000000000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "I do not understand this word.",
+          "ar": "أنا مش فاهم الكلمة دي.",
+          "mood": "concern",
+          "gesture": "open",
+          "listenGesture": "concern",
+          "env": "0188414766998965521198754421037897420",
+          "envVoice": "m"
+        },
+        {
+          "type": "branch",
+          "branchId": "v-w6u4.b1",
+          "kicker": "اختار",
+          "prompt": "منى قالتلك محتاج تدريب. تعمل إيه؟",
+          "options": [
+            {
+              "label": "I have already finished my homework.",
+              "goto": "s2b",
+              "why": "خلصت الواجب بدري، فالتمرين الجاي كان أسهل."
+            },
+            {
+              "label": "I cannot remember his name.",
+              "goto": "s2a",
+              "why": "غيّرت الموضوع لحاجة تانية، والغلطات فضلت زي ما هي."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "s2a",
+      "stage": 3,
+      "background": "classroom",
+      "alt": "عمر بيبص بعيد ومنى بتقفل الكراسة",
+      "cast": [
+        "mona",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "سيبت التمرين واتكلمت في حاجة تانية. الغلطات فضلت زي ما هي، والدرس خلص.",
+          "seconds": 4
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "I cannot remember his name.",
+          "ar": "مش فاكر اسمه.",
+          "mood": "think",
+          "gesture": "think",
+          "listenGesture": "think",
+          "env": "0299811597999469779963974442158754221",
+          "envVoice": "m"
+        }
+      ]
+    },
+    {
+      "sceneId": "s2b",
+      "stage": 3,
+      "background": "classroom",
+      "alt": "عمر بيحل تمرين تاني في الكراسة",
+      "cast": [
+        "mona",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "خلصت الواجب بدري، فالتمرين الجاي كان أسهل والغلطات قلت.",
+          "seconds": 4
+        }
+      ]
+    },
+    {
+      "sceneId": "s3",
+      "stage": 4,
+      "background": "classroom",
+      "alt": "منى بتشرح وعمر بيكتب",
+      "cast": [
+        "mona",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "mona",
+          "en": "Don't forget your homework.",
+          "ar": "متنساش الواجب بتاعك.",
+          "mood": "neutral",
+          "gesture": "point",
+          "listenGesture": "think",
+          "env": "0000000022886310772972266338989766420100000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "text",
+          "ar": "الأمر والروتين = مضارع بسيط. والنتيجة اللي ظهرت = مضارع تام: has improved.",
+          "seconds": 7
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "My English has improved a lot.",
+          "ar": "إنجليزيتي اتحسنت كتير.",
+          "mood": "smile",
+          "gesture": "open",
+          "listenGesture": "smile",
+          "env": "016995477679731589512344311975379774499872000",
+          "envVoice": "m"
+        },
+        {
+          "type": "text",
+          "ar": "have / has + التصريف التالت: I have improved / it has improved. النتيجة باينة دلوقتي.",
+          "seconds": 7
+        },
+        {
+          "type": "slow",
+          "note": "اسمع has improved — النتيجة ظاهرة دلوقتي"
+        }
+      ]
+    },
+    {
+      "sceneId": "s4",
+      "stage": 5,
+      "background": "classroom",
+      "alt": "وقفة أسئلة على اللي سمعناه",
+      "cast": [
+        "mona",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w6u4.c2",
+          "kicker": "دورك",
+          "prompt": "اكتب بالإنجليزي: «إنجليزيتي اتحسنت كتير».",
+          "correctAnswers": [
+            "My English has improved a lot"
+          ],
+          "acceptedVariants": [
+            "my english has improved a lot.",
+            "My English has improved a lot."
+          ],
+          "hints": [
+            "English مفرد → has + improved."
+          ],
+          "errorCategories": [
+            "agreement",
+            "meaning",
+            "spelling"
+          ],
+          "feedback": {
+            "correct": "صح: My English has improved a lot. — has improved.",
+            "wrongCategory": {
+              "agreement": "English مفرد، فبتاخد has مش have.",
+              "meaning": "النتيجة ظاهرة دلوقتي، فمضارع تام.",
+              "spelling": "improve → improved (الـ e بتتشال)."
+            },
+            "rule": "he / she / it + has + التصريف التالت."
+          },
+          "masteryTargets": [
+            "obj.w6.g1"
+          ],
+          "evidence": "production"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w6u4.c3",
+          "kicker": "دورك",
+          "prompt": "اكتب بالإنجليزي: «هتصل بيك قريب».",
+          "correctAnswers": [
+            "I will call you soon"
+          ],
+          "acceptedVariants": [
+            "i will call you soon.",
+            "I will call you soon.",
+            "I'll call you soon"
+          ],
+          "hints": [
+            "will + الفعل زي ما هو."
+          ],
+          "errorCategories": [
+            "meaning",
+            "spelling",
+            "word-order"
+          ],
+          "feedback": {
+            "correct": "صح: I will call you soon. — will + call.",
+            "wrongCategory": {
+              "meaning": "وعد للمستقبل، فمحتاج will.",
+              "spelling": "بعد will الفعل بيفضل زي ما هو: call.",
+              "word-order": "I + will + call + you + soon."
+            },
+            "rule": "will + فعل أساسي = وعد أو قرار."
+          },
+          "masteryTargets": [
+            "obj.w6.g2"
+          ],
+          "evidence": "production"
+        }
+      ]
+    },
+    {
+      "sceneId": "s5",
+      "stage": 6,
+      "background": "home",
+      "alt": "هانا وعمر في البيت بيتكلموا عن الكورس",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "The exam starts at nine.",
+          "ar": "الامتحان يبدأ الساعة تسعة.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "think",
+          "env": "000000014999316997551018840351567775544200000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "Maybe I will join the course.",
+          "ar": "يمكن أنضم للكورس.",
+          "mood": "neutral",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "002478358622889757851015999653431289997411000",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "I have already finished my homework.",
+          "ar": "أنا خلّصت الواجب خلاص.",
+          "mood": "smile",
+          "gesture": "raise",
+          "listenGesture": "smile",
+          "env": "0000000058965672699766564105896320135432367765543101000000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "I have lived here for ten years.",
+          "ar": "أنا ساكن هنا من عشر سنين.",
+          "mood": "neutral",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "018875762469842111456610361014964555676421000",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "You need more practice.",
+          "ar": "محتاج تدريب أكتر.",
+          "mood": "neutral",
+          "gesture": "point",
+          "listenGesture": "think",
+          "env": "0000000069999966999740136651113432000000000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s6",
+      "stage": 7,
+      "background": "home",
+      "alt": "سؤال في موقف جديد عن تدريب الليلة",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w6u4.c4",
+          "kicker": "موقف جديد",
+          "prompt": "صاحبك محتاج يتدرب أكتر قبل الامتحان. اكتب جملة تقول إنه هيتدرب الليلة (will).",
+          "correctAnswers": [
+            "He will practice tonight"
+          ],
+          "acceptedVariants": [
+            "He'll practice tonight",
+            "he will practice tonight.",
+            "He will practise tonight"
+          ],
+          "hints": [
+            "he + will + الفعل من غير s."
+          ],
+          "errorCategories": [
+            "agreement",
+            "meaning",
+            "word-order"
+          ],
+          "feedback": {
+            "correct": "صح: He will practice tonight. — will + practice.",
+            "wrongCategory": {
+              "agreement": "بعد will الفعل من غير s.",
+              "meaning": "قرار للمستقبل، فمحتاج will.",
+              "word-order": "He + will + practice + tonight."
+            },
+            "rule": "will + فعل أساسي مع كل الضمائر."
+          },
+          "masteryTargets": [
+            "obj.w6.g2"
+          ],
+          "evidence": "production",
+          "transfer": true
+        }
+      ]
+    }
+  ]
+}
