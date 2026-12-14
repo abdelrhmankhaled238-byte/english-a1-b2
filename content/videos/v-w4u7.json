@@ -327,31 +327,28 @@
           "type": "checkpoint",
           "checkpointId": "v-w4u7.c3",
           "kicker": "دورك",
-          "prompt": "اكتب بالإنجليزي: «صورت البحر».",
+          "prompt": "صاحبك حكى عن رحلته. اكتب: «هو أكل في مطعم كبير».",
           "correctAnswers": [
-            "I took a photo of the sea"
+            "He ate in a big restaurant"
           ],
           "acceptedVariants": [
-            "i took a photo of the sea.",
-            "I took a photo of the sea.",
-            "I took a photo of the beach"
+            "he ate in a big restaurant.",
+            "He ate in a big restaurant"
           ],
           "hints": [
-            "take ماضيها took، و a photo of + الحاجة."
+            "eat → ate (فعل شاذ)."
           ],
           "errorCategories": [
             "meaning",
-            "spelling",
-            "word-order"
+            "spelling"
           ],
           "feedback": {
-            "correct": "صح: I took a photo of the sea. — took = ماضي take.",
+            "correct": "صح: He ate in a big restaurant.",
             "wrongCategory": {
-              "meaning": "المعنى: صورت، مش شفت ولا عومت.",
-              "spelling": "take → took، مش taked.",
-              "word-order": "I + took + a photo + of the sea."
+              "meaning": "الرحلة خلصت، فالفعل في الماضي.",
+              "spelling": "eat → ate."
             },
-            "rule": "take a photo of + الحاجة، و take → took."
+            "rule": "الحكاية في الماضي: الفعل بيتصرّف."
           },
           "masteryTargets": [
             "obj.w4.g1"

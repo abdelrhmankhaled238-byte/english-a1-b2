@@ -316,30 +316,28 @@
           "type": "checkpoint",
           "checkpointId": "v-w5u3.c3",
           "kicker": "دورك",
-          "prompt": "اكتب بالإنجليزي: «في ملح كتير أوي في الشوربة».",
+          "prompt": "الشاي حلو أوي. قول إن فيه سكر كتير.",
           "correctAnswers": [
-            "There is too much salt in this soup"
+            "There is too much sugar in this tea"
           ],
           "acceptedVariants": [
-            "there is too much salt in this soup.",
-            "There is too much salt in this soup."
+            "there is too much sugar in this tea.",
+            "There is too much sugar in this tea."
           ],
           "hints": [
-            "salt غير معدود، فبتاخد much، و too قبلها."
+            "too much + اسم مش بيتعد."
           ],
           "errorCategories": [
             "meaning",
-            "vocabulary",
-            "word-order"
+            "agreement"
           ],
           "feedback": {
-            "correct": "صح: There is too much salt in this soup. — too much + غير معدود.",
+            "correct": "صح: There is too much sugar in this tea.",
             "wrongCategory": {
-              "meaning": "المعنى: الملح زيادة، مش إن مفيش ملح.",
-              "vocabulary": "much مع salt، مش many.",
-              "word-order": "There is + too much salt + in this soup."
+              "meaning": "too much = أكتر من اللازم.",
+              "agreement": "sugar مفرد، فـ is."
             },
-            "rule": "too much + غير معدود (salt / oil / water)."
+            "rule": "too much + اسم مش بيتعد."
           },
           "masteryTargets": [
             "obj.w5.g2"

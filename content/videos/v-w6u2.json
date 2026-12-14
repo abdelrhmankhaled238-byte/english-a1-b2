@@ -305,31 +305,28 @@
           "type": "checkpoint",
           "checkpointId": "v-w6u2.c3",
           "kicker": "دورك",
-          "prompt": "اكتب بالإنجليزي: «هدرس إنجليزي كل يوم».",
+          "prompt": "صاحبك ناوي يبدأ جيم الأسبوع الجاي. اكتب خطته بـ going to.",
           "correctAnswers": [
-            "I am going to study English every day"
+            "He is going to start the gym next week"
           ],
           "acceptedVariants": [
-            "I'm going to study English every day",
-            "i am going to study english every day.",
-            "I am going to study English every day."
+            "he is going to start the gym next week.",
+            "He is going to start the gym next week."
           ],
           "hints": [
-            "خطة اتقررت = going to + الفعل."
+            "going to + الفعل للخطة، و he → is."
           ],
           "errorCategories": [
             "meaning",
-            "spelling",
-            "word-order"
+            "agreement"
           ],
           "feedback": {
-            "correct": "صح: I am going to study English every day. — going to لخطة.",
+            "correct": "صح: He is going to start the gym next week.",
             "wrongCategory": {
-              "meaning": "خطة، فمحتاج going to مش will.",
-              "spelling": "بعد to الفعل مصدر: study، مش studying.",
-              "word-order": "I + am going to + study + English every day."
+              "meaning": "دي خطة، فـ going to.",
+              "agreement": "he + is going to."
             },
-            "rule": "going to + فعل = خطة اتقررت قبل كده."
+            "rule": "الخطة: am/is/are going to + الفعل."
           },
           "masteryTargets": [
             "obj.w6.g2"

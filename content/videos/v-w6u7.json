@@ -294,31 +294,28 @@
           "type": "checkpoint",
           "checkpointId": "v-w6u7.c3",
           "kicker": "دورك",
-          "prompt": "اكتب بالإنجليزي: «هنعمل رحلة السنة الجاية».",
+          "prompt": "صاحبك قرر يبدأ كورس. اكتب قراره بـ going to.",
           "correctAnswers": [
-            "We will travel next year"
+            "He is going to start a course"
           ],
           "acceptedVariants": [
-            "we will travel next year.",
-            "We will travel next year.",
-            "We'll travel next year"
+            "he is going to start a course.",
+            "He is going to start a course."
           ],
           "hints": [
-            "we + will + الفعل زي ما هو."
+            "going to للقرار اللي اتاخد قبل الكلام."
           ],
           "errorCategories": [
             "meaning",
-            "spelling",
-            "word-order"
+            "agreement"
           ],
           "feedback": {
-            "correct": "صح: We will travel next year. — will + travel.",
+            "correct": "صح: He is going to start a course.",
             "wrongCategory": {
-              "meaning": "قرار للمستقبل، فمحتاج will.",
-              "spelling": "بعد will الفعل بيفضل زي ما هو: travel.",
-              "word-order": "We + will + travel + next year."
+              "meaning": "قرار جاهز، فـ going to.",
+              "agreement": "he + is going to."
             },
-            "rule": "will + فعل أساسي = قرار أو توقع."
+            "rule": "going to للقرار، will للوعد السريع."
           },
           "masteryTargets": [
             "obj.w6.g2"

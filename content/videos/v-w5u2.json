@@ -327,30 +327,28 @@
           "type": "checkpoint",
           "checkpointId": "v-w5u2.c3",
           "kicker": "دورك",
-          "prompt": "اكتب بالإنجليزي: «لازم تشرب مية أكتر».",
+          "prompt": "صاحبك بيسأل عن أخوه العيان. قول له إنه لازم يستريح يومين.",
           "correctAnswers": [
-            "You should drink more water"
+            "He should rest for two days"
           ],
           "acceptedVariants": [
-            "you should drink more water.",
-            "You should drink more water."
+            "he should rest for two days.",
+            "He should rest for two days."
           ],
           "hints": [
-            "should + الفعل زي ما هو، و more قبل water."
+            "should + الفعل الأساسي، ومن غير to."
           ],
           "errorCategories": [
             "meaning",
-            "vocabulary",
             "word-order"
           ],
           "feedback": {
-            "correct": "صح: You should drink more water. — more water، لأن water غير معدود.",
+            "correct": "صح: He should rest for two days.",
             "wrongCategory": {
-              "meaning": "المعنى: نصيحة، مش أمر.",
-              "vocabulary": "more water، مش more waters.",
-              "word-order": "You + should + drink + more water."
+              "meaning": "دي نصيحة، فـ should.",
+              "word-order": "should + rest، من غير to."
             },
-            "rule": "should + فعل، و more + غير معدود."
+            "rule": "النصيحة: should + الفعل الأساسي."
           },
           "masteryTargets": [
             "obj.w5.g2"

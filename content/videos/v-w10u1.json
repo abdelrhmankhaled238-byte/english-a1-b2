@@ -1,6 +1,6 @@
 {
   "videoId": "v-w10u1",
-  "contentVersion": 2,
+  "contentVersion": 1,
   "reviewStatus": "needs-human-review",
   "unitId": "w10u1",
   "level": "B2",
@@ -14,6 +14,7 @@
     "obj.b2.wish-past"
   ],
   "estimatedSeconds": 100,
+  "measuredSpokenSeconds": 28.1,
   "captions": "off",
   "cast": [
     {
@@ -68,6 +69,9 @@
           "en": "My employer offered me a promotion.",
           "ar": "صاحب الشغل عرض عليّ ترقية.",
           "blind": true,
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "think",
           "env": "00489864311898889999961242244677102755565321221",
           "envVoice": "m"
         },
@@ -102,10 +106,44 @@
       ],
       "beats": [
         {
+          "type": "checkpoint",
+          "checkpointId": "v-w10u1.c3",
+          "kicker": "توقّع",
+          "prompt": "قبل ما تسمع: عمر شايف العرض أحسن، ونادية مش مقتنعة. إيه اللي بتدوّر عليه قبل ما تقول رأيها؟",
+          "options": [
+            "ناحية في العرض هو نسيها",
+            "الراتب بالظبط كام",
+            "اسم الشركة الجديدة"
+          ],
+          "correctAnswers": [
+            "ناحية في العرض هو نسيها"
+          ],
+          "hints": [
+            "الرأي المدعوم بيبدأ من الناحية اللي الطرف التاني سابها."
+          ],
+          "errorCategories": [
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: بتدوّر على الناحية التانية قبل ما تحكم.",
+            "wrongCategory": {
+              "meaning": "التاني والتالت أرقام وتفاصيل، مش موقف."
+            },
+            "rule": "قبل ما تدّي رأي، دوّر على الناحية اللي الطرف التاني نسيها."
+          },
+          "masteryTargets": [
+            "obj.b2.opinion"
+          ],
+          "evidence": "recognition"
+        },
+        {
           "type": "line",
           "speaker": "nadia",
           "en": "On the other hand, the salary is low.",
           "ar": "من ناحية تانية، المرتب قليل.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "think",
           "env": "0000000089887787684466554431000327500477576676541124655421000000",
           "envVoice": "f"
         },
@@ -119,6 +157,9 @@
           "speaker": "omar",
           "en": "In my opinion, this is the best option.",
           "ar": "في رأيي، ده أحسن اختيار.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "think",
           "env": "0144579987741145433332210001685124310621997210899821122211",
           "envVoice": "m"
         },
@@ -127,6 +168,9 @@
           "speaker": "nadia",
           "en": "My workload has doubled this month.",
           "ar": "شغلي اتضاعف الشهر ده.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "think",
           "env": "0000000058876477501266522356310169747521430034442100000000000",
           "envVoice": "f"
         }
@@ -147,6 +191,9 @@
           "speaker": "nadia",
           "en": "As far as I am concerned, it is too risky.",
           "ar": "بالنسبة ليّا، ده خطر زيادة.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "think",
           "env": "00000000799301068878717889951563004666554200000005748300119985477510101554210000000",
           "envVoice": "f"
         },
@@ -155,6 +202,9 @@
           "speaker": "omar",
           "en": "The main disadvantage is the long hours.",
           "ar": "أكبر عيب هو ساعات العمل الطويلة.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "think",
           "env": "001556677766639327414777541564211231004535899975336777654311000",
           "envVoice": "m"
         },
@@ -163,6 +213,9 @@
           "speaker": "nadia",
           "en": "On the other hand, the salary is low.",
           "ar": "من ناحية تانية، المرتب قليل.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "think",
           "env": "0000000089887787684466554431000327500477576676541124655421000000",
           "envVoice": "f"
         }
@@ -188,10 +241,11 @@
           "speaker": "omar",
           "en": "I regret not studying harder.",
           "ar": "أنا نادم إني ماذاكرتش أكتر.",
-          "env": "0199675179933479710089775554437983531",
-          "envVoice": "m",
           "mood": "neutral",
-          "gesture": "raise"
+          "gesture": "raise",
+          "listenGesture": "think",
+          "env": "0199675179933479710089775554437983531",
+          "envVoice": "m"
         },
         {
           "type": "text",
@@ -203,10 +257,11 @@
           "speaker": "nadia",
           "en": "If only I had more time.",
           "ar": "يا ريت كان عندي وقت أكتر.",
-          "env": "000000005840089899988424994445541135765433210000000",
-          "envVoice": "f",
           "mood": "neutral",
-          "gesture": "raise"
+          "gesture": "raise",
+          "listenGesture": "think",
+          "env": "000000005840089899988424994445541135765433210000000",
+          "envVoice": "f"
         },
         {
           "type": "slow",
@@ -307,63 +362,33 @@
           "speaker": "nadia",
           "en": "She resigned to start her own business.",
           "ar": "استقالت عشان تبدأ مشروعها.",
-          "env": "00000000111665751476799244016851355456896685234331000000000000",
-          "envVoice": "f",
           "mood": "neutral",
-          "gesture": "raise"
+          "gesture": "raise",
+          "listenGesture": "think",
+          "env": "00000000111665751476799244016851355456896685234331000000000000",
+          "envVoice": "f"
         },
         {
           "type": "line",
           "speaker": "omar",
           "en": "Starting a business is a risk.",
           "ar": "إنك تبدأ مشروع ده خطر.",
-          "env": "001110399855323362059811355300023166741178710000000",
-          "envVoice": "m",
           "mood": "neutral",
-          "gesture": "raise"
+          "gesture": "raise",
+          "listenGesture": "think",
+          "env": "001110399855323362059811355300023166741178710000000",
+          "envVoice": "m"
         },
         {
           "type": "line",
           "speaker": "nadia",
           "en": "The job has many benefits.",
           "ar": "الشغل فيه مزايا كتير.",
-          "env": "00000000336621588974246421345897336673035410000000000000",
-          "envVoice": "f",
           "mood": "neutral",
-          "gesture": "raise"
-        },
-        {
-          "type": "checkpoint",
-          "checkpointId": "v-w10u1.c3",
-          "kicker": "دورك",
-          "prompt": "اختار الربط اللي يناسب المعنى: «The salary is good. ____, the hours are long.»",
-          "options": [
-            "However",
-            "Therefore",
-            "Despite"
-          ],
-          "correctAnswers": [
-            "However"
-          ],
-          "hints": [
-            "الجملة التانية بتناقض الأولى، مش نتيجتها."
-          ],
-          "errorCategories": [
-            "register",
-            "meaning"
-          ],
-          "feedback": {
-            "correct": "صح: However — بتناقض اللي قبلها، وده الربط الصح في الرأي المدعوم.",
-            "wrongCategory": {
-              "meaning": "Therefore معناها «عشان كده» (نتيجة)، إحنا عايزين تناقض.",
-              "register": "Despite بتيجي قبل اسم أو ing، مش قبل جملة كاملة."
-            },
-            "rule": "However = لكن في بداية الجملة التانية. Therefore = نتيجة. Despite + اسم."
-          },
-          "masteryTargets": [
-            "obj.b2.opinion"
-          ],
-          "evidence": "recognition"
+          "gesture": "raise",
+          "listenGesture": "think",
+          "env": "00000000336621588974246421345897336673035410000000000000",
+          "envVoice": "f"
         }
       ]
     },
@@ -412,7 +437,5 @@
         }
       ]
     }
-  ],
-  "measuredSpokenSeconds": 57.6,
-  "referenceModel": true
+  ]
 }

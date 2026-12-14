@@ -294,31 +294,28 @@
           "type": "checkpoint",
           "checkpointId": "v-w6u3.c3",
           "kicker": "دورك",
-          "prompt": "اكتب بالإنجليزي: «هنعمل رحلة السنة الجاية».",
+          "prompt": "صاحبك مش هيلحق القطر. قول إنه غالبًا هيتأخر.",
           "correctAnswers": [
-            "We will travel next year"
+            "He will probably be late"
           ],
           "acceptedVariants": [
-            "we will travel next year.",
-            "We will travel next year.",
-            "We'll travel next year"
+            "he will probably be late.",
+            "He will probably be late."
           ],
           "hints": [
-            "will + الفعل زي ما هو، و next year في الآخر."
+            "will + probably + الفعل."
           ],
           "errorCategories": [
             "meaning",
-            "spelling",
             "word-order"
           ],
           "feedback": {
-            "correct": "صح: We will travel next year. — will + travel.",
+            "correct": "صح: He will probably be late.",
             "wrongCategory": {
-              "meaning": "قرار للمستقبل، فمحتاج will.",
-              "spelling": "بعد will الفعل بيفضل زي ما هو: travel.",
-              "word-order": "We + will + travel + next year."
+              "meaning": "غالبًا = probably، مش maybe.",
+              "word-order": "will + probably + be."
             },
-            "rule": "will + فعل أساسي = قرار أو توقع للمستقبل."
+            "rule": "التوقع: will + probably + الفعل."
           },
           "masteryTargets": [
             "obj.w6.g2"

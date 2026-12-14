@@ -306,31 +306,28 @@
           "type": "checkpoint",
           "checkpointId": "v-w6u6.c3",
           "kicker": "دورك",
-          "prompt": "اكتب بالإنجليزي: «غالبًا هتمطر بكرة».",
+          "prompt": "صاحبك لسه خلّص الشغل. اكتبها بالإنجليزي.",
           "correctAnswers": [
-            "It will probably rain tomorrow"
+            "He has just finished the work"
           ],
           "acceptedVariants": [
-            "it will probably rain tomorrow.",
-            "It will probably rain tomorrow.",
-            "It'll probably rain tomorrow"
+            "he has just finished the work.",
+            "He has just finished the work."
           ],
           "hints": [
-            "will + probably + الفعل."
+            "has just + التصريف التالت."
           ],
           "errorCategories": [
             "meaning",
-            "spelling",
-            "word-order"
+            "spelling"
           ],
           "feedback": {
-            "correct": "صح: It will probably rain tomorrow. — will + probably + rain.",
+            "correct": "صح: He has just finished the work.",
             "wrongCategory": {
-              "meaning": "توقع للمستقبل، فمحتاج will.",
-              "spelling": "بعد will الفعل بيفضل زي ما هو: rain.",
-              "word-order": "It + will + probably + rain + tomorrow."
+              "meaning": "لسه حالاً = just.",
+              "spelling": "finish → finished."
             },
-            "rule": "will + probably + فعل = توقع."
+            "rule": "just بين has والفعل: has just finished."
           },
           "masteryTargets": [
             "obj.w6.g2"

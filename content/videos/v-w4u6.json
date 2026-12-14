@@ -327,30 +327,28 @@
           "type": "checkpoint",
           "checkpointId": "v-w4u6.c3",
           "kicker": "دورك",
-          "prompt": "اكتب بالإنجليزي: «امبارح كان مطر».",
+          "prompt": "صاحبك رجع من رحلة. قول إن الجو كان بارد امبارح.",
           "correctAnswers": [
-            "Yesterday was rainy"
+            "The weather was cold yesterday"
           ],
           "acceptedVariants": [
-            "yesterday was rainy.",
-            "Yesterday was rainy."
+            "the weather was cold yesterday.",
+            "Yesterday the weather was cold"
           ],
           "hints": [
-            "is ماضيها was، و rainy صفة الجو."
+            "was + وصف الجو، والزمن ماضي."
           ],
           "errorCategories": [
-            "agreement",
             "meaning",
             "spelling"
           ],
           "feedback": {
-            "correct": "صح: Yesterday was rainy. — was = ماضي is.",
+            "correct": "صح: The weather was cold yesterday.",
             "wrongCategory": {
-              "agreement": "مع yesterday بنقول was، مش were.",
-              "meaning": "الجملة عن مطر امبارح، مش شمس النهارده.",
-              "spelling": "rainy بتتكتب بـ y في الآخر."
+              "meaning": "الجو امبارح، فمحتاج ماضي مش مضارع.",
+              "spelling": "cold مش cald."
             },
-            "rule": "is → was في الماضي، والصفة تفضل زي ما هي."
+            "rule": "الجو امبارح: was + الوصف."
           },
           "masteryTargets": [
             "obj.w4.g1"

@@ -294,31 +294,28 @@
           "type": "checkpoint",
           "checkpointId": "v-w6u5.c3",
           "kicker": "دورك",
-          "prompt": "اكتب بالإنجليزي: «يمكن أنضم للكورس».",
+          "prompt": "صاحبك مش متأكد من السفر. قول إنه ممكن يسافر الصيف ده.",
           "correctAnswers": [
-            "Maybe I will join the course"
+            "Maybe he will travel this summer"
           ],
           "acceptedVariants": [
-            "maybe i will join the course.",
-            "Maybe I will join the course.",
-            "Maybe I'll join the course"
+            "maybe he will travel this summer.",
+            "Maybe he will travel this summer."
           ],
           "hints": [
-            "maybe + will + الفعل."
+            "Maybe + will + الفعل لما تكون مش متأكد."
           ],
           "errorCategories": [
             "meaning",
-            "spelling",
             "word-order"
           ],
           "feedback": {
-            "correct": "صح: Maybe I will join the course. — maybe + will.",
+            "correct": "صح: Maybe he will travel this summer.",
             "wrongCategory": {
-              "meaning": "قرار مش مؤكد، فبنستخدم maybe مع will.",
-              "spelling": "بعد will الفعل بيفضل زي ما هو: join.",
-              "word-order": "Maybe + I + will + join + the course."
+              "meaning": "مش متأكد، فـ Maybe.",
+              "word-order": "Maybe + he + will + travel."
             },
-            "rule": "maybe + will + فعل = احتمال للمستقبل."
+            "rule": "Maybe + will = قرار مش نهائي."
           },
           "masteryTargets": [
             "obj.w6.g2"

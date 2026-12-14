@@ -327,32 +327,28 @@
           "type": "checkpoint",
           "checkpointId": "v-w5u1.c3",
           "kicker": "دورك",
-          "prompt": "اكتب بالإنجليزي: «معايا وقت قليل النهارده».",
+          "prompt": "أختك مشغولة النهارده. قول إنها مش عندها وقت كتير.",
           "correctAnswers": [
-            "I don't have much time today"
+            "She does not have much time today"
           ],
           "acceptedVariants": [
-            "I do not have much time today",
-            "i don't have much time today.",
-            "I don't have much time today.",
-            "I have little time today"
+            "she does not have much time today.",
+            "She does not have much time today."
           ],
           "hints": [
-            "time غير معدود، فبتاخد much مش many."
+            "much مع الأسماء اللي مش بتتعد، و she → does not."
           ],
           "errorCategories": [
             "meaning",
-            "vocabulary",
-            "word-order"
+            "agreement"
           ],
           "feedback": {
-            "correct": "صح: I don't have much time today. — much مع time.",
+            "correct": "صح: She does not have much time today.",
             "wrongCategory": {
-              "meaning": "المعنى: الوقت قليل، مش إنك مشغول في حاجة تانية.",
-              "vocabulary": "much للوقت، و many للساعات المعدودة.",
-              "word-order": "I + don't have + much time + today."
+              "meaning": "much للوقت، مش many.",
+              "agreement": "she + does not have."
             },
-            "rule": "much + غير معدود (time / water / money)."
+            "rule": "much مع الوقت والفلوس والمية."
           },
           "masteryTargets": [
             "obj.w5.g2"
