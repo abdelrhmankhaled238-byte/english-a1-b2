@@ -3,6 +3,7 @@ import { bestOf } from './weektests.js';
 import { CHECKPOINT_WEEKS, checkpointBest } from './checkpoints.js';
 import { tasksFor, isDone, dayDone, wordsInSchedule, currentDay } from '../plan.js';
 import { unitsForWeek } from '../units.js';
+import { levelOf, atLeast } from '../career.js';
 
 
 /* A week opens when he has finished three of the previous week's days, or scored 80 on its
@@ -32,6 +33,21 @@ export function learnScreen(ctx, params) {
   host.appendChild(el('div', { class: 'stack' }, [
     el('p', { class: 'screen-title', text: 'الخطة' }),
     el('p', { class: 'screen-sub', text: `${fmt.n(ctx.course.weekCount)} أسبوع · ${fmt.n(ctx.course.wordCount)} كلمة · ${fmt.n(Object.keys(ctx.course.lessons).length)} درس` })
+  ]));
+
+  /* Career English sits alongside the course, so its door is here, with the gate said in words
+     instead of a dead button. */
+  const careerLevel = levelOf(ctx.state);
+  const careerOpen = atLeast(careerLevel, 'B1');
+  host.appendChild(el('div', { class: 'card stack' }, [
+    el('div', { class: 'row-between' }, [
+      el('p', { class: 'card-title', text: 'إنجليزي الشغل' }),
+      el('span', { class: 'pill' + (careerOpen ? ' good' : ''), text: careerOpen ? 'مفتوح' : 'من B1' })
+    ]),
+    el('p', { class: 'card-sub', text: careerOpen
+      ? 'مقابلات الشغل: 18 درس، 5 مشاهد شغل، ومقابلة تجريبية. مش درس إنجليزي في زي وظيفة: بتعمل الشغل نفسه.'
+      : `القسم ده بيتفتح عند B1، وانت ${careerLevel} دلوقتي. عند A2 بتشوف مشهد واحد مجاني وتعرف الشكل.` }),
+    el('button', { class: 'btn btn-block', onclick: () => ctx.go('#/career') }, [careerOpen ? 'افتح إنجليزي الشغل' : 'شوف المشهد المجاني'])
   ]));
 
   host.appendChild(el('div', { class: 'card stack' }, [
