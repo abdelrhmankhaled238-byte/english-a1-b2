@@ -1,6 +1,7 @@
 import { el, icon } from '../ui.js';
 import { tasksFor, isDone, dayDone, currentDay } from '../plan.js';
 import { dueCards } from '../srs.js';
+import { dueObjectives } from './review.js';
 import { fmt, ratio } from '../ui.js';
 import { challenges, recommendations } from '../challenges.js';
 import { unitForDay } from '../units.js';
@@ -45,6 +46,19 @@ export function todayScreen(ctx) {
     el('p', { class: 'card-sub', text: 'خمس أسئلة صغيرة: هدفك، وقتك في اليوم، وإيه أصعب حاجة عندك. خطة النهارده بعدها بتتظبط على إجاباتك.' }),
     el('button', { class: 'btn btn-primary btn-block', onclick: () => ctx.go('#/onb') }, ['ظبط خطتك (دقيقة)'])
   ]);
+
+  /* The skills he earned in a lesson come back here on their own day. Quiet when nothing is due:
+     no empty card, no placeholder. */
+  const dueSkills = dueObjectives(state);
+  const skillCard = dueSkills.length ? el('div', { class: 'card' }, [
+    el('div', { class: 'row-between' }, [
+      el('div', { class: 'stack' }, [
+        el('p', { class: 'card-title', text: 'مراجعة مهارة مستنية' }),
+        el('p', { class: 'card-sub', text: `${fmt.n(dueSkills.length)} مهارة كسبتها في درس ووصل معادها. الجواب من غير مساعدة هو اللي بيقدّمها.` })
+      ]),
+      el('button', { class: 'btn btn-primary', onclick: () => ctx.go('#/review') }, ['راجع'])
+    ])
+  ]) : null;
 
   const ch = challenges(state, course);
   const tips = recommendations(state, course);
@@ -106,6 +120,8 @@ export function todayScreen(ctx) {
       el('div', { class: 'stat' }, [el('b', { text: fmt.n(state.xp) }), el('small', { text: 'نقطة' })]),
       el('div', { class: 'stat' }, [el('b', { text: fmt.n(due) }), el('small', { text: 'مستنية مراجعة' })])
     ]),
+
+    ...(skillCard ? [skillCard] : []),
 
     due > 0 ? el('div', { class: 'card' }, [
       el('div', { class: 'row-between' }, [
