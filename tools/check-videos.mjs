@@ -9,7 +9,7 @@ function fnv(t){let h=0x811c9dc5;const b=new TextEncoder().encode(t);for(let i=0
 const BAD_EN=[/I am agree/i,/\binformations\b/i,/\badvices\b/i,/he don't/i,/more better/i,/didn't went/i,/\bpeoples\b/i,/explain me/i,/discuss about/i,/depends of/i,/married with/i,/in the same time/i,/I am boring/i,/since \d+ years/i,/\bchildrens\b/i,/I have went/i];
 const units = Object.fromEntries(fs.readdirSync('content/units').map(f=>[f.replace('.json',''),JSON.parse(fs.readFileSync('content/units/'+f,'utf8'))]));
 let fail=0;
-for(const file of fs.readdirSync('content/videos').filter(f=>f.endsWith('.json'))){
+for(const file of fs.readdirSync('content/videos').filter(f=>f.endsWith('.json') && f !== 'index.json')){
   const v=JSON.parse(fs.readFileSync('content/videos/'+file,'utf8'));
   const probs=[]; let lines=0, clip=0, cps=0, texts=0; const scenes=v.scenes.length;
   const unit=units[v.unitId];
