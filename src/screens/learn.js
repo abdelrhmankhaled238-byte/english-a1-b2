@@ -188,9 +188,30 @@ function weekMetaRow(head, here) {
   ]);
 }
 
+/* The week's tasks, beside its title: how many of the week's seven days' tasks are done, and the
+   way into that week's screen (#/learn/N), which is where the week card led before the days got
+   their own rows. A week that is still locked answers with its reason, exactly as the old card
+   did, instead of opening. */
+function weekTasksChip(ctx, week, lock) {
+  const done = week.days.reduce((sum, day) => sum + dayDone(ctx.state, day, ctx.course).done, 0);
+  const total = week.days.reduce((sum, day) => sum + tasksFor(day, ctx.course, ctx.state.onb, ctx.state).length, 0);
+  return el('button', {
+    class: 'plan-week-tasks' + (total > 0 && done === total ? ' is-done' : ''),
+    'aria-label': `مهام الأسبوع ${fmt.n(week.n)}: ${fmt.n(done)} من ${fmt.n(total)}`,
+    onclick: () => {
+      if (!lock.open) { toast(lock.reason, 6000); return; }
+      ctx.go(`#/learn/${week.n}`);
+    }
+  }, [
+    el('span', { text: 'مهام' }),
+    el('b', { text: `${fmt.n(done)}/${fmt.n(total)}` })
+  ]);
+}
+
 /* One week in the list, its days showing. A folded week hides seven «مهام» buttons, which is what
    he went looking for, so every week renders open; the week he is on is pinned and cannot be
-   folded at all, and the others can be folded by hand and are open again on the next visit. */
+   folded at all, and the others can be folded by hand and are open again on the next visit. The
+   week's own مهام sits beside its title, in the same row, as it did on the week card. */
 function weekSection(ctx, week, opts) {
   const open = !!opts.open;
   const pinned = !!opts.pinned;
@@ -201,8 +222,13 @@ function weekSection(ctx, week, opts) {
   const body = weekBody(ctx, week, !head.lock.open);
   if (!open && !pinned) body.classList.add('is-hidden');
 
+  const chip = weekTasksChip(ctx, week, head.lock);
+  const row = el('div', { class: 'plan-week-row' });
+
   if (pinned) {
-    section.appendChild(el('div', { class: 'plan-week-head plan-week-head-static' }, [head.node]));
+    row.appendChild(el('div', { class: 'plan-week-head plan-week-head-static' }, [head.node]));
+    row.appendChild(chip);
+    section.appendChild(row);
     section.appendChild(weekMetaRow(head, true));
     section.appendChild(body);
     return section;
@@ -218,14 +244,16 @@ function weekSection(ctx, week, opts) {
     class: 'plan-week-head',
     'aria-expanded': open ? 'true' : 'false',
     onclick: () => {
-      const open = !body.classList.contains('is-hidden');
-      body.classList.toggle('is-hidden', open);
-      section.classList.toggle('is-open', !open);
-      toggle.setAttribute('aria-expanded', String(!open));
+      const showing = !body.classList.contains('is-hidden');
+      body.classList.toggle('is-hidden', showing);
+      section.classList.toggle('is-open', !showing);
+      toggle.setAttribute('aria-expanded', String(!showing));
     }
   }, [head.node, chev]);
 
-  section.appendChild(toggle);
+  row.appendChild(toggle);
+  row.appendChild(chip);
+  section.appendChild(row);
   section.appendChild(weekMetaRow(head));
   section.appendChild(body);
   return section;
