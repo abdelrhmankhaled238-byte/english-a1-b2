@@ -1,7 +1,8 @@
 {
   "videoId": "v-w4u1",
-  "contentVersion": 1,
+  "contentVersion": 2,
   "reviewStatus": "needs-human-review",
+  "referenceModel": true,
   "unitId": "w4u1",
   "level": "A2",
   "format": "conversation",
@@ -12,7 +13,7 @@
     "obj.w4.g1",
     "obj.w4.g2"
   ],
-  "estimatedSeconds": 145,
+  "estimatedSeconds": 175,
   "captions": "en",
   "cast": [
     {
@@ -55,7 +56,7 @@
       "sceneId": "s2",
       "stage": 3,
       "background": "shop",
-      "alt": "عمر بيسأل نادية عن السعر",
+      "alt": "عمر بيسأل نادية عن السعر، من غير نص",
       "cast": [
         "nadia",
         "omar"
@@ -66,63 +67,121 @@
           "speaker": "omar",
           "en": "How much does this shirt cost?",
           "ar": "القميص ده بكام؟",
-          "env": "00797594220861099313269931003884210000",
-          "envVoice": "m",
+          "blind": true,
           "mood": "think",
           "gesture": "open",
-          "listenGesture": "think"
+          "listenGesture": "think",
+          "env": "00797594220861099313269931003884210000",
+          "envVoice": "m"
         },
         {
           "type": "line",
           "speaker": "nadia",
           "en": "This shirt is cheap.",
           "ar": "القميص ده رخيص.",
-          "env": "000000004489423288377300123998740011000000",
-          "envVoice": "f",
           "mood": "neutral",
-          "gesture": "point"
+          "gesture": "point",
+          "env": "000000004489423288377300123998740011000000",
+          "envVoice": "f"
         },
         {
-          "type": "line",
-          "speaker": "omar",
-          "en": "Can I try this jacket?",
-          "ar": "أقدر أجرّب الجاكيت ده؟",
-          "env": "003698322996263101599841541",
-          "envVoice": "m",
-          "mood": "think",
-          "gesture": "open",
-          "listenGesture": "think"
-        },
+          "type": "branch",
+          "branchId": "v-w4u1.b1",
+          "kicker": "اختار",
+          "prompt": "السعر عاجبك. تعمل إيه بعد كده؟",
+          "options": [
+            {
+              "label": "Can I try this jacket?",
+              "goto": "s2a",
+              "why": "ده الترتيب الطبيعي: تجرّب قبل ما تدفع."
+            },
+            {
+              "label": "I paid by card.",
+              "goto": "s2b",
+              "why": "دفعت من غير ما تقيس. المحادثة بتكمّل، بس إنت مش متأكد إن المقاس مظبوط."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "s2a",
+      "stage": 3,
+      "background": "shop",
+      "alt": "نادية بتسأل عمر عن مقاسه",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
         {
           "type": "line",
           "speaker": "nadia",
           "en": "What size do you wear?",
           "ar": "بتلبس مقاس كام؟",
-          "env": "00000002589500047775201666567865310000000",
-          "envVoice": "f",
           "mood": "think",
           "gesture": "open",
-          "listenGesture": "think"
+          "listenGesture": "think",
+          "env": "00000002589500047775201666567865310000000",
+          "envVoice": "f"
         },
         {
           "type": "line",
           "speaker": "nadia",
           "en": "There is a ten percent discount.",
           "ar": "في خصم عشرة في المية.",
-          "env": "000000014699863371136673164005554101661004554321000000000",
-          "envVoice": "f",
           "mood": "neutral",
-          "gesture": "raise"
+          "gesture": "raise",
+          "env": "000000014699863371136673164005554101661004554321000000000",
+          "envVoice": "f"
         },
         {
           "type": "line",
           "speaker": "omar",
           "en": "I paid by card.",
           "ar": "دفعت بالكارت.",
-          "env": "0179720118763127841112999854311",
-          "envVoice": "m",
           "mood": "neutral",
-          "gesture": "raise"
+          "gesture": "raise",
+          "env": "0179720118763127841112999854311",
+          "envVoice": "m"
+        }
+      ]
+    },
+    {
+      "sceneId": "s2b",
+      "stage": 3,
+      "background": "shop",
+      "alt": "عمر دفع على طول من غير ما يجرّب",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "What size do you wear?",
+          "ar": "بتلبس مقاس كام؟",
+          "mood": "think",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "00000002589500047775201666567865310000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "text",
+          "ar": "السؤال ده كان المفروض تسمعه قبل ما تدفع. المحادثة كمّلت، بس القياس فاتك.",
+          "seconds": 4
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "There is a ten percent discount.",
+          "ar": "في خصم عشرة في المية.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "env": "000000014699863371136673164005554101661004554321000000000",
+          "envVoice": "f"
         }
       ]
     },
@@ -141,10 +200,10 @@
           "speaker": "omar",
           "en": "Yesterday I went to the market.",
           "ar": "امبارح رحت السوق.",
-          "env": "0179721144599888869841232755997213100",
-          "envVoice": "m",
           "mood": "neutral",
-          "gesture": "raise"
+          "gesture": "raise",
+          "env": "0179721144599888869841232755997213100",
+          "envVoice": "m"
         },
         {
           "type": "text",
@@ -156,10 +215,10 @@
           "speaker": "nadia",
           "en": "We are staying at a small hotel.",
           "ar": "إحنا قاعدين في فندق صغير.",
-          "env": "000000004789820047668956410189997335401389875310000000",
-          "envVoice": "f",
           "mood": "neutral",
-          "gesture": "raise"
+          "gesture": "raise",
+          "env": "000000004789820047668956410189997335401389875310000000",
+          "envVoice": "f"
         },
         {
           "type": "text",
@@ -185,33 +244,31 @@
         {
           "type": "checkpoint",
           "checkpointId": "v-w4u1.c1",
-          "kicker": "اسمع",
-          "prompt": "اسمع الجملة. بتتكلم عن إيه؟",
-          "audioPrompt": "We are staying at a small hotel.",
-          "audioSpeaker": "nadia",
+          "kicker": "توقّع",
+          "prompt": "قبل ما تسمع: بعد ما تسأل عن السعر، إيه السؤال اللي متوقّع تسمعه في محل هدوم؟",
           "options": [
-            "حاجة لسه بتحصل دلوقتي",
-            "حاجة خلصت امبارح",
-            "حاجة هتحصل بكرة"
+            "What size do you wear?",
+            "Do not forget your passport.",
+            "We had a nice trip to Luxor."
           ],
           "correctAnswers": [
-            "حاجة لسه بتحصل دلوقتي"
+            "What size do you wear?"
           ],
           "hints": [
-            "are + staying = لسه بتحصل."
+            "في محل هدوم بيسألوك عن إيه؟"
           ],
           "errorCategories": [
             "meaning"
           ],
           "feedback": {
-            "correct": "صح: are staying = لسه قاعدين دلوقتي، مش خلصت.",
+            "correct": "صح: What size do you wear? — المقاس هو السؤال اللي بعد السعر في محل هدوم.",
             "wrongCategory": {
-              "meaning": "are + الفعل + ing معناها لسه بتحصل دلوقتي."
+              "meaning": "الجملتين التانيين عن السفر، مش عن المحل."
             },
-            "rule": "am / is / are + فعل + ing = حاجة لسه بتحصل."
+            "rule": "في المحل: السعر، بعدها المقاس، بعدها التجربة، بعدها الدفع."
           },
           "masteryTargets": [
-            "obj.w4.g2"
+            "obj.w4.words1"
           ],
           "evidence": "recognition"
         },
@@ -248,48 +305,6 @@
             "obj.w4.g1"
           ],
           "evidence": "production"
-        }
-      ]
-    },
-    {
-      "sceneId": "s5",
-      "stage": 6,
-      "background": "home",
-      "alt": "عمر ونادية بيتكلموا عن الرحلة والفندق",
-      "cast": [
-        "nadia",
-        "omar"
-      ],
-      "beats": [
-        {
-          "type": "line",
-          "speaker": "nadia",
-          "en": "The hotel was clean and cheap.",
-          "ar": "الفندق كان نضيف ورخيص.",
-          "env": "0000000045793497138999555210128997556412389630010000000",
-          "envVoice": "f",
-          "mood": "neutral",
-          "gesture": "raise"
-        },
-        {
-          "type": "line",
-          "speaker": "omar",
-          "en": "We had a nice trip to Luxor.",
-          "ar": "كانت رحلة حلوة للأقصر.",
-          "env": "0159869959655898621119930003537751013321",
-          "envVoice": "m",
-          "mood": "smile",
-          "gesture": "open"
-        },
-        {
-          "type": "line",
-          "speaker": "nadia",
-          "en": "Do not forget your passport.",
-          "ar": "متنساش الباسبور بتاعك.",
-          "env": "00000001599965100663563143025763100355420100000000",
-          "envVoice": "f",
-          "mood": "neutral",
-          "gesture": "raise"
         },
         {
           "type": "checkpoint",
@@ -329,10 +344,52 @@
       ]
     },
     {
+      "sceneId": "s5",
+      "stage": 6,
+      "background": "home",
+      "alt": "عمر ونادية بيتكلموا عن الرحلة والفندق",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "The hotel was clean and cheap.",
+          "ar": "الفندق كان نضيف ورخيص.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "env": "0000000045793497138999555210128997556412389630010000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "We had a nice trip to Luxor.",
+          "ar": "كانت رحلة حلوة للأقصر.",
+          "mood": "smile",
+          "gesture": "open",
+          "env": "0159869959655898621119930003537751013321",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "Do not forget your passport.",
+          "ar": "متنساش الباسبور بتاعك.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "env": "00000001599965100663563143025763100355420100000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
       "sceneId": "s6",
       "stage": 7,
-      "background": "shop",
-      "alt": "آخر سؤال",
+      "background": "home",
+      "alt": "سؤال في موقف جديد",
       "cast": [
         "nadia",
         "omar"
@@ -341,18 +398,19 @@
         {
           "type": "checkpoint",
           "checkpointId": "v-w4u1.c4",
-          "kicker": "دورك",
-          "prompt": "حوّل للمضارع المستمر: We travel to Cairo.",
+          "kicker": "موقف جديد",
+          "prompt": "صاحبك قاعد في فندق دلوقتي. اكتب جملة تقول إنه لسه قاعد (مضارع مستمر).",
           "correctAnswers": [
-            "We are travelling to Cairo"
+            "He is staying in a hotel"
           ],
           "acceptedVariants": [
-            "We are traveling to Cairo",
-            "we are travelling to cairo.",
-            "We are travelling to Cairo."
+            "He's staying in a hotel",
+            "he is staying in a hotel.",
+            "He is staying at a hotel",
+            "He is staying in a small hotel"
           ],
           "hints": [
-            "we معاها are، والفعل بياخد ing."
+            "he معاها is، والفعل بياخد ing."
           ],
           "errorCategories": [
             "verb-form",
@@ -360,13 +418,13 @@
             "spelling"
           ],
           "feedback": {
-            "correct": "صح: We are travelling to Cairo. — are + travelling.",
+            "correct": "صح: He is staying in a hotel. — is + staying = لسه قاعد.",
             "wrongCategory": {
-              "verb-form": "travel → travelling (الحرف الأخير بيتضاعف).",
-              "agreement": "we معاها are، مش is.",
-              "spelling": "travelling بحرف l مضعّف."
+              "verb-form": "لازم is + فعل + ing: is staying.",
+              "agreement": "he معاها is، مش are.",
+              "spelling": "stay → staying (بدون حذف حرف)."
             },
-            "rule": "we / you / they + are + فعل + ing."
+            "rule": "he / she / it + is + فعل + ing = حاجة لسه بتحصل."
           },
           "masteryTargets": [
             "obj.w4.g2"
@@ -375,6 +433,5 @@
         }
       ]
     }
-  ],
-  "measuredSpokenSeconds": 46.4
+  ]
 }
