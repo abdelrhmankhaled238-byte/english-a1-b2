@@ -1,0 +1,500 @@
+{
+ "unitId": "cs05",
+ "contentVersion": 1,
+ "reviewStatus": "needs-human-review",
+ "level": "B1",
+ "week": 1,
+ "day": 5,
+ "career": {
+  "track": "interviews",
+  "family": "tone",
+  "outcome": "تخفف الطلبات والرفض في الكتابة من غير ما تضعف المعنى"
+ },
+ "title": "النبرة: تخفيف الطلب والرفض",
+ "communicativeObjective": "تستخدم التخفيف المكتوب صح",
+ "learningObjectives": [
+  {
+   "id": "obj.cs.tone",
+   "ar": "النبرة: تخفيف الطلب والرفض في الكتابة",
+   "skill": "writing"
+  }
+ ],
+ "prerequisiteIds": [],
+ "targetVocabularyIds": [
+  "could you",
+  "it helps me",
+  "i am afraid"
+ ],
+ "targetGrammarIds": [],
+ "skillTargets": {
+  "speaking": 2,
+  "listening": 2,
+  "writing": 1,
+  "vocab": 3
+ },
+ "estimatedMinutes": 10,
+ "stages": [
+  {
+   "stage": "situation",
+   "title": "الموقف",
+   "scene": "مراجعة رد قبل الإرسال",
+   "lines": [
+    {
+     "en": "You must send the ID.",
+     "ar": "لازم تبعت البطاقة."
+    },
+    {
+     "en": "That reads like an order. What do I write instead?",
+     "ar": "دي بتقرأ أمر. أكتب إيه بدلها؟"
+    },
+    {
+     "en": "Could you send a copy of your ID? It helps me close this today.",
+     "ar": "تقدر تبعت صورة البطاقة؟ بتساعدني أقفل الحالة النهارده."
+    },
+    {
+     "en": "Softer, and the reason is still there.",
+     "ar": "ألطف، والسبب لسه موجود."
+    }
+   ],
+   "activities": [
+    {
+     "activityId": "cs05.s2.a1",
+     "activityType": "pick",
+     "skill": "writing",
+     "objectiveId": "obj.cs.tone",
+     "prompt": "أي نسخة بتقرأ طلب مش أمر؟",
+     "options": [
+      "Could you send a copy of your ID? It helps me close this today.",
+      "You must send the ID.",
+      "Send the ID now."
+     ],
+     "correctAnswers": [
+      "Could you send a copy of your ID? It helps me close this today."
+     ],
+     "hints": [
+      "could you + سبب"
+     ],
+     "feedback": {
+      "correct": "صح. التخفيف بيحافظ على الحد وبيشيل الأمر.",
+      "wrongCategory": {
+       "meaning": "الأمر المباشر في الكتابة بيقرأ قسوة حتى لو النية كويسة."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cs.tone"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "input",
+   "title": "المدخل",
+   "intro": "تلات أدوات تخفيف.",
+   "items": [
+    {
+     "en": "Could you send a copy of your ID?",
+     "ar": "تقدر تبعت صورة البطاقة؟",
+     "word": "could you"
+    },
+    {
+     "en": "It helps me close this today.",
+     "ar": "بتساعدني أقفل الحالة النهارده.",
+     "word": "it helps me"
+    },
+    {
+     "en": "I am afraid we cannot do that.",
+     "ar": "للأسف مش بنقدر نعمل كده.",
+     "word": "i am afraid"
+    }
+   ],
+   "extra": []
+  },
+  {
+   "stage": "noticing",
+   "title": "لاحظ",
+   "notes": [
+    {
+     "id": "note.cs.tone",
+     "title": "could you وwould you بدل الأمر",
+     "rule": "«Send the ID» أمر. «Could you send the ID?» طلب. نفس المعنى، وفرق كبير في القراءة.",
+     "pair": [
+      {
+       "en": "Could you send a copy of your ID?",
+       "ar": "تقدر تبعت صورة البطاقة؟"
+      },
+      {
+       "en": "Send the ID.",
+       "ar": "ابعت البطاقة."
+      }
+     ],
+     "arabic": "زي «ممكن تبعت» بدل «ابعت».",
+     "error": "الغلط الشائع: أمر مباشر في أول سطر."
+    },
+    {
+     "id": "note.cs.afraid",
+     "title": "«I am afraid» بتلطّف الرفض",
+     "rule": "«I am afraid we cannot do that» ألطف من «We cannot do that»، من غير ما تلغي الحد. بتستخدم مرة واحدة في الرد.",
+     "pair": [
+      {
+       "en": "I am afraid we cannot refund this order.",
+       "ar": "للأسف مش بنقدر نرجّع فلوس الطلب ده."
+      },
+      {
+       "en": "We cannot do that.",
+       "ar": "مش بنقدر نعمل كده."
+      }
+     ],
+     "arabic": "تخفيف واحد كفاية.",
+     "error": "الغلط الشائع: تكرار التخفيف لحد ما الرفض يختفي."
+    }
+   ]
+  },
+  {
+   "stage": "guided",
+   "title": "تمرين موجّه",
+   "activities": [
+    {
+     "activityId": "cs05.s5.a1",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.cs.tone",
+     "prompt": "اكتب بالإنجليزي: تقدر تبعت صورة البطاقة؟",
+     "correctAnswers": [
+      "Could you send a copy of your ID"
+     ],
+     "acceptedVariants": [
+      "Could you send a copy of your ID?",
+      "could you send your id"
+     ],
+     "hints": [
+      "Could you…"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Could you send a copy of your ID?"
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cs.tone"
+     ]
+    },
+    {
+     "activityId": "cs05.s5.a2",
+     "activityType": "build",
+     "skill": "writing",
+     "objectiveId": "obj.cs.tone",
+     "prompt": "رتّب التخفيف",
+     "tiles": [
+      "I",
+      "am",
+      "afraid",
+      "we",
+      "cannot",
+      "do",
+      "that"
+     ],
+     "correctAnswers": [
+      "I am afraid we cannot do that"
+     ],
+     "hints": [
+      "I am afraid…"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "I am afraid we cannot do that."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cs.tone"
+     ]
+    },
+    {
+     "activityId": "cs05.s5.a3",
+     "activityType": "pick",
+     "skill": "writing",
+     "objectiveId": "obj.cs.tone",
+     "prompt": "أي نسخة ألطف وبنفس المعنى؟",
+     "options": [
+      "I am afraid the refund is not possible after thirty days.",
+      "The refund is impossible.",
+      "No refund."
+     ],
+     "correctAnswers": [
+      "I am afraid the refund is not possible after thirty days."
+     ],
+     "hints": [
+      "تخفيف + سبب"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "النسختين التانيين قاسيين من غير سبب."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cs.tone"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "retrieval2",
+   "title": "استرجاع نشط",
+   "intro": "اكتب انت.",
+   "activities": [
+    {
+     "activityId": "cs05.s6.a1",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.cs.tone",
+     "prompt": "اكتب بالإنجليزي: للأسف مش بنقدر نعمل كده.",
+     "correctAnswers": [
+      "I am afraid we cannot do that"
+     ],
+     "acceptedVariants": [
+      "I am afraid we cannot do that.",
+      "i am afraid that we cannot do that"
+     ],
+     "hints": [
+      "I am afraid"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "I am afraid we cannot do that."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cs.tone"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "independent",
+   "title": "استخدم لوحدك",
+   "prompt": "اكتب 40-70 كلمة: رد بطلب معلومة ورفض صغير، مخفف من غير ما يضعف المعنى.",
+   "model": "Could you send a copy of your ID? It helps me close this today. I am afraid the refund is not possible after thirty days, but I can repair the item under warranty. Would that work for you?",
+   "rubric": {
+    "objectiveId": "obj.cs.tone",
+    "minWords": 40,
+    "maxWords": 70,
+    "requiredPhrases": [
+     "?"
+    ],
+    "linkers": [
+     "but",
+     "and",
+     "so"
+    ],
+    "structures": [
+     {
+      "re": "\\b(could you|would you)\\b",
+      "label": "طلب مخفف"
+     },
+     {
+      "re": "\\b(i am afraid|not possible)\\b",
+      "label": "رفض مخفف"
+     }
+    ]
+   },
+   "checklist": [
+    "طلب مخفف",
+    "رفض مخفف مرة واحدة",
+    "الحد لسه موجود",
+    "سؤال في الآخر"
+   ],
+   "minWords": 40,
+   "timeWords": []
+  },
+  {
+   "stage": "mastery",
+   "title": "اختبار الإتقان",
+   "passMark": 4,
+   "intro": "نفس الشغل، جمل جديدة. النجاح من 4 من 5.",
+   "activities": [
+    {
+     "activityId": "cs05.s8.a1",
+     "activityType": "pick",
+     "skill": "writing",
+     "objectiveId": "obj.cs.tone",
+     "prompt": "أي جملة أنسب في إيميل خدمة؟",
+     "options": [
+      "Could you confirm the delivery address?",
+      "Confirm the address.",
+      "You must confirm the address now."
+     ],
+     "correctAnswers": [
+      "Could you confirm the delivery address?"
+     ],
+     "hints": [
+      "Could you…"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "الأمر المباشر بيقرأ قسوة."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cs.tone"
+     ]
+    },
+    {
+     "activityId": "cs05.s8.a2",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.cs.tone",
+     "prompt": "اكتب بالإنجليزي: بتساعدني أقفل الحالة.",
+     "correctAnswers": [
+      "It helps me close this"
+     ],
+     "acceptedVariants": [
+      "It helps me close this.",
+      "it helps me close the case"
+     ],
+     "hints": [
+      "helps me"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "It helps me close this."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cs.tone"
+     ]
+    },
+    {
+     "activityId": "cs05.s8.a3",
+     "activityType": "transform",
+     "skill": "writing",
+     "objectiveId": "obj.cs.tone",
+     "prompt": "حوّل للتخفيف: Send the documents.",
+     "correctAnswers": [
+      "Could you send the documents"
+     ],
+     "acceptedVariants": [
+      "Could you send the documents?",
+      "could you send the documents please"
+     ],
+     "hints": [
+      "Could you…"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Could you send the documents?"
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cs.tone"
+     ]
+    },
+    {
+     "activityId": "cs05.s8.a4",
+     "activityType": "build",
+     "skill": "writing",
+     "objectiveId": "obj.cs.tone",
+     "prompt": "رتّب الطلب المخفف",
+     "tiles": [
+      "would",
+      "that",
+      "work",
+      "for",
+      "you"
+     ],
+     "correctAnswers": [
+      "would that work for you"
+     ],
+     "hints": [
+      "سؤال اختيار"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Would that work for you?"
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cs.tone"
+     ]
+    },
+    {
+     "activityId": "cs05.s8.a5",
+     "activityType": "pick",
+     "skill": "writing",
+     "objectiveId": "obj.cs.tone",
+     "prompt": "الرد بقى مخفف زيادة والعميل مش فاهم الرفض. تعمل إيه؟",
+     "options": [
+      "I say the limit in one plain sentence, once, and keep the rest soft.",
+      "I soften it more.",
+      "I remove the refusal."
+     ],
+     "correctAnswers": [
+      "I say the limit in one plain sentence, once, and keep the rest soft."
+     ],
+     "hints": [
+      "حد واضح مرة واحدة"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "التخفيف الزيادة بيضيّع المعنى."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cs.tone"
+     ]
+    }
+   ]
+  }
+ ],
+ "review": {
+  "wordIds": [
+   "could you",
+   "it helps me",
+   "i am afraid"
+  ],
+  "objectiveOffsets": {
+   "obj.cs.tone": [
+    1,
+    3,
+    7
+   ]
+  }
+ }
+}

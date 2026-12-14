@@ -448,6 +448,372 @@
      "model": "I understand, and that is fair. I have worked in English with customers every day for two years, and I am practising calls now. Could I do the written test as well, so you see both?"
     }
    ]
+  },
+  {
+   "id": "diag-service",
+   "track": "service",
+   "kind": "diag",
+   "ar": "اختبار البداية · 20 دقيقة",
+   "minutes": 20,
+   "passMark": 70,
+   "intro": "تلات تيكتات ومقال من قاعدة المعرفة. مش اختبار إنجليزي عام: ده بيقولنا انت بتقرا التيكت صح، وبتكتب رد كامل، ولا لأ.",
+   "verdicts": {
+    "advance": "جاهز للطابور من أول أسبوع: بتقرا التيكت وبتكتب رد كامل.",
+    "hold": "الشكل موجود، وناقصك جزء واحد: يا قراءة الطلب الحقيقي، يا الإقفال بوقت.",
+    "no": "الأساس لسه مش مبني. ابدأ من الأساس المشترك (12 درس) وبعدها ارجع."
+   },
+   "dimensions": [
+    {
+     "id": "structure",
+     "ar": "شكل الرد",
+     "hint": "اعتراف، شرح، فعل، إقفال."
+    },
+    {
+     "id": "evidence",
+     "ar": "الدليل",
+     "hint": "مرجع أو رقم في الرد."
+    },
+    {
+     "id": "length",
+     "ar": "الطول",
+     "hint": "قصير ومفيد."
+    },
+    {
+     "id": "range",
+     "ar": "التراكيب",
+     "hint": "مضارع تام ومستقبل."
+    },
+    {
+     "id": "accuracy",
+     "ar": "الدقة",
+     "hint": "the والجمع."
+    },
+    {
+     "id": "questions",
+     "ar": "سؤال أو خطوة",
+     "hint": "اللي العميل يعمله بعد كده."
+    }
+   ],
+   "blocks": [
+    {
+     "id": "b1",
+     "ar": "تيكت بسيط",
+     "them": {
+      "en": "Ticket: my order has not arrived, it was due on Monday.",
+      "ar": "تيكت: طلبي موصلش، كان المفروض يوصل الاتنين."
+     },
+     "ask": "رد كامل: اعتراف، اللي لقته، فعل، وإقفال بوقت.",
+     "minWords": 25,
+     "maxWords": 70,
+     "checks": [
+      {
+       "id": "ack",
+       "ar": "اعتراف أو شكر",
+       "re": "\\b(thank you|thanks|i am sorry|i understand)\\b"
+      },
+      {
+       "id": "do",
+       "ar": "فعل واضح",
+       "re": "\\b(i have|i refunded|i matched|i sent|i applied|i will)\\b"
+      },
+      {
+       "id": "close",
+       "ar": "إقفال بوقت",
+       "re": "\\b(working days|by |tomorrow|today|you will see)\\b"
+      }
+     ],
+     "model": "Thank you for telling us. I checked the order and it is with the courier today. It will arrive tomorrow before six. I have sent you the tracking reference."
+    },
+    {
+     "id": "b2",
+     "ar": "تيكت فيه تعارض سياسة",
+     "them": {
+      "en": "Ticket: I want a refund, I bought it five months ago.",
+      "ar": "تيكت: عايز استرداد، اشتريت من 5 شهور."
+     },
+     "ask": "حد واضح، سبب، وبديل، ومن غير صيغة رسمية جافة.",
+     "minWords": 25,
+     "maxWords": 80,
+     "checks": [
+      {
+       "id": "why",
+       "ar": "شرح للسبب",
+       "re": "\\b(because|due to|system error|policy|the reason)\\b"
+      },
+      {
+       "id": "do",
+       "ar": "فعل واضح",
+       "re": "\\b(i have|i refunded|i matched|i sent|i applied|i will)\\b"
+      },
+      {
+       "id": "alt",
+       "ar": "بديل",
+       "re": "\\b(i can|what i can do|instead|credit note|repair)\\b"
+      }
+     ],
+     "model": "The refund window is thirty days, so I cannot refund this order now. I can repair it under warranty at no cost, or give you a credit note. Which is better for you?"
+    },
+    {
+     "id": "b3",
+     "ar": "تيكت غضبان",
+     "them": {
+      "en": "Ticket: third time I write. Nobody answers.",
+      "ar": "تيكت: تالت مرة أكتب. محدش بيرد."
+     },
+     "ask": "اعتراف بالغضب، فعل، وإقفال بوقت.",
+     "minWords": 25,
+     "maxWords": 70,
+     "checks": [
+      {
+       "id": "ack",
+       "ar": "اعتراف أو شكر",
+       "re": "\\b(thank you|thanks|i am sorry|i understand)\\b"
+      },
+      {
+       "id": "do",
+       "ar": "فعل واضح",
+       "re": "\\b(i have|i refunded|i matched|i sent|i applied|i will)\\b"
+      },
+      {
+       "id": "close",
+       "ar": "إقفال بوقت",
+       "re": "\\b(working days|by |tomorrow|today|you will see)\\b"
+      }
+     ],
+     "model": "I can see this is your third message, and I am sorry nobody answered. I have opened a priority case and I will reply today before six with an answer."
+    },
+    {
+     "id": "b4",
+     "ar": "مقال قاعدة المعرفة",
+     "them": {
+      "en": "Article: refunds are processed within three working days after approval; approvals take up to one day.",
+      "ar": "مقال: الاسترداد بيتم في تلات أيام عمل بعد الموافقة، والموافقة بتاخد يوم."
+     },
+     "ask": "جاوب: العميل هتشوف فلوسه إمتى في أحسن حالة؟ استخدم كلمات المقال.",
+     "minWords": 20,
+     "maxWords": 60,
+     "checks": [
+      {
+       "id": "read",
+       "ar": "فهم المقال",
+       "re": "\\b(four|three working days|one day|approval)\\b"
+      },
+      {
+       "id": "close",
+       "ar": "إقفال بوقت",
+       "re": "\\b(working days|by |tomorrow|today|you will see)\\b"
+      }
+     ],
+     "model": "In the best case the approval takes one day, and the refund then takes three working days. So the customer sees the money in about four working days."
+    }
+   ]
+  },
+  {
+   "id": "exam-service",
+   "track": "service",
+   "kind": "exam",
+   "ar": "طابور ست تيكتات · 30 دقيقة",
+   "minutes": 30,
+   "passMark": 70,
+   "intro": "ستة تيكتات ورا بعض بساعة، زي الشيفت. كل تيكت بيتقيّم على اعتراف، شرح، فعل، إقفال، ومرجع.",
+   "verdicts": {
+    "advance": "عدّي: الردود كاملة وبتحل من أول مرة. ده اللي لجنة الجودة بتقيسه.",
+    "hold": "معلّق: الشكل موجود، وناقص جزء واحد في أكتر من تيكت. شوف الأجزاء اللي تحت.",
+    "no": "لأ: الردود مش كاملة بعد. ابدأ بالأساس المشترك، وبعدها الدروس اللي تحت."
+   },
+   "dimensions": [
+    {
+     "id": "structure",
+     "ar": "شكل الرد",
+     "hint": "اعتراف، شرح، فعل، إقفال."
+    },
+    {
+     "id": "evidence",
+     "ar": "المرجع",
+     "hint": "مرجع أو رقم في كل رد."
+    },
+    {
+     "id": "length",
+     "ar": "الطول",
+     "hint": "قصير ومفيد تحت الساعة."
+    },
+    {
+     "id": "range",
+     "ar": "التراكيب",
+     "hint": "مضارع تام ومستقبل."
+    },
+    {
+     "id": "accuracy",
+     "ar": "الدقة",
+     "hint": "the والجمع."
+    },
+    {
+     "id": "questions",
+     "ar": "الخطوة الجاية",
+     "hint": "اللي العميل يعمله."
+    }
+   ],
+   "blocks": [
+    {
+     "id": "t1",
+     "ar": "تيكت 1 · طلب متأخر",
+     "them": {
+      "en": "Ticket: where is my order? It was due yesterday.",
+      "ar": "تيكت: طلبي فين؟ كان المفروض يوصل امبارح."
+     },
+     "ask": "رد كامل بأربع حركات، تحت 80 كلمة.",
+     "minWords": 25,
+     "maxWords": 80,
+     "checks": [
+      {
+       "id": "ack",
+       "ar": "اعتراف أو شكر",
+       "re": "\\b(thank you|thanks|i am sorry|i understand)\\b"
+      },
+      {
+       "id": "do",
+       "ar": "فعل واضح",
+       "re": "\\b(i have|i refunded|i matched|i sent|i applied|i will)\\b"
+      },
+      {
+       "id": "close",
+       "ar": "إقفال بوقت",
+       "re": "\\b(working days|by |tomorrow|today|you will see)\\b"
+      }
+     ],
+     "model": "Thank you for asking. I checked the order and it is out for delivery today. You will have it before six, and I have sent the tracking reference."
+    },
+    {
+     "id": "t2",
+     "ar": "تيكت 2 · خصم مكرر",
+     "them": {
+      "en": "Ticket: I was charged twice for the same order.",
+      "ar": "تيكت: اتخصمت مرتين لنفس الطلب."
+     },
+     "ask": "رد كامل بأربع حركات، تحت 80 كلمة.",
+     "minWords": 25,
+     "maxWords": 80,
+     "checks": [
+      {
+       "id": "why",
+       "ar": "شرح للسبب",
+       "re": "\\b(because|due to|system error|policy|the reason)\\b"
+      },
+      {
+       "id": "do",
+       "ar": "فعل واضح",
+       "re": "\\b(i have|i refunded|i matched|i sent|i applied|i will)\\b"
+      },
+      {
+       "id": "ref",
+       "ar": "مرجع أو رقم",
+       "re": "\\b(ref|reference|\\d{3,})\\b"
+      }
+     ],
+     "model": "I can see two charges on the account, and the second one was a system error. I have refunded it, reference REF-8821, and you will see it in three working days."
+    },
+    {
+     "id": "t3",
+     "ar": "تيكت 3 · رفض سياسة",
+     "them": {
+      "en": "Ticket: I want a refund after five months.",
+      "ar": "تيكت: عايز استرداد بعد 5 شهور."
+     },
+     "ask": "رد كامل بأربع حركات، تحت 80 كلمة.",
+     "minWords": 25,
+     "maxWords": 80,
+     "checks": [
+      {
+       "id": "why",
+       "ar": "شرح للسبب",
+       "re": "\\b(because|due to|system error|policy|the reason)\\b"
+      },
+      {
+       "id": "alt",
+       "ar": "بديل",
+       "re": "\\b(i can|instead|credit note|repair)\\b"
+      }
+     ],
+     "model": "The refund window is thirty days, so I cannot refund this order now. I can repair it under warranty, or offer a credit note for the same amount. Which works better for you?"
+    },
+    {
+     "id": "t4",
+     "ar": "تيكت 4 · معلومات ناقصة",
+     "them": {
+      "en": "Ticket: refund please, the usual order.",
+      "ar": "تيكت: استرداد لو سمحت، الطلب المعتاد."
+     },
+     "ask": "رد كامل بأربع حركات، تحت 80 كلمة.",
+     "minWords": 25,
+     "maxWords": 80,
+     "checks": [
+      {
+       "id": "ask",
+       "ar": "طلب محدد",
+       "re": "\\b(which order|is it|can you send|order number)\\b"
+      },
+      {
+       "id": "do",
+       "ar": "فعل واضح",
+       "re": "\\b(i have|i refunded|i matched|i sent|i applied|i will)\\b"
+      }
+     ],
+     "model": "I can start the refund today. There are two recent orders on the account, 402 and 719. Which one is it? One number is enough and I will confirm here."
+    },
+    {
+     "id": "t5",
+     "ar": "تيكت 5 · عميل غضبان",
+     "them": {
+      "en": "Ticket: this is unacceptable, I am cancelling everything.",
+      "ar": "تيكت: ده مش مقبول، هألغي كل حاجة."
+     },
+     "ask": "رد كامل بأربع حركات، تحت 80 كلمة.",
+     "minWords": 25,
+     "maxWords": 80,
+     "checks": [
+      {
+       "id": "ack",
+       "ar": "اعتراف أو شكر",
+       "re": "\\b(thank you|thanks|i am sorry|i understand)\\b"
+      },
+      {
+       "id": "keep",
+       "ar": "محاولة إبقاء العميل",
+       "re": "\\b(i can|we can|hold|pause|before you)\\b"
+      },
+      {
+       "id": "close",
+       "ar": "إقفال بوقت",
+       "re": "\\b(working days|by |tomorrow|today|you will see)\\b"
+      }
+     ],
+     "model": "I understand, and I am sorry. Before you cancel, can I check the account and hold the next order? I will come back to you today before five with an answer."
+    },
+    {
+     "id": "t6",
+     "ar": "تيكت 6 · رد عام",
+     "them": {
+      "en": "Ticket: a public review, two stars, late delivery.",
+      "ar": "تيكت: تقييم عام، نجمتين، تسليم متأخر."
+     },
+     "ask": "رد كامل بأربع حركات، تحت 80 كلمة.",
+     "minWords": 25,
+     "maxWords": 80,
+     "checks": [
+      {
+       "id": "ack",
+       "ar": "اعتراف أو شكر",
+       "re": "\\b(thank you|thanks|i am sorry|i understand)\\b"
+      },
+      {
+       "id": "private",
+       "ar": "تحويل للخاص",
+       "re": "\\b(privately|message us|contact us)\\b"
+      }
+     ],
+     "model": "Thank you for telling us, and we are sorry about the delivery. Please message us privately with your order number so we can put it right today."
+    }
+   ]
   }
  ]
 }

@@ -16,6 +16,7 @@ if '--stamp' in sys.argv:
 
 UNITS = ''.join(f"  'content/units/ci{i:02d}.json',\n" for i in range(1, 19))
 UNITS += ''.join(f"  'content/units/sv{i:02d}.json',\n" for i in range(1, 13))
+UNITS += ''.join(f"  'content/units/cs{i:02d}.json',\n" for i in range(1, 14))
 CAREER_ASSETS = (
     "  'content/career/index.json',\n"
     "  'content/career/scenes.json',\n"

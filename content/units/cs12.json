@@ -1,0 +1,503 @@
+{
+ "unitId": "cs12",
+ "contentVersion": 1,
+ "reviewStatus": "needs-human-review",
+ "level": "B1",
+ "week": 3,
+ "day": 2,
+ "career": {
+  "track": "interviews",
+  "family": "chat",
+  "outcome": "ترد في الشات بجملة أو اتنين، بلا تحيات، برابط واحد بس"
+ },
+ "title": "الشات: قصير، بلا تحيات، برابط واحد",
+ "communicativeObjective": "تكتب رد شات بالطول اللي القناة بتسمحه",
+ "learningObjectives": [
+  {
+   "id": "obj.cs.chat",
+   "ar": "الشات: قصير، بلا تحيات، برابط واحد",
+   "skill": "writing"
+  }
+ ],
+ "prerequisiteIds": [],
+ "targetVocabularyIds": [
+  "shipped yesterday",
+  "ref",
+  "not after"
+ ],
+ "targetGrammarIds": [],
+ "skillTargets": {
+  "speaking": 2,
+  "listening": 2,
+  "writing": 1,
+  "vocab": 3
+ },
+ "estimatedMinutes": 10,
+ "stages": [
+  {
+   "stage": "situation",
+   "title": "الموقف",
+   "scene": "شات مباشر مع عميل مستعجل",
+   "lines": [
+    {
+     "en": "where is my order",
+     "ar": "طلبي فين"
+    },
+    {
+     "en": "Shipped yesterday, arrives Thursday. Track: ref 402-719.",
+     "ar": "اتشحن امبارح، بيوصل الخميس. التتبع: 402-719."
+    },
+    {
+     "en": "thanks. can i change the address?",
+     "ar": "شكراً. أقدر أغيّر العنوان؟"
+    },
+    {
+     "en": "Not after shipping. I can ask the courier to hold it at the branch.",
+     "ar": "مش بعد الشحن. أقدر أطلب من الكوريير يمسكه في الفرع."
+    }
+   ],
+   "activities": [
+    {
+     "activityId": "cs12.s2.a1",
+     "activityType": "pick",
+     "skill": "writing",
+     "objectiveId": "obj.cs.chat",
+     "prompt": "أي رد شات مناسب؟",
+     "options": [
+      "Shipped yesterday, arrives Thursday. Ref 402-719.",
+      "Dear customer, thank you for contacting us. We are pleased to inform you that your order has been shipped and will arrive on Thursday.",
+      "Hello! How can I help you today?"
+     ],
+     "correctAnswers": [
+      "Shipped yesterday, arrives Thursday. Ref 402-719."
+     ],
+     "hints": [
+      "قصير + مرجع"
+     ],
+     "feedback": {
+      "correct": "صح. الشات بيقرأ في ثانية، والمعلومة كاملة.",
+      "wrongCategory": {
+       "meaning": "الرسمي الطويل بيبطّأ، والتحية بتحرق سطر من غير معلومة."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cs.chat"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "input",
+   "title": "المدخل",
+   "intro": "تلات جمل شات.",
+   "items": [
+    {
+     "en": "Shipped yesterday, arrives Thursday.",
+     "ar": "اتشحن امبارح، بيوصل الخميس.",
+     "word": "shipped yesterday"
+    },
+    {
+     "en": "Ref 402-719.",
+     "ar": "المرجع 402-719.",
+     "word": "ref"
+    },
+    {
+     "en": "Not after shipping.",
+     "ar": "مش بعد الشحن.",
+     "word": "not after"
+    }
+   ],
+   "extra": []
+  },
+  {
+   "stage": "noticing",
+   "title": "لاحظ",
+   "notes": [
+    {
+     "id": "note.cs.chat",
+     "title": "الشات: معلومة أولاً، تحيات لآخر مرة",
+     "rule": "في الشات مفيش «عزيزي العميل» ولا «كيف أساعدك». أول كلمة معلومة. العميل بيقرا في نص ثانية.",
+     "pair": [
+      {
+       "en": "Shipped yesterday, arrives Thursday.",
+       "ar": "اتشحن امبارح، بيوصل الخميس."
+      },
+      {
+       "en": "Hello, how can I help you today?",
+       "ar": "أهلاً، أقدر أساعدك إزاي؟"
+      }
+     ],
+     "arabic": "الشات مش خطاب.",
+     "error": "الغلط الشائع: تحية + جملة تمهيد في كل رد."
+    },
+    {
+     "id": "note.cs.one",
+     "title": "رابط واحد بس",
+     "rule": "أكتر من رابط في الشات بيشتت. رابط واحد هو اللي العميل محتاجه دلوقتي.",
+     "pair": [
+      {
+       "en": "Track here: [link]",
+       "ar": "تتبع من هنا: [رابط]"
+      },
+      {
+       "en": "Here are our FAQ, the tracking page, the returns page and the contact page.",
+       "ar": "دي الأسئلة الشائعة وصفحة التتبع والإرجاع والتواصل."
+      }
+     ],
+     "arabic": "رابط واحد للخطوة الجاية.",
+     "error": "الغلط الشائع: قائمة روابط في الشات."
+    }
+   ]
+  },
+  {
+   "stage": "guided",
+   "title": "تمرين موجّه",
+   "activities": [
+    {
+     "activityId": "cs12.s5.a1",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.cs.chat",
+     "prompt": "اكتب بالإنجليزي (شات): بيوصل الخميس.",
+     "correctAnswers": [
+      "Arrives Thursday"
+     ],
+     "acceptedVariants": [
+      "Arrives Thursday.",
+      "it arrives thursday"
+     ],
+     "hints": [
+      "قصير"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Arrives Thursday."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cs.chat"
+     ]
+    },
+    {
+     "activityId": "cs12.s5.a2",
+     "activityType": "build",
+     "skill": "writing",
+     "objectiveId": "obj.cs.chat",
+     "prompt": "رتّب المرجع",
+     "tiles": [
+      "ref",
+      "four",
+      "oh",
+      "two",
+      "seven",
+      "one",
+      "nine"
+     ],
+     "correctAnswers": [
+      "ref four oh two seven one nine"
+     ],
+     "hints": [
+      "Ref + رقم"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Ref 402-719."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cs.chat"
+     ]
+    },
+    {
+     "activityId": "cs12.s5.a3",
+     "activityType": "pick",
+     "skill": "writing",
+     "objectiveId": "obj.cs.chat",
+     "prompt": "أي رد شات بيسيب العميل يعمل خطوة؟",
+     "options": [
+      "Not after shipping. I can ask the courier to hold it at the branch.",
+      "Unfortunately address changes are not possible after shipping.",
+      "No."
+     ],
+     "correctAnswers": [
+      "Not after shipping. I can ask the courier to hold it at the branch."
+     ],
+     "hints": [
+      "حد + بديل"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "الصيغة الرسمية و«لأ» مش بيسيبوا خطوة."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cs.chat"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "retrieval2",
+   "title": "استرجاع نشط",
+   "intro": "اكتب انت.",
+   "activities": [
+    {
+     "activityId": "cs12.s6.a1",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.cs.chat",
+     "prompt": "اكتب بالإنجليزي: مش بعد الشحن.",
+     "correctAnswers": [
+      "Not after shipping"
+     ],
+     "acceptedVariants": [
+      "Not after shipping.",
+      "not possible after shipping"
+     ],
+     "hints": [
+      "Not after"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Not after shipping."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cs.chat"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "independent",
+   "title": "استخدم لوحدك",
+   "prompt": "اكتب 40-70 كلمة: تلات ردود شات قصيرة: أين طلبي، تغيير العنوان، وتأكيد.",
+   "model": "Shipped yesterday, arrives Thursday. Ref 402-719. Address changes are not possible after shipping, but I can ask the courier to hold it at the branch. Would that help? Yes, done. You will get an SMS when it reaches the branch.",
+   "rubric": {
+    "objectiveId": "obj.cs.chat",
+    "minWords": 40,
+    "maxWords": 70,
+    "requiredPhrases": [
+     "ref"
+    ],
+    "linkers": [
+     "but",
+     "and",
+     "when"
+    ],
+    "structures": [
+     {
+      "re": "\\b(ref|shipped|arrives)\\b",
+      "label": "معلومة"
+     },
+     {
+      "re": "\\b(i can|would that|not possible)\\b",
+      "label": "بديل"
+     }
+    ]
+   },
+   "checklist": [
+    "معلومة أولاً",
+    "مرجع",
+    "مفيش تحية",
+    "رابط أو خطوة واحدة"
+   ],
+   "minWords": 40,
+   "timeWords": []
+  },
+  {
+   "stage": "mastery",
+   "title": "اختبار الإتقان",
+   "passMark": 4,
+   "intro": "نفس الشغل، جمل جديدة. النجاح من 4 من 5.",
+   "activities": [
+    {
+     "activityId": "cs12.s8.a1",
+     "activityType": "pick",
+     "skill": "writing",
+     "objectiveId": "obj.cs.chat",
+     "prompt": "أي رد شات أسرع في القراءة؟",
+     "options": [
+      "Refunded. Ref 8821. Three working days.",
+      "We have processed your refund and it will appear shortly.",
+      "Your refund request has been received."
+     ],
+     "correctAnswers": [
+      "Refunded. Ref 8821. Three working days."
+     ],
+     "hints": [
+      "معلومة + مرجع + مدة"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "التاني والتالت من غير مرجع ولا مدة."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cs.chat"
+     ]
+    },
+    {
+     "activityId": "cs12.s8.a2",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.cs.chat",
+     "prompt": "اكتب بالإنجليزي (شات): اتشحن امبارح.",
+     "correctAnswers": [
+      "Shipped yesterday"
+     ],
+     "acceptedVariants": [
+      "Shipped yesterday.",
+      "it shipped yesterday"
+     ],
+     "hints": [
+      "قصير"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Shipped yesterday."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cs.chat"
+     ]
+    },
+    {
+     "activityId": "cs12.s8.a3",
+     "activityType": "transform",
+     "skill": "writing",
+     "objectiveId": "obj.cs.chat",
+     "prompt": "قصّر: Your order has been shipped and will arrive on Thursday.",
+     "correctAnswers": [
+      "Shipped, arrives Thursday"
+     ],
+     "acceptedVariants": [
+      "Shipped, arrives Thursday.",
+      "shipped and arrives thursday"
+     ],
+     "hints": [
+      "قصير"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "الشات مش خطاب."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cs.chat"
+     ]
+    },
+    {
+     "activityId": "cs12.s8.a4",
+     "activityType": "build",
+     "skill": "writing",
+     "objectiveId": "obj.cs.chat",
+     "prompt": "رتّب البديل",
+     "tiles": [
+      "I",
+      "can",
+      "ask",
+      "the",
+      "courier",
+      "to",
+      "hold",
+      "it"
+     ],
+     "correctAnswers": [
+      "I can ask the courier to hold it"
+     ],
+     "hints": [
+      "I can + فعل"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "I can ask the courier to hold it."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cs.chat"
+     ]
+    },
+    {
+     "activityId": "cs12.s8.a5",
+     "activityType": "pick",
+     "skill": "writing",
+     "objectiveId": "obj.cs.chat",
+     "prompt": "العميل كتب سؤالين في سطر واحد. تعمل إيه؟",
+     "options": [
+      "I answer both in two short lines, in the same order.",
+      "I answer the first only.",
+      "I send the FAQ link."
+     ],
+     "correctAnswers": [
+      "I answer both in two short lines, in the same order."
+     ],
+     "hints": [
+      "اتنين في اتنين"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "تجاهل سؤال بيجيب تيكت تاني."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cs.chat"
+     ]
+    }
+   ]
+  }
+ ],
+ "review": {
+  "wordIds": [
+   "shipped yesterday",
+   "ref",
+   "not after"
+  ],
+  "objectiveOffsets": {
+   "obj.cs.chat": [
+    1,
+    3,
+    7
+   ]
+  }
+ }
+}

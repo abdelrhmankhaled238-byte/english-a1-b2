@@ -1,0 +1,504 @@
+{
+ "unitId": "cs03",
+ "contentVersion": 1,
+ "reviewStatus": "needs-human-review",
+ "level": "B1",
+ "week": 1,
+ "day": 3,
+ "career": {
+  "track": "interviews",
+  "family": "ask",
+  "outcome": "تطلب معلومة ناقصة في سطر واحد، بسببها، وبطريقة سهلة يرد عليها"
+ },
+ "title": "اطلب الناقص من غير ما تحقق",
+ "communicativeObjective": "تطلب المعلومة الناقصة بشكل بيرجّع رد سريع",
+ "learningObjectives": [
+  {
+   "id": "obj.cs.ask",
+   "ar": "طلب معلومات ناقصة من غير تحقيق",
+   "skill": "writing"
+  }
+ ],
+ "prerequisiteIds": [],
+ "targetVocabularyIds": [
+  "which order",
+  "one number is enough",
+  "or"
+ ],
+ "targetGrammarIds": [],
+ "skillTargets": {
+  "speaking": 2,
+  "listening": 2,
+  "writing": 1,
+  "vocab": 3
+ },
+ "estimatedMinutes": 10,
+ "stages": [
+  {
+   "stage": "situation",
+   "title": "الموقف",
+   "scene": "تيكت ناقص معلومة",
+   "lines": [
+    {
+     "en": "I need the money back.",
+     "ar": "عايز الفلوس ترجع."
+    },
+    {
+     "en": "I can start the refund today. Which order is it for?",
+     "ar": "أقدر أبدأ الاسترداد النهارده. عن أي طلب؟"
+    },
+    {
+     "en": "The one from last week.",
+     "ar": "اللي من الأسبوع اللي فات."
+    },
+    {
+     "en": "There are two from last week. One number is enough: 402 or 719?",
+     "ar": "فيه اتنين من الأسبوع اللي فات. رقم واحد يكفي: 402 ولا 719؟"
+    }
+   ],
+   "activities": [
+    {
+     "activityId": "cs03.s2.a1",
+     "activityType": "pick",
+     "skill": "writing",
+     "objectiveId": "obj.cs.ask",
+     "prompt": "أي سؤال بيرجّع رد بسرعة؟",
+     "options": [
+      "There are two orders from last week. Is it 402 or 719?",
+      "Please send more details.",
+      "Can you describe your issue in full?"
+     ],
+     "correctAnswers": [
+      "There are two orders from last week. Is it 402 or 719?"
+     ],
+     "hints": [
+      "اختيارين بدل سؤال مفتوح"
+     ],
+     "feedback": {
+      "correct": "صح. العميل بيدوس على اختيار بدل ما يكتب فقرة.",
+      "wrongCategory": {
+       "meaning": "«تفاصيل أكتر» بترجّع الشغل للعميل من غير مساعدة."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cs.ask"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "input",
+   "title": "المدخل",
+   "intro": "تلات جمل من طلب معلومة.",
+   "items": [
+    {
+     "en": "Which order is it for?",
+     "ar": "عن أي طلب؟",
+     "word": "which order"
+    },
+    {
+     "en": "One number is enough.",
+     "ar": "رقم واحد يكفي.",
+     "word": "one number is enough"
+    },
+    {
+     "en": "Is it 402 or 719?",
+     "ar": "402 ولا 719؟",
+     "word": "or"
+    }
+   ],
+   "extra": []
+  },
+  {
+   "stage": "noticing",
+   "title": "لاحظ",
+   "notes": [
+    {
+     "id": "note.cs.ask",
+     "title": "سؤال واحد، اختيارات جاهزة",
+     "rule": "أحسن طلب معلومة بيدي اختيارات: «is it 402 or 719». وبيقول ليه: «so I can start the refund today». السؤال من غير سبب بيقرأ روتين.",
+     "pair": [
+      {
+       "en": "Is it 402 or 719? I can start the refund today.",
+       "ar": "402 ولا 719؟ أقدر أبدأ الاسترداد النهارده."
+      },
+      {
+       "en": "Please provide more information.",
+       "ar": "لو سمحت وفر معلومات أكتر."
+      }
+     ],
+     "arabic": "اختيارين + سبب.",
+     "error": "الغلط الشائع: طلب عام من غير اختيارات."
+    },
+    {
+     "id": "note.cs.one",
+     "title": "أقل معلومة تكفي",
+     "rule": "اطلب أقل حاجة تفصلك عن الحل، مش كل حاجة. العميل بيجاوب أكتر لما الحاجة صغيرة.",
+     "pair": [
+      {
+       "en": "One number is enough.",
+       "ar": "رقم واحد يكفي."
+      },
+      {
+       "en": "Send us your full name, address, order history and screenshots.",
+       "ar": "ابعت الاسم والعنوان وتاريخ الطلبات وصور."
+      }
+     ],
+     "arabic": "قليل ومحدد أحسن من كتير.",
+     "error": "الغلط الشائع: قائمة طويلة في أول رد."
+    }
+   ]
+  },
+  {
+   "stage": "guided",
+   "title": "تمرين موجّه",
+   "activities": [
+    {
+     "activityId": "cs03.s5.a1",
+     "activityType": "build",
+     "skill": "writing",
+     "objectiveId": "obj.cs.ask",
+     "prompt": "رتّب السؤال",
+     "tiles": [
+      "is",
+      "it",
+      "order",
+      "four",
+      "oh",
+      "two",
+      "or",
+      "seven",
+      "one",
+      "nine"
+     ],
+     "correctAnswers": [
+      "is it order four oh two or seven one nine"
+     ],
+     "hints": [
+      "اختيارين + or"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Is it order 402 or 719?"
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cs.ask"
+     ]
+    },
+    {
+     "activityId": "cs03.s5.a2",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.cs.ask",
+     "prompt": "اكتب بالإنجليزي: رقم واحد يكفي.",
+     "correctAnswers": [
+      "One number is enough"
+     ],
+     "acceptedVariants": [
+      "One number is enough.",
+      "one order number is enough"
+     ],
+     "hints": [
+      "enough"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "One number is enough."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cs.ask"
+     ]
+    },
+    {
+     "activityId": "cs03.s5.a3",
+     "activityType": "pick",
+     "skill": "writing",
+     "objectiveId": "obj.cs.ask",
+     "prompt": "أي طلب بيرجّع رد في دقيقة؟",
+     "options": [
+      "Is it the Monday order or the Friday one? I can refund it today.",
+      "Please send all details.",
+      "We need more information to proceed."
+     ],
+     "correctAnswers": [
+      "Is it the Monday order or the Friday one? I can refund it today."
+     ],
+     "hints": [
+      "اختيارين + سبب"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "الطلبات العامة بتطوّل الحالة."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cs.ask"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "retrieval2",
+   "title": "استرجاع نشط",
+   "intro": "اكتب انت.",
+   "activities": [
+    {
+     "activityId": "cs03.s6.a1",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.cs.ask",
+     "prompt": "اكتب بالإنجليزي: عن أي طلب؟",
+     "correctAnswers": [
+      "Which order is it for"
+     ],
+     "acceptedVariants": [
+      "Which order is it for?",
+      "which order is this for"
+     ],
+     "hints": [
+      "Which order…"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Which order is it for?"
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cs.ask"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "independent",
+   "title": "استخدم لوحدك",
+   "prompt": "اكتب 40-70 كلمة: تيكت ناقص. اطلب المعلومة الوحيدة اللي محتاجها، باختيارين، وسبب، وقول هتعمل إيه بعدها.",
+   "model": "I can start the refund today. There are two orders from last week on the account, 402 and 719. Which one is it? One number is enough, and I will confirm the refund here as soon as I have it.",
+   "rubric": {
+    "objectiveId": "obj.cs.ask",
+    "minWords": 40,
+    "maxWords": 70,
+    "requiredPhrases": [
+     "?"
+    ],
+    "linkers": [
+     "and",
+     "so",
+     "as soon as"
+    ],
+    "structures": [
+     {
+      "re": "\\b(which|or \\d|is it)\\b",
+      "label": "اختيارين"
+     },
+     {
+      "re": "\\b(i can|i will)\\b",
+      "label": "سبب وفعل"
+     }
+    ]
+   },
+   "checklist": [
+    "طلب واحد",
+    "اختيارين",
+    "سبب",
+    "قول هتعمل إيه بعدها"
+   ],
+   "minWords": 40,
+   "timeWords": []
+  },
+  {
+   "stage": "mastery",
+   "title": "اختبار الإتقان",
+   "passMark": 4,
+   "intro": "نفس الشغل، جمل جديدة. النجاح من 4 من 5.",
+   "activities": [
+    {
+     "activityId": "cs03.s8.a1",
+     "activityType": "pick",
+     "skill": "writing",
+     "objectiveId": "obj.cs.ask",
+     "prompt": "أي رد بيسرّع الحالة؟",
+     "options": [
+      "Is it the 3rd or the 5th? I can refund it now.",
+      "Please provide further details.",
+      "Kindly elaborate your request."
+     ],
+     "correctAnswers": [
+      "Is it the 3rd or the 5th? I can refund it now."
+     ],
+     "hints": [
+      "اختيارين"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "الصيغ الرسمية بتزيد الوقت."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cs.ask"
+     ]
+    },
+    {
+     "activityId": "cs03.s8.a2",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.cs.ask",
+     "prompt": "اكتب بالإنجليزي: محتاج رقم الطلب.",
+     "correctAnswers": [
+      "I need the order number"
+     ],
+     "acceptedVariants": [
+      "I need the order number.",
+      "i need your order number"
+     ],
+     "hints": [
+      "need"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "I need the order number."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cs.ask"
+     ]
+    },
+    {
+     "activityId": "cs03.s8.a3",
+     "activityType": "transform",
+     "skill": "writing",
+     "objectiveId": "obj.cs.ask",
+     "prompt": "حوّل لسؤال باختيارين: Tell me the order.",
+     "correctAnswers": [
+      "Is it order 402 or order 719"
+     ],
+     "acceptedVariants": [
+      "Is it order 402 or order 719?",
+      "is it 402 or 719"
+     ],
+     "hints": [
+      "or"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "اختيارين بدل سؤال مفتوح."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cs.ask"
+     ]
+    },
+    {
+     "activityId": "cs03.s8.a4",
+     "activityType": "build",
+     "skill": "writing",
+     "objectiveId": "obj.cs.ask",
+     "prompt": "رتّب السبب",
+     "tiles": [
+      "so",
+      "I",
+      "can",
+      "start",
+      "the",
+      "refund"
+     ],
+     "correctAnswers": [
+      "so I can start the refund"
+     ],
+     "hints": [
+      "so + الفعل"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "So I can start the refund."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cs.ask"
+     ]
+    },
+    {
+     "activityId": "cs03.s8.a5",
+     "activityType": "pick",
+     "skill": "writing",
+     "objectiveId": "obj.cs.ask",
+     "prompt": "العميل بعت معلومة ناقصة تاني. أي رد؟",
+     "options": [
+      "Thank you, that is enough. I have what I need and I will confirm today.",
+      "You did not send the right number.",
+      "Please check again."
+     ],
+     "correctAnswers": [
+      "Thank you, that is enough. I have what I need and I will confirm today."
+     ],
+     "hints": [
+      "شكر + تقدّم"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "لوم العميل بيطوّل الحالة."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cs.ask"
+     ]
+    }
+   ]
+  }
+ ],
+ "review": {
+  "wordIds": [
+   "which order",
+   "one number is enough",
+   "or"
+  ],
+  "objectiveOffsets": {
+   "obj.cs.ask": [
+    1,
+    3,
+    7
+   ]
+  }
+ }
+}

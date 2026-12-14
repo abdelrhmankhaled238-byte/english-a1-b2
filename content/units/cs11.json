@@ -1,0 +1,497 @@
+{
+ "unitId": "cs11",
+ "contentVersion": 1,
+ "reviewStatus": "needs-human-review",
+ "level": "B1",
+ "week": 3,
+ "day": 1,
+ "career": {
+  "track": "interviews",
+  "family": "handover",
+  "outcome": "تكتب تسليم لـ L2 فيه اللي العميل عايزه، اللي شيكت عليه، اللي محتاجه، والموعد"
+ },
+ "title": "تسليم خمس سطور لفريق تاني",
+ "communicativeObjective": "تكتب تسليم مكتوب مش بيرجعلك",
+ "learningObjectives": [
+  {
+   "id": "obj.cs.handover",
+   "ar": "تسليم خمس سطور لفريق تاني",
+   "skill": "writing"
+  }
+ ],
+ "prerequisiteIds": [],
+ "targetVocabularyIds": [
+  "wants:",
+  "checked:",
+  "by tomorrow"
+ ],
+ "targetGrammarIds": [],
+ "skillTargets": {
+  "speaking": 2,
+  "listening": 2,
+  "writing": 1,
+  "vocab": 3
+ },
+ "estimatedMinutes": 10,
+ "stages": [
+  {
+   "stage": "situation",
+   "title": "الموقف",
+   "scene": "تيكت محتاج تصعيد مكتوب",
+   "lines": [
+    {
+     "en": "Escalate it in writing.",
+     "ar": "صعّدها كتابة."
+    },
+    {
+     "en": "Wants: refund of order 402-719. Checked: payment taken twice, delivery confirmed. Needs: manual approval. By: tomorrow noon.",
+     "ar": "المطلوب: استرداد طلب 402-719. شيكت: الدفع اتخصم مرتين والتسليم متأكد. محتاج: موافقة يدوية. الموعد: بكرة الضهر."
+    },
+    {
+     "en": "Anything else?",
+     "ar": "حاجة تانية؟"
+    },
+    {
+     "en": "One line for the customer: he asked to be called, not emailed.",
+     "ar": "سطر للعميل: طلب يتصلوا بيه، مش إيميل."
+    }
+   ],
+   "activities": [
+    {
+     "activityId": "cs11.s2.a1",
+     "activityType": "pick",
+     "skill": "writing",
+     "objectiveId": "obj.cs.handover",
+     "prompt": "أي تسليم مكتوب بيمنع إعادة الشغل؟",
+     "options": [
+      "Wants: refund 402-719. Checked: double payment, delivery ok. Needs: manual approval. By: tomorrow noon. Customer prefers a call.",
+      "Customer is angry, please handle.",
+      "See previous notes."
+     ],
+     "correctAnswers": [
+      "Wants: refund 402-719. Checked: double payment, delivery ok. Needs: manual approval. By: tomorrow noon. Customer prefers a call."
+     ],
+     "hints": [
+      "أربع معلومات + تفضيل"
+     ],
+     "feedback": {
+      "correct": "صح. اللي بعده بيكمّل من غير ما يسأل العميل تاني.",
+      "wrongCategory": {
+       "meaning": "«ساعده» و«شوف الملاحظات» بيعيدوا الشغل من الأول."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cs.handover"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "input",
+   "title": "المدخل",
+   "intro": "تلات جمل من تسليم.",
+   "items": [
+    {
+     "en": "Wants: a refund for order 402-719.",
+     "ar": "المطلوب: استرداد لطلب 402-719.",
+     "word": "wants:"
+    },
+    {
+     "en": "Checked: the payment was taken twice.",
+     "ar": "شيكت: الدفع اتخصم مرتين.",
+     "word": "checked:"
+    },
+    {
+     "en": "By tomorrow noon.",
+     "ar": "بكرة الضهر.",
+     "word": "by tomorrow"
+    }
+   ],
+   "extra": []
+  },
+  {
+   "stage": "noticing",
+   "title": "لاحظ",
+   "notes": [
+    {
+     "id": "note.cs.handover",
+     "title": "التسليم بعناوين: Wants / Checked / Needs / By",
+     "rule": "أربع عناوين بيمشوا مع بعض. أي واحد ناقص بيخلّي اللي بعده يسأل العميل سؤال متكرر.",
+     "pair": [
+      {
+       "en": "Wants: refund. Checked: double charge. Needs: approval. By: tomorrow.",
+       "ar": "المطلوب: استرداد. شيكت: خصم مكرر. محتاج: موافقة. الموعد: بكرة."
+      },
+      {
+       "en": "Customer issue, please advise.",
+       "ar": "مشكلة عميل، أفيدونا."
+      }
+     ],
+     "arabic": "عناوين بتوفر وقت.",
+     "error": "الغلط الشائع: تسليم من غير موعد."
+    },
+    {
+     "id": "note.cs.pref",
+     "title": "تفضيل العميل جزء من التسليم",
+     "rule": "«He prefers a call, not an email» معلومة تشغيلية. من غيرها الفريق بيبعت إيميل والعميل بيتصل غضبان.",
+     "pair": [
+      {
+       "en": "Customer prefers a call after 5 p.m.",
+       "ar": "العميل يفضل مكالمة بعد 5 العصر."
+      },
+      {
+       "en": "Contact the customer.",
+       "ar": "كلم العميل."
+      }
+     ],
+     "arabic": "التفضيل بيقلل مكالمة تانية.",
+     "error": "الغلط الشائع: تجاهل طريقة التواصل المفضلة."
+    }
+   ]
+  },
+  {
+   "stage": "guided",
+   "title": "تمرين موجّه",
+   "activities": [
+    {
+     "activityId": "cs11.s5.a1",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.cs.handover",
+     "prompt": "اكتب بالإنجليزي: محتاج موافقة يدوية.",
+     "correctAnswers": [
+      "Needs: manual approval"
+     ],
+     "acceptedVariants": [
+      "Needs: manual approval.",
+      "needs manual approval"
+     ],
+     "hints": [
+      "Needs:"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Needs: manual approval."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cs.handover"
+     ]
+    },
+    {
+     "activityId": "cs11.s5.a2",
+     "activityType": "build",
+     "skill": "writing",
+     "objectiveId": "obj.cs.handover",
+     "prompt": "رتّب الموعد",
+     "tiles": [
+      "by",
+      "tomorrow",
+      "noon"
+     ],
+     "correctAnswers": [
+      "by tomorrow noon"
+     ],
+     "hints": [
+      "by + وقت"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "By tomorrow noon."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cs.handover"
+     ]
+    },
+    {
+     "activityId": "cs11.s5.a3",
+     "activityType": "pick",
+     "skill": "writing",
+     "objectiveId": "obj.cs.handover",
+     "prompt": "أي تسليم بيكمّل من غير سؤال؟",
+     "options": [
+      "Wants: refund. Checked: double charge. Needs: approval. By: tomorrow noon. Prefers a call.",
+      "Customer wants a refund, please help.",
+      "Refund case, urgent."
+     ],
+     "correctAnswers": [
+      "Wants: refund. Checked: double charge. Needs: approval. By: tomorrow noon. Prefers a call."
+     ],
+     "hints": [
+      "عناوين + تفضيل"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "التاني والتالت مش فيهم معلومات كفاية."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cs.handover"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "retrieval2",
+   "title": "استرجاع نشط",
+   "intro": "اكتب انت.",
+   "activities": [
+    {
+     "activityId": "cs11.s6.a1",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.cs.handover",
+     "prompt": "اكتب بالإنجليزي: الدفع اتخصم مرتين.",
+     "correctAnswers": [
+      "The payment was taken twice"
+     ],
+     "acceptedVariants": [
+      "The payment was taken twice.",
+      "the payment was charged twice"
+     ],
+     "hints": [
+      "was taken twice"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "verb-form": "was taken."
+      }
+     },
+     "errorCategories": [
+      "verb-form"
+     ],
+     "masteryTargets": [
+      "obj.cs.handover"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "independent",
+   "title": "استخدم لوحدك",
+   "prompt": "اكتب 50-90 كلمة: تسليم مكتوب لـ L2 بعناوين Wants / Checked / Needs / By، وتفضيل تواصل واحد.",
+   "model": "Wants: a refund for order 402-719. Checked: the payment was taken twice on Monday and the delivery is confirmed. Needs: manual approval from the billing team. By: tomorrow noon. The customer prefers a call after 5 p.m., not an email.",
+   "rubric": {
+    "objectiveId": "obj.cs.handover",
+    "minWords": 50,
+    "maxWords": 90,
+    "requiredPhrases": [
+     "checked"
+    ],
+    "linkers": [
+     "and",
+     "so",
+     "by"
+    ],
+    "structures": [
+     {
+      "re": "\\b(wants|checked|needs|by)\\b",
+      "label": "عناوين"
+     },
+     {
+      "re": "\\b(prefers|call|email)\\b",
+      "label": "تفضيل"
+     }
+    ]
+   },
+   "checklist": [
+    "أربع عناوين",
+    "رقم مرجعي",
+    "موعد",
+    "تفضيل تواصل"
+   ],
+   "minWords": 50,
+   "timeWords": []
+  },
+  {
+   "stage": "mastery",
+   "title": "اختبار الإتقان",
+   "passMark": 4,
+   "intro": "نفس الشغل، جمل جديدة. النجاح من 4 من 5.",
+   "activities": [
+    {
+     "activityId": "cs11.s8.a1",
+     "activityType": "pick",
+     "skill": "writing",
+     "objectiveId": "obj.cs.handover",
+     "prompt": "أي تسليم كامل؟",
+     "options": [
+      "Wants: refund. Checked: double charge. Needs: approval. By: tomorrow noon.",
+      "Refund needed urgently.",
+      "Customer called, please help."
+     ],
+     "correctAnswers": [
+      "Wants: refund. Checked: double charge. Needs: approval. By: tomorrow noon."
+     ],
+     "hints": [
+      "أربع عناوين"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "التاني والتالت مش فيهم معلومات."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cs.handover"
+     ]
+    },
+    {
+     "activityId": "cs11.s8.a2",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.cs.handover",
+     "prompt": "اكتب بالإنجليزي: المطلوب: استرداد.",
+     "correctAnswers": [
+      "Wants: a refund"
+     ],
+     "acceptedVariants": [
+      "Wants: a refund.",
+      "wants a refund"
+     ],
+     "hints": [
+      "Wants:"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Wants: a refund."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cs.handover"
+     ]
+    },
+    {
+     "activityId": "cs11.s8.a3",
+     "activityType": "transform",
+     "skill": "writing",
+     "objectiveId": "obj.cs.handover",
+     "prompt": "حوّل لعنوان: We need approval from billing.",
+     "correctAnswers": [
+      "Needs: approval from billing"
+     ],
+     "acceptedVariants": [
+      "Needs: approval from billing.",
+      "needs approval from the billing team"
+     ],
+     "hints": [
+      "Needs:"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Needs: approval from billing."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cs.handover"
+     ]
+    },
+    {
+     "activityId": "cs11.s8.a4",
+     "activityType": "build",
+     "skill": "writing",
+     "objectiveId": "obj.cs.handover",
+     "prompt": "رتّب التفضيل",
+     "tiles": [
+      "customer",
+      "prefers",
+      "a",
+      "call",
+      "after",
+      "five"
+     ],
+     "correctAnswers": [
+      "customer prefers a call after five"
+     ],
+     "hints": [
+      "تفضيل + وقت"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Customer prefers a call after five."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cs.handover"
+     ]
+    },
+    {
+     "activityId": "cs11.s8.a5",
+     "activityType": "pick",
+     "skill": "writing",
+     "objectiveId": "obj.cs.handover",
+     "prompt": "L2 رجّع التيكت لأن فيه نقص. أي رد؟",
+     "options": [
+      "I add the missing line and note what L2 asked for, so the next handover is complete.",
+      "I escalate it again as it is.",
+      "I tell the customer to wait."
+     ],
+     "correctAnswers": [
+      "I add the missing line and note what L2 asked for, so the next handover is complete."
+     ],
+     "hints": [
+      "تعلّم من الرجوع"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "إعادة الإرسال بنفس النقص بتدوّر الحالة."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cs.handover"
+     ]
+    }
+   ]
+  }
+ ],
+ "review": {
+  "wordIds": [
+   "wants:",
+   "checked:",
+   "by tomorrow"
+  ],
+  "objectiveOffsets": {
+   "obj.cs.handover": [
+    1,
+    3,
+    7
+   ]
+  }
+ }
+}

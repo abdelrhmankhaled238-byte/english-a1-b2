@@ -1,0 +1,499 @@
+{
+ "unitId": "cs04",
+ "contentVersion": 1,
+ "reviewStatus": "needs-human-review",
+ "level": "B1",
+ "week": 1,
+ "day": 4,
+ "career": {
+  "track": "interviews",
+  "family": "no",
+  "outcome": "تكتب رفض بالسياسة في سطرين: الحد، البديل، والاختيار"
+ },
+ "title": "«لأ» مكتوبة بتحافظ على العميل",
+ "communicativeObjective": "ترفض مكتوب من غير ما تخسر العميل",
+ "learningObjectives": [
+  {
+   "id": "obj.cs.no",
+   "ar": "«لأ» مكتوبة بتحافظ على العميل",
+   "skill": "writing"
+  }
+ ],
+ "prerequisiteIds": [],
+ "targetVocabularyIds": [
+  "the refund window",
+  "under warranty",
+  "which is better"
+ ],
+ "targetGrammarIds": [],
+ "skillTargets": {
+  "speaking": 2,
+  "listening": 2,
+  "writing": 1,
+  "vocab": 3
+ },
+ "estimatedMinutes": 11,
+ "stages": [
+  {
+   "stage": "situation",
+   "title": "الموقف",
+   "scene": "تيكت بيطلب حاجة ممنوعة بالسياسة",
+   "lines": [
+    {
+     "en": "I want a full refund. It has been five months.",
+     "ar": "عايز استرداد كامل. بقاله 5 شهور."
+    },
+    {
+     "en": "The refund window is thirty days, so I cannot refund it now.",
+     "ar": "مدة الاسترداد 30 يوم، فمش بقدر أرجّع الفلوس دلوقتي."
+    },
+    {
+     "en": "So no.",
+     "ar": "يعني لأ."
+    },
+    {
+     "en": "I can repair it under warranty or give you a credit note. Which is better for you?",
+     "ar": "أقدر أصلحه تحت الضمان أو أديك رصيد. أنهي أحسن ليك؟"
+    }
+   ],
+   "activities": [
+    {
+     "activityId": "cs04.s2.a1",
+     "activityType": "pick",
+     "skill": "writing",
+     "objectiveId": "obj.cs.no",
+     "prompt": "أي رفض مكتوب بيسيب العميل؟",
+     "options": [
+      "The refund window is thirty days, so I cannot refund it now. I can repair it under warranty, or offer a credit note. Which is better for you?",
+      "Unfortunately, your request does not meet our refund policy.",
+      "No."
+     ],
+     "correctAnswers": [
+      "The refund window is thirty days, so I cannot refund it now. I can repair it under warranty, or offer a credit note. Which is better for you?"
+     ],
+     "hints": [
+      "حد + بديلين + اختيار"
+     ],
+     "feedback": {
+      "correct": "صح. الرفض اللي معاه اختيار بيقرأ خدمة.",
+      "wrongCategory": {
+       "meaning": "الصيغة الرسمية و«لأ» لوحدها بيسيبوا العميل من غير طريق."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cs.no"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "input",
+   "title": "المدخل",
+   "intro": "تلات جمل من رفض مكتوب.",
+   "items": [
+    {
+     "en": "The refund window is thirty days.",
+     "ar": "مدة الاسترداد 30 يوم.",
+     "word": "the refund window"
+    },
+    {
+     "en": "I can repair it under warranty.",
+     "ar": "أقدر أصلحه تحت الضمان.",
+     "word": "under warranty"
+    },
+    {
+     "en": "Which is better for you?",
+     "ar": "أنهي أحسن ليك؟",
+     "word": "which is better"
+    }
+   ],
+   "extra": []
+  },
+  {
+   "stage": "noticing",
+   "title": "لاحظ",
+   "notes": [
+    {
+     "id": "note.cs.no",
+     "title": "الرفض المكتوب: حد، بديلين، سؤال",
+     "rule": "حد واحد واضح، بديلين، وسؤال اختيار. من غير «unfortunately» في أول سطر، لأنها بتعلن الرفض قبل السبب.",
+     "pair": [
+      {
+       "en": "The window is thirty days, so I cannot refund it. I can repair it or offer a credit note. Which is better?",
+       "ar": "المدة 30 يوم، فمش بقدر أرجّع الفلوس. أقدر أصلحه أو أديك رصيد. أنهي أحسن؟"
+      },
+      {
+       "en": "Unfortunately, your request does not meet our policy.",
+       "ar": "للأسف، طلبك مش مطابق لسياستنا."
+      }
+     ],
+     "arabic": "البديل هو اللي بيحوّل الرفض لخدمة.",
+     "error": "الغلط الشائع: «unfortunately» + سياسة، من غير بديل."
+    },
+    {
+     "id": "note.cs.which",
+     "title": "سؤال اختيار في آخر سطر",
+     "rule": "«Which is better for you?» بتخلي العميل يختار بدل ما يفتح شكوى. الرفض من غير سؤال بيقفل الحوار.",
+     "pair": [
+      {
+       "en": "Which is better for you?",
+       "ar": "أنهي أحسن ليك؟"
+      },
+      {
+       "en": "Let us know.",
+       "ar": "قوللنا."
+      }
+     ],
+     "arabic": "سؤال بيخلي العميل ماسك قرار.",
+     "error": "الغلط الشائع: إقفال مفتوح من غير اختيار."
+    }
+   ]
+  },
+  {
+   "stage": "guided",
+   "title": "تمرين موجّه",
+   "activities": [
+    {
+     "activityId": "cs04.s5.a1",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.cs.no",
+     "prompt": "اكتب بالإنجليزي: مش بقدر أرجّع الفلوس دلوقتي.",
+     "correctAnswers": [
+      "I cannot refund it now"
+     ],
+     "acceptedVariants": [
+      "I cannot refund it now.",
+      "i can not refund it now"
+     ],
+     "hints": [
+      "cannot"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "verb-form": "cannot refund."
+      }
+     },
+     "errorCategories": [
+      "verb-form"
+     ],
+     "masteryTargets": [
+      "obj.cs.no"
+     ]
+    },
+    {
+     "activityId": "cs04.s5.a2",
+     "activityType": "build",
+     "skill": "writing",
+     "objectiveId": "obj.cs.no",
+     "prompt": "رتّب السؤال",
+     "tiles": [
+      "which",
+      "is",
+      "better",
+      "for",
+      "you"
+     ],
+     "correctAnswers": [
+      "which is better for you"
+     ],
+     "hints": [
+      "سؤال اختيار"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Which is better for you?"
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cs.no"
+     ]
+    },
+    {
+     "activityId": "cs04.s5.a3",
+     "activityType": "pick",
+     "skill": "writing",
+     "objectiveId": "obj.cs.no",
+     "prompt": "أي جملة تتشال؟",
+     "options": [
+      "Unfortunately, your request does not meet our policy.",
+      "The refund window is thirty days.",
+      "I can repair it under warranty."
+     ],
+     "correctAnswers": [
+      "Unfortunately, your request does not meet our policy."
+     ],
+     "hints": [
+      "الصيغة الرسمية"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "«unfortunately» + سياسة بتعلن الرفض من غير بديل."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cs.no"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "retrieval2",
+   "title": "استرجاع نشط",
+   "intro": "اكتب انت.",
+   "activities": [
+    {
+     "activityId": "cs04.s6.a1",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.cs.no",
+     "prompt": "اكتب بالإنجليزي: أقدر أصلحه تحت الضمان.",
+     "correctAnswers": [
+      "I can repair it under warranty"
+     ],
+     "acceptedVariants": [
+      "I can repair it under warranty.",
+      "i can offer a repair under warranty"
+     ],
+     "hints": [
+      "under warranty"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "vocabulary": "under warranty."
+      }
+     },
+     "errorCategories": [
+      "vocabulary"
+     ],
+     "masteryTargets": [
+      "obj.cs.no"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "independent",
+   "title": "استخدم لوحدك",
+   "prompt": "اكتب 50-90 كلمة: رفض استرداد بعد المدة، بحد وبديلين وسؤال اختيار، من غير صيغة رسمية جافة.",
+   "model": "The refund window is thirty days, so I cannot refund this order now. What I can do is repair it under warranty at no cost, or give you a credit note for the full amount. Both are available today. Which is better for you?",
+   "rubric": {
+    "objectiveId": "obj.cs.no",
+    "minWords": 50,
+    "maxWords": 90,
+    "requiredPhrases": [
+     "?"
+    ],
+    "linkers": [
+     "so",
+     "or",
+     "and"
+    ],
+    "structures": [
+     {
+      "re": "\\b(i cannot|window|thirty)\\b",
+      "label": "حد"
+     },
+     {
+      "re": "\\b(what i can do|i can repair|credit note)\\b",
+      "label": "بديل"
+     }
+    ]
+   },
+   "checklist": [
+    "حد واحد",
+    "بديلين",
+    "سؤال اختيار",
+    "من غير unfortunately"
+   ],
+   "minWords": 50,
+   "timeWords": []
+  },
+  {
+   "stage": "mastery",
+   "title": "اختبار الإتقان",
+   "passMark": 4,
+   "intro": "نفس الشغل، جمل جديدة. النجاح من 4 من 5.",
+   "activities": [
+    {
+     "activityId": "cs04.s8.a1",
+     "activityType": "pick",
+     "skill": "writing",
+     "objectiveId": "obj.cs.no",
+     "prompt": "أي رفض بيسيب العميل؟",
+     "options": [
+      "I cannot refund it now. I can repair it or give you credit. Which do you prefer?",
+      "Unfortunately we cannot help.",
+      "This is our policy."
+     ],
+     "correctAnswers": [
+      "I cannot refund it now. I can repair it or give you credit. Which do you prefer?"
+     ],
+     "hints": [
+      "حد + بديل + اختيار"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "التاني والتالت بيسيبوا العميل من غير طريق."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cs.no"
+     ]
+    },
+    {
+     "activityId": "cs04.s8.a2",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.cs.no",
+     "prompt": "اكتب بالإنجليزي: مدة الاسترداد تلاتين يوم.",
+     "correctAnswers": [
+      "The refund window is thirty days"
+     ],
+     "acceptedVariants": [
+      "The refund window is thirty days.",
+      "the refund period is 30 days"
+     ],
+     "hints": [
+      "window"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "vocabulary": "refund window."
+      }
+     },
+     "errorCategories": [
+      "vocabulary"
+     ],
+     "masteryTargets": [
+      "obj.cs.no"
+     ]
+    },
+    {
+     "activityId": "cs04.s8.a3",
+     "activityType": "transform",
+     "skill": "writing",
+     "objectiveId": "obj.cs.no",
+     "prompt": "حوّل للبديل: No repair.",
+     "correctAnswers": [
+      "I can offer a credit note instead"
+     ],
+     "acceptedVariants": [
+      "I can offer a credit note instead.",
+      "i can give you a credit note instead"
+     ],
+     "hints": [
+      "instead"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "الرفض لازم معاه بديل."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cs.no"
+     ]
+    },
+    {
+     "activityId": "cs04.s8.a4",
+     "activityType": "build",
+     "skill": "writing",
+     "objectiveId": "obj.cs.no",
+     "prompt": "رتّب البديل",
+     "tiles": [
+      "I",
+      "can",
+      "repair",
+      "it",
+      "under",
+      "warranty"
+     ],
+     "correctAnswers": [
+      "I can repair it under warranty"
+     ],
+     "hints": [
+      "under warranty"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "I can repair it under warranty."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cs.no"
+     ]
+    },
+    {
+     "activityId": "cs04.s8.a5",
+     "activityType": "pick",
+     "skill": "writing",
+     "objectiveId": "obj.cs.no",
+     "prompt": "العميل قال «ده مش حل». أي رد؟",
+     "options": [
+      "You are right that it is not what you asked for. Here is a third option I can check today.",
+      "It is the best we can do.",
+      "Please read the policy."
+     ],
+     "correctAnswers": [
+      "You are right that it is not what you asked for. Here is a third option I can check today."
+     ],
+     "hints": [
+      "قبول + طريق تالت"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "«أحسن حاجة عندنا» و«اقرا السياسة» بيقفلوا الحالة."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cs.no"
+     ]
+    }
+   ]
+  }
+ ],
+ "review": {
+  "wordIds": [
+   "the refund window",
+   "under warranty",
+   "which is better"
+  ],
+  "objectiveOffsets": {
+   "obj.cs.no": [
+    1,
+    3,
+    7
+   ]
+  }
+ }
+}

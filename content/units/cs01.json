@@ -1,0 +1,551 @@
+{
+ "unitId": "cs01",
+ "contentVersion": 1,
+ "reviewStatus": "needs-human-review",
+ "level": "B1",
+ "week": 1,
+ "day": 1,
+ "career": {
+  "track": "interviews",
+  "family": "read",
+  "outcome": "تقرا تيكت وتطلع منه الطلب الحقيقي واللي العميل نسيه، قبل ما ترد"
+ },
+ "title": "اقرا التيكت: اللي اتكتب واللي محتاج فعلاً",
+ "communicativeObjective": "تحدد اللي العميل محتاجه فعلاً من تيكت مكتوب",
+ "learningObjectives": [
+  {
+   "id": "obj.cs.read",
+   "ar": "قراءة التيكت: اللي اتكتب واللي محتاج فعلاً",
+   "skill": "reading"
+  }
+ ],
+ "prerequisiteIds": [],
+ "targetVocabularyIds": [
+  "asks for",
+  "left out",
+  "the two references",
+  "the third time"
+ ],
+ "targetGrammarIds": [],
+ "skillTargets": {
+  "speaking": 2,
+  "listening": 2,
+  "writing": 1,
+  "vocab": 3
+ },
+ "estimatedMinutes": 11,
+ "stages": [
+  {
+   "stage": "situation",
+   "title": "الموقف",
+   "scene": "تيكت واصل على الطابور، والعميل غضبان",
+   "lines": [
+    {
+     "en": "Subject: this is the third time!",
+     "ar": "الموضوع: دي تالت مرة!"
+    },
+    {
+     "en": "Body: I paid on Monday and the app still says unpaid. Fix it.",
+     "ar": "النص: دفعت يوم الاتنين والتطبيق لسه بيقول غير مدفوع. صلحوها."
+    },
+    {
+     "en": "What is he asking for, and what does he need?",
+     "ar": "هو بيطلب إيه، ومحتاج إيه؟"
+    },
+    {
+     "en": "He asks for it to be fixed. He needs the payment matched to the order, and someone to say it is done.",
+     "ar": "بيطلب إنها تتصلح. ومحتاج الدفعة تتربط بالطلب، وحد يقولّه إنها خلصت."
+    },
+    {
+     "en": "And what did he leave out?",
+     "ar": "ونسي إيه؟"
+    },
+    {
+     "en": "The order number and the payment reference.",
+     "ar": "رقم الطلب والمرجع."
+    },
+    {
+     "en": "So my first reply asks for those two, and says what I found.",
+     "ar": "يبقى أول رد يطلب الاتنين، ويقول لقيت إيه."
+    }
+   ],
+   "activities": [
+    {
+     "activityId": "cs01.s2.a1",
+     "activityType": "pick",
+     "skill": "reading",
+     "objectiveId": "obj.cs.read",
+     "prompt": "العميل كتب «صلحوها». هو محتاج إيه زيادة على اللي طلبه؟",
+     "options": [
+      "Someone to confirm the payment is matched and the order is moving",
+      "A discount",
+      "An apology only"
+     ],
+     "correctAnswers": [
+      "Someone to confirm the payment is matched and the order is moving"
+     ],
+     "hints": [
+      "الطلب الحقيقي = الطلب + الطمأنة"
+     ],
+     "feedback": {
+      "correct": "صح. التيكت بيطلب فعل، والعميل محتاج كمان يعرف إنه اتسمع وإن الحالة اتحركت.",
+      "wrongCategory": {
+       "meaning": "الاعتذار لوحده مش حل، والخصم مش طلب العميل."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cs.read"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "input",
+   "title": "المدخل",
+   "intro": "أربع جمل من قراءة تيكت.",
+   "items": [
+    {
+     "en": "He asks for a fix, and he needs confirmation.",
+     "ar": "بيطلب حل، ومحتاج تأكيد.",
+     "word": "asks for"
+    },
+    {
+     "en": "He left out the order number.",
+     "ar": "نسي رقم الطلب.",
+     "word": "left out"
+    },
+    {
+     "en": "My first reply asks for the two references.",
+     "ar": "أول رد بيطلب المرجعين.",
+     "word": "the two references"
+    },
+    {
+     "en": "This is the third time he has written.",
+     "ar": "دي تالت مرة يكتب.",
+     "word": "the third time"
+    }
+   ],
+   "extra": []
+  },
+  {
+   "stage": "noticing",
+   "title": "لاحظ",
+   "notes": [
+    {
+     "id": "note.cs.read",
+     "title": "الطلب الحقيقي = الطلب + الطمأنة",
+     "rule": "كل تيكت فيه طلب مكتوب وحاجة محتاجها. «صلحوها» طلب، «قولّي إنها اتصلحت» حاجة تانية. الرد اللي بيرد على الاتنين بيقفل التيكت من أول مرة.",
+     "pair": [
+      {
+       "en": "I have matched the payment. Your order ships today.",
+       "ar": "ربطت الدفعة. طلبك بيتشحن النهارده."
+      },
+      {
+       "en": "We are working on it.",
+       "ar": "إحنا شغالين عليها."
+      }
+     ],
+     "arabic": "الفعل + الطمأنة.",
+     "error": "الغلط الشائع: رد بيشرح من غير ما يقول حصل إيه."
+    },
+    {
+     "id": "note.cs.missing",
+     "title": "اللي العميل نسيه هو أول سؤال",
+     "rule": "قبل أي شرح، شوف التيكت ناقص إيه (رقم طلب، مرجع دفع، تاريخ). السؤال عن الناقص في أول رد بيوفر جولة كاملة.",
+     "pair": [
+      {
+       "en": "Can you send the order number and the payment reference?",
+       "ar": "تقدر تبعت رقم الطلب ومرجع الدفع؟"
+      },
+      {
+       "en": "We need more information.",
+       "ar": "محتاجين معلومات أكتر."
+      }
+     ],
+     "arabic": "السؤال المحدد بيجيب المعلومة من أول مرة.",
+     "error": "الغلط الشائع: «محتاجين معلومات» من غير ما تقول إيه."
+    }
+   ]
+  },
+  {
+   "stage": "guided",
+   "title": "تمرين موجّه",
+   "activities": [
+    {
+     "activityId": "cs01.s5.a1",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.cs.read",
+     "prompt": "اكتب بالإنجليزي: ربطت الدفعة بالطلب.",
+     "correctAnswers": [
+      "I have matched the payment to the order"
+     ],
+     "acceptedVariants": [
+      "I have matched the payment to the order.",
+      "i matched the payment to the order"
+     ],
+     "hints": [
+      "have matched"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "verb-form": "have matched."
+      }
+     },
+     "errorCategories": [
+      "verb-form"
+     ],
+     "masteryTargets": [
+      "obj.cs.read"
+     ]
+    },
+    {
+     "activityId": "cs01.s5.a2",
+     "activityType": "build",
+     "skill": "writing",
+     "objectiveId": "obj.cs.read",
+     "prompt": "رتّب السؤال عن الناقص",
+     "tiles": [
+      "can",
+      "you",
+      "send",
+      "the",
+      "order",
+      "number"
+     ],
+     "correctAnswers": [
+      "can you send the order number"
+     ],
+     "hints": [
+      "Can you send…"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Can you send the order number?"
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cs.read"
+     ]
+    },
+    {
+     "activityId": "cs01.s5.a3",
+     "activityType": "pick",
+     "skill": "reading",
+     "objectiveId": "obj.cs.read",
+     "prompt": "أي رد بيسدّ التيكت من أول مرة؟",
+     "options": [
+      "I found the payment and matched it. Your order ships today.",
+      "Thanks for your message, we will reply soon.",
+      "Please send more details."
+     ],
+     "correctAnswers": [
+      "I found the payment and matched it. Your order ships today."
+     ],
+     "hints": [
+      "فعل + نتيجة"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "التاني بيأجل، والتالت بيسأل من غير تحديد."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cs.read"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "retrieval2",
+   "title": "استرجاع نشط",
+   "intro": "اكتب انت.",
+   "activities": [
+    {
+     "activityId": "cs01.s6.a1",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.cs.read",
+     "prompt": "اكتب بالإنجليزي: نسي رقم الطلب.",
+     "correctAnswers": [
+      "He left out the order number"
+     ],
+     "acceptedVariants": [
+      "He left out the order number.",
+      "he did not include the order number"
+     ],
+     "hints": [
+      "left out"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "verb-form": "left out."
+      }
+     },
+     "errorCategories": [
+      "verb-form"
+     ],
+     "masteryTargets": [
+      "obj.cs.read"
+     ]
+    },
+    {
+     "activityId": "cs01.s6.a2",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.cs.read",
+     "prompt": "اكتب بالإنجليزي: دي تالت مرة يكتب.",
+     "correctAnswers": [
+      "This is the third time he has written"
+     ],
+     "acceptedVariants": [
+      "This is the third time he has written.",
+      "this is the third time he wrote"
+     ],
+     "hints": [
+      "the third time + have"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "verb-form": "has written."
+      }
+     },
+     "errorCategories": [
+      "verb-form"
+     ],
+     "masteryTargets": [
+      "obj.cs.read"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "independent",
+   "title": "استخدم لوحدك",
+   "prompt": "اكتب 50-90 كلمة: رد على تيكت «دفعت والتطبيق بيقول غير مدفوع». قول لقيت إيه، اطلب المرجعين، وقول الخطوة الجاية.",
+   "model": "I can see your payment on Monday, and I have matched it to the order. The app shows unpaid because the payment reference was not attached. Can you send the order number and the payment reference so I can close this today? Once I have them, I will confirm here.",
+   "rubric": {
+    "objectiveId": "obj.cs.read",
+    "minWords": 50,
+    "maxWords": 90,
+    "requiredPhrases": [
+     "?"
+    ],
+    "linkers": [
+     "and",
+     "because",
+     "so",
+     "once"
+    ],
+    "structures": [
+     {
+      "re": "\\b(i can see|i have matched|i found)\\b",
+      "label": "لقيت إيه"
+     },
+     {
+      "re": "\\b(can you send|please send|reference)\\b",
+      "label": "طلب الناقص"
+     }
+    ]
+   },
+   "checklist": [
+    "قلت لقيت إيه",
+    "طلبت الناقص بالتحديد",
+    "قلت الخطوة الجاية",
+    "من غير «شغالين عليها»"
+   ],
+   "minWords": 50,
+   "timeWords": []
+  },
+  {
+   "stage": "mastery",
+   "title": "اختبار الإتقان",
+   "passMark": 4,
+   "intro": "نفس الشغل، جمل جديدة. النجاح من 4 من 5.",
+   "activities": [
+    {
+     "activityId": "cs01.s8.a1",
+     "activityType": "pick",
+     "skill": "reading",
+     "objectiveId": "obj.cs.read",
+     "prompt": "العميل كتب «مش راضي». أي رد بيفتح؟",
+     "options": [
+      "I can see the last three messages. Here is what I will check first, and when I will reply.",
+      "Please explain your problem again.",
+      "We are sorry for the delay."
+     ],
+     "correctAnswers": [
+      "I can see the last three messages. Here is what I will check first, and when I will reply."
+     ],
+     "hints": [
+      "دليل إنك قريت + خطة"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "السؤال المفتوح والاعتذار العام مش بيحركوا حاجة."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cs.read"
+     ]
+    },
+    {
+     "activityId": "cs01.s8.a2",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.cs.read",
+     "prompt": "اكتب بالإنجليزي: طلبك بيتشحن النهارده.",
+     "correctAnswers": [
+      "Your order ships today"
+     ],
+     "acceptedVariants": [
+      "Your order ships today.",
+      "your order will ship today"
+     ],
+     "hints": [
+      "ships today"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "verb-form": "ships."
+      }
+     },
+     "errorCategories": [
+      "verb-form"
+     ],
+     "masteryTargets": [
+      "obj.cs.read"
+     ]
+    },
+    {
+     "activityId": "cs01.s8.a3",
+     "activityType": "transform",
+     "skill": "writing",
+     "objectiveId": "obj.cs.read",
+     "prompt": "حوّل لطلب محدد: I need information.",
+     "correctAnswers": [
+      "I need the order number and the payment reference"
+     ],
+     "acceptedVariants": [
+      "I need the order number and the payment reference.",
+      "i need the order number and payment reference"
+     ],
+     "hints": [
+      "معلومة محددة"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "«معلومات» مش طلب."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cs.read"
+     ]
+    },
+    {
+     "activityId": "cs01.s8.a4",
+     "activityType": "build",
+     "skill": "writing",
+     "objectiveId": "obj.cs.read",
+     "prompt": "رتّب النتيجة",
+     "tiles": [
+      "I",
+      "have",
+      "matched",
+      "the",
+      "payment",
+      "to",
+      "the",
+      "order"
+     ],
+     "correctAnswers": [
+      "I have matched the payment to the order"
+     ],
+     "hints": [
+      "have matched"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "I have matched the payment to the order."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cs.read"
+     ]
+    },
+    {
+     "activityId": "cs01.s8.a5",
+     "activityType": "pick",
+     "skill": "reading",
+     "objectiveId": "obj.cs.read",
+     "prompt": "تيكت فيه غضب شديد ومعلومة واحدة ناقصة. تبدأ بإيه؟",
+     "options": [
+      "With the missing detail, and one line that says I read the whole message.",
+      "With an apology.",
+      "With the policy."
+     ],
+     "correctAnswers": [
+      "With the missing detail, and one line that says I read the whole message."
+     ],
+     "hints": [
+      "قريت + اطلب الناقص"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "الاعتذار والسياسة قبل الفهم بيزيدوا الغضب."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cs.read"
+     ]
+    }
+   ]
+  }
+ ],
+ "review": {
+  "wordIds": [
+   "asks for",
+   "left out",
+   "the two references",
+   "the third time"
+  ],
+  "objectiveOffsets": {
+   "obj.cs.read": [
+    1,
+    3,
+    7
+   ]
+  }
+ }
+}

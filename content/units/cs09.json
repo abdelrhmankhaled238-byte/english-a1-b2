@@ -1,0 +1,503 @@
+{
+ "unitId": "cs09",
+ "contentVersion": 1,
+ "reviewStatus": "needs-human-review",
+ "level": "B1",
+ "week": 2,
+ "day": 4,
+ "career": {
+  "track": "interviews",
+  "family": "structure",
+  "outcome": "تشرح حاجة معقدة في تلات نقط مرتبة، وتخلي العميل يعرف يقراها بالترتيب"
+ },
+ "title": "الشرح الطويل: نقط وترتيب",
+ "communicativeObjective": "تنظّم شرح طويل بنقط وترتيب منطقي",
+ "learningObjectives": [
+  {
+   "id": "obj.cs.structure",
+   "ar": "تنظيم الشرح الطويل بنقط وترتيب",
+   "skill": "writing"
+  }
+ ],
+ "prerequisiteIds": [],
+ "targetVocabularyIds": [
+  "open the app",
+  "choose the charge",
+  "if the app does not open"
+ ],
+ "targetGrammarIds": [],
+ "skillTargets": {
+  "speaking": 2,
+  "listening": 2,
+  "writing": 1,
+  "vocab": 3
+ },
+ "estimatedMinutes": 10,
+ "stages": [
+  {
+   "stage": "situation",
+   "title": "الموقف",
+   "scene": "تيكت محتاج شرح إجراء من تلات خطوات",
+   "lines": [
+    {
+     "en": "How do I get the refund?",
+     "ar": "أجيب الاسترداد إزاي؟"
+    },
+    {
+     "en": "Three steps, numbered: one, open the app and tap payments; two, choose the charge; three, confirm the refund.",
+     "ar": "تلات خطوات مرقمة: واحد، افتح التطبيق ودوس على المدفوعات؛ اتنين، اختار الخصم؛ تلاتة، أكد الاسترداد."
+    },
+    {
+     "en": "And if the app does not open?",
+     "ar": "ولو التطبيق مفتحش؟"
+    },
+    {
+     "en": "That is a fourth line, on its own: if the app does not open, reply here.",
+     "ar": "ده سطر رابع لوحده: لو التطبيق مفتحش، رد هنا."
+    }
+   ],
+   "activities": [
+    {
+     "activityId": "cs09.s2.a1",
+     "activityType": "pick",
+     "skill": "writing",
+     "objectiveId": "obj.cs.structure",
+     "prompt": "أي شرح بيوصّل الإجراء؟",
+     "options": [
+      "1. Open the app and tap payments. 2. Choose the charge. 3. Confirm the refund. If the app does not open, reply here.",
+      "You need to go to the app and find payments and then choose the charge and confirm and if it does not open tell us.",
+      "The refund can be requested via the payments section."
+     ],
+     "correctAnswers": [
+      "1. Open the app and tap payments. 2. Choose the charge. 3. Confirm the refund. If the app does not open, reply here."
+     ],
+     "hints": [
+      "خطوات مرقمة + احتياطي"
+     ],
+     "feedback": {
+      "correct": "صح. العميل بيقدر يمشي خطوة خطوة، والاحتياطي واضح.",
+      "wrongCategory": {
+       "meaning": "الجملة المسلسلة بتخلي العميل يقرا مرتين، والوصف العام مش خطوات."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cs.structure"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "input",
+   "title": "المدخل",
+   "intro": "تلات جمل من شرح منظم.",
+   "items": [
+    {
+     "en": "Open the app and tap payments.",
+     "ar": "افتح التطبيق ودوس على المدفوعات.",
+     "word": "open the app"
+    },
+    {
+     "en": "Choose the charge you want to refund.",
+     "ar": "اختار الخصم اللي عايز ترجعه.",
+     "word": "choose the charge"
+    },
+    {
+     "en": "If the app does not open, reply here.",
+     "ar": "لو التطبيق مفتحش، رد هنا.",
+     "word": "if the app does not open"
+    }
+   ],
+   "extra": []
+  },
+  {
+   "stage": "noticing",
+   "title": "لاحظ",
+   "notes": [
+    {
+     "id": "note.cs.structure",
+     "title": "خطوات مرقمة، وأمر واحد في كل خطوة",
+     "rule": "كل خطوة بفعل واحد ومرقمة. من غير ترقيم العميل بيقرا مرتين ويسأل تاني.",
+     "pair": [
+      {
+       "en": "1. Open the app. 2. Tap payments. 3. Choose the charge.",
+       "ar": "1. افتح التطبيق. 2. دوس مدفوعات. 3. اختار الخصم."
+      },
+      {
+       "en": "Open the app and then go to payments and choose the charge.",
+       "ar": "افتح التطبيق وبعدها روح للمدفوعات واختار الخصم."
+      }
+     ],
+     "arabic": "خطوة، خطوة، خطوة.",
+     "error": "الغلط الشائع: كل الخطوات في جملة."
+    },
+    {
+     "id": "note.cs.fallback",
+     "title": "سطر احتياطي في الآخر",
+     "rule": "«If the app does not open, reply here» بيمنع تيكت تاني. أي شرح من غير احتياطي بيسيب العميل يوقف في نص الطريق.",
+     "pair": [
+      {
+       "en": "If the app does not open, reply here.",
+       "ar": "لو التطبيق مفتحش، رد هنا."
+      },
+      {
+       "en": "It should work.",
+       "ar": "المفروض يشتغل."
+      }
+     ],
+     "arabic": "خطة لو حاجة وقعت.",
+     "error": "الغلط الشائع: شرح من غير احتياطي."
+    }
+   ]
+  },
+  {
+   "stage": "guided",
+   "title": "تمرين موجّه",
+   "activities": [
+    {
+     "activityId": "cs09.s5.a1",
+     "activityType": "build",
+     "skill": "writing",
+     "objectiveId": "obj.cs.structure",
+     "prompt": "رتّب الخطوة التانية",
+     "tiles": [
+      "choose",
+      "the",
+      "charge",
+      "you",
+      "want",
+      "to",
+      "refund"
+     ],
+     "correctAnswers": [
+      "choose the charge you want to refund"
+     ],
+     "hints": [
+      "فعل واحد"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Choose the charge you want to refund."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cs.structure"
+     ]
+    },
+    {
+     "activityId": "cs09.s5.a2",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.cs.structure",
+     "prompt": "اكتب بالإنجليزي: لو التطبيق مفتحش، رد هنا.",
+     "correctAnswers": [
+      "If the app does not open, reply here"
+     ],
+     "acceptedVariants": [
+      "If the app does not open, reply here.",
+      "if the app does not open reply here"
+     ],
+     "hints": [
+      "If + الأمر"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "If the app does not open, reply here."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cs.structure"
+     ]
+    },
+    {
+     "activityId": "cs09.s5.a3",
+     "activityType": "pick",
+     "skill": "writing",
+     "objectiveId": "obj.cs.structure",
+     "prompt": "أي شرح بيمنع تيكت تاني؟",
+     "options": [
+      "1. Open the app. 2. Choose the charge. 3. Confirm. If it does not open, reply here.",
+      "The refund is in the app.",
+      "Try the app."
+     ],
+     "correctAnswers": [
+      "1. Open the app. 2. Choose the charge. 3. Confirm. If it does not open, reply here."
+     ],
+     "hints": [
+      "خطوات + احتياطي"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "التاني والتالت مش خطوات."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cs.structure"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "retrieval2",
+   "title": "استرجاع نشط",
+   "intro": "اكتب انت.",
+   "activities": [
+    {
+     "activityId": "cs09.s6.a1",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.cs.structure",
+     "prompt": "اكتب بالإنجليزي: افتح التطبيق ودوس على المدفوعات.",
+     "correctAnswers": [
+      "Open the app and tap payments"
+     ],
+     "acceptedVariants": [
+      "Open the app and tap payments.",
+      "open the app then tap on payments"
+     ],
+     "hints": [
+      "فعل + فعل"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Open the app and tap payments."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cs.structure"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "independent",
+   "title": "استخدم لوحدك",
+   "prompt": "اكتب 50-90 كلمة: شرح من تلات خطوات مرقمة للاسترداد، وسطر احتياطي في الآخر.",
+   "model": "1. Open the app and tap payments. 2. Choose the charge you want to refund. 3. Confirm the refund and you will get a reference number. The refund shows in three working days. If the app does not open, reply here and I will do it for you.",
+   "rubric": {
+    "objectiveId": "obj.cs.structure",
+    "minWords": 50,
+    "maxWords": 90,
+    "requiredPhrases": [
+     "if"
+    ],
+    "linkers": [
+     "and",
+     "if",
+     "so"
+    ],
+    "structures": [
+     {
+      "re": "\\b(1\\.|2\\.|3\\.)\\b",
+      "label": "ترقيم"
+     },
+     {
+      "re": "\\b(if the app|reply here|does not open)\\b",
+      "label": "احتياطي"
+     }
+    ]
+   },
+   "checklist": [
+    "تلات خطوات مرقمة",
+    "فعل واحد في كل خطوة",
+    "سطر احتياطي",
+    "مدة"
+   ],
+   "minWords": 50,
+   "timeWords": []
+  },
+  {
+   "stage": "mastery",
+   "title": "اختبار الإتقان",
+   "passMark": 4,
+   "intro": "نفس الشغل، جمل جديدة. النجاح من 4 من 5.",
+   "activities": [
+    {
+     "activityId": "cs09.s8.a1",
+     "activityType": "pick",
+     "skill": "writing",
+     "objectiveId": "obj.cs.structure",
+     "prompt": "أي شرح أسهل في التنفيذ؟",
+     "options": [
+      "1. Tap payments. 2. Choose the charge. 3. Confirm.",
+      "Tap payments then choose the charge then confirm.",
+      "Payments, charge, confirm."
+     ],
+     "correctAnswers": [
+      "1. Tap payments. 2. Choose the charge. 3. Confirm."
+     ],
+     "hints": [
+      "مرقم"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "التاني مسلسل، والتالت مش جمل."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cs.structure"
+     ]
+    },
+    {
+     "activityId": "cs09.s8.a2",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.cs.structure",
+     "prompt": "اكتب بالإنجليزي: اختار الخصم.",
+     "correctAnswers": [
+      "Choose the charge"
+     ],
+     "acceptedVariants": [
+      "Choose the charge.",
+      "select the charge"
+     ],
+     "hints": [
+      "أمر بفعل واحد"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "verb-form": "Choose."
+      }
+     },
+     "errorCategories": [
+      "verb-form"
+     ],
+     "masteryTargets": [
+      "obj.cs.structure"
+     ]
+    },
+    {
+     "activityId": "cs09.s8.a3",
+     "activityType": "transform",
+     "skill": "writing",
+     "objectiveId": "obj.cs.structure",
+     "prompt": "حوّل لخطوتين: Open the app and tap payments.",
+     "correctAnswers": [
+      "1. Open the app. 2. Tap payments"
+     ],
+     "acceptedVariants": [
+      "1. Open the app. 2. Tap payments.",
+      "1 open the app 2 tap payments"
+     ],
+     "hints": [
+      "خطوتين"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "1. Open the app. 2. Tap payments."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cs.structure"
+     ]
+    },
+    {
+     "activityId": "cs09.s8.a4",
+     "activityType": "build",
+     "skill": "writing",
+     "objectiveId": "obj.cs.structure",
+     "prompt": "رتّب الاحتياطي",
+     "tiles": [
+      "reply",
+      "here",
+      "if",
+      "the",
+      "app",
+      "does",
+      "not",
+      "open"
+     ],
+     "correctAnswers": [
+      "reply here if the app does not open"
+     ],
+     "hints": [
+      "الاحتياطي في الآخر"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Reply here if the app does not open."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cs.structure"
+     ]
+    },
+    {
+     "activityId": "cs09.s8.a5",
+     "activityType": "pick",
+     "skill": "writing",
+     "objectiveId": "obj.cs.structure",
+     "prompt": "العميل عمل الخطوات ووصل لنص الطريق. أي رد؟",
+     "options": [
+      "Tell me the last screen you see, and I will take the next step from here.",
+      "Follow the steps again.",
+      "It should work."
+     ],
+     "correctAnswers": [
+      "Tell me the last screen you see, and I will take the next step from here."
+     ],
+     "hints": [
+      "سؤال محدد + استمرار"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "إعادة الخطوات بتحمّل العميل الشغل."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cs.structure"
+     ]
+    }
+   ]
+  }
+ ],
+ "review": {
+  "wordIds": [
+   "open the app",
+   "choose the charge",
+   "if the app does not open"
+  ],
+  "objectiveOffsets": {
+   "obj.cs.structure": [
+    1,
+    3,
+    7
+   ]
+  }
+ }
+}

@@ -1,0 +1,501 @@
+{
+ "unitId": "cs08",
+ "contentVersion": 1,
+ "reviewStatus": "needs-human-review",
+ "level": "B1",
+ "week": 2,
+ "day": 3,
+ "career": {
+  "track": "interviews",
+  "family": "sentence",
+  "outcome": "تقسّم الجملة الطويلة المسلسلة بـ and، وتخلي كل فعل في جملته"
+ },
+ "title": "جملة واحدة لفعل واحد",
+ "communicativeObjective": "تكتب جملة قصيرة لكل فعل عشان العميل يلاقي المطلوب",
+ "learningObjectives": [
+  {
+   "id": "obj.cs.sentence",
+   "ar": "جملة واحدة لفعل واحد",
+   "skill": "writing"
+  }
+ ],
+ "prerequisiteIds": [],
+ "targetVocabularyIds": [
+  "i checked",
+  "confirms",
+  "do not need"
+ ],
+ "targetGrammarIds": [],
+ "skillTargets": {
+  "speaking": 2,
+  "listening": 2,
+  "writing": 1,
+  "vocab": 3
+ },
+ "estimatedMinutes": 10,
+ "stages": [
+  {
+   "stage": "situation",
+   "title": "الموقف",
+   "scene": "رد طويل من غير نقط",
+   "lines": [
+    {
+     "en": "I checked the order and the payment and the address and I called the courier and he said it will come tomorrow and I told the customer.",
+     "ar": "I checked the order and the payment and the address and I called the courier and he said it will come tomorrow and I told the customer."
+    },
+    {
+     "en": "Where is the action the customer has to take?",
+     "ar": "فين الفعل اللي العميل لازم يعمله؟"
+    },
+    {
+     "en": "Nowhere. It is one sentence with five ands.",
+     "ar": "مفيش. دي جملة واحدة فيها خمس and."
+    },
+    {
+     "en": "So split it: one fact per sentence, and the action last.",
+     "ar": "يبقى قسّمها: حقيقة في كل جملة، والفعل في الآخر."
+    }
+   ],
+   "activities": [
+    {
+     "activityId": "cs08.s2.a1",
+     "activityType": "pick",
+     "skill": "writing",
+     "objectiveId": "obj.cs.sentence",
+     "prompt": "أي نسخة بتخلي العميل يلاقي المطلوب؟",
+     "options": [
+      "I checked the order and the payment. The courier confirms delivery tomorrow. You do not need to do anything.",
+      "I checked the order and the payment and the address and the courier said tomorrow so you do not need to do anything.",
+      "The order, payment, address and courier were checked and delivery is tomorrow and nothing is needed from you."
+     ],
+     "correctAnswers": [
+      "I checked the order and the payment. The courier confirms delivery tomorrow. You do not need to do anything."
+     ],
+     "hints": [
+      "جملة لكل حقيقة"
+     ],
+     "feedback": {
+      "correct": "صح. تلات جمل، وكل واحدة بتوصل حاجة، والمطلوب واضح.",
+      "wrongCategory": {
+       "meaning": "الجملة المسلسلة بتخلي المطلوب يغرق في النص."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cs.sentence"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "input",
+   "title": "المدخل",
+   "intro": "تلات جمل قصيرة بدل واحدة طويلة.",
+   "items": [
+    {
+     "en": "I checked the order and the payment.",
+     "ar": "شيكت على الطلب والدفع.",
+     "word": "i checked"
+    },
+    {
+     "en": "The courier confirms delivery tomorrow.",
+     "ar": "الكوريير بيأكد التسليم بكرة.",
+     "word": "confirms"
+    },
+    {
+     "en": "You do not need to do anything.",
+     "ar": "مش محتاج تعمل حاجة.",
+     "word": "do not need"
+    }
+   ],
+   "extra": []
+  },
+  {
+   "stage": "noticing",
+   "title": "لاحظ",
+   "notes": [
+    {
+     "id": "note.cs.sentence",
+     "title": "فعل واحد في الجملة، والمطلوب في الآخر",
+     "rule": "الجملة الطويلة بـ and بتخلي العميل يقرا مرتين. قسّمها: حقيقة، حقيقة، والمطلوب في جملة لوحده في الآخر.",
+     "pair": [
+      {
+       "en": "The courier confirms delivery tomorrow. You do not need to do anything.",
+       "ar": "الكوريير بيأكد التسليم بكرة. مش محتاج تعمل حاجة."
+      },
+      {
+       "en": "The courier said tomorrow and you do not need to do anything and the order was checked.",
+       "ar": "الكوريير قال بكرة وانت مش محتاج تعمل حاجة والطلب اتشيك عليه."
+      }
+     ],
+     "arabic": "جملة قصيرة لكل حاجة.",
+     "error": "الغلط الشائع: جملة واحدة فيها تلات and."
+    },
+    {
+     "id": "note.cs.action",
+     "title": "المطلوب من العميل جملة لوحده",
+     "rule": "«You do not need to do anything» أو «Please reply with the number» جملة مستقلة، عشان متضيعش وسط الشرح.",
+     "pair": [
+      {
+       "en": "Please reply with the order number.",
+       "ar": "رد برقم الطلب لو سمحت."
+      },
+      {
+       "en": "If you can reply with the order number that would help because we need it.",
+       "ar": "لو تقدر ترد برقم الطلب ده هيساعد لأننا محتاجينه."
+      }
+     ],
+     "arabic": "المطلوب واضح لوحده.",
+     "error": "الغلط الشائع: الطلب مدفون في جملة طويلة."
+    }
+   ]
+  },
+  {
+   "stage": "guided",
+   "title": "تمرين موجّه",
+   "activities": [
+    {
+     "activityId": "cs08.s5.a1",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.cs.sentence",
+     "prompt": "اكتب جملتين: شيكت على الطلب، والكوريير بيأكد بكرة.",
+     "correctAnswers": [
+      "I checked the order. The courier confirms tomorrow"
+     ],
+     "acceptedVariants": [
+      "I checked the order. The courier confirms tomorrow.",
+      "i checked the order the courier confirms tomorrow"
+     ],
+     "hints": [
+      "جملة لكل حقيقة"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "I checked the order. The courier confirms tomorrow."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cs.sentence"
+     ]
+    },
+    {
+     "activityId": "cs08.s5.a2",
+     "activityType": "build",
+     "skill": "writing",
+     "objectiveId": "obj.cs.sentence",
+     "prompt": "رتّب المطلوب",
+     "tiles": [
+      "you",
+      "do",
+      "not",
+      "need",
+      "to",
+      "do",
+      "anything"
+     ],
+     "correctAnswers": [
+      "you do not need to do anything"
+     ],
+     "hints": [
+      "جملة مستقلة"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "You do not need to do anything."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cs.sentence"
+     ]
+    },
+    {
+     "activityId": "cs08.s5.a3",
+     "activityType": "pick",
+     "skill": "writing",
+     "objectiveId": "obj.cs.sentence",
+     "prompt": "أي جملة طويلة محتاجة تقسيم؟",
+     "options": [
+      "I called the courier and he said tomorrow and I told the customer and he was happy.",
+      "I called the courier. He confirmed tomorrow.",
+      "The courier confirmed tomorrow."
+     ],
+     "correctAnswers": [
+      "I called the courier and he said tomorrow and I told the customer and he was happy."
+     ],
+     "hints": [
+      "أكتر من فعلين"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "الجملتين التانيين قصيرين وواضحين."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cs.sentence"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "retrieval2",
+   "title": "استرجاع نشط",
+   "intro": "اكتب انت.",
+   "activities": [
+    {
+     "activityId": "cs08.s6.a1",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.cs.sentence",
+     "prompt": "اكتب بالإنجليزي: مش محتاج تعمل حاجة.",
+     "correctAnswers": [
+      "You do not need to do anything"
+     ],
+     "acceptedVariants": [
+      "You do not need to do anything.",
+      "you don't need to do anything"
+     ],
+     "hints": [
+      "do not need"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "You do not need to do anything."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cs.sentence"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "independent",
+   "title": "استخدم لوحدك",
+   "prompt": "اكتب 50-90 كلمة: رد على عميل، جملة لكل حقيقة، والمطلوب منه في جملة لوحده.",
+   "model": "I checked the order and the payment this morning. The payment was duplicated by a system error. I refunded the second charge, reference REF-8821. The courier confirms delivery tomorrow. You do not need to do anything. If the order does not arrive, reply here.",
+   "rubric": {
+    "objectiveId": "obj.cs.sentence",
+    "minWords": 50,
+    "maxWords": 90,
+    "requiredPhrases": [
+     "."
+    ],
+    "linkers": [
+     "and",
+     "if",
+     "so"
+    ],
+    "structures": [
+     {
+      "re": "\\b(you do not need|please reply|you can)\\b",
+      "label": "المطلوب"
+     },
+     {
+      "re": "\\.\\s+[A-Z]",
+      "label": "جمل مقسمة"
+     }
+    ]
+   },
+   "checklist": [
+    "جملة لكل حقيقة",
+    "المطلوب جملة لوحده",
+    "مفيش and كتير",
+    "إقفال واضح"
+   ],
+   "minWords": 50,
+   "timeWords": []
+  },
+  {
+   "stage": "mastery",
+   "title": "اختبار الإتقان",
+   "passMark": 4,
+   "intro": "نفس الشغل، جمل جديدة. النجاح من 4 من 5.",
+   "activities": [
+    {
+     "activityId": "cs08.s8.a1",
+     "activityType": "pick",
+     "skill": "writing",
+     "objectiveId": "obj.cs.sentence",
+     "prompt": "أي رد أسهل في القراءة؟",
+     "options": [
+      "I checked the order. It ships today. You do not need to do anything.",
+      "I checked the order and it ships today and you do not need to do anything and thanks.",
+      "Checking order shipping today nothing needed."
+     ],
+     "correctAnswers": [
+      "I checked the order. It ships today. You do not need to do anything."
+     ],
+     "hints": [
+      "جمل قصيرة"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "التاني مسلسل، والتالت ناقص كلمات."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cs.sentence"
+     ]
+    },
+    {
+     "activityId": "cs08.s8.a2",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.cs.sentence",
+     "prompt": "اكتب بالإنجليزي: الكوريير بيأكد بكرة.",
+     "correctAnswers": [
+      "The courier confirms tomorrow"
+     ],
+     "acceptedVariants": [
+      "The courier confirms tomorrow.",
+      "the courier confirmed tomorrow"
+     ],
+     "hints": [
+      "confirms"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "verb-form": "confirms."
+      }
+     },
+     "errorCategories": [
+      "verb-form"
+     ],
+     "masteryTargets": [
+      "obj.cs.sentence"
+     ]
+    },
+    {
+     "activityId": "cs08.s8.a3",
+     "activityType": "transform",
+     "skill": "writing",
+     "objectiveId": "obj.cs.sentence",
+     "prompt": "قسّم الجملة: I checked the order and it ships today.",
+     "correctAnswers": [
+      "I checked the order. It ships today"
+     ],
+     "acceptedVariants": [
+      "I checked the order. It ships today.",
+      "i checked the order it ships today"
+     ],
+     "hints": [
+      "نقطتين بدل and"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "I checked the order. It ships today."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cs.sentence"
+     ]
+    },
+    {
+     "activityId": "cs08.s8.a4",
+     "activityType": "build",
+     "skill": "writing",
+     "objectiveId": "obj.cs.sentence",
+     "prompt": "رتّب جملة المطلوب",
+     "tiles": [
+      "please",
+      "reply",
+      "with",
+      "the",
+      "order",
+      "number"
+     ],
+     "correctAnswers": [
+      "please reply with the order number"
+     ],
+     "hints": [
+      "جملة طلب"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Please reply with the order number."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cs.sentence"
+     ]
+    },
+    {
+     "activityId": "cs08.s8.a5",
+     "activityType": "pick",
+     "skill": "writing",
+     "objectiveId": "obj.cs.sentence",
+     "prompt": "الرد طويل والعميل سأل «إيه المطلوب مني؟». تعمل إيه؟",
+     "options": [
+      "I put the action in its own sentence at the end.",
+      "I write it in bold inside the paragraph.",
+      "I repeat the whole message."
+     ],
+     "correctAnswers": [
+      "I put the action in its own sentence at the end."
+     ],
+     "hints": [
+      "جملة مستقلة"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "التشديد مش بديل عن التنظيم."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cs.sentence"
+     ]
+    }
+   ]
+  }
+ ],
+ "review": {
+  "wordIds": [
+   "i checked",
+   "confirms",
+   "do not need"
+  ],
+  "objectiveOffsets": {
+   "obj.cs.sentence": [
+    1,
+    3,
+    7
+   ]
+  }
+ }
+}

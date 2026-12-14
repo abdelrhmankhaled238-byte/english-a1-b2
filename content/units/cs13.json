@@ -1,0 +1,506 @@
+{
+ "unitId": "cs13",
+ "contentVersion": 1,
+ "reviewStatus": "needs-human-review",
+ "level": "B1",
+ "week": 3,
+ "day": 3,
+ "career": {
+  "track": "interviews",
+  "family": "queue",
+  "outcome": "ترد على ستة تيكتات متتابعين بسرعة ومن غير ما تسيب واحد ناقص"
+ },
+ "title": "اكتب تحت الساعة: ستة تيكتات",
+ "communicativeObjective": "تشتغل على طابور تيكتات تحت وقت",
+ "learningObjectives": [
+  {
+   "id": "obj.cs.queue",
+   "ar": "الكتابة تحت الساعة: ستة تيكتات",
+   "skill": "writing"
+  }
+ ],
+ "prerequisiteIds": [],
+ "targetVocabularyIds": [
+  "read all six",
+  "need a check",
+  "time left"
+ ],
+ "targetGrammarIds": [],
+ "skillTargets": {
+  "speaking": 2,
+  "listening": 2,
+  "writing": 1,
+  "vocab": 3
+ },
+ "estimatedMinutes": 12,
+ "stages": [
+  {
+   "stage": "situation",
+   "title": "الموقف",
+   "scene": "طابور ستة تيكتات وساعة",
+   "lines": [
+    {
+     "en": "Six tickets, thirty minutes.",
+     "ar": "ستة تيكتات، تلاتين دقيقة."
+    },
+    {
+     "en": "I read all six first, then I answer the short ones.",
+     "ar": "بقرا الستة الأول، وبعدها بجاوب القصير."
+    },
+    {
+     "en": "Why read first?",
+     "ar": "ليه تقرا الأول؟"
+    },
+    {
+     "en": "So I do not answer the same customer twice, and the hard one gets the time left.",
+     "ar": "عشان ما أردش على نفس العميل مرتين، والصعب ياخد الوقت اللي فاضل."
+    }
+   ],
+   "activities": [
+    {
+     "activityId": "cs13.s2.a1",
+     "activityType": "pick",
+     "skill": "writing",
+     "objectiveId": "obj.cs.queue",
+     "prompt": "ستة تيكتات وتلاتين دقيقة. أول خطوة؟",
+     "options": [
+      "Read all six and mark which are short, which need a check, and which are the same customer.",
+      "Start with the first one and go in order.",
+      "Answer the longest one first."
+     ],
+     "correctAnswers": [
+      "Read all six and mark which are short, which need a check, and which are the same customer."
+     ],
+     "hints": [
+      "مسح سريع قبل الكتابة"
+     ],
+     "feedback": {
+      "correct": "صح. المسح بيمنع الرد المكرر وبيخلي الوقت رايح للحاجة الصعبة.",
+      "wrongCategory": {
+       "meaning": "الترتيب الأعمى بيخلي آخر تيكتين يتأخروا، والتكرار بيضيّع وقت."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cs.queue"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "input",
+   "title": "المدخل",
+   "intro": "تلات جمل من شغل الطابور.",
+   "items": [
+    {
+     "en": "I read all six first.",
+     "ar": "بقرا الستة الأول.",
+     "word": "read all six"
+    },
+    {
+     "en": "Which ones need a check?",
+     "ar": "أنهي واحد محتاج شيك؟",
+     "word": "need a check"
+    },
+    {
+     "en": "The hard one gets the time left.",
+     "ar": "الصعب ياخد الوقت الفاضل.",
+     "word": "time left"
+    }
+   ],
+   "extra": []
+  },
+  {
+   "stage": "noticing",
+   "title": "لاحظ",
+   "notes": [
+    {
+     "id": "note.cs.queue",
+     "title": "مسح، ترتيب، وبعدها كتابة",
+     "rule": "دقيقتين مسح: مين قصير، مين محتاج شيك، مين نفس العميل. بعدها اكتب القصير بسرعة، وسيب وقت للحاجة اللي محتاجة شيك.",
+     "pair": [
+      {
+       "en": "I read all six first, then answer the short ones.",
+       "ar": "بقرا الستة الأول وبعدها بجاوب القصير."
+      },
+      {
+       "en": "I answer in the order they arrived.",
+       "ar": "بجاوب بترتيب الوصول."
+      }
+     ],
+     "arabic": "المسح بيوفر وقت.",
+     "error": "الغلط الشائع: البدء بالكتابة على طول."
+    },
+    {
+     "id": "note.cs.quality",
+     "title": "السرعة مش على حساب الأربع حركات",
+     "rule": "التيكت السريع لسه محتاج اعتراف وفعل وإقفال. اللي بيتشال هو الشرح الطويل، مش الحركات.",
+     "pair": [
+      {
+       "en": "Refunded. Ref 8821. Three working days.",
+       "ar": "اترجعت. المرجع 8821. تلات أيام عمل."
+      },
+      {
+       "en": "Done.",
+       "ar": "خلصت."
+      }
+     ],
+     "arabic": "قصير بس كامل.",
+     "error": "الغلط الشائع: رد من غير مرجع ولا مدة."
+    }
+   ]
+  },
+  {
+   "stage": "guided",
+   "title": "تمرين موجّه",
+   "activities": [
+    {
+     "activityId": "cs13.s5.a1",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.cs.queue",
+     "prompt": "اكتب بالإنجليزي: بقرا الستة الأول.",
+     "correctAnswers": [
+      "I read all six first"
+     ],
+     "acceptedVariants": [
+      "I read all six first.",
+      "i read all six tickets first"
+     ],
+     "hints": [
+      "read first"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "I read all six first."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cs.queue"
+     ]
+    },
+    {
+     "activityId": "cs13.s5.a2",
+     "activityType": "build",
+     "skill": "writing",
+     "objectiveId": "obj.cs.queue",
+     "prompt": "رتّب الأولويات",
+     "tiles": [
+      "short",
+      "first",
+      "then",
+      "the",
+      "one",
+      "that",
+      "needs",
+      "a",
+      "check"
+     ],
+     "correctAnswers": [
+      "short first then the one that needs a check"
+     ],
+     "hints": [
+      "الأولوية"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Short first, then the one that needs a check."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cs.queue"
+     ]
+    },
+    {
+     "activityId": "cs13.s5.a3",
+     "activityType": "pick",
+     "skill": "writing",
+     "objectiveId": "obj.cs.queue",
+     "prompt": "أي رد سريع لسه كامل؟",
+     "options": [
+      "Refunded the second charge. Ref 8821. Three working days.",
+      "Done.",
+      "We will look into it and get back to you."
+     ],
+     "correctAnswers": [
+      "Refunded the second charge. Ref 8821. Three working days."
+     ],
+     "hints": [
+      "فعل + مرجع + مدة"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "«خلصت» ناقصة، والتالت مش فعل."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cs.queue"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "retrieval2",
+   "title": "استرجاع نشط",
+   "intro": "اكتب انت.",
+   "activities": [
+    {
+     "activityId": "cs13.s6.a1",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.cs.queue",
+     "prompt": "اكتب بالإنجليزي: أنهي واحد محتاج شيك؟",
+     "correctAnswers": [
+      "Which ones need a check"
+     ],
+     "acceptedVariants": [
+      "Which ones need a check?",
+      "which one needs a check"
+     ],
+     "hints": [
+      "needs a check"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Which ones need a check?"
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cs.queue"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "independent",
+   "title": "استخدم لوحدك",
+   "prompt": "اكتب 60-100 كلمة: خطة للستة تيكتات في تلاتين دقيقة، وبعدها رد على واحد منهم كامل بأربع حركات.",
+   "model": "I read all six first. Two are simple address questions, two need a payment check, and two are from the same customer, so I answer those together. I answer the simple ones in the first ten minutes. Then I check the payments and answer the last two with a reference and a date. Refunded the second charge. Ref 8821. You will see it in three working days.",
+   "rubric": {
+    "objectiveId": "obj.cs.queue",
+    "minWords": 60,
+    "maxWords": 100,
+    "requiredPhrases": [
+     "i"
+    ],
+    "linkers": [
+     "then",
+     "and",
+     "so",
+     "first"
+    ],
+    "structures": [
+     {
+      "re": "\\b(read all|first|then)\\b",
+      "label": "ترتيب"
+     },
+     {
+      "re": "\\b(ref|working days|refunded)\\b",
+      "label": "رد كامل"
+     }
+    ]
+   },
+   "checklist": [
+    "مسح قبل الكتابة",
+    "ترتيب بالأولوية",
+    "رد كامل بأربع حركات",
+    "مرجع ومدة"
+   ],
+   "minWords": 60,
+   "timeWords": []
+  },
+  {
+   "stage": "mastery",
+   "title": "اختبار الإتقان",
+   "passMark": 4,
+   "intro": "نفس الشغل، جمل جديدة. النجاح من 4 من 5.",
+   "activities": [
+    {
+     "activityId": "cs13.s8.a1",
+     "activityType": "pick",
+     "skill": "writing",
+     "objectiveId": "obj.cs.queue",
+     "prompt": "طابور طويل ووقت قصير. أي خطة أحسن؟",
+     "options": [
+      "Read all, answer the simple ones, then the ones that need a check.",
+      "Answer in arrival order.",
+      "Answer the longest first."
+     ],
+     "correctAnswers": [
+      "Read all, answer the simple ones, then the ones that need a check."
+     ],
+     "hints": [
+      "مسح + ترتيب"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "الترتيب الأعمى بيضيّع الوقت."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cs.queue"
+     ]
+    },
+    {
+     "activityId": "cs13.s8.a2",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.cs.queue",
+     "prompt": "اكتب بالإنجليزي: الصعب ياخد الوقت الفاضل.",
+     "correctAnswers": [
+      "The hard one gets the time left"
+     ],
+     "acceptedVariants": [
+      "The hard one gets the time left.",
+      "the difficult one gets the remaining time"
+     ],
+     "hints": [
+      "time left"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "The hard one gets the time left."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cs.queue"
+     ]
+    },
+    {
+     "activityId": "cs13.s8.a3",
+     "activityType": "transform",
+     "skill": "writing",
+     "objectiveId": "obj.cs.queue",
+     "prompt": "حوّل لرد كامل: Done.",
+     "correctAnswers": [
+      "Refunded the second charge, ref 8821, three working days"
+     ],
+     "acceptedVariants": [
+      "Refunded the second charge, ref 8821, three working days.",
+      "refunded ref 8821 three working days"
+     ],
+     "hints": [
+      "فعل + مرجع + مدة"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "«خلصت» مش رد."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cs.queue"
+     ]
+    },
+    {
+     "activityId": "cs13.s8.a4",
+     "activityType": "build",
+     "skill": "writing",
+     "objectiveId": "obj.cs.queue",
+     "prompt": "رتّب الخطة",
+     "tiles": [
+      "read",
+      "all",
+      "six",
+      "then",
+      "answer",
+      "the",
+      "short",
+      "ones"
+     ],
+     "correctAnswers": [
+      "read all six then answer the short ones"
+     ],
+     "hints": [
+      "then"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Read all six, then answer the short ones."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cs.queue"
+     ]
+    },
+    {
+     "activityId": "cs13.s8.a5",
+     "activityType": "pick",
+     "skill": "writing",
+     "objectiveId": "obj.cs.queue",
+     "prompt": "خلص الوقت وفيه تيكتين. تعمل إيه؟",
+     "options": [
+      "I answer both with a holding line that says when they will get the full answer.",
+      "I leave them for tomorrow.",
+      "I close them."
+     ],
+     "correctAnswers": [
+      "I answer both with a holding line that says when they will get the full answer."
+     ],
+     "hints": [
+      "رد مؤقت بموعد"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "السكوت أو الإغلاق بيخسروا العميل."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cs.queue"
+     ]
+    }
+   ]
+  }
+ ],
+ "review": {
+  "wordIds": [
+   "read all six",
+   "need a check",
+   "time left"
+  ],
+  "objectiveOffsets": {
+   "obj.cs.queue": [
+    1,
+    3,
+    7
+   ]
+  }
+ }
+}

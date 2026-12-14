@@ -1,0 +1,497 @@
+{
+ "unitId": "cs07",
+ "contentVersion": 1,
+ "reviewStatus": "needs-human-review",
+ "level": "B1",
+ "week": 2,
+ "day": 2,
+ "career": {
+  "track": "interviews",
+  "family": "perfect",
+  "outcome": "تفرّق بين اللي عملته واللي بتعمله كل مرة، في الكتابة للعميل"
+ },
+ "title": "I have checked مقابل I check",
+ "communicativeObjective": "تستخدم المضارع التام لما النتيجة بتهم العميل",
+ "learningObjectives": [
+  {
+   "id": "obj.cs.perfect",
+   "ar": "I have checked مقابل I check: الفرق اللي العميل بيحسّه",
+   "skill": "grammar"
+  }
+ ],
+ "prerequisiteIds": [],
+ "targetVocabularyIds": [
+  "i have checked",
+  "every morning",
+  "has been applied"
+ ],
+ "targetGrammarIds": [
+  "obj.cs.perfect"
+ ],
+ "skillTargets": {
+  "speaking": 2,
+  "listening": 2,
+  "writing": 1,
+  "vocab": 3
+ },
+ "estimatedMinutes": 10,
+ "stages": [
+  {
+   "stage": "situation",
+   "title": "الموقف",
+   "scene": "مراجعة جملتين في تيكت",
+   "lines": [
+    {
+     "en": "I check the payment.",
+     "ar": "I check the payment."
+    },
+    {
+     "en": "Did you finish checking it?",
+     "ar": "خلصت الشيك؟"
+    },
+    {
+     "en": "Yes, five minutes ago.",
+     "ar": "أيوه، من خمس دقايق."
+    },
+    {
+     "en": "Then it is «I have checked the payment». The customer needs the result, not your habit.",
+     "ar": "يبقى «I have checked the payment». العميل محتاج النتيجة، مش عادتك."
+    }
+   ],
+   "activities": [
+    {
+     "activityId": "cs07.s2.a1",
+     "activityType": "pick",
+     "skill": "grammar",
+     "objectiveId": "obj.cs.perfect",
+     "prompt": "خلصت الشيك حالاً. أي جملة صح؟",
+     "options": [
+      "I have checked the payment.",
+      "I check the payment.",
+      "I am checking the payment yesterday."
+     ],
+     "correctAnswers": [
+      "I have checked the payment."
+     ],
+     "hints": [
+      "have + p.p. للنتيجة"
+     ],
+     "feedback": {
+      "correct": "صح. المضارع التام بيقول للعميل إن فيه نتيجة موجودة دلوقتي.",
+      "wrongCategory": {
+       "meaning": "الحاضر البسيط بيقرأ عادة، والعميل مش عارف إذا حصل حاجة."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cs.perfect"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "input",
+   "title": "المدخل",
+   "intro": "تلات جمل بفرق الزمن.",
+   "items": [
+    {
+     "en": "I have checked the payment.",
+     "ar": "شيكت على الدفع (والنتيجة موجودة).",
+     "word": "i have checked"
+    },
+    {
+     "en": "I check the queue every morning.",
+     "ar": "براجع الطابور كل صباح.",
+     "word": "every morning"
+    },
+    {
+     "en": "The refund has been applied.",
+     "ar": "الاسترداد اتطبق.",
+     "word": "has been applied"
+    }
+   ],
+   "extra": []
+  },
+  {
+   "stage": "noticing",
+   "title": "لاحظ",
+   "notes": [
+    {
+     "id": "note.cs.perfect",
+     "title": "have checked = النتيجة موجودة دلوقتي",
+     "rule": "«I have checked» بتقول للعميل إن الشغل خلص ونتيجته موجودة. «I check» بتقول إنك بتعملها عادة، والعميل مش عارف حصل حاجة ولا لأ.",
+     "pair": [
+      {
+       "en": "I have checked the payment and it is matched.",
+       "ar": "شيكت على الدفع وهو مربوط."
+      },
+      {
+       "en": "I check the payment.",
+       "ar": "براجع الدفع."
+      }
+     ],
+     "arabic": "زي «شيكت» مقابل «براجع».",
+     "error": "الغلط الشائع: «I check» في رد بيقول إن الشغل خلص."
+    },
+    {
+     "id": "note.cs.hasbeen",
+     "title": "has been applied = اتطبق",
+     "rule": "لما الحاجة اتعملت من غير ما تقول مين عملها، «has been applied» أنسب من «I applied» لو الإجراء آلي.",
+     "pair": [
+      {
+       "en": "The refund has been applied to the account.",
+       "ar": "الاسترداد اتطبق على الحساب."
+      },
+      {
+       "en": "The refund applies to the account.",
+       "ar": "الاسترداد بيتطبق على الحساب."
+      }
+     ],
+     "arabic": "النتيجة أهم من الفاعل.",
+     "error": "الغلط الشائع: زمن غلط بيخلي العميل يسأل تاني."
+    }
+   ]
+  },
+  {
+   "stage": "guided",
+   "title": "تمرين موجّه",
+   "activities": [
+    {
+     "activityId": "cs07.s5.a1",
+     "activityType": "type_sentence",
+     "skill": "grammar",
+     "objectiveId": "obj.cs.perfect",
+     "prompt": "اكتب بالإنجليزي: شيكت على الدفع وهو مربوط.",
+     "correctAnswers": [
+      "I have checked the payment and it is matched"
+     ],
+     "acceptedVariants": [
+      "I have checked the payment and it is matched.",
+      "i checked the payment and it is matched"
+     ],
+     "hints": [
+      "have checked"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "verb-form": "have checked."
+      }
+     },
+     "errorCategories": [
+      "verb-form"
+     ],
+     "masteryTargets": [
+      "obj.cs.perfect"
+     ]
+    },
+    {
+     "activityId": "cs07.s5.a2",
+     "activityType": "transform",
+     "skill": "grammar",
+     "objectiveId": "obj.cs.perfect",
+     "prompt": "حوّل للنتيجة: I check the order.",
+     "correctAnswers": [
+      "I have checked the order"
+     ],
+     "acceptedVariants": [
+      "I have checked the order.",
+      "i checked the order"
+     ],
+     "hints": [
+      "have checked"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "verb-form": "have checked."
+      }
+     },
+     "errorCategories": [
+      "verb-form"
+     ],
+     "masteryTargets": [
+      "obj.cs.perfect"
+     ]
+    },
+    {
+     "activityId": "cs07.s5.a3",
+     "activityType": "pick",
+     "skill": "grammar",
+     "objectiveId": "obj.cs.perfect",
+     "prompt": "أي جملة بتطمّن العميل؟",
+     "options": [
+      "I have refunded the second charge.",
+      "I refund charges like this.",
+      "I am refunding."
+     ],
+     "correctAnswers": [
+      "I have refunded the second charge."
+     ],
+     "hints": [
+      "نتيجة خلصت"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "التاني عادة، والتالت لسه شغال."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cs.perfect"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "retrieval2",
+   "title": "استرجاع نشط",
+   "intro": "اكتب انت.",
+   "activities": [
+    {
+     "activityId": "cs07.s6.a1",
+     "activityType": "type_sentence",
+     "skill": "grammar",
+     "objectiveId": "obj.cs.perfect",
+     "prompt": "اكتب بالإنجليزي: الاسترداد اتطبق.",
+     "correctAnswers": [
+      "The refund has been applied"
+     ],
+     "acceptedVariants": [
+      "The refund has been applied.",
+      "the refund was applied"
+     ],
+     "hints": [
+      "has been applied"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "verb-form": "has been applied."
+      }
+     },
+     "errorCategories": [
+      "verb-form"
+     ],
+     "masteryTargets": [
+      "obj.cs.perfect"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "independent",
+   "title": "استخدم لوحدك",
+   "prompt": "اكتب 40-70 كلمة: رد بيقول للعميل إيه اللي خلص فعلاً وإيه اللي هيحصل. استخدم المضارع التام مرتين.",
+   "model": "I have checked the account and I have matched the payment to the order. The duplicate charge has been refunded, reference REF-8821. The money will show in three working days. I have also sent a confirmation to your email.",
+   "rubric": {
+    "objectiveId": "obj.cs.perfect",
+    "minWords": 40,
+    "maxWords": 70,
+    "requiredPhrases": [
+     "have"
+    ],
+    "linkers": [
+     "and",
+     "so",
+     "also"
+    ],
+    "structures": [
+     {
+      "re": "\\b(have checked|have matched|has been)\\b",
+      "label": "مضارع تام"
+     },
+     {
+      "re": "\\b(will show|working days)\\b",
+      "label": "خطوة جاية"
+     }
+    ]
+   },
+   "checklist": [
+    "حاجة خلصت بالمضارع التام",
+    "حاجة جاية بالمستقبل",
+    "مرجع",
+    "من غير I check"
+   ],
+   "minWords": 40,
+   "timeWords": []
+  },
+  {
+   "stage": "mastery",
+   "title": "اختبار الإتقان",
+   "passMark": 4,
+   "intro": "نفس الشغل، جمل جديدة. النجاح من 4 من 5.",
+   "activities": [
+    {
+     "activityId": "cs07.s8.a1",
+     "activityType": "pick",
+     "skill": "grammar",
+     "objectiveId": "obj.cs.perfect",
+     "prompt": "أي جملة صح بعد ما خلصت الشغل؟",
+     "options": [
+      "I have applied the credit.",
+      "I apply the credit.",
+      "I applying the credit."
+     ],
+     "correctAnswers": [
+      "I have applied the credit."
+     ],
+     "hints": [
+      "have + p.p."
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "verb-form": "have applied."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cs.perfect"
+     ]
+    },
+    {
+     "activityId": "cs07.s8.a2",
+     "activityType": "type_sentence",
+     "skill": "grammar",
+     "objectiveId": "obj.cs.perfect",
+     "prompt": "اكتب بالإنجليزي: بعتت تأكيد على الإيميل.",
+     "correctAnswers": [
+      "I have sent a confirmation to your email"
+     ],
+     "acceptedVariants": [
+      "I have sent a confirmation to your email.",
+      "i sent a confirmation to your email"
+     ],
+     "hints": [
+      "have sent"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "verb-form": "have sent."
+      }
+     },
+     "errorCategories": [
+      "verb-form"
+     ],
+     "masteryTargets": [
+      "obj.cs.perfect"
+     ]
+    },
+    {
+     "activityId": "cs07.s8.a3",
+     "activityType": "transform",
+     "skill": "grammar",
+     "objectiveId": "obj.cs.perfect",
+     "prompt": "حوّل للنتيجة: I fix the problem.",
+     "correctAnswers": [
+      "I have fixed the problem"
+     ],
+     "acceptedVariants": [
+      "I have fixed the problem.",
+      "i fixed the problem"
+     ],
+     "hints": [
+      "have fixed"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "verb-form": "have fixed."
+      }
+     },
+     "errorCategories": [
+      "verb-form"
+     ],
+     "masteryTargets": [
+      "obj.cs.perfect"
+     ]
+    },
+    {
+     "activityId": "cs07.s8.a4",
+     "activityType": "build",
+     "skill": "grammar",
+     "objectiveId": "obj.cs.perfect",
+     "prompt": "رتّب الجملة",
+     "tiles": [
+      "the",
+      "refund",
+      "has",
+      "been",
+      "applied"
+     ],
+     "correctAnswers": [
+      "the refund has been applied"
+     ],
+     "hints": [
+      "has been applied"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "The refund has been applied."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cs.perfect"
+     ]
+    },
+    {
+     "activityId": "cs07.s8.a5",
+     "activityType": "pick",
+     "skill": "grammar",
+     "objectiveId": "obj.cs.perfect",
+     "prompt": "العميل سأل «هل عملتوا حاجة؟». أي رد؟",
+     "options": [
+      "Yes. I have checked it and applied the fix. It shows now.",
+      "Yes, we check these every day.",
+      "It will be checked."
+     ],
+     "correctAnswers": [
+      "Yes. I have checked it and applied the fix. It shows now."
+     ],
+     "hints": [
+      "نتيجة + دلوقتي"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "التاني عادة، والتالت لسه مستقبل."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cs.perfect"
+     ]
+    }
+   ]
+  }
+ ],
+ "review": {
+  "wordIds": [
+   "i have checked",
+   "every morning",
+   "has been applied"
+  ],
+  "objectiveOffsets": {
+   "obj.cs.perfect": [
+    1,
+    3,
+    7
+   ]
+  }
+ }
+}

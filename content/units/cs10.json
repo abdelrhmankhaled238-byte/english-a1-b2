@@ -1,0 +1,502 @@
+{
+ "unitId": "cs10",
+ "contentVersion": 1,
+ "reviewStatus": "needs-human-review",
+ "level": "B1",
+ "week": 2,
+ "day": 5,
+ "career": {
+  "track": "interviews",
+  "family": "public",
+  "outcome": "ترد على تقييم عام بشكل بيخدم اللي بيقرا، ويحوّل التفاصيل للخاص"
+ },
+ "title": "الرد العام: الجمهور مش العميل",
+ "communicativeObjective": "تكتب رد عام بيعالج الشكوى من غير ما تنشر بيانات",
+ "learningObjectives": [
+  {
+   "id": "obj.cs.public",
+   "ar": "الرد العام: الجمهور مش العميل",
+   "skill": "writing"
+  }
+ ],
+ "prerequisiteIds": [],
+ "targetVocabularyIds": [
+  "thank you for telling us",
+  "privately",
+  "fix it today"
+ ],
+ "targetGrammarIds": [],
+ "skillTargets": {
+  "speaking": 2,
+  "listening": 2,
+  "writing": 1,
+  "vocab": 3
+ },
+ "estimatedMinutes": 10,
+ "stages": [
+  {
+   "stage": "situation",
+   "title": "الموقف",
+   "scene": "تقييم عام بتلات نجوم",
+   "lines": [
+    {
+     "en": "Two stars. Order 402-719 came late and the driver was rude.",
+     "ar": "نجمتين. الطلب 402-719 اتأخر والسواق كان قليل الأدب."
+    },
+    {
+     "en": "Five hundred people will read my reply. What do I say?",
+     "ar": "خمسمية واحد هيقروا ردّي. أقول إيه؟"
+    },
+    {
+     "en": "Thank the reviewer, say sorry, say what you will do, and ask them to message privately.",
+     "ar": "اشكر، اعتذر، قول هتعمل إيه، واطلب منهم يراسلوك على الخاص."
+    },
+    {
+     "en": "And never repeat the order number.",
+     "ar": "وعمرك ما تكرر رقم الطلب."
+    }
+   ],
+   "activities": [
+    {
+     "activityId": "cs10.s2.a1",
+     "activityType": "pick",
+     "skill": "writing",
+     "objectiveId": "obj.cs.public",
+     "prompt": "أي رد عام صح؟",
+     "options": [
+      "Thank you for telling us. We are sorry about the delay and the driver. Please message us privately with your order number so we can fix it today.",
+      "Order 402-719 was late because the driver was new. We apologise.",
+      "We cannot comment on individual orders."
+     ],
+     "correctAnswers": [
+      "Thank you for telling us. We are sorry about the delay and the driver. Please message us privately with your order number so we can fix it today."
+     ],
+     "hints": [
+      "شكر + اعتذار + خاص"
+     ],
+     "feedback": {
+      "correct": "صح. الرد بيخدم اللي بيقرا، وبيحافظ على الخصوصية.",
+      "wrongCategory": {
+       "meaning": "نشر تفاصيل الطلب بيضر العميل، والرفض بيضر الشركة."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cs.public"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "input",
+   "title": "المدخل",
+   "intro": "تلات جمل من رد عام.",
+   "items": [
+    {
+     "en": "Thank you for telling us.",
+     "ar": "شكراً إنك قلتلنا.",
+     "word": "thank you for telling us"
+    },
+    {
+     "en": "Please message us privately.",
+     "ar": "راسلنا على الخاص.",
+     "word": "privately"
+    },
+    {
+     "en": "So we can fix it today.",
+     "ar": "عشان نصلحها النهارده.",
+     "word": "fix it today"
+    }
+   ],
+   "extra": []
+  },
+  {
+   "stage": "noticing",
+   "title": "لاحظ",
+   "notes": [
+    {
+     "id": "note.cs.public",
+     "title": "الرد العام: شكر، اعتذار، فعل، ودعوة للخاص",
+     "rule": "أربع حاجات، من غير أي تفصيل شخصي. اللي بيقرا لازم يشوف إنكم بتتعاملوا، والعميل لازم يعرف يكمل معاكم.",
+     "pair": [
+      {
+       "en": "Thank you for telling us. We are sorry. Please message us privately so we can fix it today.",
+       "ar": "شكراً إنك قلتلنا. آسفين. راسلنا على الخاص عشان نصلحها النهارده."
+      },
+      {
+       "en": "Your order 402-719 was late because the driver was new.",
+       "ar": "طلبك 402-719 اتأخر لأن السواق جديد."
+      }
+     ],
+     "arabic": "العلن للشكل، والخاص للتفاصيل.",
+     "error": "الغلط الشائع: تفاصيل الطلب في العلن."
+    },
+    {
+     "id": "note.cs.never",
+     "title": "ممنوع: أرقام، أسماء، وتفاصيل دفع",
+     "rule": "في الرد العام مفيش رقم طلب، ولا اسم، ولا مبلغ. أي واحد منهم بيحوّل الشكوى لمشكلة خصوصية.",
+     "pair": [
+      {
+       "en": "Please message us privately with the order number.",
+       "ar": "راسلنا على الخاص برقم الطلب."
+      },
+      {
+       "en": "Your order 402-719 for 1,200 EGP.",
+       "ar": "طلبك 402-719 بـ 1200 جنيه."
+      }
+     ],
+     "arabic": "الخصوصية أهم من التوضيح.",
+     "error": "الغلط الشائع: الرد بالتفاصيل لإثبات إنك عرفت المشكلة."
+    }
+   ]
+  },
+  {
+   "stage": "guided",
+   "title": "تمرين موجّه",
+   "activities": [
+    {
+     "activityId": "cs10.s5.a1",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.cs.public",
+     "prompt": "اكتب بالإنجليزي: راسلنا على الخاص.",
+     "correctAnswers": [
+      "Please message us privately"
+     ],
+     "acceptedVariants": [
+      "Please message us privately.",
+      "please contact us privately"
+     ],
+     "hints": [
+      "privately"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Please message us privately."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cs.public"
+     ]
+    },
+    {
+     "activityId": "cs10.s5.a2",
+     "activityType": "build",
+     "skill": "writing",
+     "objectiveId": "obj.cs.public",
+     "prompt": "رتّب الرد",
+     "tiles": [
+      "thank",
+      "you",
+      "for",
+      "telling",
+      "us"
+     ],
+     "correctAnswers": [
+      "thank you for telling us"
+     ],
+     "hints": [
+      "شكر أول"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Thank you for telling us."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cs.public"
+     ]
+    },
+    {
+     "activityId": "cs10.s5.a3",
+     "activityType": "pick",
+     "skill": "writing",
+     "objectiveId": "obj.cs.public",
+     "prompt": "إيه اللي ممنوع في الرد العام؟",
+     "options": [
+      "The order number and the amount",
+      "A thank you",
+      "An invitation to message privately"
+     ],
+     "correctAnswers": [
+      "The order number and the amount"
+     ],
+     "hints": [
+      "الخصوصية"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "الشكر والدعوة جزء من الرد."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cs.public"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "retrieval2",
+   "title": "استرجاع نشط",
+   "intro": "اكتب انت.",
+   "activities": [
+    {
+     "activityId": "cs10.s6.a1",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.cs.public",
+     "prompt": "اكتب بالإنجليزي: عشان نصلحها النهارده.",
+     "correctAnswers": [
+      "So we can fix it today"
+     ],
+     "acceptedVariants": [
+      "So we can fix it today.",
+      "so we can fix this today"
+     ],
+     "hints": [
+      "so we can"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "So we can fix it today."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cs.public"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "independent",
+   "title": "استخدم لوحدك",
+   "prompt": "اكتب 50-90 كلمة: رد عام على تقييم نجمتين، من غير أي تفصيل شخصي، وبفعل ودعوة للخاص.",
+   "model": "Thank you for telling us, and we are sorry about the delay and about the driver. That is not the service we want. Please message us privately with your order number so we can look at it today. We would like the chance to put it right.",
+   "rubric": {
+    "objectiveId": "obj.cs.public",
+    "minWords": 50,
+    "maxWords": 90,
+    "requiredPhrases": [
+     "privately"
+    ],
+    "linkers": [
+     "and",
+     "so",
+     "that"
+    ],
+    "structures": [
+     {
+      "re": "\\b(thank you|we are sorry)\\b",
+      "label": "شكر واعتذار"
+     },
+     {
+      "re": "\\b(privately|message us|so we can)\\b",
+      "label": "دعوة وفعل"
+     }
+    ]
+   },
+   "checklist": [
+    "شكر",
+    "اعتذار محدد",
+    "فعل",
+    "دعوة للخاص",
+    "مفيش أرقام ولا أسماء"
+   ],
+   "minWords": 50,
+   "timeWords": []
+  },
+  {
+   "stage": "mastery",
+   "title": "اختبار الإتقان",
+   "passMark": 4,
+   "intro": "نفس الشغل، جمل جديدة. النجاح من 4 من 5.",
+   "activities": [
+    {
+     "activityId": "cs10.s8.a1",
+     "activityType": "pick",
+     "skill": "writing",
+     "objectiveId": "obj.cs.public",
+     "prompt": "أي رد عام آمن؟",
+     "options": [
+      "Thank you for the review. Please message us privately so we can help.",
+      "Your refund of 400 EGP was sent.",
+      "We do not discuss reviews."
+     ],
+     "correctAnswers": [
+      "Thank you for the review. Please message us privately so we can help."
+     ],
+     "hints": [
+      "خصوصية + خدمة"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "المبلغ في العلن مشكلة، والرفض بيضر."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cs.public"
+     ]
+    },
+    {
+     "activityId": "cs10.s8.a2",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.cs.public",
+     "prompt": "اكتب بالإنجليزي: شكراً على تقييمك.",
+     "correctAnswers": [
+      "Thank you for your review"
+     ],
+     "acceptedVariants": [
+      "Thank you for your review.",
+      "thanks for the review"
+     ],
+     "hints": [
+      "review"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "vocabulary": "review."
+      }
+     },
+     "errorCategories": [
+      "vocabulary"
+     ],
+     "masteryTargets": [
+      "obj.cs.public"
+     ]
+    },
+    {
+     "activityId": "cs10.s8.a3",
+     "activityType": "transform",
+     "skill": "writing",
+     "objectiveId": "obj.cs.public",
+     "prompt": "حوّل للرد العام الآمن: Your order was late.",
+     "correctAnswers": [
+      "We are sorry your order was late. Please message us privately"
+     ],
+     "acceptedVariants": [
+      "We are sorry your order was late. Please message us privately.",
+      "we are sorry the order was late please contact us privately"
+     ],
+     "hints": [
+      "من غير تفاصيل"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "الشكوى تتقال من غير أرقام."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cs.public"
+     ]
+    },
+    {
+     "activityId": "cs10.s8.a4",
+     "activityType": "build",
+     "skill": "writing",
+     "objectiveId": "obj.cs.public",
+     "prompt": "رتّب الدعوة",
+     "tiles": [
+      "please",
+      "message",
+      "us",
+      "privately",
+      "with",
+      "the",
+      "order",
+      "number"
+     ],
+     "correctAnswers": [
+      "please message us privately with the order number"
+     ],
+     "hints": [
+      "خصوصية"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Please message us privately with the order number."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cs.public"
+     ]
+    },
+    {
+     "activityId": "cs10.s8.a5",
+     "activityType": "pick",
+     "skill": "writing",
+     "objectiveId": "obj.cs.public",
+     "prompt": "العميل رد على الرد العام بالتفاصيل. تعمل إيه؟",
+     "options": [
+      "I reply once, publicly, asking him to continue privately, and move the details there.",
+      "I answer with the details publicly.",
+      "I delete his comment."
+     ],
+     "correctAnswers": [
+      "I reply once, publicly, asking him to continue privately, and move the details there."
+     ],
+     "hints": [
+      "سطر عام + خاص"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "الرد بالتفاصيل والحذف بيضاعفوا المشكلة."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cs.public"
+     ]
+    }
+   ]
+  }
+ ],
+ "review": {
+  "wordIds": [
+   "thank you for telling us",
+   "privately",
+   "fix it today"
+  ],
+  "objectiveOffsets": {
+   "obj.cs.public": [
+    1,
+    3,
+    7
+   ]
+  }
+ }
+}

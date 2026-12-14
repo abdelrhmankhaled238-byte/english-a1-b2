@@ -1,0 +1,499 @@
+{
+ "unitId": "cs06",
+ "contentVersion": 1,
+ "reviewStatus": "needs-human-review",
+ "level": "B1",
+ "week": 2,
+ "day": 1,
+ "career": {
+  "track": "interviews",
+  "family": "articles",
+  "outcome": "تكتب «the refund» و«two charges» صح، وتشيل الغلطة اللي بتفضل في التيكت"
+ },
+ "title": "أدوات التعريف والجمع في كتابة الخدمة",
+ "communicativeObjective": "تستخدم the والجمع صح في الكتابة للعميل",
+ "learningObjectives": [
+  {
+   "id": "obj.cs.articles",
+   "ar": "أدوات التعريف والجمع في كتابة الخدمة",
+   "skill": "grammar"
+  }
+ ],
+ "prerequisiteIds": [],
+ "targetVocabularyIds": [
+  "the second charge",
+  "two charges",
+  "the refund"
+ ],
+ "targetGrammarIds": [
+  "obj.cs.articles"
+ ],
+ "skillTargets": {
+  "speaking": 2,
+  "listening": 2,
+  "writing": 1,
+  "vocab": 3
+ },
+ "estimatedMinutes": 10,
+ "stages": [
+  {
+   "stage": "situation",
+   "title": "الموقف",
+   "scene": "مراجعة رد فيه غلطات صغيرة",
+   "lines": [
+    {
+     "en": "I refund second charge.",
+     "ar": "I refund second charge."
+    },
+    {
+     "en": "Which two words are missing?",
+     "ar": "أنهي كلمتين ناقصين؟"
+    },
+    {
+     "en": "«the» before second, and «charge» needs an s.",
+     "ar": "«the» قبل second، و«charge» محتاجة s."
+    },
+    {
+     "en": "I refunded the second charge.",
+     "ar": "I refunded the second charge."
+    }
+   ],
+   "activities": [
+    {
+     "activityId": "cs06.s2.a1",
+     "activityType": "pick",
+     "skill": "grammar",
+     "objectiveId": "obj.cs.articles",
+     "prompt": "أي جملة مظبوطة؟",
+     "options": [
+      "I refunded the second charge.",
+      "I refunded second charge.",
+      "I refunded the second charges."
+     ],
+     "correctAnswers": [
+      "I refunded the second charge."
+     ],
+     "hints": [
+      "the + مفرد محدد"
+     ],
+     "feedback": {
+      "correct": "صح. «the second» بيحدد، والخصم واحد فمفرد.",
+      "wrongCategory": {
+       "meaning": "المقال الناقص والجمع الغلط بيتقروا إهمال في تيكت بيتقرأه مدير."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cs.articles"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "input",
+   "title": "المدخل",
+   "intro": "تلات جمل بالصح والغلط.",
+   "items": [
+    {
+     "en": "I refunded the second charge.",
+     "ar": "ارتجعت الخصم التاني.",
+     "word": "the second charge"
+    },
+    {
+     "en": "There are two charges on the account.",
+     "ar": "فيه خصمين على الحساب.",
+     "word": "two charges"
+    },
+    {
+     "en": "The refund will show tomorrow.",
+     "ar": "الاسترداد هيبان بكرة.",
+     "word": "the refund"
+    }
+   ],
+   "extra": []
+  },
+  {
+   "stage": "noticing",
+   "title": "لاحظ",
+   "notes": [
+    {
+     "id": "note.cs.articles",
+     "title": "the للحاجة المعروفة، والجمع للعدد",
+     "rule": "«the» لما الاتنين عارفين الحاجة (the charge, the order, the refund). والعدد اللي أكبر من واحد بياخد جمع (two charges, three orders).",
+     "pair": [
+      {
+       "en": "I refunded the second charge.",
+       "ar": "ارتجعت الخصم التاني."
+      },
+      {
+       "en": "There are two charges on the account.",
+       "ar": "فيه خصمين على الحساب."
+      }
+     ],
+     "arabic": "زي «الخصم» و«خصمين».",
+     "error": "الغلط الشائع: «I refunded second charge» و«two charge»."
+    },
+    {
+     "id": "note.cs.measure",
+     "title": "الحاجة المحددة بتحتاج the حتى لو مش مذكورة قبلها",
+     "rule": "«the order» و«the account» معروفة من السياق، فبتاخد the من أول مرة في التيكت.",
+     "pair": [
+      {
+       "en": "The order on your account shipped today.",
+       "ar": "الطلب اللي على حسابك اتشحن النهارده."
+      },
+      {
+       "en": "Order shipped today.",
+       "ar": "طلب اتشحن النهارده."
+      }
+     ],
+     "arabic": "الحاجة المعروفة بتاخد the.",
+     "error": "الغلط الشائع: حذف the في كل مكان."
+    }
+   ]
+  },
+  {
+   "stage": "guided",
+   "title": "تمرين موجّه",
+   "activities": [
+    {
+     "activityId": "cs06.s5.a1",
+     "activityType": "transform",
+     "skill": "grammar",
+     "objectiveId": "obj.cs.articles",
+     "prompt": "صحّح: I refunded second charge.",
+     "correctAnswers": [
+      "I refunded the second charge"
+     ],
+     "acceptedVariants": [
+      "I refunded the second charge.",
+      "i refunded the second charge"
+     ],
+     "hints": [
+      "the + جمع/مفرد"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "article": "the second charge."
+      }
+     },
+     "errorCategories": [
+      "article"
+     ],
+     "masteryTargets": [
+      "obj.cs.articles"
+     ]
+    },
+    {
+     "activityId": "cs06.s5.a2",
+     "activityType": "type_sentence",
+     "skill": "grammar",
+     "objectiveId": "obj.cs.articles",
+     "prompt": "اكتب بالإنجليزي: فيه خصمين على الحساب.",
+     "correctAnswers": [
+      "There are two charges on the account"
+     ],
+     "acceptedVariants": [
+      "There are two charges on the account.",
+      "there are 2 charges on the account"
+     ],
+     "hints": [
+      "two + جمع"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "plural": "charges."
+      }
+     },
+     "errorCategories": [
+      "plural"
+     ],
+     "masteryTargets": [
+      "obj.cs.articles"
+     ]
+    },
+    {
+     "activityId": "cs06.s5.a3",
+     "activityType": "pick",
+     "skill": "grammar",
+     "objectiveId": "obj.cs.articles",
+     "prompt": "أي جملة مظبوطة؟",
+     "options": [
+      "The refund will show in three working days.",
+      "Refund will show in three working day.",
+      "The refunds will show in three working days."
+     ],
+     "correctAnswers": [
+      "The refund will show in three working days."
+     ],
+     "hints": [
+      "the + مفرد + جمع"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "article": "the refund، three working days."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cs.articles"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "retrieval2",
+   "title": "استرجاع نشط",
+   "intro": "اكتب انت.",
+   "activities": [
+    {
+     "activityId": "cs06.s6.a1",
+     "activityType": "type_sentence",
+     "skill": "grammar",
+     "objectiveId": "obj.cs.articles",
+     "prompt": "اكتب بالإنجليزي: ارتجعت الخصم التاني.",
+     "correctAnswers": [
+      "I refunded the second charge"
+     ],
+     "acceptedVariants": [
+      "I refunded the second charge.",
+      "i have refunded the second charge"
+     ],
+     "hints": [
+      "the second charge"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "article": "the second charge."
+      }
+     },
+     "errorCategories": [
+      "article"
+     ],
+     "masteryTargets": [
+      "obj.cs.articles"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "independent",
+   "title": "استخدم لوحدك",
+   "prompt": "اكتب 40-70 كلمة: رد على عميل عنده خصمين. استخدم the والجمع صح، واذكر الرقم والمدة.",
+   "model": "I can see two charges on the account. The second charge was a system error, and I refunded it this morning. The refund will show in three working days. If it does not appear, reply here and I will check the account again.",
+   "rubric": {
+    "objectiveId": "obj.cs.articles",
+    "minWords": 40,
+    "maxWords": 70,
+    "requiredPhrases": [
+     "the"
+    ],
+    "linkers": [
+     "and",
+     "if",
+     "so"
+    ],
+    "structures": [
+     {
+      "re": "\\b(the \\w+)\\b",
+      "label": "the"
+     },
+     {
+      "re": "\\b(two charges|working days)\\b",
+      "label": "جمع"
+     }
+    ]
+   },
+   "checklist": [
+    "the قبل الحاجة المعروفة",
+    "جمع بعد الأرقام",
+    "رقم ومدة",
+    "مفيش جملة ناقصة كلمة"
+   ],
+   "minWords": 40,
+   "timeWords": []
+  },
+  {
+   "stage": "mastery",
+   "title": "اختبار الإتقان",
+   "passMark": 4,
+   "intro": "نفس الشغل، جمل جديدة. النجاح من 4 من 5.",
+   "activities": [
+    {
+     "activityId": "cs06.s8.a1",
+     "activityType": "pick",
+     "skill": "grammar",
+     "objectiveId": "obj.cs.articles",
+     "prompt": "أي جملة مظبوطة؟",
+     "options": [
+      "I sent the confirmation to the customer.",
+      "I sent confirmation to customer.",
+      "I sent the confirmations to the customer."
+     ],
+     "correctAnswers": [
+      "I sent the confirmation to the customer."
+     ],
+     "hints": [
+      "the للاتنين"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "article": "the confirmation، the customer."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cs.articles"
+     ]
+    },
+    {
+     "activityId": "cs06.s8.a2",
+     "activityType": "type_sentence",
+     "skill": "grammar",
+     "objectiveId": "obj.cs.articles",
+     "prompt": "اكتب بالإنجليزي: الاسترداد هيبان بكرة.",
+     "correctAnswers": [
+      "The refund will show tomorrow"
+     ],
+     "acceptedVariants": [
+      "The refund will show tomorrow.",
+      "the refund shows tomorrow"
+     ],
+     "hints": [
+      "the refund"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "article": "the refund."
+      }
+     },
+     "errorCategories": [
+      "article"
+     ],
+     "masteryTargets": [
+      "obj.cs.articles"
+     ]
+    },
+    {
+     "activityId": "cs06.s8.a3",
+     "activityType": "transform",
+     "skill": "grammar",
+     "objectiveId": "obj.cs.articles",
+     "prompt": "صحّح: three order on account",
+     "correctAnswers": [
+      "Three orders on the account"
+     ],
+     "acceptedVariants": [
+      "Three orders on the account.",
+      "there are three orders on the account"
+     ],
+     "hints": [
+      "جمع + the"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "plural": "orders."
+      }
+     },
+     "errorCategories": [
+      "plural"
+     ],
+     "masteryTargets": [
+      "obj.cs.articles"
+     ]
+    },
+    {
+     "activityId": "cs06.s8.a4",
+     "activityType": "build",
+     "skill": "grammar",
+     "objectiveId": "obj.cs.articles",
+     "prompt": "رتّب الجملة",
+     "tiles": [
+      "the",
+      "refund",
+      "will",
+      "show",
+      "in",
+      "three",
+      "days"
+     ],
+     "correctAnswers": [
+      "the refund will show in three days"
+     ],
+     "hints": [
+      "the refund"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "The refund will show in three days."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cs.articles"
+     ]
+    },
+    {
+     "activityId": "cs06.s8.a5",
+     "activityType": "pick",
+     "skill": "grammar",
+     "objectiveId": "obj.cs.articles",
+     "prompt": "أي جملة فيها غلطة؟",
+     "options": [
+      "I refunded second charge yesterday.",
+      "I refunded the second charge yesterday.",
+      "I refunded both charges yesterday."
+     ],
+     "correctAnswers": [
+      "I refunded second charge yesterday."
+     ],
+     "hints": [
+      "ناقصة the"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "article": "«the second charge»."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cs.articles"
+     ]
+    }
+   ]
+  }
+ ],
+ "review": {
+  "wordIds": [
+   "the second charge",
+   "two charges",
+   "the refund"
+  ],
+  "objectiveOffsets": {
+   "obj.cs.articles": [
+    1,
+    3,
+    7
+   ]
+  }
+ }
+}

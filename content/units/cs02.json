@@ -1,0 +1,537 @@
+{
+ "unitId": "cs02",
+ "contentVersion": 1,
+ "reviewStatus": "needs-human-review",
+ "level": "B1",
+ "week": 1,
+ "day": 2,
+ "career": {
+  "track": "interviews",
+  "family": "moves",
+  "outcome": "تكتب رد بأربع حركات: اعتراف، شرح، فعل، إقفال — في أربع جمل"
+ },
+ "title": "إيميل الخدمة بأربع حركات",
+ "communicativeObjective": "تكتب رد خدمة كامل من غير حشو",
+ "learningObjectives": [
+  {
+   "id": "obj.cs.moves",
+   "ar": "إيميل الخدمة بأربع حركات: اعتراف، شرح، فعل، إقفال",
+   "skill": "writing"
+  }
+ ],
+ "prerequisiteIds": [],
+ "targetVocabularyIds": [
+  "thank you for reporting",
+  "a system error",
+  "i have refunded",
+  "you will see it"
+ ],
+ "targetGrammarIds": [],
+ "skillTargets": {
+  "speaking": 2,
+  "listening": 2,
+  "writing": 1,
+  "vocab": 3
+ },
+ "estimatedMinutes": 11,
+ "stages": [
+  {
+   "stage": "situation",
+   "title": "الموقف",
+   "scene": "إيميل جاهز للرد على عميل",
+   "lines": [
+    {
+     "en": "Acknowledge, explain, action, close. Four sentences.",
+     "ar": "اعتراف، شرح، فعل، إقفال. أربع جمل."
+    },
+    {
+     "en": "Thank you for reporting this. The charge was duplicated by a system error. I have refunded the second one, reference REF-8821. You will see it in three working days.",
+     "ar": "شكراً إنك بلغتنا. الخصم اتكرر بسبب خطأ في النظام. ارتجعت التاني، المرجع REF-8821. هتشوفه في 3 أيام عمل."
+    },
+    {
+     "en": "That is it?",
+     "ar": "خلاص كده؟"
+    },
+    {
+     "en": "That is it. Anything longer is me talking about myself.",
+     "ar": "أيوه. أي زيادة بعد كده بيبقى كلام عن نفسي."
+    }
+   ],
+   "activities": [
+    {
+     "activityId": "cs02.s2.a1",
+     "activityType": "pick",
+     "skill": "writing",
+     "objectiveId": "obj.cs.moves",
+     "prompt": "أي رد فيه الأربع حركات؟",
+     "options": [
+      "Thank you for reporting this. A system error duplicated the charge. I have refunded the second one, REF-8821. You will see it in three working days.",
+      "We are very sorry for the inconvenience caused and we will look into it as soon as possible.",
+      "Refunded. REF-8821."
+     ],
+     "correctAnswers": [
+      "Thank you for reporting this. A system error duplicated the charge. I have refunded the second one, REF-8821. You will see it in three working days."
+     ],
+     "hints": [
+      "اعتراف + شرح + فعل + إقفال"
+     ],
+     "feedback": {
+      "correct": "صح. أربع جمل، وكل واحدة بتعمل حاجة.",
+      "wrongCategory": {
+       "meaning": "التاني كله اعتذار من غير فعل، والتالت فعل من غير اعتراف ولا شرح."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cs.moves"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "input",
+   "title": "المدخل",
+   "intro": "أربع حركات في أربع جمل.",
+   "items": [
+    {
+     "en": "Thank you for reporting this.",
+     "ar": "شكراً إنك بلغتنا.",
+     "word": "thank you for reporting"
+    },
+    {
+     "en": "A system error duplicated the charge.",
+     "ar": "خطأ في النظام كرر الخصم.",
+     "word": "a system error"
+    },
+    {
+     "en": "I have refunded the second one.",
+     "ar": "ارتجعت التاني.",
+     "word": "i have refunded"
+    },
+    {
+     "en": "You will see it in three working days.",
+     "ar": "هتشوفه في 3 أيام عمل.",
+     "word": "you will see it"
+    }
+   ],
+   "extra": []
+  },
+  {
+   "stage": "noticing",
+   "title": "لاحظ",
+   "notes": [
+    {
+     "id": "note.cs.moves",
+     "title": "أربع حركات، أربع جمل",
+     "rule": "اعتراف («thank you for reporting this»)، شرح («a system error duplicated the charge»)، فعل («I have refunded the second one»)، إقفال («you will see it in three working days»). الجملة اللي مش بتعمل واحدة من الأربعة بتتشال.",
+     "pair": [
+      {
+       "en": "A system error duplicated the charge. I have refunded the second one.",
+       "ar": "خطأ في النظام كرر الخصم. ارتجعت التاني."
+      },
+      {
+       "en": "We are very sorry for the inconvenience caused.",
+       "ar": "آسفين جداً على الإزعاج."
+      }
+     ],
+     "arabic": "كل جملة ليها وظيفة.",
+     "error": "الغلط الشائع: فقرة اعتذار طويلة من غير فعل."
+    },
+    {
+     "id": "note.cs.close",
+     "title": "الإقفال بيقول العميل هيشوف إيه وامتى",
+     "rule": "«You will see it in three working days» إقفال. «We will keep you updated» مش إقفال، لأنه مش بيقول حاجة.",
+     "pair": [
+      {
+       "en": "You will see it in three working days.",
+       "ar": "هتشوفه في 3 أيام عمل."
+      },
+      {
+       "en": "We will keep you updated.",
+       "ar": "هنخليك على علم."
+      }
+     ],
+     "arabic": "الإقفال نتيجة ووقت.",
+     "error": "الغلط الشائع: إقفال مفتوح من غير وقت."
+    }
+   ]
+  },
+  {
+   "stage": "guided",
+   "title": "تمرين موجّه",
+   "activities": [
+    {
+     "activityId": "cs02.s5.a1",
+     "activityType": "build",
+     "skill": "writing",
+     "objectiveId": "obj.cs.moves",
+     "prompt": "رتّب جملة الفعل",
+     "tiles": [
+      "I",
+      "have",
+      "refunded",
+      "the",
+      "second",
+      "charge"
+     ],
+     "correctAnswers": [
+      "I have refunded the second charge"
+     ],
+     "hints": [
+      "have refunded"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "I have refunded the second charge."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cs.moves"
+     ]
+    },
+    {
+     "activityId": "cs02.s5.a2",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.cs.moves",
+     "prompt": "اكتب بالإنجليزي: هتشوفه في تلات أيام عمل.",
+     "correctAnswers": [
+      "You will see it in three working days"
+     ],
+     "acceptedVariants": [
+      "You will see it in three working days.",
+      "you will see it in 3 working days"
+     ],
+     "hints": [
+      "will see it in"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "You will see it in three working days."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cs.moves"
+     ]
+    },
+    {
+     "activityId": "cs02.s5.a3",
+     "activityType": "pick",
+     "skill": "writing",
+     "objectiveId": "obj.cs.moves",
+     "prompt": "أي جملة تتشال من الرد؟",
+     "options": [
+      "We are very sorry for the inconvenience caused.",
+      "A system error duplicated the charge.",
+      "I have refunded the second charge."
+     ],
+     "correctAnswers": [
+      "We are very sorry for the inconvenience caused."
+     ],
+     "hints": [
+      "الجملة اللي مش بتعمل حاجة"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "الاعتذار العام مش شرح ولا فعل ولا إقفال."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cs.moves"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "retrieval2",
+   "title": "استرجاع نشط",
+   "intro": "اكتب انت.",
+   "activities": [
+    {
+     "activityId": "cs02.s6.a1",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.cs.moves",
+     "prompt": "اكتب بالإنجليزي: شكراً إنك بلغتنا.",
+     "correctAnswers": [
+      "Thank you for reporting this"
+     ],
+     "acceptedVariants": [
+      "Thank you for reporting this.",
+      "thanks for reporting this"
+     ],
+     "hints": [
+      "for + الاسم"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-form": "reporting."
+      }
+     },
+     "errorCategories": [
+      "verb-form"
+     ],
+     "masteryTargets": [
+      "obj.cs.moves"
+     ]
+    },
+    {
+     "activityId": "cs02.s6.a2",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.cs.moves",
+     "prompt": "اكتب بالإنجليزي: خطأ في النظام كرر الخصم.",
+     "correctAnswers": [
+      "A system error duplicated the charge"
+     ],
+     "acceptedVariants": [
+      "A system error duplicated the charge.",
+      "the system duplicated the charge"
+     ],
+     "hints": [
+      "duplicated"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "verb-form": "duplicated."
+      }
+     },
+     "errorCategories": [
+      "verb-form"
+     ],
+     "masteryTargets": [
+      "obj.cs.moves"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "independent",
+   "title": "استخدم لوحدك",
+   "prompt": "اكتب 50-90 كلمة: رد خدمة كامل بأربع حركات على عميل اتخصم مرتين.",
+   "model": "Thank you for reporting this. I checked the account and a system error duplicated the charge. I have refunded the second charge, reference REF-8821. You will see the money in three working days, and the confirmation email is on its way.",
+   "rubric": {
+    "objectiveId": "obj.cs.moves",
+    "minWords": 50,
+    "maxWords": 90,
+    "requiredPhrases": [
+     "i have"
+    ],
+    "linkers": [
+     "and",
+     "so",
+     "because"
+    ],
+    "structures": [
+     {
+      "re": "\\b(thank you for|i have refunded|you will see)\\b",
+      "label": "حركات"
+     },
+     {
+      "re": "\\b(working days|reference|ref-)\\b",
+      "label": "إقفال"
+     }
+    ]
+   },
+   "checklist": [
+    "اعتراف",
+    "شرح في جملة",
+    "فعل",
+    "إقفال بوقت",
+    "مفيش جملة زيادة"
+   ],
+   "minWords": 50,
+   "timeWords": []
+  },
+  {
+   "stage": "mastery",
+   "title": "اختبار الإتقان",
+   "passMark": 4,
+   "intro": "نفس الشغل، جمل جديدة. النجاح من 4 من 5.",
+   "activities": [
+    {
+     "activityId": "cs02.s8.a1",
+     "activityType": "pick",
+     "skill": "writing",
+     "objectiveId": "obj.cs.moves",
+     "prompt": "أي رد جاهز للإرسال؟",
+     "options": [
+      "Thank you for reporting this. The card was charged twice. I have refunded one, REF-8821. You will see it in three working days.",
+      "Sorry about that, we will look into it.",
+      "Dear customer, we have received your complaint."
+     ],
+     "correctAnswers": [
+      "Thank you for reporting this. The card was charged twice. I have refunded one, REF-8821. You will see it in three working days."
+     ],
+     "hints": [
+      "أربع حركات"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "التاني والتالت من غير فعل ولا وقت."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cs.moves"
+     ]
+    },
+    {
+     "activityId": "cs02.s8.a2",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.cs.moves",
+     "prompt": "اكتب بالإنجليزي: خصمت مرتين.",
+     "correctAnswers": [
+      "The card was charged twice"
+     ],
+     "acceptedVariants": [
+      "The card was charged twice.",
+      "you were charged twice"
+     ],
+     "hints": [
+      "charged twice"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "verb-form": "was charged."
+      }
+     },
+     "errorCategories": [
+      "verb-form"
+     ],
+     "masteryTargets": [
+      "obj.cs.moves"
+     ]
+    },
+    {
+     "activityId": "cs02.s8.a3",
+     "activityType": "transform",
+     "skill": "writing",
+     "objectiveId": "obj.cs.moves",
+     "prompt": "حوّل لإقفال: It is done.",
+     "correctAnswers": [
+      "You will see the refund in three working days"
+     ],
+     "acceptedVariants": [
+      "You will see the refund in three working days.",
+      "the refund arrives in three working days"
+     ],
+     "hints": [
+      "نتيجة + وقت"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "الإقفال بيقول هيشوف إيه وامتى."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cs.moves"
+     ]
+    },
+    {
+     "activityId": "cs02.s8.a4",
+     "activityType": "build",
+     "skill": "writing",
+     "objectiveId": "obj.cs.moves",
+     "prompt": "رتّب الشرح",
+     "tiles": [
+      "a",
+      "system",
+      "error",
+      "duplicated",
+      "the",
+      "charge"
+     ],
+     "correctAnswers": [
+      "a system error duplicated the charge"
+     ],
+     "hints": [
+      "السبب في جملة"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "A system error duplicated the charge."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cs.moves"
+     ]
+    },
+    {
+     "activityId": "cs02.s8.a5",
+     "activityType": "pick",
+     "skill": "writing",
+     "objectiveId": "obj.cs.moves",
+     "prompt": "العميل رد غاضب على الرد المختصر. تعمل إيه؟",
+     "options": [
+      "I add one sentence that names his frustration, and keep the facts the same.",
+      "I write a long apology.",
+      "I repeat the same email."
+     ],
+     "correctAnswers": [
+      "I add one sentence that names his frustration, and keep the facts the same."
+     ],
+     "hints": [
+      "جملة واحدة زيادة"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "الاعتذار الطويل مش بيحل، وتكرار نفس الرد بيغضب أكتر."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cs.moves"
+     ]
+    }
+   ]
+  }
+ ],
+ "review": {
+  "wordIds": [
+   "thank you for reporting",
+   "a system error",
+   "i have refunded",
+   "you will see it"
+  ],
+  "objectiveOffsets": {
+   "obj.cs.moves": [
+    1,
+    3,
+    7
+   ]
+  }
+ }
+}
