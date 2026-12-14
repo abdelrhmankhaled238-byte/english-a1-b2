@@ -202,6 +202,9 @@ export function videoScreen(ctx, params) {
 
 function build(host, ctx, lesson, videoId) {
   const state = ctx.state;
+  /* additive keys only: an existing device keeps every other field of b2state.v1 untouched */
+  if (!state.videos || typeof state.videos !== 'object') state.videos = {};
+  if (!state.mastery || typeof state.mastery !== 'object') state.mastery = {};
   const prefs = state.videos[lesson.videoId] || (state.videos[lesson.videoId] = {});
   const pref = { captions: prefs.captions || lesson.captions || 'en', speed: prefs.speed || 1 };
 
