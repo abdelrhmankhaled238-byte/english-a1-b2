@@ -1,18 +1,19 @@
 {
   "videoId": "v-w8u5",
-  "contentVersion": 2,
+  "contentVersion": 1,
   "reviewStatus": "needs-human-review",
   "unitId": "w8u5",
   "level": "B1",
   "format": "conversation",
-  "formatLabel": "محادثة مدينة",
-  "title": "الشارع بقى زحمة",
-  "canDo": "تتكلم عن مشاكل المدينة، وتدي نصيحة بالشرط الثاني",
+  "formatLabel": "محادثة عن قرار",
+  "title": "عربية ولا أتوبيس؟ الحساب الحقيقي",
+  "canDo": "توازن بين وقت وفلوس في قرار، وتقول شرط ثاني، وتشوف نتيجة اختيارك",
   "objectives": [
-    "obj.w8.g2",
-    "obj.w8.g1"
+    "obj.w8.g1",
+    "obj.w8.g2"
   ],
-  "estimatedSeconds": 105,
+  "estimatedSeconds": 161,
+  "measuredSpokenSeconds": 25.8,
   "captions": "en",
   "cast": [
     {
@@ -39,7 +40,7 @@
       "sceneId": "s1",
       "stage": 1,
       "background": "street",
-      "alt": "شارع زحمة، نادية وعمر واقفين على الرصيف",
+      "alt": "شارع زحمة، نادية وعمر واقفين عند محطة أتوبيس",
       "cast": [
         "nadia",
         "omar"
@@ -47,13 +48,13 @@
       "beats": [
         {
           "type": "text",
-          "ar": "نادية وعمر واقفين في الزحمة، وكل واحد شايف إن المدينة بقت أسوأ. واحد منهم بيقف عند الشكوى.",
-          "seconds": 6
+          "ar": "عمر قرر يشتري عربية عشان الزحمة. نادية بتسأله عن الحساب الحقيقي: وقت، فلوس، وبنزين.",
+          "seconds": 4
         },
         {
           "type": "text",
-          "ar": "بعد الدرس هتقدر تتكلم عن مشاكل المدينة، وتدي نصيحة بالشرط الثاني.",
-          "seconds": 6
+          "ar": "بعد الدرس هتقدر توازن بين وقت وفلوس، وتقول شرط ثاني، وتشوف نتيجة اختيارك.",
+          "seconds": 5
         }
       ]
     },
@@ -61,7 +62,7 @@
       "sceneId": "s2",
       "stage": 3,
       "background": "street",
-      "alt": "نادية وعمر على الرصيف وعربيات بتعدي",
+      "alt": "نادية وعمر في الزحمة الصبح",
       "cast": [
         "nadia",
         "omar"
@@ -69,73 +70,117 @@
       "beats": [
         {
           "type": "line",
-          "speaker": "omar",
+          "speaker": "nadia",
           "en": "The traffic is terrible in the morning.",
-          "ar": "المرور بشع الصبح.",
+          "ar": "الزحمة وحشة الصبح.",
+          "blind": true,
           "mood": "concern",
-          "gesture": "raise",
-          "listenGesture": "rest",
-          "env": "016312299984015101541011499875278666765546798542211",
-          "envVoice": "m",
-          "blind": true
+          "gesture": "open",
+          "listenGesture": "concern",
+          "env": "0000000013721179940471155300115899735443455557765544310000000",
+          "envVoice": "f"
         },
         {
           "type": "checkpoint",
           "checkpointId": "v-w8u5.c1",
           "kicker": "توقّع",
-          "prompt": "عمر بيشتكي من الزحمة. نادية هتكمل بإيه؟",
-          "correctAnswers": [
-            "Pollution is a serious problem in big cities."
-          ],
+          "prompt": "قبل ما تسمع: عمر قرر يشتري عربية. نادية هتسأله إيه الأول؟",
           "options": [
-            "Pollution is a serious problem in big cities.",
-            "He became rich after ten years of work.",
-            "Crime has decreased in our area."
+            "هل حسبت مصاريف العربية في الشهر؟",
+            "إيه لون العربية اللي عاجبك؟",
+            "مين اللي هيعلّمك السواقة؟"
+          ],
+          "correctAnswers": [
+            "هل حسبت مصاريف العربية في الشهر؟"
           ],
           "hints": [
-            "الزحمة بتجيب مشكلة تانية معاها."
+            "قبل القرار، الحساب."
           ],
           "errorCategories": [
             "meaning"
           ],
           "feedback": {
-            "correct": "صح: Pollution is a serious problem in big cities.. — الرد بيكمل نفس المشكلة: الزحمة ← التلوث.",
+            "correct": "صح: السؤال عن الحساب، لأن القرار مال.",
             "wrongCategory": {
-              "meaning": "التانية حكاية عن حد والتالتة خبر حلو — مش نتيجة الزحمة."
+              "meaning": "التاني والتالت تفاصيل بعد القرار، مش قبله."
             },
-            "rule": "الرد بيكمل نفس المشكلة: الزحمة ← التلوث."
+            "rule": "قرار مالي: الحساب الأول، بعدين الشكل."
           },
           "masteryTargets": [
-            "obj.w8.g2"
+            "obj.w8.words5"
           ],
           "evidence": "recognition"
         },
         {
           "type": "line",
           "speaker": "nadia",
+          "en": "Have you counted the monthly cost?",
+          "ar": "حسبت المصاريف الشهرية؟",
+          "mood": "think",
+          "gesture": "raise",
+          "listenGesture": "think",
+          "env": "0000005936631156661453277787710560189996200010000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "A car costs a lot of money.",
+          "ar": "العربية بتاخد فلوس كتير.",
+          "mood": "concern",
+          "gesture": "open",
+          "listenGesture": "concern",
+          "env": "3511399741129985100046469984513685321",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
           "en": "Pollution is a serious problem in big cities.",
           "ar": "التلوث مشكلة كبيرة في المدن الكبيرة.",
-          "mood": "concern",
+          "mood": "neutral",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "004763963255331242362001766559731015887326431134316741200179522210000",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "It takes an hour by bus.",
+          "ar": "بياخد ساعة بالأتوبيس.",
+          "mood": "neutral",
           "gesture": "raise",
-          "listenGesture": "rest",
-          "env": "000000016557722266543232252000356665410147993454434326642100553322100000000000",
+          "listenGesture": "think",
+          "env": "0000003710146511144558885245421799731000000000000",
           "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "Many young people are unemployed.",
+          "ar": "شباب كتير عاطلين.",
+          "mood": "concern",
+          "gesture": "open",
+          "listenGesture": "concern",
+          "env": "01497655499655115430899969999734868864115664311",
+          "envVoice": "m"
         },
         {
           "type": "branch",
           "branchId": "v-w8u5.b1",
           "kicker": "اختار",
-          "prompt": "الكلام بقى عن المدينة. عمر يكمل بإيه؟",
+          "prompt": "العربية هتاخد نص مرتبك، والأتوبيس ساعتين في اليوم. تعمل إيه؟",
           "options": [
             {
-              "label": "Crime has decreased in our area.",
-              "goto": "s2a",
-              "why": "دخل الناحية التانية من الصورة، فالكلام بقى متوازن."
+              "label": "I will use the bus and save the money.",
+              "goto": "s2b",
+              "why": "استنيت وحسبت: الأتوبيس بياخد وقت، بس المبلغ اللي اتحوش كان أكبر."
             },
             {
-              "label": "He became rich after ten years of work.",
-              "goto": "s2b",
-              "why": "حكاية عن واحد مش في الموضوع. المشكلة لسه زي ما هي."
+              "label": "I will buy the car anyway.",
+              "goto": "s2a",
+              "why": "اشتريت العربية، والمصاريف طلعت أكتر من اللي حسبته، والبنزين زاد."
             }
           ]
         }
@@ -145,37 +190,26 @@
       "sceneId": "s2a",
       "stage": 3,
       "background": "street",
-      "alt": "نادية وعمر بيمشوا والكلام هادي",
+      "alt": "عمر واقف عند بنزينة ونادية جانبه",
       "cast": [
         "nadia",
         "omar"
       ],
       "beats": [
         {
-          "type": "line",
-          "speaker": "omar",
-          "en": "Crime has decreased in our area.",
-          "ar": "الجريمة قلت في منطقتنا.",
-          "mood": "neutral",
-          "gesture": "raise",
-          "listenGesture": "rest",
-          "env": "0012999765686100385105772100144579875899754431",
-          "envVoice": "m"
-        },
-        {
           "type": "text",
-          "ar": "الصورة بقت كاملة: مشكلة وحاجة اتحسنت.",
+          "ar": "اشتريت العربية، والمصاريف طلعت أكتر من اللي حسبته. أول شهر خد المرتب كله.",
           "seconds": 4
         },
         {
           "type": "line",
           "speaker": "nadia",
-          "en": "Many young people are unemployed.",
-          "ar": "شباب كتير مش لاقيين شغل.",
+          "en": "Fuel prices have gone up.",
+          "ar": "أسعار البنزين زادت.",
           "mood": "concern",
           "gesture": "raise",
-          "listenGesture": "rest",
-          "env": "0000000046785459945689816511546764456674105776543100000000",
+          "listenGesture": "concern",
+          "env": "0000000089897013886104521499415865599830010000000",
           "envVoice": "f"
         }
       ]
@@ -184,38 +218,16 @@
       "sceneId": "s2b",
       "stage": 3,
       "background": "street",
-      "alt": "عمر بيبص على الطريق",
+      "alt": "عمر راكب الأتوبيس ونادية بتكلمه",
       "cast": [
         "nadia",
         "omar"
       ],
       "beats": [
         {
-          "type": "line",
-          "speaker": "omar",
-          "en": "He became rich after ten years of work.",
-          "ar": "بقى غني بعد عشر سنين شغل.",
-          "mood": "neutral",
-          "gesture": "raise",
-          "listenGesture": "rest",
-          "env": "0056327314876569602478862038411598565566762243112553100",
-          "envVoice": "m"
-        },
-        {
           "type": "text",
-          "ar": "حكى حكاية عن حد. مفيش حل ولا خطة، والزحمة زي ما هي.",
+          "ar": "حسبت قبل ما تدفع: الأتوبيس بياخد وقت أكتر، بس المبلغ اللي اتحوش كان أكبر.",
           "seconds": 4
-        },
-        {
-          "type": "line",
-          "speaker": "nadia",
-          "en": "They help poor families in the village.",
-          "ar": "بيساعدوا الأسر الفقيرة في القرية.",
-          "mood": "neutral",
-          "gesture": "raise",
-          "listenGesture": "rest",
-          "env": "000000003698436981013875104665665422555315543432122100000000",
-          "envVoice": "f"
         }
       ]
     },
@@ -223,47 +235,47 @@
       "sceneId": "s3",
       "stage": 4,
       "background": "street",
-      "alt": "نادية بتشرح الشرط الثاني",
+      "alt": "نادية بتشرح وعمر بيسمع",
       "cast": [
         "nadia",
         "omar"
       ],
       "beats": [
         {
-          "type": "text",
-          "ar": "الشرط الثاني: If + ماضي بسيط، والنتيجة would + المصدر.",
-          "seconds": 6
-        },
-        {
           "type": "line",
           "speaker": "nadia",
-          "en": "What would you do if you won the lottery?",
-          "ar": "هتعمل إيه لو كسبت اللوتري؟",
-          "mood": "think",
-          "gesture": "open",
-          "listenGesture": "rest",
-          "env": "000000014993435844877721556999648998565432100000000",
+          "en": "The new road was opened last month.",
+          "ar": "الطريق الجديد اتفتح الشهر اللي فات.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "think",
+          "env": "00000012469999665366762255135650455356530013543320000000000",
           "envVoice": "f"
         },
         {
           "type": "text",
-          "ar": "وللنصيحة: If I were you, I would… — بنقول were مع I.",
-          "seconds": 6
+          "ar": "المبني للمجهول بيشيل الفاعل لما يكون واضح أو مش مهم: The road was opened.",
+          "seconds": 7
         },
         {
           "type": "line",
           "speaker": "omar",
-          "en": "If I were you, I would study more.",
-          "ar": "لو أنا مكانك، كنت ذاكرت أكتر.",
+          "en": "If I had more money, I would buy a car.",
+          "ar": "لو كان معايا فلوس أكتر، كنت اشتريت عربية.",
           "mood": "neutral",
-          "gesture": "raise",
-          "listenGesture": "rest",
-          "env": "0151099866874234433110002887672111039745546999964210",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "4618997548733689966985432210000029987731799977301399764210",
           "envVoice": "m"
         },
         {
+          "type": "text",
+          "ar": "الشرط الثاني لحاجة مش حقيقية دلوقتي: If + ماضي، would + فعل. مش قرار، ده تصوّر.",
+          "seconds": 7
+        },
+        {
           "type": "slow",
-          "note": "ركّز على would study — would + المصدر."
+          "note": "اسمع would buy — خيال، مش خطة"
         }
       ]
     },
@@ -271,7 +283,7 @@
       "sceneId": "s4",
       "stage": 5,
       "background": "street",
-      "alt": "عمر بيكتب النصيحة",
+      "alt": "وقفة أسئلة على اللي سمعناه",
       "cast": [
         "nadia",
         "omar"
@@ -281,32 +293,33 @@
           "type": "checkpoint",
           "checkpointId": "v-w8u5.c2",
           "kicker": "دورك",
-          "prompt": "انصحه بالشرط الثاني: «لو أنا مكانك، كنت استخدمت الأتوبيس».",
+          "prompt": "اكتب بالمبني للمجهول: «الطريق الجديد اتفتح الشهر اللي فات».",
           "correctAnswers": [
-            "If I were you, I would use the bus"
+            "The new road was opened last month"
           ],
           "acceptedVariants": [
-            "if i were you, i would use the bus",
-            "If I were you I would use the bus",
-            "if i were you, i would use the bus."
+            "the new road was opened last month.",
+            "The new road was opened last month."
           ],
           "hints": [
-            "If I were you + would + المصدر."
+            "was + opened."
           ],
           "errorCategories": [
-            "verb-form",
+            "meaning",
+            "spelling",
             "word-order"
           ],
           "feedback": {
-            "correct": "صح: If I were you, I would use the bus. — If I were you, I would + مصدر.",
+            "correct": "صح: The new road was opened last month. — was + opened.",
             "wrongCategory": {
-              "verb-form": "بعد would المصدر: use، مش used.",
-              "word-order": "If I were you بتجي الأول."
+              "meaning": "الطريق هو اللي اتفتح، مش حد فتحه في الجملة.",
+              "spelling": "open → opened (بس زوّد ed).",
+              "word-order": "The new road + was + opened + last month."
             },
-            "rule": "If I were you, I would + مصدر."
+            "rule": "was / were + التصريف التالت."
           },
           "masteryTargets": [
-            "obj.w8.g2"
+            "obj.w8.g1"
           ],
           "evidence": "production"
         },
@@ -314,29 +327,30 @@
           "type": "checkpoint",
           "checkpointId": "v-w8u5.c3",
           "kicker": "دورك",
-          "prompt": "كمّل: If I had more time, I ____ (help) in the community.",
+          "prompt": "اكتب بالشرط الثاني: «لو معايا فلوس أكتر، كنت اشتريت عربية».",
           "correctAnswers": [
-            "would help"
+            "If I had more money, I would buy a car"
           ],
           "acceptedVariants": [
-            "i would help",
-            "would help in the community",
-            "i would help in the community"
+            "if i had more money, i would buy a car.",
+            "If I had more money, I would buy a car."
           ],
           "hints": [
-            "النتيجة: would + المصدر."
+            "If + had، والنتيجة would + buy."
           ],
           "errorCategories": [
-            "verb-form",
-            "agreement"
+            "meaning",
+            "word-order",
+            "spelling"
           ],
           "feedback": {
-            "correct": "صح: would help. — If + ماضي، would + مصدر.",
+            "correct": "صح: If I had more money, I would buy a car.",
             "wrongCategory": {
-              "verb-form": "بعد would المصدر: help، مش helped.",
-              "agreement": "would مش بتتغير مع I."
+              "meaning": "حالة مش حقيقية: مش معايا فلوس دلوقتي.",
+              "word-order": "If I had + more money, + I would buy + a car.",
+              "spelling": "بعد would الفعل من غير ed: buy."
             },
-            "rule": "If + ماضي، would + مصدر."
+            "rule": "If + ماضي بسيط، would + فعل أساسي."
           },
           "masteryTargets": [
             "obj.w8.g2"
@@ -349,7 +363,7 @@
       "sceneId": "s5",
       "stage": 6,
       "background": "home",
-      "alt": "بيت، هانا وعمر قاعدين على البلكونة",
+      "alt": "هانا وعمر في البيت بيتكلموا عن سكن",
       "cast": [
         "hana",
         "omar"
@@ -358,34 +372,34 @@
         {
           "type": "line",
           "speaker": "hana",
-          "en": "Pollution is a serious problem in big cities.",
-          "ar": "التلوث مشكلة كبيرة في المدن الكبيرة.",
-          "mood": "concern",
-          "gesture": "raise",
-          "listenGesture": "rest",
-          "env": "000000016557722266543232252000356665410147993454434326642100553322100000000000",
+          "en": "The rent is cheaper outside the city.",
+          "ar": "الإيجار أرخص برة المدينة.",
+          "mood": "neutral",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "000001398997631761001289116888850002889422620199686431000000",
           "envVoice": "f"
         },
         {
           "type": "line",
           "speaker": "omar",
-          "en": "We must protect the environment.",
-          "ar": "لازم نحمي البيئة.",
-          "mood": "neutral",
+          "en": "The traffic is terrible in the morning.",
+          "ar": "الزحمة وحشة الصبح.",
+          "mood": "concern",
           "gesture": "raise",
-          "listenGesture": "rest",
-          "env": "0147769931004412681000346543279877543221100",
+          "listenGesture": "concern",
+          "env": "016312299984015101541011499875278666765546798542211",
           "envVoice": "m"
         },
         {
           "type": "line",
           "speaker": "hana",
-          "en": "Our community helps poor families.",
-          "ar": "مجتمعنا بيساعد الأسر الفقيرة.",
+          "en": "We need to find a solution.",
+          "ar": "محتاجين نلاقي حل.",
           "mood": "neutral",
-          "gesture": "raise",
-          "listenGesture": "rest",
-          "env": "000000019994028999853542478410101776004666543332000000000000",
+          "gesture": "point",
+          "listenGesture": "think",
+          "env": "000000005899961550354463310144565221433310000000",
           "envVoice": "f"
         }
       ]
@@ -394,17 +408,12 @@
       "sceneId": "s6",
       "stage": 7,
       "background": "home",
-      "alt": "هانا وعمر في الشارع تحت البيت",
+      "alt": "سؤال في موقف جديد عن قرار في مدينة زحمة",
       "cast": [
         "hana",
         "omar"
       ],
       "beats": [
-        {
-          "type": "text",
-          "ar": "موقف جديد: صاحبك عايز يشتري عربية في مدينة زحمة. نفس المهارة، مكان تاني.",
-          "seconds": 5
-        },
         {
           "type": "checkpoint",
           "checkpointId": "v-w8u5.c4",
@@ -414,25 +423,26 @@
             "If I were you, I would use the bus"
           ],
           "acceptedVariants": [
-            "if i were you, i would use the bus",
-            "If I were you, I would take the bus",
-            "If I were you, I would use the metro",
-            "if i were you, i would use the bus."
+            "If I were you I would use the bus",
+            "if i were you, i would use the bus.",
+            "If I were you, I would use the bus."
           ],
           "hints": [
-            "If I were you + would + المصدر، والنصيحة تخص الزحمة."
+            "If I were you + would + الفعل."
           ],
           "errorCategories": [
-            "verb-form",
-            "meaning"
+            "meaning",
+            "word-order",
+            "spelling"
           ],
           "feedback": {
-            "correct": "صح: If I were you, I would use the bus. — If I were you, I would + مصدر.",
+            "correct": "صح: If I were you, I would use the bus.",
             "wrongCategory": {
-              "verb-form": "بعد would المصدر: use.",
-              "meaning": "النصيحة لازم تحل الزحمة."
+              "meaning": "نصيحة لموقف، مش أمر.",
+              "word-order": "If I were you + I would + use + the bus.",
+              "spelling": "بعد would الفعل من غير ed."
             },
-            "rule": "If I were you, I would + مصدر."
+            "rule": "If I were you, I would + فعل أساسي."
           },
           "masteryTargets": [
             "obj.w8.g2"
@@ -442,6 +452,5 @@
         }
       ]
     }
-  ],
-  "measuredSpokenSeconds": 25.5
+  ]
 }

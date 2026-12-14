@@ -1,18 +1,19 @@
 {
   "videoId": "v-w8u3",
-  "contentVersion": 2,
+  "contentVersion": 1,
   "reviewStatus": "needs-human-review",
   "unitId": "w8u3",
   "level": "B1",
   "format": "conversation",
-  "formatLabel": "محادثة تحقق",
-  "title": "رأي ولا حقيقة؟",
-  "canDo": "تفرّق بين fact و opinion، وتسأل لو الخبر صح، وتتكلم بالمجهول",
+  "formatLabel": "محادثة عن تقرير",
+  "title": "تقرير فيه حقيقة ورأي: تصلّحه ولا تسيبه؟",
+  "canDo": "تفصل الحقيقة من الرأي في تقرير، وتطلب تصحيح، وتقول رأيك في اللي اتنشر",
   "objectives": [
     "obj.w8.g1",
     "obj.w8.g2"
   ],
-  "estimatedSeconds": 105,
+  "estimatedSeconds": 160,
+  "measuredSpokenSeconds": 25,
   "captions": "en",
   "cast": [
     {
@@ -28,8 +29,8 @@
       "voice": "m"
     },
     {
-      "id": "hana",
-      "name": "Hana",
+      "id": "mona",
+      "name": "Mona",
       "side": "left",
       "voice": "f"
     }
@@ -39,7 +40,7 @@
       "sceneId": "s1",
       "stage": 1,
       "background": "office",
-      "alt": "مكتب، نادية وعمر قدام لابتوب",
+      "alt": "مكتب، نادية وعمر قدام شاشة فيها تقرير إخباري",
       "cast": [
         "nadia",
         "omar"
@@ -47,13 +48,13 @@
       "beats": [
         {
           "type": "text",
-          "ar": "عمر بيقول جملة كأنها حقيقة، ونادية مش متأكدة إنها حقيقة ولا رأي.",
-          "seconds": 6
+          "ar": "تقرير على القناة قال حاجتين: واحدة صح وواحدة غلط. نادية عايزة تصلّح، وعمر شايف إن ده مش وقته.",
+          "seconds": 4
         },
         {
           "type": "text",
-          "ar": "بعد الدرس هتقدر تفرّق بين fact و opinion، وتسأل قبل ما تصدّق، وتحكي الخبر بالمجهول.",
-          "seconds": 6
+          "ar": "بعد الدرس هتقدر تفصل الحقيقة من الرأي، وتطلب تصحيح، وتقول رأيك في تقرير اتنشر.",
+          "seconds": 5
         }
       ]
     },
@@ -61,7 +62,7 @@
       "sceneId": "s2",
       "stage": 3,
       "background": "office",
-      "alt": "عمر بيقرا من شاشة ونادية جنبه",
+      "alt": "نادية بتشاور على الشاشة وعمر قاعد",
       "cast": [
         "nadia",
         "omar"
@@ -69,73 +70,117 @@
       "beats": [
         {
           "type": "line",
-          "speaker": "omar",
-          "en": "The government announced a new law.",
-          "ar": "الحكومة أعلنت قانون جديد.",
-          "mood": "concern",
-          "gesture": "raise",
-          "listenGesture": "rest",
-          "env": "0056179837565313457898520175445543688886310",
-          "envVoice": "m",
-          "blind": true
+          "speaker": "nadia",
+          "en": "In my opinion, the report was too long.",
+          "ar": "في رأيي، التقرير كان طويل أوي.",
+          "blind": true,
+          "mood": "neutral",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "00000057999777201169975554310000154530149833652001178656668764431000000",
+          "envVoice": "f"
         },
         {
           "type": "checkpoint",
           "checkpointId": "v-w8u3.c1",
           "kicker": "توقّع",
-          "prompt": "عمر قال خبر عن قانون جديد. نادية هتقول إيه؟",
-          "correctAnswers": [
-            "Is this story true?"
-          ],
+          "prompt": "قبل ما تسمع: نادية قالت رأيها في التقرير. عمر بيسأل عن نوع الكلام. هيسأل إيه؟",
           "options": [
-            "Is this story true?",
-            "That is a fact, not an opinion.",
-            "The channel reported the accident."
+            "Is that a fact or an opinion?",
+            "Was the documentary good?",
+            "Who built the bridge?"
+          ],
+          "correctAnswers": [
+            "Is that a fact or an opinion?"
           ],
           "hints": [
-            "هي سمعت خبر ومش متأكدة منه."
+            "السؤال بيرجّع الكلام لنوعه: حقيقة ولا رأي."
           ],
           "errorCategories": [
             "meaning"
           ],
           "feedback": {
-            "correct": "صح: Is this story true?. — قبل ما نصدّق خبر: نسأل لو صح.",
+            "correct": "صح: السؤال عن نوع الكلام قبل الرد عليه.",
             "wrongCategory": {
-              "meaning": "التانية رد على رأي والتالتة خبر تاني — الاتنين مش تحقق."
+              "meaning": "التاني عن فيلم والتالت عن كوبري. الاتنين مش عن نوع الكلام."
             },
-            "rule": "قبل ما نصدّق خبر: نسأل لو صح."
+            "rule": "قبل ما ترد على كلام، اعرف: حقيقة ولا رأي؟"
           },
           "masteryTargets": [
-            "obj.w8.g1"
+            "obj.w8.words3"
           ],
           "evidence": "recognition"
         },
         {
           "type": "line",
+          "speaker": "omar",
+          "en": "Is that a fact or an opinion?",
+          "ar": "ده حقيقة ولا رأي؟",
+          "mood": "think",
+          "gesture": "raise",
+          "listenGesture": "think",
+          "env": "4414987861039774001000269675661055332211",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
           "speaker": "nadia",
-          "en": "Is this story true?",
-          "ar": "الخبر ده حقيقي؟",
-          "mood": "concern",
-          "gesture": "open",
-          "listenGesture": "rest",
-          "env": "00000000489631198100057876631137777510000000",
+          "en": "That is a fact, not an opinion.",
+          "ar": "دي حقيقة، مش رأي.",
+          "mood": "neutral",
+          "gesture": "point",
+          "listenGesture": "think",
+          "env": "0000000033999454145100588761000000058884786411157795444420000000",
           "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "The government announced a new law.",
+          "ar": "الحكومة أعلنت قانون جديد.",
+          "mood": "neutral",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "0056179837565313457898520175445543688886310",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "The channel reported the accident.",
+          "ar": "القناة بلّغت عن الحادثة.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "think",
+          "env": "0000000145911178899645610128746247788711125355420100000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "The first part is true.",
+          "ar": "الجزء الأول صح.",
+          "mood": "neutral",
+          "gesture": "point",
+          "listenGesture": "think",
+          "env": "35111997211011998300003641011399642",
+          "envVoice": "m"
         },
         {
           "type": "branch",
           "branchId": "v-w8u3.b1",
           "kicker": "اختار",
-          "prompt": "نادية سألت لو الخبر صح. عمر يرد بإيه؟",
+          "prompt": "التقرير فيه جزء غلط اتنشر لكل الناس. تعمل إيه؟",
           "options": [
             {
-              "label": "That is a fact, not an opinion.",
-              "goto": "s2a",
-              "why": "فرّق بين الحقيقة والرأي، فالسؤال بقى له إجابة."
+              "label": "Then the report needs a correction.",
+              "goto": "s2b",
+              "why": "طلبت تصحيح بمصدر، والقناة صحّحت الجزء الغلط في نفس اليوم."
             },
             {
-              "label": "In my opinion, the film was too long.",
-              "goto": "s2b",
-              "why": "رأي في فيلم مش رد على سؤال الخبر. التحقق اتوه."
+              "label": "It is not our problem.",
+              "goto": "s2a",
+              "why": "سيبتها، والتقرير الغلط فضل على الشاشة أسبوع."
             }
           ]
         }
@@ -145,37 +190,26 @@
       "sceneId": "s2a",
       "stage": 3,
       "background": "office",
-      "alt": "نادية وعمر بيقارنوا المصادر",
+      "alt": "نادية بتقفل الشاشة وعمر بيقوم",
       "cast": [
         "nadia",
         "omar"
       ],
       "beats": [
         {
-          "type": "line",
-          "speaker": "omar",
-          "en": "That is a fact, not an opinion.",
-          "ar": "دي حقيقة، مش رأي.",
-          "mood": "neutral",
-          "gesture": "raise",
-          "listenGesture": "rest",
-          "env": "009986243107985200000000268732333102754322110",
-          "envVoice": "m"
-        },
-        {
           "type": "text",
-          "ar": "فرّق بين fact و opinion، والخبر اتراجع.",
+          "ar": "سيبتها، والتقرير الغلط فضل على الشاشة أسبوع. الناس صدّقت حاجة اتنشرت غلط.",
           "seconds": 4
         },
         {
           "type": "line",
           "speaker": "nadia",
-          "en": "The channel reported the accident.",
-          "ar": "القناة بلّغت عن الحادثة.",
-          "mood": "neutral",
+          "en": "The news was false.",
+          "ar": "الخبر كان غلط.",
+          "mood": "concern",
           "gesture": "raise",
-          "listenGesture": "rest",
-          "env": "0000000145911178899645610128746247788711125355420100000000",
+          "listenGesture": "concern",
+          "env": "000000001257779762124200069996631000000000000",
           "envVoice": "f"
         }
       ]
@@ -184,38 +218,16 @@
       "sceneId": "s2b",
       "stage": 3,
       "background": "office",
-      "alt": "عمر بيبص على الشاشة",
+      "alt": "نادية بتكتب إيميل وعمر جانبها",
       "cast": [
         "nadia",
         "omar"
       ],
       "beats": [
         {
-          "type": "line",
-          "speaker": "omar",
-          "en": "In my opinion, the film was too long.",
-          "ar": "في رأيي، الفيلم كان طويل أوي.",
-          "mood": "neutral",
-          "gesture": "raise",
-          "listenGesture": "rest",
-          "env": "0045679987751154433222100033100599845421011865679998521",
-          "envVoice": "m"
-        },
-        {
           "type": "text",
-          "ar": "رد برأي في فيلم. الخبر لسه من غير تحقق.",
+          "ar": "طلبت تصحيح بمصدر، والقناة صحّحت الجزء الغلط في نفس اليوم.",
           "seconds": 4
-        },
-        {
-          "type": "line",
-          "speaker": "nadia",
-          "en": "The news was false.",
-          "ar": "الخبر كان غلط.",
-          "mood": "concern",
-          "gesture": "raise",
-          "listenGesture": "rest",
-          "env": "000000001257779762124200069996631000000000000",
-          "envVoice": "f"
         }
       ]
     },
@@ -223,47 +235,47 @@
       "sceneId": "s3",
       "stage": 4,
       "background": "office",
-      "alt": "نادية بتشرح fact و opinion",
+      "alt": "نادية بتشرح وعمر بيكتب",
       "cast": [
         "nadia",
         "omar"
       ],
       "beats": [
         {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "The news was published yesterday.",
+          "ar": "الخبر اتنشر امبارح.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "think",
+          "env": "00000012689889940156310115524642112564101434654320000000",
+          "envVoice": "f"
+        },
+        {
           "type": "text",
-          "ar": "fact = حاجة ينفع نتأكد منها · opinion = رأي حد.",
-          "seconds": 6
+          "ar": "المبني للمجهول بيخبّي الفاعل: The news was published. وده بالظبط اللي بيخلّي الخبر مش واضح.",
+          "seconds": 7
         },
         {
           "type": "line",
           "speaker": "omar",
-          "en": "That is a fact, not an opinion.",
-          "ar": "دي حقيقة، مش رأي.",
+          "en": "If I were you, I would ask for a correction.",
+          "ar": "لو أنا مكانك، كنت طلبت تصحيح.",
           "mood": "neutral",
-          "gesture": "raise",
-          "listenGesture": "rest",
-          "env": "009986243107985200000000268732333102754322110",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "251089987366444334589976989987311115664103566621112221",
           "envVoice": "m"
         },
         {
           "type": "text",
-          "ar": "والمجهول: was / were + التصريف التالت، لما الفاعل مش مهم.",
-          "seconds": 6
-        },
-        {
-          "type": "line",
-          "speaker": "nadia",
-          "en": "The news was false.",
-          "ar": "الخبر كان غلط.",
-          "mood": "concern",
-          "gesture": "raise",
-          "listenGesture": "rest",
-          "env": "000000001257779762124200069996631000000000000",
-          "envVoice": "f"
+          "ar": "الشرط الثاني هنا نصيحة عملية: If I were you, I would + فعل. مش حقيقة، ده اقتراح.",
+          "seconds": 7
         },
         {
           "type": "slow",
-          "note": "ركّز على was reported — was + التصريف التالت."
+          "note": "اسمع was published — مين نشر؟ مش موجود في الجملة"
         }
       ]
     },
@@ -271,7 +283,7 @@
       "sceneId": "s4",
       "stage": 5,
       "background": "office",
-      "alt": "عمر بيكتب الخبر صح",
+      "alt": "وقفة أسئلة على اللي سمعناه",
       "cast": [
         "nadia",
         "omar"
@@ -281,29 +293,30 @@
           "type": "checkpoint",
           "checkpointId": "v-w8u3.c2",
           "kicker": "دورك",
-          "prompt": "اكتب بالمجهول: «الحادثة اتبلّغت من القناة» (report).",
+          "prompt": "اكتب بالمبني للمجهول: «الحادثة اتبلّغت من القناة» (report).",
           "correctAnswers": [
             "The accident was reported by the channel"
           ],
           "acceptedVariants": [
-            "the accident was reported by the channel",
-            "The accident was reported by the channel.",
-            "The accident was reported"
+            "the accident was reported by the channel.",
+            "The accident was reported by the channel."
           ],
           "hints": [
-            "was + reported، وبعدها by + الفاعل لو مهم."
+            "was + reported + by + اللي عملها."
           ],
           "errorCategories": [
-            "verb-form",
+            "meaning",
+            "spelling",
             "word-order"
           ],
           "feedback": {
-            "correct": "صح: The accident was reported by the channel. — was/were + التصريف التالت (+ by).",
+            "correct": "صح: The accident was reported by the channel. — was reported by.",
             "wrongCategory": {
-              "verb-form": "was + reported، مش was report.",
-              "word-order": "was قبل الفعل، وby بعد الفعل."
+              "meaning": "الحادثة هي اللي اتبلّغت، مش القناة.",
+              "spelling": "report → reported (بس زوّد ed).",
+              "word-order": "The accident + was reported + by the channel."
             },
-            "rule": "was/were + التصريف التالت (+ by)."
+            "rule": "by + الفاعل في آخر الجملة لما يكون مهم."
           },
           "masteryTargets": [
             "obj.w8.g1"
@@ -314,29 +327,29 @@
           "type": "checkpoint",
           "checkpointId": "v-w8u3.c3",
           "kicker": "دورك",
-          "prompt": "كمّل: If I were you, I ____ (check) the story.",
+          "prompt": "كمّل: If I were you, I ____ (check) the story before sharing it.",
           "correctAnswers": [
             "would check"
           ],
           "acceptedVariants": [
-            "i would check",
-            "would check the story",
-            "i would check the story"
+            "would check"
           ],
           "hints": [
-            "النتيجة: would + المصدر."
+            "النتيجة: would + الفعل."
           ],
           "errorCategories": [
-            "verb-form",
-            "agreement"
+            "meaning",
+            "spelling",
+            "word-order"
           ],
           "feedback": {
-            "correct": "صح: would check. — If I were you, I would + مصدر.",
+            "correct": "صح: would check — نصيحة بالشرط الثاني.",
             "wrongCategory": {
-              "verb-form": "بعد would المصدر: check، مش checked.",
-              "agreement": "would مش بتتغير."
+              "meaning": "دي نصيحة، مش وعد.",
+              "spelling": "بعد would الفعل من غير ed: check.",
+              "word-order": "would + check + the story."
             },
-            "rule": "If I were you, I would + مصدر."
+            "rule": "If I were you, I would + فعل أساسي."
           },
           "masteryTargets": [
             "obj.w8.g2"
@@ -348,44 +361,44 @@
     {
       "sceneId": "s5",
       "stage": 6,
-      "background": "classroom",
-      "alt": "فصل، هانا وعمر جانب بعض",
+      "background": "home",
+      "alt": "منى وعمر في البيت بيتكلموا عن خبر تاني",
       "cast": [
-        "hana",
+        "mona",
         "omar"
       ],
       "beats": [
         {
           "type": "line",
-          "speaker": "hana",
-          "en": "The headline caught my attention.",
-          "ar": "العنوان شدّني.",
+          "speaker": "mona",
+          "en": "The journalist interviewed the minister.",
+          "ar": "الصحفي قابل الوزير.",
           "mood": "neutral",
-          "gesture": "raise",
-          "listenGesture": "rest",
-          "env": "000000003496259728866621496266651146893336554300000000",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "00000000229944997996631011369257348723677994001454210000000",
           "envVoice": "f"
         },
         {
           "type": "line",
           "speaker": "omar",
-          "en": "The journalist interviewed the minister.",
-          "ar": "الصحفي عمل مقابلة مع الوزير.",
+          "en": "Is this story true?",
+          "ar": "القصة دي صح؟",
           "mood": "neutral",
           "gesture": "raise",
-          "listenGesture": "rest",
-          "env": "0142158764667300026659621356621565764421014321",
+          "listenGesture": "think",
+          "env": "00342146301007997751111997521",
           "envVoice": "m"
         },
         {
           "type": "line",
-          "speaker": "hana",
-          "en": "I read an interesting article yesterday.",
-          "ar": "قريت مقالة شيقة امبارح.",
-          "mood": "smile",
-          "gesture": "raise",
-          "listenGesture": "rest",
-          "env": "0000000187754785669889145201333477431244452001424543210000000",
+          "speaker": "mona",
+          "en": "That is a fact, not an opinion.",
+          "ar": "دي حقيقة، مش رأي.",
+          "mood": "neutral",
+          "gesture": "point",
+          "listenGesture": "think",
+          "env": "0000000033999454145100588761000000058884786411157795444420000000",
           "envVoice": "f"
         }
       ]
@@ -393,18 +406,13 @@
     {
       "sceneId": "s6",
       "stage": 7,
-      "background": "classroom",
-      "alt": "هانا وعمر في المكتبة",
+      "background": "home",
+      "alt": "سؤال في موقف جديد عن رأي اتقال كحقيقة",
       "cast": [
-        "hana",
+        "mona",
         "omar"
       ],
       "beats": [
-        {
-          "type": "text",
-          "ar": "موقف جديد: صاحبك بيقول رأيه عن مطعم كأنه حقيقة. نفس المهارة، مكان تاني.",
-          "seconds": 5
-        },
         {
           "type": "checkpoint",
           "checkpointId": "v-w8u3.c4",
@@ -414,25 +422,26 @@
             "That is an opinion, not a fact"
           ],
           "acceptedVariants": [
-            "that is an opinion, not a fact",
-            "That is your opinion, not a fact",
-            "That is an opinion not a fact",
-            "That is an opinion, not a fact."
+            "that is an opinion, not a fact.",
+            "That is an opinion, not a fact.",
+            "That is an opinion not a fact"
           ],
           "hints": [
-            "قول: رأي مش حقيقة."
+            "opinion = رأي، fact = حقيقة."
           ],
           "errorCategories": [
             "meaning",
+            "vocabulary",
             "word-order"
           ],
           "feedback": {
-            "correct": "صح: That is an opinion, not a fact. — opinion = رأي · fact = حقيقة نتأكد منها.",
+            "correct": "صح: That is an opinion, not a fact. — سمّيت نوع الكلام.",
             "wrongCategory": {
-              "meaning": "رأي عن مطعم = opinion، مش fact.",
-              "word-order": "الترتيب: That is + an opinion + not a fact."
+              "meaning": "المعنى: ده رأي، مش إنه غلط.",
+              "vocabulary": "opinion رأي، fact حقيقة.",
+              "word-order": "That is + an opinion + not a fact."
             },
-            "rule": "opinion = رأي · fact = حقيقة نتأكد منها."
+            "rule": "سمّي نوع الكلام قبل ما ترد عليه."
           },
           "masteryTargets": [
             "obj.w8.g1"
@@ -442,6 +451,5 @@
         }
       ]
     }
-  ],
-  "measuredSpokenSeconds": 21.9
+  ]
 }

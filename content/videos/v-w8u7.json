@@ -1,18 +1,19 @@
 {
   "videoId": "v-w8u7",
-  "contentVersion": 2,
+  "contentVersion": 1,
   "reviewStatus": "needs-human-review",
   "unitId": "w8u7",
   "level": "B1",
   "format": "conversation",
-  "formatLabel": "محادثة كتاب",
-  "title": "كتاب اتنشر السنة اللي فاتت",
-  "canDo": "تحكي عن حاجة اتعملت من غير ما تذكر مين عملها، وتدي نصيحة بالشرط الثاني",
+  "formatLabel": "محادثة عن اختراع",
+  "title": "مين صاحب الفضل؟ الكتاب مش دايماً صح",
+  "canDo": "تسأل مين عمل الحاجة فعلاً، وتتحقق من مصدر تاني، وتقول رأيك في كتاب",
   "objectives": [
     "obj.w8.g1",
     "obj.w8.g2"
   ],
-  "estimatedSeconds": 105,
+  "estimatedSeconds": 161,
+  "measuredSpokenSeconds": 26.3,
   "captions": "en",
   "cast": [
     {
@@ -39,7 +40,7 @@
       "sceneId": "s1",
       "stage": 1,
       "background": "office",
-      "alt": "مكتب، نادية ماسكة كتاب وعمر جانبها",
+      "alt": "مكتب، عمر ماسك كتاب ونادية على اللابتوب",
       "cast": [
         "nadia",
         "omar"
@@ -47,13 +48,13 @@
       "beats": [
         {
           "type": "text",
-          "ar": "نادية بتقرا كتاب عن اكتشاف جديد، وعمر مش عارف مين اللي عمله. الفاعل هنا مش مهم.",
-          "seconds": 6
+          "ar": "كتاب جديد بيقول إن التليفون اخترعه واحد تاني غير اللي كل الناس عارفاه. عمر مقتنع، ونادية بتدوّر.",
+          "seconds": 4
         },
         {
           "type": "text",
-          "ar": "بعد الدرس هتقدر تحكي حاجة اتعملت من غير فاعل: was published / was built.",
-          "seconds": 6
+          "ar": "بعد الدرس هتقدر تسأل مين عمل الحاجة فعلاً، وتتحقق من مصدر تاني، وتقول رأيك في كتاب.",
+          "seconds": 5
         }
       ]
     },
@@ -61,7 +62,7 @@
       "sceneId": "s2",
       "stage": 3,
       "background": "office",
-      "alt": "نادية وعمر بيبصوا على الكتاب",
+      "alt": "عمر بيقرا من الكتاب ونادية بتبحث",
       "cast": [
         "nadia",
         "omar"
@@ -72,70 +73,114 @@
           "speaker": "omar",
           "en": "The book was published last year.",
           "ar": "الكتاب اتنشر السنة اللي فاتت.",
-          "mood": "concern",
-          "gesture": "raise",
-          "listenGesture": "rest",
+          "blind": true,
+          "mood": "neutral",
+          "gesture": "open",
+          "listenGesture": "think",
           "env": "004312981045100158539421124788410002443211",
-          "envVoice": "m",
-          "blind": true
+          "envVoice": "m"
         },
         {
           "type": "checkpoint",
           "checkpointId": "v-w8u7.c1",
           "kicker": "توقّع",
-          "prompt": "عمر قال إن الكتاب اتنشر السنة اللي فاتت. نادية هتقول إيه عن المؤلف؟",
-          "correctAnswers": [
-            "He is famous all over the world."
-          ],
+          "prompt": "قبل ما تسمع: الكتاب بينسب الاختراع لواحد غير المشهور. إيه اللي نادية هتسأل عنه؟",
           "options": [
-            "He is famous all over the world.",
-            "Egypt produces a lot of cotton.",
-            "Scientists discovered a new planet."
+            "مين اللي اكتشفه فعلاً؟",
+            "الكتاب غالي؟",
+            "الكاتب ساكن فين؟"
+          ],
+          "correctAnswers": [
+            "مين اللي اكتشفه فعلاً؟"
           ],
           "hints": [
-            "الكلام عن الكتاب وصاحبه، مش عن القطن ولا كوكب."
+            "النسبة محتاجة اسم، مش سعر."
           ],
           "errorCategories": [
             "meaning"
           ],
           "feedback": {
-            "correct": "صح: He is famous all over the world.. — الرد بيكمل نفس الموضوع: الكتاب ومؤلفه.",
+            "correct": "صح: السؤال عن الفاعل الحقيقي.",
             "wrongCategory": {
-              "meaning": "التانية عن القطن والتالتة عن اكتشاف — مش عن المؤلف."
+              "meaning": "التاني عن السعر والتالت عن سكن الكاتب. الاتنين مش عن الاختراع."
             },
-            "rule": "الرد بيكمل نفس الموضوع: الكتاب ومؤلفه."
+            "rule": "لما النسبة تتغير، اسأل: مين فعلاً؟ وإيه مصدرك؟"
           },
           "masteryTargets": [
-            "obj.w8.g1"
+            "obj.w8.words7"
           ],
           "evidence": "recognition"
         },
         {
           "type": "line",
           "speaker": "nadia",
-          "en": "He is famous all over the world.",
-          "ar": "هو مشهور في كل العالم.",
+          "en": "Who invented the telephone?",
+          "ar": "مين اخترع التليفون؟",
+          "mood": "think",
+          "gesture": "raise",
+          "listenGesture": "think",
+          "env": "0000000037899963879135215113566403754321000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "The telephone was invented in 1876.",
+          "ar": "التليفون اتخترع في 1876.",
+          "mood": "neutral",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "361149746310563322112312433279830341202332379643078886313432037642136534410059623122100563000000",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "Scientists discovered a new planet.",
+          "ar": "العلماء اكتشفوا كوكب جديد.",
+          "mood": "neutral",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "000059976520144300000025111189667596579751114997431000",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "The planet was discovered by scientists.",
+          "ar": "الكوكب اتكشف من العلماء.",
           "mood": "neutral",
           "gesture": "raise",
-          "listenGesture": "rest",
-          "env": "0000000029961003776985200169976677365254255665431100000000",
+          "listenGesture": "think",
+          "env": "0000002650126645445510152001695185157510045555513310000000000000",
           "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "He is famous all over the world.",
+          "ar": "هو مشهور في كل العالم.",
+          "mood": "smile",
+          "gesture": "point",
+          "listenGesture": "smile",
+          "env": "00596699411087656401029999989983445863899774310",
+          "envVoice": "m"
         },
         {
           "type": "branch",
           "branchId": "v-w8u7.b1",
           "kicker": "اختار",
-          "prompt": "بقوا بيتكلموا عن الكتاب. عمر يكمل بإيه؟",
+          "prompt": "الكتاب بينسب الفضل لواحد، والمصادر بتقول حاجة تانية. تعمل إيه؟",
           "options": [
             {
-              "label": "Scientists discovered a new planet.",
-              "goto": "s2a",
-              "why": "فضل في نفس الموضوع العلمي، فالمحادثة كملت."
+              "label": "Let us check who is named in the patent.",
+              "goto": "s2b",
+              "why": "دورتوا على براءة الاختراع، ولقيتوا الاسم اللي الكتاب ناسيه."
             },
             {
-              "label": "Egypt produces a lot of cotton.",
-              "goto": "s2b",
-              "why": "قفز لموضوع تاني. الكتاب وموضوعه اتنسيوا."
+              "label": "The book says it, so it is true.",
+              "goto": "s2a",
+              "why": "اعتمدت على كتاب واحد، وطلع فيه غلط في النسبة. اللي دوّر عرف."
             }
           ]
         }
@@ -145,37 +190,26 @@
       "sceneId": "s2a",
       "stage": 3,
       "background": "office",
-      "alt": "نادية وعمر بيقراوا في الكتاب",
+      "alt": "عمر بيقفل الكتاب ونادية بتبصله",
       "cast": [
         "nadia",
         "omar"
       ],
       "beats": [
         {
-          "type": "line",
-          "speaker": "omar",
-          "en": "Scientists discovered a new planet.",
-          "ar": "العلماء اكتشفوا كوكب جديد.",
-          "mood": "neutral",
-          "gesture": "raise",
-          "listenGesture": "rest",
-          "env": "000059976520144300000025111189667596579751114997431000",
-          "envVoice": "m"
-        },
-        {
           "type": "text",
-          "ar": "فضلوا في نفس الموضوع، والكلام بقى له تفاصيل.",
+          "ar": "اعتمدت على كتاب واحد، وطلع فيه غلط في النسبة. اللي قرأ مصدر تاني عرف الحقيقة.",
           "seconds": 4
         },
         {
           "type": "line",
           "speaker": "nadia",
-          "en": "The bridge was built in 2010.",
-          "ar": "الكوبري اتبنى سنة ٢٠١٠.",
-          "mood": "neutral",
+          "en": "He is famous all over the world.",
+          "ar": "هو مشهور في كل العالم.",
+          "mood": "concern",
           "gesture": "raise",
-          "listenGesture": "rest",
-          "env": "0000000026636997237862117973015551178359983467311565554420000000",
+          "listenGesture": "concern",
+          "env": "0000000029961003776985200169976677365254255665431100000000",
           "envVoice": "f"
         }
       ]
@@ -184,38 +218,16 @@
       "sceneId": "s2b",
       "stage": 3,
       "background": "office",
-      "alt": "عمر بيبص من النافذة",
+      "alt": "نادية وعمر بيقروا براءة الاختراع على اللابتوب",
       "cast": [
         "nadia",
         "omar"
       ],
       "beats": [
         {
-          "type": "line",
-          "speaker": "omar",
-          "en": "Egypt produces a lot of cotton.",
-          "ar": "مصر بتنتج قطن كتير.",
-          "mood": "neutral",
-          "gesture": "raise",
-          "listenGesture": "rest",
-          "env": "017774593111017549652154179954999758410148841012211",
-          "envVoice": "m"
-        },
-        {
           "type": "text",
-          "ar": "قفز للقطن. مفيش تفاصيل عن الكتاب ولا عن المؤلف.",
+          "ar": "لقيتوا براءة الاختراع: الاسم اللي الكتاب ناسيه هو اللي مسجّل.",
           "seconds": 4
-        },
-        {
-          "type": "line",
-          "speaker": "nadia",
-          "en": "If I were you, I would study more.",
-          "ar": "لو أنا مكانك، كنت ذاكرت أكتر.",
-          "mood": "neutral",
-          "gesture": "raise",
-          "listenGesture": "rest",
-          "env": "0000000067105999667656655421001786551000179486555654200000000",
-          "envVoice": "f"
         }
       ]
     },
@@ -223,47 +235,47 @@
       "sceneId": "s3",
       "stage": 4,
       "background": "office",
-      "alt": "نادية بتشرح المجهول",
+      "alt": "نادية بتشرح وعمر بيسمع",
       "cast": [
         "nadia",
         "omar"
       ],
       "beats": [
         {
-          "type": "text",
-          "ar": "المجهول في الماضي: was / were + التصريف التالت.",
-          "seconds": 6
-        },
-        {
           "type": "line",
           "speaker": "nadia",
-          "en": "The book was published last year.",
-          "ar": "الكتاب اتنشر السنة اللي فاتت.",
+          "en": "The bridge was built in 2010.",
+          "ar": "الكوبري اتبنى في 2010.",
           "mood": "neutral",
           "gesture": "raise",
-          "listenGesture": "rest",
-          "env": "000000003453894015410037525531111476662001456765310000000",
+          "listenGesture": "think",
+          "env": "0000000026636997237862117973015551178359983467311565554420000000",
           "envVoice": "f"
         },
         {
           "type": "text",
-          "ar": "ولو الفاعل مهم بنجيبه بعد by: written by a journalist.",
-          "seconds": 6
+          "ar": "من غير by الجملة بتحكي عن الحاجة. مع by بتحكي عن اللي عملها: was discovered by scientists.",
+          "seconds": 7
         },
         {
           "type": "line",
           "speaker": "omar",
-          "en": "The bridge was built in 2010.",
-          "ar": "الكوبري اتبنى سنة ٢٠١٠.",
+          "en": "If I were you, I would read the sources.",
+          "ar": "لو أنا مكانك، كنت قريت المصادر.",
           "mood": "neutral",
-          "gesture": "raise",
-          "listenGesture": "rest",
-          "env": "0042118996311132100676410001231115420488751234211443111",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "310799884488544442110000079948923654211511299841122110",
           "envVoice": "m"
         },
         {
+          "type": "text",
+          "ar": "الشرط الثاني للنصيحة: If I were you, I would + فعل. مش حقيقة، اقتراح.",
+          "seconds": 7
+        },
+        {
           "type": "slow",
-          "note": "ركّز على was published — was + التصريف التالت."
+          "note": "اسمع was discovered by — الفاعل رجع في آخر الجملة"
         }
       ]
     },
@@ -271,7 +283,7 @@
       "sceneId": "s4",
       "stage": 5,
       "background": "office",
-      "alt": "عمر بيكتب الخبر",
+      "alt": "وقفة أسئلة على اللي سمعناه",
       "cast": [
         "nadia",
         "omar"
@@ -281,29 +293,30 @@
           "type": "checkpoint",
           "checkpointId": "v-w8u7.c2",
           "kicker": "دورك",
-          "prompt": "اكتب بالمبني للمجهول: «الكتاب اتنشر السنة اللي فاتت» (publish).",
+          "prompt": "اكتب بالمبني للمجهول: «الكوكب اتكشف من العلماء».",
           "correctAnswers": [
-            "The book was published last year"
+            "The planet was discovered by scientists"
           ],
           "acceptedVariants": [
-            "the book was published last year",
-            "The book was published last year.",
-            "The book was published"
+            "the planet was discovered by scientists.",
+            "The planet was discovered by scientists."
           ],
           "hints": [
-            "was + التصريف التالت: published."
+            "was + discovered + by scientists."
           ],
           "errorCategories": [
-            "verb-form",
+            "meaning",
+            "spelling",
             "word-order"
           ],
           "feedback": {
-            "correct": "صح: The book was published last year. — was/were + التصريف التالت.",
+            "correct": "صح: The planet was discovered by scientists.",
             "wrongCategory": {
-              "verb-form": "was + published، مش was publish.",
-              "word-order": "was قبل الفعل: was published."
+              "meaning": "الكوكب هو اللي اتكشف، والعلماء عملوا الاكتشاف.",
+              "spelling": "discover → discovered (بس زوّد ed).",
+              "word-order": "The planet + was discovered + by scientists."
             },
-            "rule": "was/were + التصريف التالت."
+            "rule": "was / were + التصريف التالت + by + الفاعل."
           },
           "masteryTargets": [
             "obj.w8.g1"
@@ -319,24 +332,24 @@
             "would read"
           ],
           "acceptedVariants": [
-            "i would read",
-            "would read this book",
-            "i would read this book"
+            "would read"
           ],
           "hints": [
-            "النتيجة: would + المصدر."
+            "النتيجة: would + الفعل."
           ],
           "errorCategories": [
-            "verb-form",
-            "agreement"
+            "meaning",
+            "spelling",
+            "word-order"
           ],
           "feedback": {
-            "correct": "صح: would read. — If I were you, I would + مصدر.",
+            "correct": "صح: would read — نصيحة بالشرط الثاني.",
             "wrongCategory": {
-              "verb-form": "بعد would المصدر: read، مش readed.",
-              "agreement": "would مش بتتغير."
+              "meaning": "نصيحة، مش حقيقة.",
+              "spelling": "read بعد would بيفضل زي ما هو.",
+              "word-order": "would + read."
             },
-            "rule": "If I were you, I would + مصدر."
+            "rule": "If I were you, I would + فعل أساسي."
           },
           "masteryTargets": [
             "obj.w8.g2"
@@ -349,7 +362,7 @@
       "sceneId": "s5",
       "stage": 6,
       "background": "home",
-      "alt": "بيت، هانا وعمر قاعدين",
+      "alt": "هانا وعمر في البيت، هانا بتقول خبر من غير مصدر",
       "cast": [
         "hana",
         "omar"
@@ -358,34 +371,34 @@
         {
           "type": "line",
           "speaker": "hana",
-          "en": "Egypt produces a lot of cotton.",
-          "ar": "مصر بتنتج قطن كتير.",
-          "mood": "neutral",
-          "gesture": "raise",
-          "listenGesture": "rest",
-          "env": "00000000599317511101524671035315556899761016983444310000000",
+          "en": "A new planet was discovered last year.",
+          "ar": "كوكب جديد اتكشف السنة اللي فاتت.",
+          "mood": "smile",
+          "gesture": "open",
+          "listenGesture": "smile",
+          "env": "000000468778984011667863341013301015624623455520013445543211000000",
           "envVoice": "f"
         },
         {
           "type": "line",
           "speaker": "omar",
-          "en": "He is famous all over the world.",
-          "ar": "هو مشهور في كل العالم.",
-          "mood": "neutral",
+          "en": "Who discovered it?",
+          "ar": "مين اللي اكتشفه؟",
+          "mood": "think",
           "gesture": "raise",
-          "listenGesture": "rest",
-          "env": "00596699411087656401029999989983445863899774310",
+          "listenGesture": "think",
+          "env": "2665498411188826623210",
           "envVoice": "m"
         },
         {
           "type": "line",
           "speaker": "hana",
-          "en": "Who invented the telephone?",
-          "ar": "مين اخترع التليفون؟",
+          "en": "I do not remember.",
+          "ar": "مش فاكرة.",
           "mood": "think",
-          "gesture": "raise",
-          "listenGesture": "rest",
-          "env": "0000000037899963879135215113566403754321000000",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "000000499748999930465678968775310000000",
           "envVoice": "f"
         }
       ]
@@ -394,44 +407,40 @@
       "sceneId": "s6",
       "stage": 7,
       "background": "home",
-      "alt": "هانا وعمر على الترابيزة",
+      "alt": "سؤال في موقف جديد عن خبر من غير فاعل",
       "cast": [
         "hana",
         "omar"
       ],
       "beats": [
         {
-          "type": "text",
-          "ar": "موقف جديد: صاحبك لاقى خبر عن اكتشاف جديد ومش عارف مين اللي عمله. نفس المهارة، مكان تاني.",
-          "seconds": 5
-        },
-        {
           "type": "checkpoint",
           "checkpointId": "v-w8u7.c4",
           "kicker": "موقف جديد",
-          "prompt": "صاحبك قالك الخبر من غير فاعل. اكتبه بالمبني للمجهول: «الكوكب اتكشف من العلماء».",
+          "prompt": "صاحبك قالك الخبر من غير فاعل. اكتبه بالمبني للمجهول: «الكتاب اتنشر السنة اللي فاتت».",
           "correctAnswers": [
-            "The planet was discovered by scientists"
+            "The book was published last year"
           ],
           "acceptedVariants": [
-            "the planet was discovered by scientists",
-            "The planet was discovered by scientists.",
-            "The planet was discovered"
+            "the book was published last year.",
+            "The book was published last year."
           ],
           "hints": [
-            "was + discovered، وبعدها by + الفاعل."
+            "was + published."
           ],
           "errorCategories": [
-            "verb-form",
+            "meaning",
+            "spelling",
             "word-order"
           ],
           "feedback": {
-            "correct": "صح: The planet was discovered by scientists. — was/were + التصريف التالت + by.",
+            "correct": "صح: The book was published last year. — was + published.",
             "wrongCategory": {
-              "verb-form": "was + discovered، مش was discover.",
-              "word-order": "by بيجي بعد الفعل."
+              "meaning": "الكتاب هو اللي اتنشر، ومش مهم مين نشر.",
+              "spelling": "publish → published (بس زوّد ed).",
+              "word-order": "The book + was + published + last year."
             },
-            "rule": "was/were + التصريف التالت + by."
+            "rule": "was / were + التصريف التالت."
           },
           "masteryTargets": [
             "obj.w8.g1"
@@ -441,6 +450,5 @@
         }
       ]
     }
-  ],
-  "measuredSpokenSeconds": 24
+  ]
 }
