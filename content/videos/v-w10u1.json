@@ -407,7 +407,8 @@
           "masteryTargets": [
             "obj.b2.third-conditional"
           ],
-          "evidence": "production"
+          "evidence": "production",
+          "transfer": true
         }
       ]
     }

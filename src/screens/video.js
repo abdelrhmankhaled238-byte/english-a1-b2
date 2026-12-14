@@ -12,6 +12,7 @@
    - leaving the screen stops the audio and remembers where he was. */
 import { el, clear, toast, icon, fmt } from '../ui.js';
 import { classify } from './unit.js';
+import { todayNumber } from '../srs.js';
 import { clipFor, loadIndex } from '../audio.js';
 import { VIDEOS, videoById } from '../videos.js';
 
@@ -609,6 +610,18 @@ function build(host, ctx, lesson, videoId) {
           m.videoId = videoId;
           state.mastery[id] = m;
         });
+      }
+      /* The transfer item hands its objectives to the same +1/+3/+7 queue the units use, so the skill
+         comes back on its own. Only an unassisted correct answer does this, and it never marks
+         retention: that stays reserved for a later retrieval. */
+      if (ok && !assisted && cp.transfer) {
+        const today = todayNumber();
+        (cp.masteryTargets || []).forEach((id) => {
+          if (!state.objectives[id]) {
+            state.objectives[id] = { offsets: [1, 3, 7], step: 0, nextDueDay: today + 1, at: Date.now(), unitId: lesson.unitId, from: 'video' };
+          }
+        });
+        prefs.transferPassed = Date.now();
       }
       prefs.checkpoints = prefs.checkpoints || {};
       prefs.checkpoints[cp.checkpointId] = { ok, assisted, attempts, category: category || null, at: Date.now() };

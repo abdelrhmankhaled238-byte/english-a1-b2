@@ -421,7 +421,8 @@
           "masteryTargets": [
             "obj.w1.be"
           ],
-          "evidence": "production"
+          "evidence": "production",
+          "transfer": true
         }
       ]
     }

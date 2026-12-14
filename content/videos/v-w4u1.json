@@ -429,7 +429,8 @@
           "masteryTargets": [
             "obj.w4.g2"
           ],
-          "evidence": "production"
+          "evidence": "production",
+          "transfer": true
         }
       ]
     }

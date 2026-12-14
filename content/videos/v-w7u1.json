@@ -398,7 +398,8 @@
           "masteryTargets": [
             "obj.w7.g2"
           ],
-          "evidence": "recognition"
+          "evidence": "recognition",
+          "transfer": true
         }
       ]
     }
