@@ -4,8 +4,9 @@
    flat list of seven «وحدة جديدة» cards, all tagged «جديد» and none of them tied to a day. The
    question he actually asks is "إيه شغلي النهارده، وإيه اللي بعده", so the plan is now built
    the other way round: one row per day, and the day's unit is the row's title. The week's
-   header carries the progress, and the week he is on is pinned open: its days can never be folded
-   away, so «مهام» is always one row under the week's name. Only the weeks he is not on fold. */
+   header carries the progress. Every week opens with its days showing, so «مهام» sits beside every
+   day of every week with no tap; the week he is on is pinned, and a week can still be folded by
+   hand once he has read it. */
 import { el, fmt, icon, toast } from '../ui.js';
 import { bestOf } from './weektests.js';
 import { CHECKPOINT_WEEKS, checkpointBest } from './checkpoints.js';
@@ -187,9 +188,9 @@ function weekMetaRow(head, here) {
   ]);
 }
 
-/* One week in the list. The week he is on is pinned: its header is not a button, its days are
-   always rendered, and no tap can fold them away — losing the day rows and with them every
-   «مهام» button is exactly what he hit. Every other week folds, and opens on tap. */
+/* One week in the list, its days showing. A folded week hides seven «مهام» buttons, which is what
+   he went looking for, so every week renders open; the week he is on is pinned and cannot be
+   folded at all, and the others can be folded by hand and are open again on the next visit. */
 function weekSection(ctx, week, opts) {
   const open = !!opts.open;
   const pinned = !!opts.pinned;
@@ -294,7 +295,7 @@ export function learnScreen(ctx, params) {
   const here = currentDay(ctx.state, ctx.course);
   const weeks = el('div', { class: 'stack' });
   ctx.course.weeks.forEach((week) => weeks.appendChild(weekSection(ctx, week, {
-    open: here.week === week.n,
+    open: true,
     pinned: here.week === week.n
   })));
   host.appendChild(weeks);
