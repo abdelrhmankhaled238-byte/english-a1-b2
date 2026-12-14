@@ -8,7 +8,7 @@ function norm(t){return String(t||'').toLowerCase().replace(/[\u2018\u2019]/g,"'
 function fnv(t){let h=0x811c9dc5;const b=new TextEncoder().encode(t);for(let i=0;i<b.length;i++){h^=b[i];h=Math.imul(h,0x01000193)>>>0;}return ('0000000'+h.toString(16)).slice(-8);}
 const BAD_EN=[/I am agree/i,/\binformations\b/i,/\badvices\b/i,/he don't/i,/more better/i,/didn't went/i,/\bpeoples\b/i,/explain me/i,/discuss about/i,/depends of/i,/married with/i,/in the same time/i,/I am boring/i,/since \d+ years/i,/\bchildrens\b/i,/I have went/i];
 const units = Object.fromEntries(fs.readdirSync('content/units').map(f=>[f.replace('.json',''),JSON.parse(fs.readFileSync('content/units/'+f,'utf8'))]));
-let fail=0; const lineUse={}; const warns=[];
+let fail=0; const lineUse={};
 for(const file of fs.readdirSync('content/videos').filter(f=>f.endsWith('.json') && f !== 'index.json')){
   const v=JSON.parse(fs.readFileSync('content/videos/'+file,'utf8'));
   const probs=[]; let lines=0, clip=0, cps=0, texts=0, spoken=0; const scenes=v.scenes.length;
@@ -71,10 +71,11 @@ for(const file of fs.readdirSync('content/videos').filter(f=>f.endsWith('.json')
   if(prod<1) probs.push('no production checkpoint');
   /* warnings, not failures: a sentence reused across many lessons, and a sentence that is both a
      spoken line and a checkpoint answer inside the same lesson */
+  const warnLocal=[];
   const ownLines=new Set(v.scenes.flatMap(sc=>(sc.beats||[]).filter(b=>b.type==='line').map(b=>norm(b.en))));
   v.scenes.forEach(sc=>(sc.beats||[]).forEach(b=>{
     if(b.type!=='checkpoint') return;
-    (b.correctAnswers||[]).forEach(a=>{ if(ownLines.has(norm(a))) warns.push(`taught twice in one lesson: "${a}" is a spoken line and a checkpoint answer`); });
+    (b.correctAnswers||[]).forEach(a=>{ if(ownLines.has(norm(a)) && !b.transfer) warnLocal.push(`taught twice in one lesson: "${a}" is a spoken line and a checkpoint answer`); });
   }));
   const spokenS = Math.round(spoken*10)/10;
   if(Number(v.estimatedSeconds) && spokenS > Number(v.estimatedSeconds)) probs.push(`spoken ${spokenS}s exceeds estimatedSeconds ${v.estimatedSeconds}`);
@@ -83,9 +84,9 @@ for(const file of fs.readdirSync('content/videos').filter(f=>f.endsWith('.json')
   [1,3,4,5,6,7].forEach(n=>{ if(!stages.has(n)) probs.push('missing stage '+n); });
   console.log(`${v.videoId} ${v.level} scenes=${scenes} lines=${lines} clips=${clip}/${lines} text=${texts} cps=${cps} (prod ${prod}, rec ${rec}) size=${size}B spoken=${spokenS}s est=${v.estimatedSeconds}s`);
   if(probs.length){ fail++; probs.forEach(p=>console.log('   ! '+p)); } else console.log('   ok');
-  warns.forEach(w=>console.log('   ~ '+w));
+  warnLocal.forEach(w=>console.log('   ~ '+w));
 }
 const reused=Object.entries(lineUse).filter(([,ids])=>ids.length>3);
 reused.forEach(([line,ids])=>console.log(`   ~ reused in ${ids.length} lessons: "${line}" -> ${ids.join(', ')}`));
-console.log(`warnings: ${warns.length + reused.length} (reuse across lessons: ${reused.length})`);
+console.log(`warnings: ${reused.length} reuse across lessons (a sentence taught twice in one lesson is printed per lesson)`);
 process.exit(fail?1:0);
