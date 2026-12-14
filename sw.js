@@ -1,6 +1,6 @@
 /* Offline support. The shell and the whole course are precached on install; audio is cached
    the first time it is played, so a lesson he has heard keeps working with no network. */
-const VERSION = 'b83-202612141420';
+const VERSION = 'b84-202612141430';
 const SHELL = 'shell-' + VERSION;
 const AUDIO = 'audio-v1';
 const ASSETS = [
@@ -16,8 +16,32 @@ const ASSETS = [
   'content/extras.json',
   'content/extra.json',
   'content/checkpoints.json',
+  'content/career/index.json',
+  'content/career/scenes.json',
+  'content/career/exam.json',
+  'src/career.js',
+  'src/scene-view.js',
+  'src/screens/career.js',
   'content/immersion.json',
   'src/main.js',
+  'content/units/ci01.json',
+  'content/units/ci02.json',
+  'content/units/ci03.json',
+  'content/units/ci04.json',
+  'content/units/ci05.json',
+  'content/units/ci06.json',
+  'content/units/ci07.json',
+  'content/units/ci08.json',
+  'content/units/ci09.json',
+  'content/units/ci10.json',
+  'content/units/ci11.json',
+  'content/units/ci12.json',
+  'content/units/ci13.json',
+  'content/units/ci14.json',
+  'content/units/ci15.json',
+  'content/units/ci16.json',
+  'content/units/ci17.json',
+  'content/units/ci18.json',
   'src/store.js',
   'src/srs.js',
   'src/units.js',
