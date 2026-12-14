@@ -137,34 +137,6 @@
           "listenGesture": "smile",
           "env": "79865115979647997200",
           "envVoice": "m"
-        },
-        {
-          "type": "checkpoint",
-          "checkpointId": "v-w1u1.c2",
-          "kicker": "موقف تاني",
-          "prompt": "صاحبك داخل بيتك أول مرة ومعاه مراته. رحّب بيهم بجملة واحدة.",
-          "correctAnswers": [
-            "Welcome to my home"
-          ],
-          "acceptedVariants": [
-            "welcome to my home",
-            "Welcome to my home.",
-            "Welcome to our home"
-          ],
-          "hints": [
-            "نفس الترحيب، بس البيت بيتك إنت: my home."
-          ],
-          "errorCategories": [
-            "determiner"
-          ],
-          "feedback": {
-            "correct": "صح: Welcome to my home. — رحّبت ببيتك إنت، مش بالجملة اللي سمعتها.",
-            "rule": "رحّبت ببيتك إنت، مش بالجملة اللي سمعتها."
-          },
-          "masteryTargets": [
-            "obj.a1.polite"
-          ],
-          "evidence": "production"
         }
       ]
     },
@@ -288,7 +260,7 @@
         },
         {
           "type": "checkpoint",
-          "checkpointId": "v-w1u1.c3",
+          "checkpointId": "v-w1u1.c2",
           "kicker": "وقفة",
           "prompt": "واحد داخل بيتك أول مرة. رحّب بيه بجملة واحدة.",
           "correctAnswers": [
@@ -314,6 +286,34 @@
               "article": "our home = بيتنا، my home = بيتي، والاتنين صح حسب مين بيدخل."
             },
             "rule": "Welcome to + المكان. بتتقال للي داخل عندك، مش لما إنت تدخل."
+          },
+          "masteryTargets": [
+            "obj.a1.polite"
+          ],
+          "evidence": "production"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w1u1.c3",
+          "kicker": "موقف تاني",
+          "prompt": "صاحبك داخل بيتك أول مرة ومعاه مراته. رحّب بيهم بجملة واحدة.",
+          "correctAnswers": [
+            "Welcome to my home"
+          ],
+          "acceptedVariants": [
+            "welcome to my home",
+            "Welcome to my home.",
+            "Welcome to our home"
+          ],
+          "hints": [
+            "نفس الترحيب، بس البيت بيتك إنت: my home."
+          ],
+          "errorCategories": [
+            "determiner"
+          ],
+          "feedback": {
+            "correct": "صح: Welcome to my home. — رحّبت ببيتك إنت، مش بالجملة اللي سمعتها.",
+            "rule": "رحّبت ببيتك إنت، مش بالجملة اللي سمعتها."
           },
           "masteryTargets": [
             "obj.a1.polite"
