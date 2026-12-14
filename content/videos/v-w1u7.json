@@ -42,7 +42,7 @@
       "beats": [
         {
           "type": "text",
-          "ar": "الدنيا مطر برة، وهانا وعمر قاعدين في البيت.",
+          "ar": "السبت. الدنيا مطر برة، وعمر قاعد في بيت هانا بعد أول أسبوع ليه في البلد.",
           "seconds": 4
         },
         {
@@ -62,6 +62,11 @@
         "omar"
       ],
       "beats": [
+        {
+          "type": "text",
+          "ar": "هانا بتبتسم من غير سبب واضح، فحكت ليه ليه.",
+          "seconds": 3
+        },
         {
           "type": "line",
           "speaker": "hana",
@@ -104,6 +109,11 @@
             "obj.a1.weather"
           ],
           "evidence": "recognition"
+        },
+        {
+          "type": "text",
+          "ar": "وعمر بص للشباك: الجو وحش، ولسه فاكر أول يوم جه فيه.",
+          "seconds": 3
         },
         {
           "type": "line",
@@ -185,6 +195,11 @@
           "envVoice": "f"
         },
         {
+          "type": "text",
+          "ar": "هي مدّت له كوباية شاي، وبخارها طالع قدام عينه.",
+          "seconds": 3
+        },
+        {
           "type": "branch",
           "branchId": "v-w1u7.b1",
           "kicker": "اختار",
@@ -199,6 +214,11 @@
               "label": "The water is cold.",
               "goto": "s4b",
               "why": "ده كلام عن حاجة تانية، فهي مش هتفهم إن الشاي هو المشكلة."
+            },
+            {
+              "label": "Can I have some water, please?",
+              "goto": "s4c",
+              "why": "طلب مؤدب بيحل الموقف، بس ما بيقولش إن الشاي سخن."
             }
           ]
         }
@@ -261,6 +281,38 @@
       ]
     },
     {
+      "sceneId": "s4c",
+      "stage": 5,
+      "background": "home",
+      "alt": "هانا شايلة كوباية ميّة وعمر بيسيب كوباية الشاي",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "طلبت ميّة بدل الشاي — طلب مؤدب، بس هي ما عرفتش إن الشاي هو المشكلة.",
+          "seconds": 4
+        },
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "The tea is too hot.",
+          "ar": "الشاي سخن أوي.",
+          "mood": "think",
+          "gesture": "point",
+          "env": "00000000347601299975100167661139975310100000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "text",
+          "ar": "لاحظتها هي بنفسها. لو قلت الجملة، كنت هتوصل لنفس الحل أسرع.",
+          "seconds": 4
+        }
+      ]
+    },
+    {
       "sceneId": "s5",
       "stage": 6,
       "background": "home",
@@ -270,6 +322,11 @@
         "omar"
       ],
       "beats": [
+        {
+          "type": "text",
+          "ar": "وعلى الكنبة، تعب الأسبوع كله نزل عليه مرة واحدة.",
+          "seconds": 3
+        },
         {
           "type": "line",
           "speaker": "omar",
@@ -321,6 +378,11 @@
         "omar"
       ],
       "beats": [
+        {
+          "type": "text",
+          "ar": "وفي الشغل، زميل سأله: عامل إيه؟ — وقالها وهو ضاحك: I am happy today.",
+          "seconds": 4
+        },
         {
           "type": "checkpoint",
           "checkpointId": "v-w1u7.c4",
