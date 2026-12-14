@@ -55,18 +55,42 @@ runs.
   It bit this test (the new block ran from a cached `speech-practice.js` until the entry expired).
   Once the worker controls the page, `networkFirst` bypasses it. Not fixed; a module-wide stamp
   would need the import graph rewritten by a build step.
-- Per-unit environments: not started. The next run starts here, and the shape is already decided:
-  the stage owns five drawn backgrounds today (`classroom`, `shop`, `office`, `home`, `street`;
-  scene counts are home 240, office 167, street 113, shop 42, classroom 32) and `tools/check-videos.mjs`
-  pins that list, so `hospital`, `airport` and `restaurant` have to be added to `BACKGROUNDS` in
-  `src/screens/video.js` **and** to the checker's allowed list in the same commit. The per-unit place
-  belongs in one table in the shared stage keyed by `lesson.unitId` (falling back to the scene's own
-  `background`), with a per-unit accent colour so two units in the same template do not look like the
-  same room; the four looks in `LOOKS` (hana, omar, nadia, mona) stay untouched so the two leads read
-  across lessons. Nothing goes in a lesson file, and the size of the stage module and of a lesson
-  bundle is measured before and after.
+## Per-unit environments, first pass — integrating agent, 14 Dec 2026
 
----
+Decided with main: **B**, the place stays the one each scene declares (the Arabic narration names it,
+and 57 of 66 lessons move between places inside the lesson), and each unit gets its own identity on
+top of it in the shared stage. **A** applies only to the 9 lessons that never leave one place — and
+all 9 are `home`, so A is a no-op there and nothing was forced.
+
+### Done, and tested on the deployed build
+
+- `unitStage(unitId)` in `src/screens/video.js` (exported): a tone from a seven-tone set by the
+  unit's position in its week, plus two objects from what the week is about, keyed by week —
+  w5 a drip stand and a note sheet, w4 a price board and a bag, w7/w9 a phone and papers, w2 a menu
+  and a clock. Nothing in a lesson file changed, and the four `LOOKS` are untouched so the two leads
+  read across lessons.
+- The dressing is drawn behind the people: a 5% tone wash, a 9 px accent strip along the top, and
+  the two objects at the wall line (y 150, x 10 and 334).
+- `hospital`, `airport` and `restaurant` are drawn as templates too (ward bed, drip stand, curtain;
+  gate desk, departure board, window; two covers, menu board, hanging lamps) and the checker accepts
+  them.
+- Size: `src/screens/video.js` 40,597 → 48,864 bytes; the whole precached shell 2,752,776 →
+  2,761,043 (+8,267, +0.3%). No lesson bundle changed.
+- 390x844 on the deployed build (`v-w5u1`, office scene, w5): the wash reads as a tone and not as a
+  grey film at 5% (10% dulled every drawing and was reverted), the papers object is legible at the
+  right wall, nothing is cropped, the narration card sits inside the frame.
+
+### Not done, or limited
+
+- **The objects collide with the template's own plant on the left** (office, classroom, home): the
+  drip stand in the sick week is hidden behind it, which is exactly the object that should carry the
+  meaning. The fix is a per-template prop slot (8 slots, one per place) instead of one shared pair of
+  coordinates. Not done.
+- **The three new templates have not been seen yet.** No lesson declares them, so nothing renders
+  them; under B they only appear when a unit's arc puts a scene in one, which is a content decision
+  (w5 clinic scenes, w4 airport, restaurant scenes). Their screenshots are still owed.
+- The cloud browser's tab went "busy running the page's own JavaScript" twice while navigating the
+  player, so the second lesson's screenshot did not happen; budget for a new tab per lesson.
 
 ## Handover: where the speaking rollout starts — integrating agent, 14 Dec 2026
 
