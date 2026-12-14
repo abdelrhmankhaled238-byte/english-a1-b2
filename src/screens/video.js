@@ -781,10 +781,23 @@ function build(host, ctx, lesson, videoId) {
           prefs.branches = prefs.branches || {};
           prefs.branches[b.branchId] = opt.label;
           ctx.save();
-          (b.options || []).forEach((o) => { if (o.goto && o.goto !== opt.goto) skipScenes.add(o.goto); });
-          const target = beats.findIndex((x) => x.scene.sceneId === opt.goto);
+          /* Any number of options. Every consequence scene that belongs to an option this learner
+             did not pick is skipped, and the chosen one is cleared of any skip so it plays once.
+             The chosen scene is looked up after the branch, so a stray earlier scene with the same
+             id can never send him backwards. */
+          const branchAt = index;
+          (b.options || []).forEach((o) => {
+            if (!o.goto) return;
+            if (o.goto === opt.goto) skipScenes.delete(o.goto);
+            else skipScenes.add(o.goto);
+          });
+          let target = -1;
+          for (let i = branchAt + 1; i < beats.length; i += 1) {
+            if (beats[i].scene.sceneId === opt.goto) { target = i; break; }
+          }
           if (opt.why) toast(opt.why);
           if (target >= 0) { playing = true; show(target); }
+          else { playing = true; show(nextBeat(branchAt)); }
         }
       }));
     });

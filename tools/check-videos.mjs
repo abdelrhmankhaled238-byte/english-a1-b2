@@ -64,6 +64,22 @@ for(const file of fs.readdirSync('content/videos').filter(f=>f.endsWith('.json')
       }
     });
   });
+  /* Branches: any number of options, each one leading to its own consequence scene. The player
+     skips every consequence the learner did not choose, which only works if every goto resolves
+     to a real scene id and no option is left without one. */
+  const sceneIds = new Set((v.scenes||[]).map(s=>s.sceneId).filter(Boolean));
+  const gotoUsed = new Map();
+  (v.scenes||[]).forEach(sc=>(sc.beats||[]).forEach(b=>{
+    if(b.type!=='branch') return;
+    const opts = b.options||[];
+    if(opts.length < 2) probs.push(`${b.branchId||'branch'}: fewer than two options`);
+    opts.forEach((o,i)=>{
+      if(!o.goto) probs.push(`${b.branchId||'branch'} option ${i+1}: no goto`);
+      else if(!sceneIds.has(o.goto)) probs.push(`${b.branchId||'branch'} option ${i+1}: goto "${o.goto}" is not a scene in this lesson`);
+      else gotoUsed.set(o.goto, (gotoUsed.get(o.goto)||0)+1);
+      if(!o.why) probs.push(`${b.branchId||'branch'} option ${i+1}: no reason`);
+    });
+  }));
   const all=(v.scenes||[]).flatMap(s=>(s.beats||[]));
   const rec = all.filter(b=>b.type==='checkpoint'&&b.evidence==='recognition').length;
   const prod = all.filter(b=>b.type==='checkpoint'&&b.evidence==='production').length;
