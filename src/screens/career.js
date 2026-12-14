@@ -181,10 +181,10 @@ export function careerTrack(ctx, trackId) {
       el('p', { class: 'card-sub', text: [
         `دروس ${fmt.n(prog.unitsDone)}/${fmt.n(prog.units.length)}`,
         prog.scenes.length ? `مشاهد ${fmt.n(prog.scenesDone)}/${fmt.n(prog.scenes.length)}` : '',
-        track.exam ? `مقابلة تجريبية ${prog.exam && Number.isFinite(prog.exam.best) ? `${fmt.n(prog.exam.best)}٪` : 'لسه'}` : ''
+        track.exam ? `${shortOf(career, track.exam)} ${prog.exam && Number.isFinite(prog.exam.best) ? `${fmt.n(prog.exam.best)}٪` : 'لسه'}` : ''
       ].filter(Boolean).join(' · ') }),
       el('p', { class: 'card-sub', text: track.exam
-        ? 'الرقم ده عن شغل المسار نفسه: دروسك، مشاهدك، وآخر مقابلة تجريبية. مش تقييم من جهة توظيف.'
+        ? `الرقم ده عن شغل المسار نفسه: دروسك، مشاهدك، وآخر ${shortOf(career, track.exam)}. مش تقييم من جهة توظيف.`
         : 'الرقم ده عن الدروس اللي خلّصتها في الأساس المشترك. مش تقييم من جهة توظيف.' })
     ]));
 
@@ -256,11 +256,11 @@ export function careerTrack(ctx, trackId) {
     const best = prog.exam && Number.isFinite(prog.exam.best) ? prog.exam.best : null;
     if (exam) body.appendChild(el('div', { class: 'card stack' }, [
       el('div', { class: 'row-between' }, [
-        el('p', { class: 'card-title', text: 'المقابلة التجريبية' }),
+        el('p', { class: 'card-title', text: (exam && exam.title) || 'المقابلة التجريبية' }),
         el('span', { class: 'pill' + (best !== null && best >= (exam ? exam.passMark : 70) ? ' good' : ''), text: best !== null ? `${fmt.n(best)}٪` : `${fmt.n(exam ? exam.minutes : 25)} دقيقة` })
       ]),
       el('p', { class: 'card-sub', text: exam ? exam.intro : '' }),
-      el('button', { class: 'btn btn-primary btn-block', onclick: () => ctx.go(`#/career/exam/${track.id}`) }, [best !== null ? 'اعملها تاني' : 'ابدأ المقابلة'])
+      el('button', { class: 'btn btn-primary btn-block', onclick: () => ctx.go(`#/career/exam/${track.id}`) }, [best !== null ? 'اعملها تاني' : ((exam && exam.cta) || 'ابدأ المقابلة')])
     ]));
 
     body.appendChild(el('div', { class: 'card stack' }, [
@@ -551,6 +551,12 @@ export function careerExam(ctx, trackId, opts = {}) {
     draw();
   });
   return host;
+}
+
+/* what a track's final assessment is called, in one or two words: an interview, a ticket queue */
+function shortOf(career, examId) {
+  const exam = examById(career, examId);
+  return (exam && exam.short) || 'مقابلة تجريبية';
 }
 
 /* which of the six families a block belongs to, for the diagnostic's "what you do not have yet" */

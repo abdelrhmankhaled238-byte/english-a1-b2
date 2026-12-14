@@ -606,7 +606,8 @@
      ],
      "model": "In the best case the approval takes one day, and the refund then takes three working days. So the customer sees the money in about four working days."
     }
-   ]
+   ],
+   "short": "اختبار البداية"
   },
   {
    "id": "exam-service",
@@ -813,7 +814,10 @@
      ],
      "model": "Thank you for telling us, and we are sorry about the delivery. Please message us privately with your order number so we can put it right today."
     }
-   ]
+   ],
+   "title": "الطابور التجريبي",
+   "cta": "ابدأ الطابور",
+   "short": "طابور تجريبي"
   }
  ]
 }
