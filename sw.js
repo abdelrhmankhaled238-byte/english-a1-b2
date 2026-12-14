@@ -1,6 +1,6 @@
 /* Offline support. The shell and the whole course are precached on install; audio is cached
    the first time it is played, so a lesson he has heard keeps working with no network. */
-const VERSION = 'b4-202612141045';
+const VERSION = 'b5-202612141055';
 const SHELL = 'shell-' + VERSION;
 const AUDIO = 'audio-v1';
 const ASSETS = [
@@ -169,7 +169,8 @@ self.addEventListener('fetch', (event) => {
 /* Code goes to the network first, so a deploy lands on the next load; the cache is the
    offline fallback. Data files and images stay cache-first and refresh in the background. */
 function networkFirst(request) {
-  return fetch(request).then((response) => {
+  /* cache:'reload' so a deploy lands on the next load instead of waiting out the HTTP cache */
+  return fetch(request, { cache: 'reload' }).then((response) => {
     if (response && response.ok) caches.open(SHELL).then((cache) => cache.put(request, response.clone()));
     return response;
   }).catch(() => caches.match(request).then((hit) => hit || caches.match('index.html')));
