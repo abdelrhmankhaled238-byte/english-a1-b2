@@ -14,6 +14,7 @@ import { el, clear, toast, icon, fmt } from '../ui.js';
 import { classify } from './unit.js';
 import { todayNumber } from '../srs.js';
 import { clipFor, loadIndex } from '../audio.js';
+import { mountSpeaking } from '../speech-practice.js';
 import { VIDEOS, videoById } from '../videos.js';
 
 const SVGNS = 'http://www.w3.org/2000/svg';
@@ -309,6 +310,9 @@ function build(host, ctx, lesson, videoId) {
   /* The Arabic gloss is earned at B1 and B2: it appears after the first missed item, or on request.
      At A1 and A2 it is part of the lesson. */
   let arUnlocked = !(lesson.level === 'B1' || lesson.level === 'B2');
+  /* The speaking block owns a microphone while it is on screen; it is torn down the moment the
+     beat moves on, so nothing keeps recording in the background. */
+  let speakingBlock = null;
   const path = [];
   const answered = {};
   /* Scenes that are the road not taken: a branch has one consequence per option, and only the
@@ -343,7 +347,7 @@ function build(host, ctx, lesson, videoId) {
       el('p', { class: 'vid-level', text: `${lesson.level} · ${lesson.formatLabel || 'محادثة'}` }),
       el('p', { class: 'vid-title', text: lesson.title })
     ]),
-    el('button', { class: 'icon-btn', 'aria-label': 'اقفل الدرس', onclick: () => { stop(); ctx.go(`#/unit/${lesson.unitId}`); } }, [icon('close')])
+    el('button', { class: 'icon-btn', 'aria-label': 'اقفل الدرس', onclick: () => { stop(); if (speakingBlock) { speakingBlock.destroy(); speakingBlock = null; } ctx.go(`#/unit/${lesson.unitId}`); } }, [icon('close')])
   ]));
   host.appendChild(stageWrap);
   host.appendChild(captionBox);
@@ -463,6 +467,16 @@ function build(host, ctx, lesson, videoId) {
     const castIds = (beats[index] && beats[index].scene.cast) || [];
     stage.querySelectorAll('.vid-person').forEach((node, i) => {
       node.classList.toggle('is-speaking', !!id && castIds[i] === id);
+    });
+  }
+
+  /* The scene answers him: the person he is talking to nods once when a recording lands. */
+  function nodSpeaker(id) {
+    const castIds = (beats[index] && beats[index].scene.cast) || [];
+    stage.querySelectorAll('.vid-person').forEach((node, i) => {
+      if (!id || castIds[i] !== id) return;
+      node.classList.add('is-nod');
+      setTimeout(() => node.classList.remove('is-nod'), 1100);
     });
   }
 
@@ -604,6 +618,7 @@ function build(host, ctx, lesson, videoId) {
   /* --- checkpoints ------------------------------------------------------------------------ */
 
   function openCheckpoint(cp) {
+    if (speakingBlock) { speakingBlock.destroy(); speakingBlock = null; }
     clear(overlay);
     stageWrap.classList.add('is-checkpoint');
     overlay.classList.remove('is-hidden');
@@ -655,6 +670,7 @@ function build(host, ctx, lesson, videoId) {
     };
 
     const advance = () => {
+      if (speakingBlock) { speakingBlock.destroy(); speakingBlock = null; }
       overlay.classList.add('is-hidden');
       if (index < beats.length - 1) { playing = true; show(nextBeat(index)); } else finishLesson();
     };
@@ -674,6 +690,35 @@ function build(host, ctx, lesson, videoId) {
         locked = true;
         feedback.appendChild(el('p', { class: 'pill good', text: (cp.feedback && cp.feedback.correct) || 'صح.' }));
         record(true, false, null);
+        /* Speaking practice: say the line yourself, then hear it beside the model. Optional by
+           design, so a lesson without a mic, or a learner who skips it, still finishes the beat. */
+        if (cp.speak && cp.speak.model) {
+          const modelVoice = cp.speak.voice || 'f';
+          speakingBlock = mountSpeaking(card, {
+            model: cp.speak.model,
+            voice: modelVoice,
+            introSeen: !!prefs.speakingIntroSeen,
+            el, icon,
+            onIntroSeen: () => { prefs.speakingIntroSeen = true; ctx.save(); },
+            onPlayModel: () => {
+              const speaker = (cp.speak && cp.speak.speaker) || null;
+              highlightSpeaker(speaker);
+              speak(cp.speak.model, modelVoice, pref.speed, token).then(() => highlightSpeaker(null));
+            },
+            onSpoke: (ms) => {
+              const speaker = (cp.speak && cp.speak.speaker) || null;
+              nodSpeaker(speaker);
+              prefs.speaking = prefs.speaking || {};
+              const row = prefs.speaking[videoId] || { count: 0, lastMs: 0, at: 0 };
+              row.count += 1;
+              row.lastMs = ms;
+              row.at = Date.now();
+              prefs.speaking[videoId] = row;
+              ctx.save();
+              toast('سمعتك. اسمعها جانب الجملة الأصلية.');
+            }
+          });
+        }
         card.appendChild(el('button', { class: 'btn btn-primary btn-block', onclick: advance }, ['كمّل']));
         return;
       }
@@ -767,7 +812,11 @@ function build(host, ctx, lesson, videoId) {
     node.classList.add('is-blinking');
     setTimeout(() => node.classList.remove('is-blinking'), 140);
   }, 2600);
-  window.addEventListener('hashchange', () => { clearInterval(blinkTimer); stop(); }, { once: true });
+  window.addEventListener('hashchange', () => {
+    clearInterval(blinkTimer);
+    stop();
+    if (speakingBlock) { speakingBlock.destroy(); speakingBlock = null; }
+  }, { once: true });
 
   const resumeAt = Number(prefs.lastBeat) || 0;
   if (resumeAt > 0 && resumeAt < beats.length - 1) {

@@ -295,7 +295,12 @@
           "masteryTargets": [
             "obj.w1.be"
           ],
-          "evidence": "production"
+          "evidence": "production",
+          "speak": {
+            "model": "This is my friend Hana",
+            "voice": "f",
+            "speaker": "hana"
+          }
         },
         {
           "type": "checkpoint",
@@ -422,7 +427,12 @@
             "obj.w1.be"
           ],
           "evidence": "production",
-          "transfer": true
+          "transfer": true,
+          "speak": {
+            "model": "He is my friend",
+            "voice": "m",
+            "speaker": "omar"
+          }
         }
       ]
     }
