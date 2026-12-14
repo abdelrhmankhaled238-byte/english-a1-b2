@@ -365,3 +365,64 @@ bdi.num { white-space: nowrap; }
 .rep-line { font-size: var(--fs-small); color: var(--ink-2); line-height: 1.55; }
 .rep-en { direction: ltr; text-align: left; font-size: var(--fs-small); font-weight: 600; color: var(--ink); background: var(--surface-2); border-radius: var(--r-sm); padding: var(--s2) var(--s3); word-break: break-word; }
 .rep-was { color: var(--bad); font-weight: 600; }
+
+/* --- the plan: weeks, and the day that carries its unit --------------------------------------
+   The week is a card that folds its days away, the day is a row whose title is the unit he will
+   do that day, and the two ends of the row are the two things he can open: the unit, and the
+   day's own tasks. Everything here reuses the app's tokens; nothing new is invented. */
+.plan-hero { border-color: var(--accent); }
+.plan-hero-k { font-size: var(--fs-micro); font-weight: 700; color: var(--accent); }
+.pill.now { background: var(--accent); color: var(--accent-ink); }
+
+.plan-week { padding: 0; overflow: hidden; }
+.plan-week-head {
+  display: flex; align-items: flex-start; justify-content: space-between; gap: var(--s3);
+  width: 100%; padding: var(--s3) var(--s4) var(--s2); text-align: right;
+  background: none; border: 0;
+}
+.plan-week-head-static { cursor: default; }
+.plan-week-title { flex: 1; min-width: 0; display: grid; gap: 2px; }
+.plan-week-k { font-size: var(--fs-micro); font-weight: 700; color: var(--accent); }
+.plan-week-side { flex: 0 0 auto; display: flex; align-items: center; gap: var(--s2); padding-top: 2px; }
+.plan-chev { display: grid; place-items: center; color: var(--ink-3); transition: transform .18s ease; }
+.plan-week.is-open .plan-chev { transform: rotate(180deg); }
+.plan-week-meter { padding: 0 var(--s4) var(--s3); }
+
+.plan-days { padding: 0 var(--s4) var(--s2); }
+.plan-days.is-hidden { display: none; }
+.plan-lock { padding: 0 0 var(--s3); }
+.plan-day {
+  display: flex; align-items: stretch; gap: var(--s2);
+  border-top: 1px solid var(--line);
+}
+.plan-day-main {
+  flex: 1; min-width: 0; display: flex; align-items: center; gap: var(--s3);
+  padding: var(--s3) 0; text-align: right; background: none; border: 0;
+}
+.plan-day-n {
+  flex: 0 0 26px; height: 26px; border-radius: var(--r-sm);
+  display: grid; place-items: center; background: var(--surface-2);
+  color: var(--ink-2); font-size: var(--fs-micro); font-weight: 700;
+}
+.plan-day-body { flex: 1; min-width: 0; display: grid; gap: 3px; }
+.plan-day-body b { font-size: var(--fs-body); font-weight: 600; line-height: 1.35; }
+.plan-day-meta { display: flex; align-items: center; gap: var(--s2); flex-wrap: wrap; }
+.plan-day-meta small { color: var(--ink-2); font-size: var(--fs-micro); }
+.plan-day-tasks {
+  flex: 0 0 46px; align-self: center; min-height: 46px; padding: 2px;
+  display: grid; place-items: center; gap: 1px; line-height: 1.15;
+  border: 1px solid var(--line); border-radius: var(--r-md);
+  background: var(--surface); color: var(--ink-2);
+  font-size: 10.5px; font-weight: 700;
+}
+.plan-day-tasks b { font-size: var(--fs-micro); color: var(--ink); }
+/* the day he is on is a band, not a badge: it has to be findable with the thumb while scrolling */
+.plan-day.is-today {
+  background: var(--accent-wash); border-radius: var(--r-md);
+  margin-inline: calc(var(--s2) * -1); padding-inline: var(--s2); border-top-color: transparent;
+}
+.plan-day.is-today .plan-day-n { background: var(--accent); color: var(--accent-ink); }
+.plan-day.is-done .plan-day-body b { color: var(--ink-2); }
+.plan-day.is-locked { opacity: .62; }
+.plan-extra { border-top: 1px solid var(--line); }
+.plan-extra:last-child { border-bottom: 0; }

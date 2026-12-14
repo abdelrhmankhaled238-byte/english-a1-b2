@@ -857,6 +857,11 @@ export function unitScreen(ctx, params) {
     state.days[key] = (Number(state.days[key]) || 0) + 4;
     logDay(state, { n: 1, x: 4, t: (unit && unit.estimatedMinutes) || 14 });
     state.unitRuns[unitId] = runRow();
+    /* The plan's day rows read this to say «خلصت»: a unit is done when he closes it here at the
+       review screen, not when he has opened it. Only a new key is written, so nothing he already
+       has on the device changes shape. */
+    state.unitDone = state.unitDone || {};
+    state.unitDone[unitId] = { at: Date.now(), ok, total: answered.length };
     ctx.save();
     clear(host);
     host.appendChild(el('div', { class: 'card stack', style: 'text-align:center' }, [
