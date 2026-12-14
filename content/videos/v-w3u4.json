@@ -1,0 +1,362 @@
+{
+  "videoId": "v-w3u4",
+  "unitId": "w3u4",
+  "level": "A1",
+  "title": "البيت والمدينة: فين ألاقي اللي محتاجه",
+  "format": "conversation",
+  "formatLabel": "محادثة في المحطة",
+  "captions": "both",
+  "contentVersion": 1,
+  "estimatedSeconds": 90,
+  "objectives": [
+    "obj.w3.g1",
+    "obj.w3.g2",
+    "obj.w3.words4"
+  ],
+  "canDo": "تسأل تشتري حاجة منين، وتطلب من حد يوريك المكان على الخريطة",
+  "reviewStatus": "needs-human-review",
+  "cast": [
+    {
+      "id": "hana",
+      "name": "Hana",
+      "side": "left",
+      "voice": "f"
+    },
+    {
+      "id": "omar",
+      "name": "Omar",
+      "side": "right",
+      "voice": "m"
+    }
+  ],
+  "scenes": [
+    {
+      "sceneId": "s1",
+      "stage": 1,
+      "background": "street",
+      "alt": "محطة قطار وخريطة على الحيطة",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "عمر في محطة مش يعرفها، وعايز يشتري عيش ويلاقي المحطة.",
+          "seconds": 4
+        },
+        {
+          "type": "text",
+          "ar": "بعد الدرس ده هتسأل: Where can I buy bread? وتطلب: Can you show me?",
+          "seconds": 5
+        }
+      ]
+    },
+    {
+      "sceneId": "s2",
+      "stage": 3,
+      "background": "street",
+      "alt": "عمر بيسأل هانا وهي بتشاور",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "Where can I buy bread?",
+          "ar": "أقدر أشتري عيش منين؟",
+          "blind": true,
+          "mood": "think",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "49986117688751089885216876521",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "You can buy it at the bakery.",
+          "ar": "تقدر تشتريه من الفرن.",
+          "mood": "smile",
+          "gesture": "point",
+          "listenGesture": "smile",
+          "env": "00000049902895999763611425662145443310000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s3",
+      "stage": 4,
+      "background": "street",
+      "alt": "فرن صغير جانب المحطة",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w3u4.c1",
+          "kicker": "وقفة",
+          "prompt": "اسأل إذا كنت تقدر تشتري عيش منين.",
+          "correctAnswers": [
+            "Where can I buy bread"
+          ],
+          "acceptedVariants": [
+            "where can i buy bread",
+            "Where can I buy bread?",
+            "Where can I buy bread"
+          ],
+          "hints": [
+            "السؤال: Where + can I + الفعل."
+          ],
+          "errorCategories": [
+            "question-form",
+            "word-order"
+          ],
+          "feedback": {
+            "correct": "صح: Where can I buy bread? — سؤال عن المكان بالقدرة.",
+            "wrongCategory": {
+              "question-form": "السؤال بـ Where can I، مش I can buy.",
+              "word-order": "الترتيب: Where + can + I + buy."
+            },
+            "rule": "Where can I + الفعل؟"
+          },
+          "masteryTargets": [
+            "obj.w3.g2"
+          ],
+          "evidence": "production"
+        }
+      ]
+    },
+    {
+      "sceneId": "s4",
+      "stage": 5,
+      "background": "street",
+      "alt": "خريطة كبيرة على حيطة المحطة",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "I can't find the station.",
+          "ar": "أنا مش لاقي المحطة.",
+          "mood": "think",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "6613885117997553109975222221",
+          "envVoice": "m"
+        },
+        {
+          "type": "branch",
+          "branchId": "v-w3u4.b1",
+          "kicker": "اختار",
+          "prompt": "مش لاقي المحطة، وفيه خريطة على الحيطة وحد واقف جانبها. تقول إيه؟",
+          "options": [
+            {
+              "label": "I can't find the station.",
+              "goto": "s4a",
+              "why": "ده وصف مشكلة، مش طلب — اللي جانبك ممكن يقول آه ومش بيعمل حاجة."
+            },
+            {
+              "label": "Can you show me on the map?",
+              "goto": "s4b",
+              "why": "طلب واضح، فبيحرّك اللي جانبك ويوريك المكان على الخريطة."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "s4a",
+      "stage": 5,
+      "background": "street",
+      "alt": "هانا بتبصله ومستنية حاجة تانية",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "وصفت المشكلة بس: هي سمعت، بس مش عارفة إنت عايز منها إيه.",
+          "seconds": 4
+        },
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "Can you show me on the map?",
+          "ar": "تقدر توريني على الخريطة؟",
+          "mood": "think",
+          "gesture": "point",
+          "listenGesture": "think",
+          "env": "000001278999622466899976554455556201000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s4b",
+      "stage": 5,
+      "background": "street",
+      "alt": "هانا بتحط صباعها على الخريطة",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "طلبت طلب واضح: هي راحت للخريطة وورّتك على طول.",
+          "seconds": 4
+        },
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "Can you show me on the map?",
+          "ar": "تقدر توريني على الخريطة؟",
+          "mood": "smile",
+          "gesture": "point",
+          "listenGesture": "smile",
+          "env": "000001278999622466899976554455556201000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s5",
+      "stage": 6,
+      "background": "street",
+      "alt": "محطة قطار جانبها فرن",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "The bakery is near the station.",
+          "ar": "الفرن قريب من المحطة.",
+          "mood": "smile",
+          "gesture": "point",
+          "listenGesture": "smile",
+          "env": "0000013954999015787741576625300478845566641000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w3u4.c2",
+          "kicker": "وقفة",
+          "prompt": "قول إن الفرن قريب من المحطة.",
+          "correctAnswers": [
+            "The bakery is near the station"
+          ],
+          "acceptedVariants": [
+            "the bakery is near the station",
+            "The bakery is near the station.",
+            "The bakery is next to the station"
+          ],
+          "hints": [
+            "near = قريب من، وبعدها المكان من غير to."
+          ],
+          "errorCategories": [
+            "preposition"
+          ],
+          "feedback": {
+            "correct": "صح: The bakery is near the station.",
+            "wrongCategory": {
+              "preposition": "near من غير to: near the station."
+            },
+            "rule": "near + المكان."
+          },
+          "masteryTargets": [
+            "obj.w3.words4"
+          ],
+          "evidence": "production"
+        }
+      ]
+    },
+    {
+      "sceneId": "s6",
+      "stage": 7,
+      "background": "home",
+      "alt": "حيطة عليها خريطة صغيرة",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w3u4.c3",
+          "kicker": "توقّع",
+          "prompt": "إيه الجملة اللي بتطلب من حد يعمل حاجة؟",
+          "options": [
+            "Can you show me on the map?",
+            "I can't find the station.",
+            "The bakery is near the station."
+          ],
+          "correctAnswers": [
+            "Can you show me on the map?"
+          ],
+          "hints": [
+            "دور على Can you."
+          ],
+          "errorCategories": [
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: Can you show me on the map? — دي طلب.",
+            "wrongCategory": {
+              "meaning": "التانية وصف مشكلة، والتالتة بتقول مكان."
+            },
+            "rule": "Can you + الفعل؟ = طلب مؤدب."
+          },
+          "masteryTargets": [
+            "obj.w3.g1"
+          ],
+          "evidence": "recognition"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w3u4.c4",
+          "kicker": "موقف جديد",
+          "prompt": "صاحبك عايز يشتري دوا ومش عارف منين. اسأل عن المكان بأدب.",
+          "correctAnswers": [
+            "Where can I buy bread"
+          ],
+          "acceptedVariants": [
+            "where can i buy bread",
+            "Where can I buy bread?",
+            "Where can I buy it"
+          ],
+          "hints": [
+            "نفس سؤال المكان، بس إنت اللي بتسأل."
+          ],
+          "errorCategories": [
+            "question-form"
+          ],
+          "feedback": {
+            "correct": "صح: Where can I buy…? — نفس المهارة في موقف جديد.",
+            "wrongCategory": {
+              "question-form": "السؤال بـ Where can I."
+            },
+            "rule": "Where can I + الفعل + الحاجة؟"
+          },
+          "masteryTargets": [
+            "obj.w3.g2"
+          ],
+          "evidence": "production",
+          "transfer": true
+        }
+      ]
+    }
+  ]
+}
