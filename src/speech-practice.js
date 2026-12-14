@@ -169,6 +169,7 @@ export function mountSpeaking(host, opts) {
   renderRow();
 
   return {
+    node: wrap,
     destroy() {
       destroyed = true;
       if (timerId) clearTimeout(timerId);

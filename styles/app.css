@@ -326,3 +326,4 @@ bdi.num { white-space: nowrap; }
 .speak-compare { display: flex; flex-direction: column; gap: var(--s2); }
 .vid-person.is-nod { animation: vid-nod .9s ease; }
 @keyframes vid-nod { 0%, 100% { transform: translateY(0); } 30% { transform: translateY(4px); } 60% { transform: translateY(-2px); } }
+.vid-cp-answer { display: flex; flex-direction: column; gap: var(--s2); }

@@ -637,6 +637,7 @@ function build(host, ctx, lesson, videoId) {
     }
 
     const feedback = el('div', { class: 'vid-cp-feedback' });
+    let answerRow = null;
     let attempts = 0;
     let locked = false;
 
@@ -692,6 +693,9 @@ function build(host, ctx, lesson, videoId) {
         record(true, false, null);
         /* Speaking practice: say the line yourself, then hear it beside the model. Optional by
            design, so a lesson without a mic, or a learner who skips it, still finishes the beat. */
+        /* Once the answer is in, the input has done its job: retiring it leaves room for the
+           speaking block inside the same card instead of pushing it below the fold. */
+        if (answerRow) { answerRow.remove(); answerRow = null; }
         if (cp.speak && cp.speak.model) {
           const modelVoice = cp.speak.voice || 'f';
           speakingBlock = mountSpeaking(card, {
@@ -718,6 +722,9 @@ function build(host, ctx, lesson, videoId) {
               toast('سمعتك. اسمعها جانب الجملة الأصلية.');
             }
           });
+          if (speakingBlock.node && speakingBlock.node.scrollIntoView) {
+            speakingBlock.node.scrollIntoView({ block: 'nearest' });
+          }
         }
         card.appendChild(el('button', { class: 'btn btn-primary btn-block', onclick: advance }, ['كمّل']));
         return;
@@ -748,8 +755,8 @@ function build(host, ctx, lesson, videoId) {
     } else {
       const input = el('input', { class: 'vid-cp-input', dir: 'ltr', type: 'text', autocomplete: 'off', autocapitalize: 'off', spellcheck: 'false', placeholder: 'اكتب بالإنجليزي…' });
       input.addEventListener('keydown', (e) => { if (e.key === 'Enter') grade(input.value); });
-      card.appendChild(input);
-      card.appendChild(el('button', { class: 'btn btn-primary btn-block', onclick: () => grade(input.value) }, ['تأكيد']));
+      answerRow = el('div', { class: 'vid-cp-answer' }, [input, el('button', { class: 'btn btn-primary btn-block', onclick: () => grade(input.value) }, ['تأكيد'])]);
+      card.appendChild(answerRow);
     }
     card.appendChild(feedback);
     overlay.appendChild(card);
