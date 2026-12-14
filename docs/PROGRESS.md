@@ -105,6 +105,11 @@ Deployed at https://abdelrhmankhaled238-byte.github.io/english-a1-b2/ (commits `
   skipped, the chosen one plays once, and the goto is looked up only after the branch index, so a
   three- or four-way branch is content, not code. `tools/check-videos.mjs` now fails on a branch goto
   that is not a scene, and on a branch with fewer than two options or an option without a `why`.
+- **Play test on the deployed build at 390x844** (`v-w1u2`, `v-w7u2`, `v-w10u1`): each opens on its
+  callback line (w1u2 «عمر داخل بيت هانا أول مرة…», w7u2 «عرض النور مشي امبارح…», w10u1 the promotion
+  offer), each shows a three-option branch with its `why`, and choosing the third option plays only its
+  own consequence scene: the counter lands on that scene's first beat (w1u2 16/26, w7u2 16/28, w10u1
+  14/27) and the other two consequences' narration never appears. The branch card fits at 356/356.
 - **Weeks 7, 8, 9 and 10-12 landed** from the B1/B2 agent's tarballs: 24 lesson files and 232 clips,
   audio index rebuilt from the files on disk (1371 clips per voice), envelopes, stamps, precache and
   checker (exit 0) rebuilt after each batch.
