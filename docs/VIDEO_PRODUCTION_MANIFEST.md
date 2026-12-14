@@ -182,3 +182,31 @@ silently switching to the device voice, which is how an earlier screenshot showe
 that has a recording. It now retries once and then shows «اضغط على الجملة عشان تسمعها»; a tap plays the
 recording. On a phone the first tap on «شغّل» is a real gesture, so the clean path is expected there — but it
 has not been observed on a device, only inferred from the policy. **Verify on his phone next run.**
+
+## Measured spoken length (from the shipped envelopes)
+
+`tools/check-videos.mjs` measures spoken length from each lesson's envelope strings (40 ms per digit)
+instead of trusting a hand-written estimate, and fails a lesson whose `estimatedSeconds` is smaller
+than its measured speech. The table below is the checker's own output, so it cannot drift from the
+audio that ships.
+
+| lesson | level | lines | spoken | file |
+| --- | --- | --- | --- | --- |
+| v-w10u1 | B2 | 12 | 27.9s | 13669B |
+| v-w1u1 | A1 | 7 | 10.1s | 11733B |
+| v-w1u4 | A1 | 11 | 14.5s | 13011B |
+| v-w1u5 | A1 | 7 | 10.8s | 10965B |
+| v-w1u6 | A1 | 6 | 9.6s | 10615B |
+| v-w1u7 | A1 | 6 | 8.4s | 10351B |
+| v-w2u1 | A1 | 7 | 13.1s | 11112B |
+| v-w2u2 | A1 | 7 | 14.2s | 11019B |
+| v-w2u3 | A1 | 6 | 10.1s | 10552B |
+| v-w2u4 | A1 | 7 | 13.8s | 11229B |
+| v-w4u1 | A2 | 12 | 21.7s | 13583B |
+| v-w4u2 | A2 | 12 | 21.4s | 14819B |
+| v-w4u3 | A2 | 12 | 18.6s | 14230B |
+| v-w4u4 | A2 | 12 | 19.9s | 13914B |
+| v-w4u5 | A2 | 12 | 19.3s | 14358B |
+| v-w4u6 | A2 | 12 | 20.8s | 14222B |
+| v-w4u7 | A2 | 12 | 21.3s | 14144B |
+| v-w7u1 | B1 | 11 | 20.4s | 12459B |
