@@ -257,3 +257,45 @@ bdi.num { white-space: nowrap; }
 .reading-text { text-align: left; }
 .word-ex { text-align: left; }
 .unit-para + .unit-para { margin-top: var(--s3); }
+
+/* --- video lesson player -------------------------------------------------------------------
+   One frame, one caption line, one thumb on the controls. The stage keeps a 3:2 ratio so the
+   scene never pushes the caption off a 390x844 screen. */
+.vid-host { gap: var(--s3); }
+.vid-head { align-items: flex-start; }
+.vid-level { font-size: var(--fs-micro); color: var(--accent); font-weight: 600; letter-spacing: .02em; }
+.vid-title { font-size: var(--fs-h); font-weight: 700; color: var(--ink); }
+.vid-frame { position: relative; border-radius: var(--r-lg); overflow: hidden; background: var(--surface-2); box-shadow: var(--shadow-1); aspect-ratio: 3 / 2; }
+.vid-stage, .vid-svg { display: block; width: 100%; height: 100%; }
+.vid-stage { background: #eef1f2; }
+.vid-person { transition: transform .18s ease; }
+.vid-person.is-speaking { transform-box: fill-box; }
+.vid-mouth { transform-box: fill-box; transform-origin: center; }
+.vid-person.is-speaking .vid-mouth { animation: vidTalk .3s steps(2, end) infinite; }
+@keyframes vidTalk { 0%, 100% { transform: scaleY(1); } 50% { transform: scaleY(.35); } }
+.vid-overlay { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; padding: var(--s3); background: rgba(20, 18, 15, .55); backdrop-filter: blur(2px); }
+.vid-text-beat { background: var(--surface); border-radius: var(--r-md); padding: var(--s4); text-align: center; box-shadow: var(--shadow-2); }
+.vid-beat-ar { font-size: var(--fs-body); color: var(--ink); line-height: var(--lh-body); }
+.vid-beat-en { font-size: var(--fs-small); color: var(--ink-2); margin-top: var(--s2); }
+.vid-captions { min-height: 62px; padding: var(--s2) var(--s3); background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-md); }
+.vid-cap-en { font-size: var(--fs-body); color: var(--ink); line-height: 1.45; }
+.vid-cap-ar { font-size: var(--fs-small); color: var(--ink-2); margin-top: 2px; }
+.vid-voice-tag { display: inline-block; font-size: var(--fs-micro); color: var(--warn); border: 1px solid var(--warn); border-radius: var(--r-pill); padding: 1px var(--s2); margin-bottom: 2px; }
+.vid-progress { height: 4px; background: var(--surface-2); border-radius: var(--r-pill); position: relative; }
+.vid-progress-bar { height: 100%; background: var(--accent); border-radius: var(--r-pill); width: 0; transition: width .25s ease; }
+.vid-count { position: absolute; inset-inline-end: 0; top: -18px; font-size: var(--fs-micro); color: var(--ink-3); }
+.vid-controls { display: flex; align-items: center; gap: var(--s2); }
+.vid-play { flex: 1; min-height: var(--tap); }
+.vid-step { flex: 0 0 auto; font-size: var(--fs-small); padding-inline: var(--s3); }
+.vid-toggles { gap: var(--s2); flex-wrap: wrap; }
+.vid-toggle { font-size: var(--fs-small); }
+.vid-foot { font-size: var(--fs-micro); color: var(--ink-3); }
+.vid-cp { background: var(--surface); border-radius: var(--r-lg); padding: var(--s4); width: 100%; max-width: 340px; box-shadow: var(--shadow-2); display: flex; flex-direction: column; gap: var(--s3); max-height: 100%; overflow-y: auto; }
+.vid-cp-kicker { font-size: var(--fs-micro); color: var(--accent); font-weight: 600; }
+.vid-cp-prompt { font-size: var(--fs-body); color: var(--ink); line-height: var(--lh-body); }
+.vid-cp-audio { align-self: flex-start; }
+.vid-cp-input { min-height: var(--tap); border: 1px solid var(--line); border-radius: var(--r-sm); padding: 0 var(--s3); font-size: var(--fs-body); background: var(--bg); color: var(--ink); width: 100%; }
+.vid-cp-feedback { display: flex; flex-direction: column; gap: var(--s2); }
+.vid-cp-feedback:empty { display: none; }
+.vid-invite { border: 1px solid var(--accent); background: var(--accent-wash); }
+.vid-slow-note { position: absolute; bottom: var(--s3); inset-inline: var(--s3); background: var(--surface); border-radius: var(--r-pill); padding: var(--s2) var(--s3); font-size: var(--fs-small); color: var(--ink-2); text-align: center; box-shadow: var(--shadow-1); }

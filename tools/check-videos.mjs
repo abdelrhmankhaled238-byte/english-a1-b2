@@ -1,0 +1,65 @@
+/* Automated checks for the video lessons: schema, clip coverage, answer keys, variants, size,
+   stage coverage, English error sweep, and objectives that actually exist in the unit.
+   Run from the repo root: node tools/check-videos.mjs   (exit 1 = fix before shipping) */
+import fs from 'fs';
+const idx = JSON.parse(fs.readFileSync('content/audio-index.json','utf8'));
+const F = new Set(idx.files.f), M = new Set(idx.files.m);
+function norm(t){return String(t||'').toLowerCase().replace(/[\u2018\u2019]/g,"'").replace(/[^a-z' ]/g,' ').replace(/\s+/g,' ').trim();}
+function fnv(t){let h=0x811c9dc5;const b=new TextEncoder().encode(t);for(let i=0;i<b.length;i++){h^=b[i];h=Math.imul(h,0x01000193)>>>0;}return ('0000000'+h.toString(16)).slice(-8);}
+const BAD_EN=[/I am agree/i,/\binformations\b/i,/\badvices\b/i,/he don't/i,/more better/i,/didn't went/i,/\bpeoples\b/i,/explain me/i,/discuss about/i,/depends of/i,/married with/i,/in the same time/i,/I am boring/i,/since \d+ years/i,/\bchildrens\b/i,/I have went/i];
+const units = Object.fromEntries(fs.readdirSync('content/units').map(f=>[f.replace('.json',''),JSON.parse(fs.readFileSync('content/units/'+f,'utf8'))]));
+let fail=0;
+for(const file of fs.readdirSync('content/videos').filter(f=>f.endsWith('.json'))){
+  const v=JSON.parse(fs.readFileSync('content/videos/'+file,'utf8'));
+  const probs=[]; let lines=0, clip=0, cps=0, texts=0; const scenes=v.scenes.length;
+  const unit=units[v.unitId];
+  if(!unit) probs.push('unit not found '+v.unitId);
+  else {
+    const unitObj=new Set(unit.learningObjectives.map(o=>o.id));
+    (v.objectives||[]).forEach(o=>{ if(!unitObj.has(o)) probs.push('objective not in unit: '+o); });
+  }
+  const stages=new Set();
+  v.scenes.forEach((s)=>{
+    stages.add(s.stage);
+    if(!['classroom','shop','office','home','street'].includes(s.background)) probs.push(`scene ${s.sceneId}: unknown background ${s.background}`);
+    if(!s.alt) probs.push(`scene ${s.sceneId}: no alt text`);
+    (s.cast||[]).forEach(c=>{ if(!(v.cast||[]).some(x=>x.id===c)) probs.push(`scene ${s.sceneId}: cast ${c} not declared`); });
+    (s.beats||[]).forEach((b,j)=>{
+      const at=`${s.sceneId}.${j}`;
+      if(b.type==='line'){
+        lines++;
+        const ok=F.has(fnv(norm(b.en))) && M.has(fnv(norm(b.en)));
+        if(ok) clip++; else probs.push(`${at}: line has NO clip -> ${b.en}`);
+        if(!b.ar) probs.push(`${at}: line without Arabic gloss`);
+        if(!(s.cast||[]).includes(b.speaker)) probs.push(`${at}: speaker ${b.speaker} not on stage`);
+        const max = v.level==='A1'?9:v.level==='A2'?12:v.level==='B1'?16:22;
+        if(String(b.en).split(' ').length > max) probs.push(`${at}: line too long for ${v.level}: ${b.en}`);
+        BAD_EN.forEach(re=>{ if(re.test(b.en)) probs.push(`${at}: error pattern in "${b.en}"`); });
+      }
+      if(b.type==='text'){ texts++; if(!b.ar) probs.push(`${at}: text beat without Arabic`); if(String(b.ar).length>120) probs.push(`${at}: text beat too long (${b.ar.length})`); }
+      if(b.type==='checkpoint'){
+        cps++;
+        if(!b.checkpointId) probs.push(`${at}: checkpoint without id`);
+        if(!b.correctAnswers||!b.correctAnswers.length) probs.push(`${at}: no correct answer`);
+        if(!b.masteryTargets||!b.masteryTargets.length) probs.push(`${at}: no mastery target`);
+        if(!['production','recognition'].includes(b.evidence)) probs.push(`${at}: bad evidence`);
+        if(!b.feedback||!b.feedback.correct) probs.push(`${at}: no correct feedback`);
+        if(!b.hints||!b.hints.length) probs.push(`${at}: no hint`);
+        if(b.audioPrompt && !F.has(fnv(norm(b.audioPrompt)))) probs.push(`${at}: audioPrompt has no clip`);
+        if(Array.isArray(b.options)&&b.options.length){ if(!b.options.includes(b.correctAnswers[0])) probs.push(`${at}: correct answer not among options`); }
+        else { if(!b.acceptedVariants||!b.acceptedVariants.length) probs.push(`${at}: typed item without accepted variants`); }
+      }
+    });
+  });
+  const all=(v.scenes||[]).flatMap(s=>(s.beats||[]));
+  const rec = all.filter(b=>b.type==='checkpoint'&&b.evidence==='recognition').length;
+  const prod = all.filter(b=>b.type==='checkpoint'&&b.evidence==='production').length;
+  if(rec>1) probs.push(`too many recognition checkpoints: ${rec}`);
+  if(prod<1) probs.push('no production checkpoint');
+  const size = fs.statSync('content/videos/'+file).size;
+  if(size > 24576) probs.push(`file too big: ${size} bytes`);
+  [1,3,4,5,6,7].forEach(n=>{ if(!stages.has(n)) probs.push('missing stage '+n); });
+  console.log(`${v.videoId} ${v.level} scenes=${scenes} lines=${lines} clips=${clip}/${lines} text=${texts} cps=${cps} (prod ${prod}, rec ${rec}) size=${size}B est=${v.estimatedSeconds}s`);
+  if(probs.length){ fail++; probs.forEach(p=>console.log('   ! '+p)); } else console.log('   ok');
+}
+process.exit(fail?1:0);

@@ -10,6 +10,7 @@ import { el, clear, toast, fmt, icon } from '../ui.js';
 import { grade, newRecord, todayNumber } from '../srs.js';
 import { recordAnswer, logDay } from '../stats.js';
 import * as audio from '../audio.js';
+import { videoForUnit } from '../videos.js';
 
 const STAGES = {
   retrieval: { no: 1, label: 'استرجاع' },
@@ -229,6 +230,14 @@ export function unitScreen(ctx, params) {
   /* stage 2: the situation */
   function drawDialogue(step) {
     body.appendChild(el('p', { class: 'card-sub', text: step.stage.scene || 'الموقف' }));
+    const vid = videoForUnit(unitId);
+    if (vid) {
+      body.appendChild(el('div', { class: 'card stack vid-invite' }, [
+        el('p', { class: 'card-title', text: 'الموقف ده كفيديو' }),
+        el('p', { class: 'card-sub', text: 'نفس الموقف بصوت مسجّل وترجمة، وفي نصه أسئلة بتوقف الفيديو. مش بديل عن الوحدة — جزء منها.' }),
+        el('button', { class: 'btn btn-primary btn-block', onclick: () => ctx.go(`#/video/${vid.id}`) }, ['شاهد الدرس'])
+      ]));
+    }
     const card = el('div', { class: 'card stack unit-dialogue' });
     (step.stage.lines || []).forEach((line) => {
       card.appendChild(el('div', { class: 'unit-line' }, [

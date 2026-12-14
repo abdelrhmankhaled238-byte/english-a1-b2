@@ -18,6 +18,8 @@ Every judgement is marked as a judgement.
 | Stage types in use | retrieval 52 · situation 63 · input 63 · noticing 66 · guided 66 · retrieval2 66 · discuss 65 · independent 66 · mastery 66 · reading 3 | `stages[].stage` |
 | Dialogue / input lines authored | 359 | `stages[].lines[]` |
 | Of those, lines that have a **shipped neural clip** | 44 (12.3%) | FNV-1a of the normalised text matched against `content/audio-index.json` |
+| Input-stage items (the units' own example sentences) | 360, of which **349 (96.9%) have a shipped clip** | same check over `stages[].items[]` |
+| Distinct English texts across all units | 694, of which 369 (53.2%) have a clip | same check |
 | Activities | 845 — `type_word` 429, `transform` 132, `build` 122, `pick` 121, `type_sentence` 40, `listen_pick` 1 | `stages[].activities[].activityType` |
 | Audio shipped | 982 clips × 2 voices (`f`, `m`), 11.7 MB total, offline | `assets/a/{f,m}` |
 | Unit engine | `src/screens/unit.js`, 941 lines, 10 stages, mastery check, error categories, accepted variants | source |
@@ -30,11 +32,14 @@ audit of 12 December said the same thing from the other direction (H1: no dialog
 second speaker). A video lesson is the one format that can put two voices in a situation with a visual
 context and ask what was said, so this is the strongest reason to build one.
 
-**Fact 2 — the recorded audio does not cover the authored dialogue.** Only 12.3% of the 359 dialogue and
-input lines have a shipped clip; the rest fall back to the device voice. That is the single biggest quality
-gap in the current units, and it is a content/asset problem, not a code problem. A video lesson built from
-the unit's own **example sentences** (480 of them, all with clips in both voices) plays entirely in the
-recorded voice, offline. That is the design constraint the pilots are built around.
+**Fact 2 — the recorded audio covers the example sentences but not the authored dialogue.** The units'
+own input items (their example sentences) have a shipped clip in 96.9% of cases; the authored situation
+dialogues have one in 12.3%. So the app can already say its vocabulary sentences in a recorded voice and
+falls back to the device voice exactly where a conversation starts. That is a content/asset gap, not a code
+gap, and it decides how a video lesson is built: **the dialogue is assembled from the unit's own recorded
+sentences**, in both voices, so the whole exchange plays in the recorded voice, offline, with no new asset.
+Where an exchange needs a line that has no clip, the line is either cut or shown as a silent Arabic
+narrator beat, so a character never switches voice mid-conversation.
 
 ---
 

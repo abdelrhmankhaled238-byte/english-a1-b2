@@ -1,0 +1,171 @@
+{
+  "videoId": "v-w10u1",
+  "contentVersion": 1,
+  "reviewStatus": "needs-human-review",
+  "unitId": "w10u1",
+  "level": "B2",
+  "format": "conversation",
+  "formatLabel": "مناقشة قرار",
+  "title": "قرار مهني: آخد المخاطرة ولا لأ؟",
+  "canDo": "تدّي رأي مدعوم بسبب، وتتكلم عن قرار فات بالشرط الثالث وwish",
+  "objectives": ["obj.b2.opinion", "obj.b2.third-conditional", "obj.b2.wish-past"],
+  "estimatedSeconds": 210,
+  "captions": "off",
+  "cast": [
+    { "id": "nadia", "name": "Nadia", "side": "left", "voice": "f" },
+    { "id": "omar", "name": "Omar", "side": "right", "voice": "m" }
+  ],
+  "scenes": [
+    {
+      "sceneId": "s1",
+      "stage": 1,
+      "background": "office",
+      "alt": "مكتب، نادية وعمر بيتكلموا في قرار شغل",
+      "cast": ["nadia", "omar"],
+      "beats": [
+        { "type": "text", "ar": "عمر جاله عرض شغل أحسن، بس بيخاف يسيبه الحالي. نادية شايفة القرار من ناحية تانية.", "seconds": 6 },
+        { "type": "text", "ar": "بعد الدرس هتقدر تدّي رأي مدعوم بسبب، وتتكلم عن قرار فات بالشرط الثالث وwish.", "seconds": 6 }
+      ]
+    },
+    {
+      "sceneId": "s2",
+      "stage": 3,
+      "background": "office",
+      "alt": "عمر بيشرح العرض ونادية بتعترض",
+      "cast": ["nadia", "omar"],
+      "beats": [
+        { "type": "line", "speaker": "omar", "en": "My employer offered me a promotion.", "ar": "صاحب الشغل عرض عليّ ترقية." },
+        { "type": "line", "speaker": "nadia", "en": "My workload has doubled this month.", "ar": "شغلي اتضاعف الشهر ده." },
+        { "type": "line", "speaker": "omar", "en": "The main disadvantage is the long hours.", "ar": "أكبر عيب هو ساعات العمل الطويلة." },
+        { "type": "line", "speaker": "nadia", "en": "On the other hand, the salary is low.", "ar": "من ناحية تانية، المرتب قليل." },
+        { "type": "line", "speaker": "omar", "en": "In my opinion, this is the best option.", "ar": "في رأيي، ده أحسن اختيار." },
+        { "type": "line", "speaker": "nadia", "en": "As far as I am concerned, it is too risky.", "ar": "بالنسبة ليّا، ده خطر زيادة." }
+      ]
+    },
+    {
+      "sceneId": "s3",
+      "stage": 4,
+      "background": "office",
+      "alt": "نادية بتتكلم عن قرار فات",
+      "cast": ["nadia", "omar"],
+      "beats": [
+        { "type": "text", "ar": "الشرط الثالث بيحكي عن حاجة ما حصلتش في الماضي: If I had known, I would have…", "seconds": 6 },
+        { "type": "line", "speaker": "omar", "en": "I regret not studying harder.", "ar": "أنا نادم إني ماذاكرتش أكتر." },
+        { "type": "text", "ar": "wish + الماضي التام = ندم على حاجة فاتت: I wish I had studied more.", "seconds": 6 },
+        { "type": "line", "speaker": "nadia", "en": "If only I had more time.", "ar": "يا ريت كان عندي وقت أكتر." },
+        { "type": "slow", "note": "ركّز على had studied — الندم على حاجة فاتت" }
+      ]
+    },
+    {
+      "sceneId": "s4",
+      "stage": 5,
+      "background": "office",
+      "alt": "عمر بيكتب الشرط الثالث",
+      "cast": ["nadia", "omar"],
+      "beats": [
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w10u1.c1",
+          "kicker": "دورك",
+          "prompt": "كمّل الشرط الثالث: I did not know the salary, so I did not apply. → If I ____ the salary, I would have applied.",
+          "correctAnswers": ["had known"],
+          "acceptedVariants": ["If I had known", "if i had known"],
+          "hints": ["الشرط الثالث: if + had + التصريف التالت."],
+          "errorCategories": ["verb-form", "word-order"],
+          "feedback": {
+            "correct": "صح: If I had known the salary, I would have applied.",
+            "wrongCategory": {
+              "verb-form": "الشرط الثالث: if + had + past participle: had known.",
+              "word-order": "had بيجي قبل الفعل: had known."
+            },
+            "rule": "If + had + التصريف التالت، would have + التصريف التالت."
+          },
+          "masteryTargets": ["obj.b2.third-conditional"],
+          "evidence": "production"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w10u1.c2",
+          "kicker": "دورك",
+          "prompt": "اكتب الندم بالإنجليزي: «يا ريتني سألت قبل ما أوافق».",
+          "correctAnswers": ["I wish I had asked before I agreed"],
+          "acceptedVariants": ["i wish i had asked before i agreed.", "I wish I had asked before I agreed."],
+          "hints": ["wish + had + التصريف التالت: had asked."],
+          "errorCategories": ["verb-form", "word-order", "spelling"],
+          "feedback": {
+            "correct": "صح: I wish I had asked before I agreed. — wish + had + past participle.",
+            "wrongCategory": {
+              "verb-form": "بعد wish بنستخدم had + التصريف التالت، مش asked لوحدها.",
+              "word-order": "الترتيب: I wish + I had asked + before I agreed.",
+              "spelling": "راجع spelling asked وagreed."
+            },
+            "rule": "wish + (that) + had + التصريف التالت = ندم على الماضي."
+          },
+          "masteryTargets": ["obj.b2.wish-past"],
+          "evidence": "production"
+        }
+      ]
+    },
+    {
+      "sceneId": "s5",
+      "stage": 6,
+      "background": "home",
+      "alt": "نادية وعمر في مكان تاني، بيتكلموا عن حد ساب الشغل",
+      "cast": ["nadia", "omar"],
+      "beats": [
+        { "type": "line", "speaker": "nadia", "en": "She resigned to start her own business.", "ar": "استقالت عشان تبدأ مشروعها." },
+        { "type": "line", "speaker": "omar", "en": "Starting a business is a risk.", "ar": "إنك تبدأ مشروع ده خطر." },
+        { "type": "line", "speaker": "nadia", "en": "The job has many benefits.", "ar": "الشغل فيه مزايا كتير." },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w10u1.c3",
+          "kicker": "دورك",
+          "prompt": "اختار الربط اللي يناسب المعنى: «The salary is good. ____, the hours are long.»",
+          "options": ["However", "Therefore", "Despite"],
+          "correctAnswers": ["However"],
+          "hints": ["الجملة التانية بتناقض الأولى، مش نتيجتها."],
+          "errorCategories": ["register", "meaning"],
+          "feedback": {
+            "correct": "صح: However — بتناقض اللي قبلها، وده الربط الصح في الرأي المدعوم.",
+            "wrongCategory": {
+              "meaning": "Therefore معناها «عشان كده» (نتيجة)، إحنا عايزين تناقض.",
+              "register": "Despite بتيجي قبل اسم أو ing، مش قبل جملة كاملة."
+            },
+            "rule": "However = لكن في بداية الجملة التانية. Therefore = نتيجة. Despite + اسم."
+          },
+          "masteryTargets": ["obj.b2.opinion"],
+          "evidence": "recognition"
+        }
+      ]
+    },
+    {
+      "sceneId": "s6",
+      "stage": 7,
+      "background": "office",
+      "alt": "آخر سؤال",
+      "cast": ["nadia", "omar"],
+      "beats": [
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w10u1.c4",
+          "kicker": "دورك",
+          "prompt": "كمّل: If I had known, I ____ (not accept) the offer.",
+          "correctAnswers": ["would not have accepted"],
+          "acceptedVariants": ["wouldn't have accepted", "would not have accepted."],
+          "hints": ["الجزء التاني من الشرط الثالث: would have + التصريف التالت."],
+          "errorCategories": ["verb-form", "word-order"],
+          "feedback": {
+            "correct": "صح: I would not have accepted the offer.",
+            "wrongCategory": {
+              "verb-form": "would have + التصريف التالت: accepted، ومش would not accepted.",
+              "word-order": "not بتجي بعد would: would not have accepted."
+            },
+            "rule": "would (not) have + التصريف التالت."
+          },
+          "masteryTargets": ["obj.b2.third-conditional"],
+          "evidence": "production"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,541 @@
+/* The video lesson player. One deterministic timeline per lesson, offline, drawn in SVG, spoken
+   with the app's own recorded clips (the device voice only where a line has no clip, and then it
+   says so on screen). Checkpoints pause the lesson and write to the same mastery record the units
+   write to, so a lesson can never pass itself off as mastery it did not measure.
+
+   Rules it keeps (docs/VIDEO_PRODUCTION_STANDARD.md §3 and §5):
+   - nothing advances on a timer while a checkpoint is open;
+   - a correct alternative is never marked wrong;
+   - a first wrong answer gets a hint, not the answer;
+   - recognition evidence never sets `production`, and neither sets `retention`;
+   - the lesson never schedules its own review; the unit does that;
+   - leaving the screen stops the audio and remembers where he was. */
+import { el, clear, toast, icon, fmt } from '../ui.js';
+import { classify } from './unit.js';
+import { clipFor, loadIndex } from '../audio.js';
+import { VIDEOS, videoById } from '../videos.js';
+
+const SVGNS = 'http://www.w3.org/2000/svg';
+function svg(tag, props = {}, children = []) {
+  const node = document.createElementNS(SVGNS, tag);
+  for (const [key, value] of Object.entries(props)) {
+    if (value == null || value === false) continue;
+    if (key === 'text') node.textContent = value;
+    else if (key === 'class') node.setAttribute('class', value);
+    else node.setAttribute(key, String(value));
+  }
+  [].concat(children).forEach((c) => c && node.appendChild(c));
+  return node;
+}
+
+/* --- backgrounds: drawn, not photographed, and only what the sentence needs ---------------- */
+
+function board(g) {
+  g.appendChild(svg('rect', { x: 34, y: 30, width: 190, height: 74, rx: 4, fill: '#123f38' }));
+  g.appendChild(svg('rect', { x: 46, y: 44, width: 92, height: 5, rx: 2.5, fill: '#d7efe9', opacity: '.8' }));
+  g.appendChild(svg('rect', { x: 46, y: 58, width: 130, height: 4, rx: 2, fill: '#d7efe9', opacity: '.55' }));
+  g.appendChild(svg('rect', { x: 46, y: 70, width: 70, height: 4, rx: 2, fill: '#d7efe9', opacity: '.4' }));
+  g.appendChild(svg('rect', { x: 20, y: 104, width: 218, height: 7, rx: 3, fill: '#c9c1b4' }));
+}
+function windowPane(g, x = 262) {
+  g.appendChild(svg('rect', { x, y: 34, width: 96, height: 66, rx: 5, fill: '#dbe9f2' }));
+  g.appendChild(svg('path', { d: `M${x + 48} 34v66M${x} 67h96`, stroke: '#b9c9d4', 'stroke-width': 3, fill: 'none' }));
+}
+function desk(g, x, y) {
+  g.appendChild(svg('rect', { x, y, width: 108, height: 9, rx: 3, fill: '#c9a882' }));
+  g.appendChild(svg('rect', { x: x + 8, y: y + 9, width: 7, height: 34, fill: '#b3936f' }));
+  g.appendChild(svg('rect', { x: x + 93, y: y + 9, width: 7, height: 34, fill: '#b3936f' }));
+}
+function counter(g) {
+  g.appendChild(svg('rect', { x: 0, y: 150, width: 390, height: 16, rx: 4, fill: '#b8a48c' }));
+  g.appendChild(svg('rect', { x: 0, y: 166, width: 390, height: 94, fill: '#a08a72' }));
+  for (let i = 0; i < 4; i += 1) {
+    g.appendChild(svg('rect', { x: 26 + i * 62, y: 120, width: 42, height: 30, rx: 4, fill: '#d9e2e6' }));
+    g.appendChild(svg('rect', { x: 34 + i * 62, y: 112, width: 26, height: 9, rx: 3, fill: '#c3ced4' }));
+  }
+}
+function shelf(g) {
+  g.appendChild(svg('rect', { x: 268, y: 40, width: 96, height: 108, rx: 4, fill: '#d9d2c6' }));
+  for (let i = 0; i < 3; i += 1) g.appendChild(svg('rect', { x: 274, y: 52 + i * 34, width: 84, height: 5, fill: '#b9b0a1' }));
+}
+function deskOffice(g) {
+  g.appendChild(svg('rect', { x: 30, y: 118, width: 150, height: 60, rx: 5, fill: '#b7c2c9' }));
+  g.appendChild(svg('rect', { x: 44, y: 130, width: 122, height: 36, rx: 3, fill: '#2f4a55' }));
+  g.appendChild(svg('rect', { x: 96, y: 178, width: 18, height: 12, fill: '#94a1a9' }));
+}
+function plant(g, x, y) {
+  g.appendChild(svg('path', { d: `M${x} ${y}q-16-30 4-44 6 20 4 44z`, fill: '#4f8a63' }));
+  g.appendChild(svg('path', { d: `M${x + 4} ${y}q18-26 34-24-6 18-30 26z`, fill: '#5d9a70' }));
+  g.appendChild(svg('rect', { x: x - 14, y, width: 30, height: 22, rx: 3, fill: '#a8724f' }));
+}
+function houses(g) {
+  g.appendChild(svg('path', { d: 'M0 190h390v70H0z', fill: '#d9cfc0' }));
+  [[24, 108], [128, 96], [232, 116]].forEach(([x, h], i) => {
+    g.appendChild(svg('rect', { x, y: 190 - h, width: 84, height: h, rx: 3, fill: i % 2 ? '#c8bda9' : '#d5cab6' }));
+    g.appendChild(svg('path', { d: `M${x - 6} ${190 - h}L${x + 42} ${190 - h - 26}L${x + 90} ${190 - h}z`, fill: '#a8846a' }));
+    g.appendChild(svg('rect', { x: x + 18, y: 190 - h + 26, width: 20, height: 18, rx: 2, fill: '#e7e2d6' }));
+    g.appendChild(svg('rect', { x: x + 48, y: 190 - h + 26, width: 20, height: 18, rx: 2, fill: '#e7e2d6' }));
+  });
+}
+function cafe(g) {
+  g.appendChild(svg('rect', { x: 0, y: 0, width: 390, height: 260, fill: '#f3e7d6' }));
+  g.appendChild(svg('rect', { x: 20, y: 26, width: 120, height: 60, rx: 4, fill: '#e6d3ba' }));
+  g.appendChild(svg('rect', { x: 250, y: 26, width: 110, height: 60, rx: 4, fill: '#e6d3ba' }));
+  g.appendChild(svg('ellipse', { cx: 195, cy: 208, rx: 120, ry: 22, fill: '#e2d2bb' }));
+  g.appendChild(svg('rect', { x: 150, y: 150, width: 92, height: 10, rx: 4, fill: '#b98f63' }));
+  g.appendChild(svg('rect', { x: 190, y: 160, width: 12, height: 48, fill: '#a87f57' }));
+  g.appendChild(svg('rect', { x: 166, y: 132, width: 16, height: 18, rx: 3, fill: '#ffffff' }));
+  g.appendChild(svg('rect', { x: 210, y: 132, width: 16, height: 18, rx: 3, fill: '#ffffff' }));
+}
+
+const BACKGROUNDS = {
+  classroom: (g) => { board(g); windowPane(g); desk(g, 24, 150); desk(g, 252, 150); plant(g, 356, 210); },
+  shop: (g) => { counter(g); shelf(g); },
+  office: (g) => { deskOffice(g); windowPane(g, 246); plant(g, 40, 200); },
+  home: (g) => { cafe(g); },
+  street: (g) => { houses(g); }
+};
+
+/* --- people: a head, a shirt and a mouth that moves only while that person is speaking ------ */
+
+const LOOKS = {
+  hana: { skin: '#e8bf9a', hair: '#3b2a20', shirt: '#0c6b60' },
+  omar: { skin: '#d9a878', hair: '#241a13', shirt: '#3a5f8a' },
+  nadia: { skin: '#e2b48f', hair: '#2a1d16', shirt: '#9c4a5a' },
+  mona: { skin: '#e6bd97', hair: '#3a2a1e', shirt: '#5b7a4a' }
+};
+
+function person(who, side, speaking) {
+  const look = LOOKS[who] || LOOKS.omar;
+  const x = side === 'left' ? 108 : 282;
+  const g = svg('g', { class: 'vid-person' + (speaking ? ' is-speaking' : ''), transform: `translate(${x} 0)` });
+  g.appendChild(svg('rect', { x: -34, y: 176, width: 68, height: 62, rx: 18, fill: look.shirt }));
+  g.appendChild(svg('path', { d: 'M-34 196q-16 8-14 30', stroke: look.shirt, 'stroke-width': 13, fill: 'none', 'stroke-linecap': 'round' }));
+  g.appendChild(svg('path', { d: 'M34 196q16 8 14 30', stroke: look.shirt, 'stroke-width': 13, fill: 'none', 'stroke-linecap': 'round' }));
+  g.appendChild(svg('rect', { x: -8, y: 162, width: 16, height: 18, fill: look.skin }));
+  g.appendChild(svg('circle', { cx: 0, cy: 128, r: 32, fill: look.skin }));
+  g.appendChild(svg('path', { d: 'M-32 122q4-38 32-38t32 38q-14-16-32-16t-32 16z', fill: look.hair }));
+  g.appendChild(svg('circle', { cx: -11, cy: 126, r: 2.6, fill: '#241a13' }));
+  g.appendChild(svg('circle', { cx: 11, cy: 126, r: 2.6, fill: '#241a13' }));
+  g.appendChild(svg('ellipse', { cx: 0, cy: 141, rx: 7, ry: 3.2, fill: '#7d3b3b', class: 'vid-mouth' }));
+  return g;
+}
+
+/* --- audio: the shipped clip when the line has one, the device voice otherwise -------------- */
+
+let runToken = 0;
+let currentAudio = null;
+
+/* Resolves to 'neural' | 'device' | 'silent' | 'stopped'. */
+function speak(text, voice, rate, token) {
+  return new Promise((resolve) => {
+    const done = (kind) => resolve(token === runToken ? kind : 'stopped');
+    const src = clipFor(text, voice);
+    if (src) {
+      const audio = new Audio(src);
+      audio.playbackRate = rate;
+      currentAudio = audio;
+      audio.onended = () => done('neural');
+      audio.onerror = () => done('neural');
+      audio.play().then(() => {}).catch(() => {
+        if (token !== runToken) return done('stopped');
+        deviceVoice(text, rate, token).then(done);
+      });
+      return;
+    }
+    deviceVoice(text, rate, token).then(done);
+  });
+}
+
+function deviceVoice(text, rate, token) {
+  return new Promise((resolve) => {
+    try {
+      if (!window.speechSynthesis) return resolve('silent');
+      const u = new SpeechSynthesisUtterance(String(text || ''));
+      u.lang = 'en-US';
+      u.rate = rate;
+      const voices = window.speechSynthesis.getVoices() || [];
+      const pick = voices.find((v) => /^en-US/i.test(v.lang)) || voices.find((v) => /^en/i.test(v.lang));
+      if (pick) u.voice = pick;
+      u.onend = () => resolve(token === runToken ? 'device' : 'stopped');
+      u.onerror = () => resolve(token === runToken ? 'device' : 'stopped');
+      window.speechSynthesis.speak(u);
+      setTimeout(() => resolve(token === runToken ? 'device' : 'stopped'), 1400 + String(text).split(' ').length * 460);
+    } catch { resolve('silent'); }
+  });
+}
+
+/* --- the screen ---------------------------------------------------------------------------- */
+
+export function videoScreen(ctx, params) {
+  const videoId = (params && params[0]) || (VIDEOS[0] && VIDEOS[0].id);
+  const host = el('div', { class: 'stack vid-host' });
+  host.appendChild(el('p', { class: 'card-sub', text: 'بحمّل الدرس…' }));
+
+  loadIndex().then(() => {
+    clear(host);
+    const meta = videoById(videoId);
+    if (!meta) {
+      host.appendChild(el('div', { class: 'card stack' }, [
+        el('p', { class: 'card-title', text: 'الدرس مش موجود' }),
+        el('button', { class: 'btn', onclick: () => ctx.go('#/learn'), text: 'رجّعني لاتعلم' })
+      ]));
+      return;
+    }
+    const url = new URL(`content/videos/${videoId}.json`, document.baseURI).href;
+    fetch(url)
+      .then((r) => (r.ok ? r.json() : Promise.reject(new Error(String(r.status)))))
+      .then((lesson) => { clear(host); build(host, ctx, lesson, videoId); })
+      .catch(() => {
+        clear(host);
+        host.appendChild(el('div', { class: 'card stack' }, [
+          el('p', { class: 'card-title', text: 'الدرس مش عارف يفتح' }),
+          el('p', { class: 'card-sub', text: 'غالبًا محتاج نت مرة واحدة عشان ينزّل الدرس. جرّب تاني.' }),
+          el('button', { class: 'btn', onclick: () => ctx.render(), text: 'جرّب تاني' })
+        ]));
+      });
+  });
+
+  return host;
+}
+
+function build(host, ctx, lesson, videoId) {
+  const state = ctx.state;
+  const prefs = state.videos[lesson.videoId] || (state.videos[lesson.videoId] = {});
+  const pref = { captions: prefs.captions || lesson.captions || 'en', speed: prefs.speed || 1 };
+
+  const cast = lesson.cast || [];
+  const byId = Object.fromEntries(cast.map((c) => [c.id, c]));
+  const beats = [];
+  lesson.scenes.forEach((scene) => (scene.beats || []).forEach((beat) => beats.push({ scene, beat })));
+
+  let index = 0;
+  let playing = false;
+  let token = 0;
+  let timer = null;
+  const answered = {};
+
+  const stage = el('div', { class: 'vid-stage' });
+  const captionEn = el('p', { class: 'vid-cap-en', dir: 'ltr', 'aria-live': 'polite' });
+  const captionAr = el('p', { class: 'vid-cap-ar' });
+  const voiceTag = el('span', { class: 'vid-voice-tag is-hidden', text: 'صوت الجهاز' });
+  const captionBox = el('div', { class: 'vid-captions is-hidden' }, [voiceTag, captionEn, captionAr]);
+  const overlay = el('div', { class: 'vid-overlay is-hidden' });
+  const progressBar = el('div', { class: 'vid-progress-bar' });
+  const counter = el('span', { class: 'vid-count' });
+  const stageWrap = el('div', { class: 'vid-frame' }, [stage, overlay]);
+
+  const playBtn = el('button', { class: 'btn btn-primary vid-play', 'aria-label': 'شغّل' });
+  const controls = el('div', { class: 'vid-controls' }, [
+    el('button', { class: 'btn btn-ghost vid-step', onclick: () => { halt(); if (index > 0) show(index - 1); } }, ['السابق']),
+    playBtn,
+    el('button', { class: 'btn btn-ghost vid-step', onclick: () => { halt(); show(index); } }, ['أعد']),
+    el('button', { class: 'btn btn-ghost vid-step', onclick: () => { halt(); if (index < beats.length - 1) show(index + 1); } }, ['التالي'])
+  ]);
+
+  const capBtn = el('button', { class: 'btn btn-ghost vid-toggle', onclick: () => cycleCaptions() });
+  const speedBtn = el('button', { class: 'btn btn-ghost vid-toggle', onclick: () => cycleSpeed() });
+
+  host.appendChild(el('div', { class: 'row row-between vid-head' }, [
+    el('div', { class: 'stack', style: 'gap:2px' }, [
+      el('p', { class: 'vid-level', text: `${lesson.level} · ${lesson.formatLabel || 'محادثة'}` }),
+      el('p', { class: 'vid-title', text: lesson.title })
+    ]),
+    el('button', { class: 'icon-btn', 'aria-label': 'اقفل الدرس', onclick: () => { stop(); ctx.go(`#/unit/${lesson.unitId}`); } }, [icon('close')])
+  ]));
+  host.appendChild(stageWrap);
+  host.appendChild(captionBox);
+  host.appendChild(el('div', { class: 'vid-progress' }, [progressBar, counter]));
+  host.appendChild(controls);
+  host.appendChild(el('div', { class: 'row vid-toggles' }, [capBtn, speedBtn]));
+  host.appendChild(el('p', { class: 'card-sub vid-foot', text: 'الدرس جزء من الوحدة. مفيش هنا درجة ولا مستوى — اللي بيتسجل هو اللي جاوبته بنفسك.' }));
+
+  function paintToggles() {
+    capBtn.textContent = pref.captions === 'both' ? 'الترجمة: إنجليزي + عربي'
+      : pref.captions === 'off' ? 'الترجمة: مقفولة' : 'الترجمة: إنجليزي';
+    speedBtn.textContent = `السرعة: ${pref.speed}×`;
+  }
+  paintToggles();
+
+  function cycleCaptions() {
+    pref.captions = pref.captions === 'en' ? 'both' : pref.captions === 'both' ? 'off' : 'en';
+    prefs.captions = pref.captions;
+    ctx.save();
+    paintToggles();
+    const item = beats[index];
+    renderCaption(item && item.beat.type === 'line' ? item.beat : null, null);
+  }
+
+  function cycleSpeed() {
+    pref.speed = pref.speed >= 1.15 ? 0.85 : pref.speed >= 1 ? 1.15 : 1;
+    prefs.speed = pref.speed;
+    ctx.save();
+    paintToggles();
+  }
+
+  function renderCaption(line, kind) {
+    voiceTag.textContent = 'صوت الجهاز';
+    voiceTag.classList.toggle('is-hidden', kind !== 'device');
+    if (!line || pref.captions === 'off') {
+      captionEn.textContent = '';
+      captionAr.textContent = '';
+      captionBox.classList.add('is-hidden');
+      return;
+    }
+    captionBox.classList.remove('is-hidden');
+    captionEn.textContent = line.en || '';
+    captionAr.textContent = pref.captions === 'both' ? (line.ar || '') : '';
+    captionAr.classList.toggle('is-hidden', pref.captions !== 'both' || !line.ar);
+  }
+
+  function drawScene(item) {
+    const scene = item.scene;
+    stage.innerHTML = '';
+    const root = svg('svg', { viewBox: '0 0 390 260', class: 'vid-svg', role: 'img', 'aria-label': scene.alt || 'مشهد' });
+    const bg = svg('g', {});
+    (BACKGROUNDS[scene.background] || BACKGROUNDS.classroom)(bg);
+    root.appendChild(bg);
+    (scene.cast || []).forEach((id, i) => {
+      const c = byId[id] || { id };
+      root.appendChild(person(id, c.side || (i === 0 ? 'left' : 'right'), false));
+    });
+    if (scene.note) {
+      root.appendChild(svg('text', { x: 195, y: 248, 'text-anchor': 'middle', 'font-size': 12, fill: '#6a6259', text: scene.note }));
+    }
+    stage.appendChild(root);
+  }
+
+  function highlightSpeaker(id) {
+    const castIds = (beats[index] && beats[index].scene.cast) || [];
+    stage.querySelectorAll('.vid-person').forEach((node, i) => {
+      node.classList.toggle('is-speaking', !!id && castIds[i] === id);
+    });
+  }
+
+  function setPlayIcon() {
+    clear(playBtn);
+    playBtn.appendChild(icon(playing ? 'stop' : 'play'));
+    playBtn.appendChild(document.createTextNode(playing ? ' وقف' : ' شغّل'));
+  }
+
+  function halt() {
+    runToken += 1;
+    token = runToken;
+    clearTimeout(timer);
+    timer = null;
+    if (currentAudio) { try { currentAudio.pause(); currentAudio.currentTime = 0; } catch {} currentAudio = null; }
+    try { window.speechSynthesis?.cancel(); } catch {}
+    highlightSpeaker(null);
+  }
+
+  function stop() {
+    playing = false;
+    halt();
+    setPlayIcon();
+  }
+
+  function show(i) {
+    halt();
+    index = Math.max(0, Math.min(beats.length - 1, i));
+    const item = beats[index];
+    const my = token;
+    drawScene(item);
+    counter.textContent = `${fmt.n(index + 1)} / ${fmt.n(beats.length)}`;
+    progressBar.style.width = `${Math.round(((index + 1) / beats.length) * 100)}%`;
+    clear(overlay);
+    overlay.classList.add('is-hidden');
+    prefs.lastBeat = index;
+    prefs.lastAt = Date.now();
+    ctx.save();
+
+    if (item.beat.type === 'line') {
+      const c = byId[item.beat.speaker] || {};
+      renderCaption(item.beat, null);
+      if (pref.captions === 'off') prefs.heardFirst = true;
+      highlightSpeaker(item.beat.speaker);
+      const voice = c.voice || (c.side === 'right' ? 'm' : 'f');
+      speak(item.beat.en, voice, pref.speed, my).then((kind) => {
+        if (my !== token) return;
+        if (kind === 'device') { voiceTag.textContent = 'صوت الجهاز'; voiceTag.classList.remove('is-hidden'); }
+        if (kind === 'silent') { voiceTag.textContent = 'مفيش صوت على الجهاز — اقرأ الجملة'; voiceTag.classList.remove('is-hidden'); }
+        highlightSpeaker(null);
+        if (playing) timer = setTimeout(() => { if (playing && my === token) show(index + 1); }, 520);
+      });
+      setPlayIcon();
+      return;
+    }
+
+    if (item.beat.type === 'text') {
+      renderCaption(null, null);
+      overlay.classList.remove('is-hidden');
+      overlay.appendChild(el('div', { class: 'vid-text-beat' }, [
+        el('p', { class: 'vid-beat-ar', text: item.beat.ar }),
+        item.beat.en ? el('p', { class: 'vid-beat-en', dir: 'ltr', text: item.beat.en }) : null
+      ]));
+      const seconds = Number(item.beat.seconds) || 4;
+      if (playing) timer = setTimeout(() => { if (playing && my === token) show(index + 1); }, seconds * 1000);
+      setPlayIcon();
+      return;
+    }
+
+    if (item.beat.type === 'slow') {
+      const prev = beats.slice(0, index).reverse().find((b) => b.beat.type === 'line');
+      if (!prev) { if (playing) timer = setTimeout(() => show(index + 1), 800); return; }
+      const c = byId[prev.beat.speaker] || {};
+      renderCaption(prev.beat, null);
+      highlightSpeaker(prev.beat.speaker);
+      if (item.beat.note) {
+        overlay.classList.remove('is-hidden');
+        overlay.appendChild(el('p', { class: 'vid-slow-note', text: item.beat.note }));
+      }
+      speak(prev.beat.en, c.voice || (c.side === 'right' ? 'm' : 'f'), 0.8, my).then((kind) => {
+        if (my !== token) return;
+        highlightSpeaker(null);
+        if (playing) timer = setTimeout(() => { if (playing && my === token) show(index + 1); }, 900);
+      });
+      setPlayIcon();
+      return;
+    }
+
+    if (item.beat.type === 'checkpoint') {
+      renderCaption(null, null);
+      playing = false;
+      setPlayIcon();
+      openCheckpoint(item.beat);
+    }
+  }
+
+  function togglePlay() {
+    if (playing) { stop(); return; }
+    const item = beats[index];
+    if (item && item.beat.type === 'checkpoint' && !answered[item.beat.checkpointId]) {
+      openCheckpoint(item.beat);
+      return;
+    }
+    playing = true;
+    show(index);
+  }
+  playBtn.addEventListener('click', togglePlay);
+
+  /* --- checkpoints ------------------------------------------------------------------------ */
+
+  function openCheckpoint(cp) {
+    clear(overlay);
+    overlay.classList.remove('is-hidden');
+    const card = el('div', { class: 'vid-cp' });
+    card.appendChild(el('p', { class: 'vid-cp-kicker', text: cp.kicker || 'وقفة' }));
+    card.appendChild(el('p', { class: 'vid-cp-prompt', text: cp.prompt }));
+    if (cp.audioPrompt) {
+      card.appendChild(el('button', {
+        class: 'btn vid-cp-audio',
+        onclick: () => {
+          halt();
+          const c = byId[cp.audioSpeaker] || {};
+          speak(cp.audioPrompt, c.voice || 'f', pref.speed, token).then(() => {});
+        }
+      }, [icon('speaker'), ' اسمع']));
+    }
+
+    const feedback = el('div', { class: 'vid-cp-feedback' });
+    let attempts = 0;
+    let locked = false;
+
+    const record = (ok, assisted, category) => {
+      answered[cp.checkpointId] = { ok, assisted, attempts, category: category || null };
+      if (ok && !assisted) {
+        (cp.masteryTargets || []).forEach((id) => {
+          const m = state.mastery[id] || { recognition: null, production: null, retention: null };
+          if (cp.evidence === 'production') m.production = 'pass';
+          else if (m.production !== 'pass') m.recognition = 'pass';
+          m.at = Date.now();
+          m.videoId = videoId;
+          state.mastery[id] = m;
+        });
+      }
+      prefs.checkpoints = prefs.checkpoints || {};
+      prefs.checkpoints[cp.checkpointId] = { ok, assisted, attempts, category: category || null, at: Date.now() };
+      ctx.save();
+    };
+
+    const advance = () => {
+      overlay.classList.add('is-hidden');
+      if (index < beats.length - 1) { playing = true; show(index + 1); } else finishLesson();
+    };
+
+    const grade = (value) => {
+      if (locked) return;
+      attempts += 1;
+      const answers = [].concat(cp.correctAnswers || [], cp.acceptedVariants || []);
+      const result = classify(value, answers, cp.errorCategories || []);
+      clear(feedback);
+      if (result.ok) {
+        locked = true;
+        feedback.appendChild(el('p', { class: 'pill good', text: (cp.feedback && cp.feedback.correct) || 'صح.' }));
+        record(true, false, null);
+        card.appendChild(el('button', { class: 'btn btn-primary btn-block', onclick: advance }, ['كمّل']));
+        return;
+      }
+      if (attempts === 1) {
+        feedback.appendChild(el('p', { class: 'pill', text: (cp.hints && cp.hints[0]) || 'قربت. جرّب تاني قبل ما أوريك الحل.' }));
+        return;
+      }
+      locked = true;
+      feedback.appendChild(el('p', { class: 'pill', text: 'الصح: ' + ((cp.correctAnswers || [])[0] || '') }));
+      const why = (cp.feedback && cp.feedback.wrongCategory && cp.feedback.wrongCategory[result.category]) || '';
+      if (why) feedback.appendChild(el('p', { class: 'card-sub', text: why }));
+      if (cp.feedback && cp.feedback.rule) feedback.appendChild(el('p', { class: 'card-sub', text: cp.feedback.rule }));
+      record(false, true, result.category);
+      card.appendChild(el('button', { class: 'btn btn-primary btn-block', onclick: advance }, ['كمّل']));
+    };
+
+    if (Array.isArray(cp.options) && cp.options.length) {
+      const grid = el('div', { class: 'answer-grid' });
+      cp.options.forEach((opt) => {
+        grid.appendChild(el('button', {
+          class: 'answer', dir: 'auto', text: opt,
+          onclick: () => { if (!locked) grade(opt); }
+        }));
+      });
+      card.appendChild(grid);
+    } else {
+      const input = el('input', { class: 'vid-cp-input', dir: 'ltr', type: 'text', autocomplete: 'off', autocapitalize: 'off', spellcheck: 'false', placeholder: 'اكتب بالإنجليزي…' });
+      input.addEventListener('keydown', (e) => { if (e.key === 'Enter') grade(input.value); });
+      card.appendChild(input);
+      card.appendChild(el('button', { class: 'btn btn-primary btn-block', onclick: () => grade(input.value) }, ['تأكيد']));
+    }
+    card.appendChild(feedback);
+    overlay.appendChild(card);
+  }
+
+  /* --- the end ---------------------------------------------------------------------------- */
+
+  function finishLesson() {
+    stop();
+    const done = Object.values(answered);
+    const ok = done.filter((d) => d.ok).length;
+    prefs.runs = (prefs.runs || 0) + 1;
+    prefs.lastAt = Date.now();
+    prefs.lastBeat = 0;
+    ctx.save();
+    clear(overlay);
+    overlay.classList.remove('is-hidden');
+    overlay.appendChild(el('div', { class: 'vid-cp' }, [
+      el('p', { class: 'vid-cp-kicker', text: 'خلص الدرس' }),
+      el('p', { class: 'vid-cp-prompt', text: `${fmt.n(ok)} من ${fmt.n(done.length)} صح من أول مرة.` }),
+      el('p', { class: 'card-sub', text: 'ده مش امتحان ومش مستوى. الوحدة هي اللي هتسألك تاني وتقرر إذا كانت الأهداف دي اتقنت.' }),
+      el('button', { class: 'btn btn-primary btn-block', onclick: () => ctx.go(`#/unit/${lesson.unitId}`) }, ['كمّل الوحدة']),
+      el('button', { class: 'btn btn-block', onclick: () => { Object.keys(answered).forEach((k) => delete answered[k]); show(0); } }, ['أعد الدرس'])
+    ]));
+  }
+
+  const resumeAt = Number(prefs.lastBeat) || 0;
+  if (resumeAt > 0 && resumeAt < beats.length - 1) {
+    show(resumeAt);
+    toast('رجّعتك للمكان اللي وقفت عنده');
+  } else {
+    show(0);
+  }
+  setPlayIcon();
+
+  window.addEventListener('hashchange', () => stop(), { once: true });
+}
