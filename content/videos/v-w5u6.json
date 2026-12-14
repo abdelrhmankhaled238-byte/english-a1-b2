@@ -1,0 +1,452 @@
+{
+  "videoId": "v-w5u6",
+  "contentVersion": 1,
+  "reviewStatus": "needs-human-review",
+  "unitId": "w5u6",
+  "level": "A2",
+  "format": "conversation",
+  "formatLabel": "محادثة نصيحة",
+  "title": "نصيحة لصاحبك: كمية قد إيه؟",
+  "canDo": "تنصح حد بالكمية الصح: كتير أوي، شوية، كام واحد",
+  "objectives": [
+    "obj.w5.g1",
+    "obj.w5.g2"
+  ],
+  "estimatedSeconds": 150,
+  "measuredSpokenSeconds": 20.8,
+  "captions": "en",
+  "cast": [
+    {
+      "id": "hana",
+      "name": "Hana",
+      "side": "left",
+      "voice": "f"
+    },
+    {
+      "id": "omar",
+      "name": "Omar",
+      "side": "right",
+      "voice": "m"
+    },
+    {
+      "id": "mona",
+      "name": "Mona",
+      "side": "left",
+      "voice": "f"
+    }
+  ],
+  "scenes": [
+    {
+      "sceneId": "s1",
+      "stage": 1,
+      "background": "street",
+      "alt": "هانا وعمر واقفين بره الجيم، ناس كتير حواليهم",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "هانا بتسأل عمر عن الأكل لأنه بقى أنشط منها. عايزة نصيحة بسيطة تعرف تعملها.",
+          "seconds": 4
+        },
+        {
+          "type": "text",
+          "ar": "بعد الدرس هتقدر تنصح حد بالكمية الصح: كتير أوي، شوية، كام واحد، وكام سؤال.",
+          "seconds": 5
+        }
+      ]
+    },
+    {
+      "sceneId": "s2",
+      "stage": 3,
+      "background": "street",
+      "alt": "هانا بتفتح موبايلها وعمر بيسمع",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "I have a few questions.",
+          "ar": "عندي كام سؤال.",
+          "blind": true,
+          "mood": "neutral",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "0000000079972495583016861139711036555510000000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w5u6.c1",
+          "kicker": "توقّع",
+          "prompt": "قبل ما تسمع: هانا عندها كام سؤال عن الأكل. عمر بقى أنشط منها. أول نصيحة هيقولها؟",
+          "options": [
+            "You should eat less sugar.",
+            "I paid by card.",
+            "The train arrives at six."
+          ],
+          "correctAnswers": [
+            "You should eat less sugar."
+          ],
+          "hints": [
+            "أسهل تغيير في الأكل هو السكر."
+          ],
+          "errorCategories": [
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: You should eat less sugar. — أبسط نصيحة وأسرع نتيجة.",
+            "wrongCategory": {
+              "meaning": "التاني عن دفع والتالت عن قطر. الاتنين مش نصيحة أكل."
+            },
+            "rule": "النصيحة بتبدأ بأسهل حاجة: سكر أقل، بعدين خضار أكتر."
+          },
+          "masteryTargets": [
+            "obj.w5.words6"
+          ],
+          "evidence": "recognition"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "You should eat less sugar.",
+          "ar": "لازم تاكل سكر أقل.",
+          "mood": "neutral",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "01499435534543697313269823531",
+          "envVoice": "m"
+        },
+        {
+          "type": "branch",
+          "branchId": "v-w5u6.b1",
+          "kicker": "اختار",
+          "prompt": "هانا بتقول إنها بتاكل سكر كتير. تعمل إيه؟",
+          "options": [
+            {
+              "label": "Eat more vegetables.",
+              "goto": "s3",
+              "why": "نصيحة عملية وسهلة: خضار أكتر بدل السكر، وهي قدرت تعملها."
+            },
+            {
+              "label": "There are a lot of people here.",
+              "goto": "s2a",
+              "why": "غيّرت الموضوع للناس اللي في المكان، وهانا لسه مستنية نصيحة."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "s2a",
+      "stage": 3,
+      "background": "street",
+      "alt": "هانا بتبص بعيد وعمر بيتكلم عن الناس",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "غيّرت الموضوع، وهانا سابت السؤال. بدل ما تسألك عن الأكل، بدأت تشتكي من حاجة تانية.",
+          "seconds": 4
+        },
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "I do not sleep enough.",
+          "ar": "أنا مش بنام كفاية.",
+          "mood": "concern",
+          "gesture": "think",
+          "listenGesture": "concern",
+          "env": "0000000147638997773000044303445655200000000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s3",
+      "stage": 3,
+      "background": "street",
+      "alt": "عمر بيمشي وهانا بتمشي جانبه",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "He plays sport to stay fit.",
+          "ar": "هو بيلعب رياضة عشان يفضل رشيق.",
+          "mood": "neutral",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "016313974111129961031105653114530000",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "Regular exercise makes you strong.",
+          "ar": "الرياضة المنتظمة بتخليك قوي.",
+          "mood": "smile",
+          "gesture": "raise",
+          "listenGesture": "smile",
+          "env": "0000000144996177565575111341056652046641005410137987653320000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "Drink eight glasses of water a day.",
+          "ar": "اشرب تمانية كبايات مية في اليوم.",
+          "mood": "neutral",
+          "gesture": "point",
+          "listenGesture": "think",
+          "env": "001499751100594310017977741044242127999578755312665310",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "I feel better today.",
+          "ar": "حاسة إني أحسن النهارده.",
+          "mood": "smile",
+          "gesture": "open",
+          "listenGesture": "smile",
+          "env": "00000001887200778528956511334543210000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s4",
+      "stage": 4,
+      "background": "street",
+      "alt": "هانا وعمر قاعدين على كرسي في الشارع",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "I ate too much yesterday.",
+          "ar": "أكلت كتير أوي امبارح.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "think",
+          "env": "019998887510011297669942239941113254321",
+          "envVoice": "m"
+        },
+        {
+          "type": "text",
+          "ar": "too much + غير معدود (sugar / food)، و too many + جمع معدود (people / glasses).",
+          "seconds": 6
+        },
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "I need a little help.",
+          "ar": "محتاجة شوية مساعدة.",
+          "mood": "neutral",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "0000000179999996867677643689961010000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "text",
+          "ar": "a little + غير معدود، و a few + جمع معدود: a little help / a few questions.",
+          "seconds": 6
+        },
+        {
+          "type": "slow",
+          "note": "اسمع a few — عدد صغير من حاجة بنعدها"
+        }
+      ]
+    },
+    {
+      "sceneId": "s5",
+      "stage": 5,
+      "background": "street",
+      "alt": "وقفة أسئلة على اللي سمعناه",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w5u6.c2",
+          "kicker": "دورك",
+          "prompt": "اكتب بالإنجليزي: «عندي كام سؤال».",
+          "correctAnswers": [
+            "I have a few questions"
+          ],
+          "acceptedVariants": [
+            "i have a few questions.",
+            "I have a few questions."
+          ],
+          "hints": [
+            "questions جمع معدود، فبتاخد a few."
+          ],
+          "errorCategories": [
+            "vocabulary",
+            "plural",
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: I have a few questions. — a few + جمع معدود.",
+            "wrongCategory": {
+              "vocabulary": "a few للأسئلة المعدودة، و a little للسكر والميّة.",
+              "plural": "questions بالجمع، مش question.",
+              "meaning": "المعنى: عدد صغير من الأسئلة، مش أسئلة كتير."
+            },
+            "rule": "a few + جمع معدود، a little + غير معدود."
+          },
+          "masteryTargets": [
+            "obj.w5.g2"
+          ],
+          "evidence": "production"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w5u6.c3",
+          "kicker": "دورك",
+          "prompt": "اكتب بالإنجليزي: «المشي أحسن من القعدة».",
+          "correctAnswers": [
+            "Walking is better than sitting"
+          ],
+          "acceptedVariants": [
+            "walking is better than sitting.",
+            "Walking is better than sitting.",
+            "Walking is better than sitting down"
+          ],
+          "hints": [
+            "good → better، والفعل + ing بيبقى اسم."
+          ],
+          "errorCategories": [
+            "meaning",
+            "spelling",
+            "word-order"
+          ],
+          "feedback": {
+            "correct": "صح: Walking is better than sitting. — better than = أحسن من.",
+            "wrongCategory": {
+              "meaning": "المقارنة بين المشي والقعدة، والطرفين لازم يكونوا موجودين.",
+              "spelling": "good → better، مش gooder.",
+              "word-order": "Walking + is + better + than + sitting."
+            },
+            "rule": "good → better than، والفعل + ing بيشتغل كاسم."
+          },
+          "masteryTargets": [
+            "obj.w5.g1"
+          ],
+          "evidence": "production"
+        }
+      ]
+    },
+    {
+      "sceneId": "s6",
+      "stage": 6,
+      "background": "home",
+      "alt": "منى وعمر في البيت بياكلوا",
+      "cast": [
+        "mona",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "mona",
+          "en": "Fish is cheaper than meat.",
+          "ar": "السمك أرخص من اللحمة.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "think",
+          "env": "00000000098232995001369802971765555530100000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "I feel better today.",
+          "ar": "حاسس إني أحسن النهارده.",
+          "mood": "smile",
+          "gesture": "open",
+          "listenGesture": "smile",
+          "env": "016851367951898761244653321",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "mona",
+          "en": "You should eat less sugar.",
+          "ar": "لازم تاكل سكر أقل.",
+          "mood": "neutral",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "0000000058522539932367312227525553100000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s7",
+      "stage": 7,
+      "background": "home",
+      "alt": "سؤال في موقف جديد عن كمية زيادة",
+      "cast": [
+        "mona",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w5u6.c4",
+          "kicker": "موقف جديد",
+          "prompt": "صاحبك بيشتكي إنه بياكل كتير في الليل. اكتب جملة تقول إنه بياكل كتير أوي.",
+          "correctAnswers": [
+            "He eats too much"
+          ],
+          "acceptedVariants": [
+            "He eats too much at night",
+            "he eats too much.",
+            "He eats too much."
+          ],
+          "hints": [
+            "too much + غير معدود، والفعل مع he بياخد s."
+          ],
+          "errorCategories": [
+            "agreement",
+            "vocabulary",
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: He eats too much. — too much مع الأكل غير المعدود.",
+            "wrongCategory": {
+              "agreement": "he + eats (بالـ s)، مش eat.",
+              "vocabulary": "too much، مش too many، لأن الأكل غير معدود.",
+              "meaning": "المعنى: كمية زيادة، مش إنه جعان."
+            },
+            "rule": "he / she / it + الفعل + s، و too much + غير معدود."
+          },
+          "masteryTargets": [
+            "obj.w5.g2"
+          ],
+          "evidence": "production",
+          "transfer": true
+        }
+      ]
+    }
+  ]
+}

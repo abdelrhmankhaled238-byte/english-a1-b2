@@ -1,0 +1,433 @@
+{
+  "videoId": "v-w5u4",
+  "contentVersion": 1,
+  "reviewStatus": "needs-human-review",
+  "unitId": "w5u4",
+  "level": "A2",
+  "format": "conversation",
+  "formatLabel": "محادثة على السفرة",
+  "title": "عشا في البيت: خفيف ولا تقيل",
+  "canDo": "تطلب أكل بالكمية الصح، وتقارن بين حاجتين، وتقول إيه اللي تقيل على معدتك",
+  "objectives": [
+    "obj.w5.g1",
+    "obj.w5.g2"
+  ],
+  "estimatedSeconds": 149,
+  "measuredSpokenSeconds": 20,
+  "captions": "en",
+  "cast": [
+    {
+      "id": "hana",
+      "name": "Hana",
+      "side": "left",
+      "voice": "f"
+    },
+    {
+      "id": "omar",
+      "name": "Omar",
+      "side": "right",
+      "voice": "m"
+    }
+  ],
+  "scenes": [
+    {
+      "sceneId": "s1",
+      "stage": 1,
+      "background": "home",
+      "alt": "سفرة فيها شوربة وخضار وكيك، هانا بتحط الأطباق وعمر قاعد",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "هانا عاملة عشا وعمر جاي أول مرة. عايز ياكل حاجة خفيفة، والأكل قدامه كله تقيل وحلو زيادة.",
+          "seconds": 4
+        },
+        {
+          "type": "text",
+          "ar": "بعد الدرس هتقدر تطلب أكل بالكمية الصح: شوية، كتير، كام واحد، وتقارن بين حاجتين.",
+          "seconds": 5
+        }
+      ]
+    },
+    {
+      "sceneId": "s2",
+      "stage": 3,
+      "background": "home",
+      "alt": "عمر قاعد على السفرة وهانا بتقدم الشوربة",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "I want a light dinner.",
+          "ar": "عايز عشا خفيف.",
+          "blind": true,
+          "mood": "neutral",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "016564699515738862005422210",
+          "envVoice": "m"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w5u4.c1",
+          "kicker": "توقّع",
+          "prompt": "قبل ما تسمع: عمر قال إنه عايز عشا خفيف. هانا هي اللي طبخت. هتقول إيه؟",
+          "options": [
+            "The soup is very tasty.",
+            "I paid by card.",
+            "The train arrives at six."
+          ],
+          "correctAnswers": [
+            "The soup is very tasty."
+          ],
+          "hints": [
+            "اللي طبخ بيعرّفك على الأكل قبل أي حاجة."
+          ],
+          "errorCategories": [
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: The soup is very tasty. — بتقدمله الشوربة وهي فخورة بيها.",
+            "wrongCategory": {
+              "meaning": "التاني عن دفع والتالت عن قطر. الاتنين مش كلام على السفرة."
+            },
+            "rule": "على السفرة: الأكل الأول، بعدين الكمية، بعدين الرأي."
+          },
+          "masteryTargets": [
+            "obj.w5.words4"
+          ],
+          "evidence": "recognition"
+        },
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "The soup is very tasty.",
+          "ar": "الشوربة طعمها حلو جدًا.",
+          "mood": "smile",
+          "gesture": "open",
+          "listenGesture": "smile",
+          "env": "000000003362002991055213266797301156931002554310000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "branch",
+          "branchId": "v-w5u4.b1",
+          "kicker": "اختار",
+          "prompt": "العشا تقيل وحلو زيادة، وإنت عايز حاجة خفيفة. تقول إيه؟",
+          "options": [
+            {
+              "label": "This cake is too sweet.",
+              "goto": "s3",
+              "why": "قلتلها الحقيقة بلطف، فجابتلك خضار وسلطة بدل الكيك."
+            },
+            {
+              "label": "I ate too much yesterday.",
+              "goto": "s2a",
+              "why": "اتكلمت عن امبارح بدل النهارده، فأكلت تقيل تاني ونومك بقى وحش."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "s2a",
+      "stage": 3,
+      "background": "home",
+      "alt": "عمر قاعد على الكنبة وحاطط إيده على معدته",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "اتكلمت عن امبارح بدل النهارده، فأكلت تقيل تاني. معدتك تعبت ونومك بقى وحش.",
+          "seconds": 4
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "Fried food is heavy for the stomach.",
+          "ar": "الأكل المقلي تقيل على المعدة.",
+          "mood": "concern",
+          "gesture": "think",
+          "listenGesture": "concern",
+          "env": "0008998631103645995452531011892443105333100684321000",
+          "envVoice": "m"
+        }
+      ]
+    },
+    {
+      "sceneId": "s3",
+      "stage": 3,
+      "background": "home",
+      "alt": "هانا بتحط طبق خضار وعصير على السفرة",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "These vegetables are fresh.",
+          "ar": "الخضار دي طازة.",
+          "mood": "smile",
+          "gesture": "point",
+          "listenGesture": "smile",
+          "env": "000000003469972217811116357524761006797642332100000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "I like white cheese with tomatoes.",
+          "ar": "بحب الجبنة البيضا بالطماطم.",
+          "mood": "smile",
+          "gesture": "open",
+          "listenGesture": "smile",
+          "env": "018998999510399730125666512510144676555421000",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "Orange juice is my favourite.",
+          "ar": "عصير البرتقان هو المفضل عندي.",
+          "mood": "smile",
+          "gesture": "raise",
+          "listenGesture": "smile",
+          "env": "000000005775796110156640432544300255531432000000000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s4",
+      "stage": 4,
+      "background": "home",
+      "alt": "هانا وعمر قاعدين بياكلوا وبيتكلموا",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "There is too much salt in this soup.",
+          "ar": "في ملح كتير أوي في الشوربة دي.",
+          "mood": "neutral",
+          "gesture": "point",
+          "listenGesture": "think",
+          "env": "0179997310127877882111199841333342100047410",
+          "envVoice": "m"
+        },
+        {
+          "type": "text",
+          "ar": "too much + غير معدود (salt / sugar). too many + جمع معدود (people / glasses).",
+          "seconds": 6
+        },
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "Fish is cheaper than meat.",
+          "ar": "السمك أرخص من اللحمة.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "think",
+          "env": "00000000098232995001369802971765555530100000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "text",
+          "ar": "المقارنة cheaper than، والتفضيل the cheapest / the best. best شاذة ومش بتاخد est.",
+          "seconds": 6
+        },
+        {
+          "type": "slow",
+          "note": "اسمع too much — الكمية زادت عن اللزوم"
+        }
+      ]
+    },
+    {
+      "sceneId": "s5",
+      "stage": 5,
+      "background": "home",
+      "alt": "وقفة أسئلة على اللي سمعناه",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w5u4.c2",
+          "kicker": "دورك",
+          "prompt": "اكتب بالإنجليزي: «ده أحسن مطعم في البلد».",
+          "correctAnswers": [
+            "This is the best restaurant in town"
+          ],
+          "acceptedVariants": [
+            "this is the best restaurant in town.",
+            "This is the best restaurant in town."
+          ],
+          "hints": [
+            "good → the best، من غير est."
+          ],
+          "errorCategories": [
+            "meaning",
+            "spelling",
+            "word-order"
+          ],
+          "feedback": {
+            "correct": "صح: This is the best restaurant in town. — the best = الأحسن.",
+            "wrongCategory": {
+              "meaning": "التفضيل بين كل المطاعم، فمحتاج the best مش better.",
+              "spelling": "good → best، مش goodest.",
+              "word-order": "This is + the best restaurant + in town."
+            },
+            "rule": "good → better → the best، والتفضيل بياخد the."
+          },
+          "masteryTargets": [
+            "obj.w5.g1"
+          ],
+          "evidence": "production"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w5u4.c3",
+          "kicker": "دورك",
+          "prompt": "اكتب بالإنجليزي: «أكلت كتير أوي امبارح».",
+          "correctAnswers": [
+            "I ate too much yesterday"
+          ],
+          "acceptedVariants": [
+            "i ate too much yesterday.",
+            "I ate too much yesterday."
+          ],
+          "hints": [
+            "much مع الأكل غير المعدود، و too قبلها."
+          ],
+          "errorCategories": [
+            "meaning",
+            "vocabulary",
+            "word-order"
+          ],
+          "feedback": {
+            "correct": "صح: I ate too much yesterday. — too much = كتير أوي.",
+            "wrongCategory": {
+              "meaning": "المعنى: كمية زيادة، مش إنك جعت.",
+              "vocabulary": "too much، مش too many، لأن الأكل هنا غير معدود.",
+              "word-order": "I + ate + too much + yesterday."
+            },
+            "rule": "too much + غير معدود، too many + جمع معدود."
+          },
+          "masteryTargets": [
+            "obj.w5.g2"
+          ],
+          "evidence": "production"
+        }
+      ]
+    },
+    {
+      "sceneId": "s6",
+      "stage": 6,
+      "background": "shop",
+      "alt": "هانا وعمر في محل بيشتروا حلويات",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "You should eat less sugar.",
+          "ar": "لازم تاكل سكر أقل.",
+          "mood": "neutral",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "0000000058522539932367312227525553100000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "This cake is too sweet.",
+          "ar": "الكيكة دي حلوة زيادة.",
+          "mood": "concern",
+          "gesture": "point",
+          "listenGesture": "concern",
+          "env": "006951101178731254100116642111442000",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "I want a light dinner.",
+          "ar": "عايزة عشا خفيف.",
+          "mood": "neutral",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "0000000166655631168459962004787554310000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s7",
+      "stage": 7,
+      "background": "shop",
+      "alt": "سؤال في موقف جديد عن نصيحة لصاحب",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w5u4.c4",
+          "kicker": "موقف جديد",
+          "prompt": "صاحبك بيشتكي إنه بياكل سكر كتير. اكتب جملة تنصحه ياكل سكر أقل.",
+          "correctAnswers": [
+            "He should eat less sugar"
+          ],
+          "acceptedVariants": [
+            "he should eat less sugar.",
+            "He should eat less sugar."
+          ],
+          "hints": [
+            "he + should + الفعل من غير s، و less قبل sugar."
+          ],
+          "errorCategories": [
+            "agreement",
+            "vocabulary",
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: He should eat less sugar. — less مع غير المعدود.",
+            "wrongCategory": {
+              "agreement": "بعد should الفعل من غير s: eat، مش eats.",
+              "vocabulary": "less sugar، مش fewer sugar، لأن السكر غير معدود.",
+              "meaning": "المعنى: نصيحة لصاحبك، مش كلام عن نفسك."
+            },
+            "rule": "less + غير معدود، fewer + جمع معدود."
+          },
+          "masteryTargets": [
+            "obj.w5.g2"
+          ],
+          "evidence": "production",
+          "transfer": true
+        }
+      ]
+    }
+  ]
+}

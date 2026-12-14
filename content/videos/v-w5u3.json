@@ -1,0 +1,450 @@
+{
+  "videoId": "v-w5u3",
+  "contentVersion": 1,
+  "reviewStatus": "needs-human-review",
+  "unitId": "w5u3",
+  "level": "A2",
+  "format": "conversation",
+  "formatLabel": "محادثة في المطبخ",
+  "title": "في المطبخ: الكمية والطعم",
+  "canDo": "تتكلم عن الكمية (كثير / شوية) وتقارن بين الأكل",
+  "objectives": [
+    "obj.w5.g1",
+    "obj.w5.g2"
+  ],
+  "estimatedSeconds": 152,
+  "measuredSpokenSeconds": 22.5,
+  "captions": "en",
+  "cast": [
+    {
+      "id": "nadia",
+      "name": "Nadia",
+      "side": "left",
+      "voice": "f"
+    },
+    {
+      "id": "omar",
+      "name": "Omar",
+      "side": "right",
+      "voice": "m"
+    },
+    {
+      "id": "hana",
+      "name": "Hana",
+      "side": "left",
+      "voice": "f"
+    }
+  ],
+  "scenes": [
+    {
+      "sceneId": "s1",
+      "stage": 1,
+      "background": "home",
+      "alt": "مطبخ فيه حلل وخضار، نادية بتطبخ وعمر بيدوق من الملعقة",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "نادية بتطبخ شوربة وعمر بيدوق. الملح كتير، والغدا لازم يخلص قبل ما الضيوف يوصلوا.",
+          "seconds": 4
+        },
+        {
+          "type": "text",
+          "ar": "بعد الدرس هتقدر تتكلم عن الكمية: كتير، شوية، كام واحد، وتقارن بين الأكل.",
+          "seconds": 5
+        }
+      ]
+    },
+    {
+      "sceneId": "s2",
+      "stage": 3,
+      "background": "home",
+      "alt": "عمر بيدوق الشوربة وبيبص لنادية",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "There is too much salt in this soup.",
+          "ar": "في ملح كتير أوي في الشوربة دي.",
+          "blind": true,
+          "mood": "concern",
+          "gesture": "point",
+          "listenGesture": "concern",
+          "env": "0179997310127877882111199841333342100047410",
+          "envVoice": "m"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w5u3.c1",
+          "kicker": "توقّع",
+          "prompt": "قبل ما تسمع: عمر قال إن الشوربة مالح. نادية هي اللي طبختها. هتقول إيه؟",
+          "options": [
+            "The soup is very tasty.",
+            "Do not put sugar in my tea.",
+            "We eat meat on Fridays."
+          ],
+          "correctAnswers": [
+            "The soup is very tasty."
+          ],
+          "hints": [
+            "اللي طبخ بيدافع عن طبخه قبل ما يقتنع."
+          ],
+          "errorCategories": [
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: The soup is very tasty. — دي دفاعها عن طبخها.",
+            "wrongCategory": {
+              "meaning": "التاني عن الشاي والتالت عن اللحمة. الاتنين مش رد على كلام عن الشوربة."
+            },
+            "rule": "لما تنتقد أكل حد، متوقع إنه يدافع عنه الأول."
+          },
+          "masteryTargets": [
+            "obj.w5.words3"
+          ],
+          "evidence": "recognition"
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "The soup is very tasty.",
+          "ar": "الشوربة طعمها حلو جدًا.",
+          "mood": "smile",
+          "gesture": "open",
+          "listenGesture": "smile",
+          "env": "000000003362002991055213266797301156931002554310000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "branch",
+          "branchId": "v-w5u3.b1",
+          "kicker": "اختار",
+          "prompt": "الشوربة مالح، ونادية مصممة إنها حلوة. تعمل إيه؟",
+          "options": [
+            {
+              "label": "Cook the vegetables in a little oil.",
+              "goto": "s3",
+              "why": "غيّرت الخطوة بدل الجدال: خضار بشوية زيت وطعم أحسن."
+            },
+            {
+              "label": "I like white cheese with tomatoes.",
+              "goto": "s2a",
+              "why": "غيّرت الموضوع، والملح فضل في الشوربة والضيوف داقوها."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "s2a",
+      "stage": 3,
+      "background": "home",
+      "alt": "الضيوف قاعدين والشوربة قدامهم وعمر بيبص",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "سكتت عن الملح واتكلمت في الجبنة. الشوربة فضلت مالح، والضيوف داقوها.",
+          "seconds": 4
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "I want a light dinner.",
+          "ar": "عايز عشا خفيف.",
+          "mood": "concern",
+          "gesture": "open",
+          "listenGesture": "concern",
+          "env": "016564699515738862005422210",
+          "envVoice": "m"
+        }
+      ]
+    },
+    {
+      "sceneId": "s3",
+      "stage": 3,
+      "background": "home",
+      "alt": "نادية بتحط خضار في الحلة وعمر بيغسل الطماطم",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "Cook the vegetables in a little oil.",
+          "ar": "اطبخ الخضار في شوية زيت.",
+          "mood": "neutral",
+          "gesture": "point",
+          "listenGesture": "think",
+          "env": "000000017921197396020445774157876673776789766531000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "These vegetables are fresh.",
+          "ar": "الخضار دي طازة.",
+          "mood": "smile",
+          "gesture": "raise",
+          "listenGesture": "smile",
+          "env": "0045542159821103325521356311885211110",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "We eat meat on Fridays.",
+          "ar": "إحنا بناكل لحمة يوم الجمعة.",
+          "mood": "neutral",
+          "gesture": "open",
+          "listenGesture": "neutral",
+          "env": "000000017975860176546566102897624332000000000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s4",
+      "stage": 4,
+      "background": "home",
+      "alt": "نادية وعمر قاعدين على الترابيزة",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "I like white cheese with tomatoes.",
+          "ar": "بحب الجبنة البيضا بالطماطم.",
+          "mood": "smile",
+          "gesture": "open",
+          "listenGesture": "smile",
+          "env": "018998999510399730125666512510144676555421000",
+          "envVoice": "m"
+        },
+        {
+          "type": "text",
+          "ar": "كمية غير معدودة: a little oil / a little salt. و some في الإثبات، any في النفي والسؤال.",
+          "seconds": 6
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "Fish is cheaper here than meat.",
+          "ar": "السمك هنا أرخص من اللحمة.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "think",
+          "env": "000000004952279610132992178513779527555566401000000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "text",
+          "ar": "المقارنة: cheaper than. والتفضيل: the cheapest. الأسعار بتقارن حاجتين أو أكتر.",
+          "seconds": 6
+        },
+        {
+          "type": "slow",
+          "note": "اسمع a little — كمية صغيرة من حاجة مش معدودة"
+        }
+      ]
+    },
+    {
+      "sceneId": "s5",
+      "stage": 5,
+      "background": "home",
+      "alt": "وقفة أسئلة على اللي سمعناه",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w5u3.c2",
+          "kicker": "دورك",
+          "prompt": "اكتب بالإنجليزي: «السمك هنا أرخص من اللحمة».",
+          "correctAnswers": [
+            "Fish is cheaper here than meat"
+          ],
+          "acceptedVariants": [
+            "fish is cheaper here than meat.",
+            "Fish is cheaper here than meat."
+          ],
+          "hints": [
+            "cheaper than، و here مكانها قبل than."
+          ],
+          "errorCategories": [
+            "meaning",
+            "spelling",
+            "word-order"
+          ],
+          "feedback": {
+            "correct": "صح: Fish is cheaper here than meat. — cheaper here than.",
+            "wrongCategory": {
+              "meaning": "المقارنة بين السمك واللحمة، والطرفين مطلوبين.",
+              "spelling": "cheap → cheaper، والـ p مش بتتكرر.",
+              "word-order": "Fish + is + cheaper + here + than + meat."
+            },
+            "rule": "صفة + er + than، والمكان بيتقال قبل than."
+          },
+          "masteryTargets": [
+            "obj.w5.g1"
+          ],
+          "evidence": "production"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w5u3.c3",
+          "kicker": "دورك",
+          "prompt": "اكتب بالإنجليزي: «في ملح كتير أوي في الشوربة».",
+          "correctAnswers": [
+            "There is too much salt in this soup"
+          ],
+          "acceptedVariants": [
+            "there is too much salt in this soup.",
+            "There is too much salt in this soup."
+          ],
+          "hints": [
+            "salt غير معدود، فبتاخد much، و too قبلها."
+          ],
+          "errorCategories": [
+            "meaning",
+            "vocabulary",
+            "word-order"
+          ],
+          "feedback": {
+            "correct": "صح: There is too much salt in this soup. — too much + غير معدود.",
+            "wrongCategory": {
+              "meaning": "المعنى: الملح زيادة، مش إن مفيش ملح.",
+              "vocabulary": "much مع salt، مش many.",
+              "word-order": "There is + too much salt + in this soup."
+            },
+            "rule": "too much + غير معدود (salt / oil / water)."
+          },
+          "masteryTargets": [
+            "obj.w5.g2"
+          ],
+          "evidence": "production"
+        }
+      ]
+    },
+    {
+      "sceneId": "s6",
+      "stage": 6,
+      "background": "shop",
+      "alt": "هانا وعمر في محل بيشتروا عصير وخضار",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "Orange juice is my favourite.",
+          "ar": "عصير البرتقان هو المفضل عندي.",
+          "mood": "smile",
+          "gesture": "open",
+          "listenGesture": "smile",
+          "env": "000000005775796110156640432544300255531432000000000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "Drink eight glasses of water a day.",
+          "ar": "اشرب تمانية كبايات مية في اليوم.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "think",
+          "env": "001499751100594310017977741044242127999578755312665310",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "I want a light dinner.",
+          "ar": "عايزة عشا خفيف.",
+          "mood": "neutral",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "0000000166655631168459962004787554310000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "Fish is cheaper than meat.",
+          "ar": "السمك أرخص من اللحمة.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "think",
+          "env": "00000000098232995001369802971765555530100000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s7",
+      "stage": 7,
+      "background": "shop",
+      "alt": "سؤال في موقف جديد عن كمية قليلة",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w5u3.c4",
+          "kicker": "موقف جديد",
+          "prompt": "صاحبك بيسأل عن التفاح في المطبخ. اكتب جملة تقول إن عنده كام تفاحة (عدد صغير).",
+          "correctAnswers": [
+            "He has a few apples"
+          ],
+          "acceptedVariants": [
+            "he has a few apples.",
+            "He has a few apples."
+          ],
+          "hints": [
+            "a few مع المعدود اللي بنعده: apples."
+          ],
+          "errorCategories": [
+            "vocabulary",
+            "plural",
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: He has a few apples. — a few + جمع معدود.",
+            "wrongCategory": {
+              "vocabulary": "a few للتفاح المعدود، و a little للسكر والزيت.",
+              "plural": "a few بتاخد جمع: apples، مش apple.",
+              "meaning": "المعنى: عدد صغير، مش كتير."
+            },
+            "rule": "a few + جمع معدود، a little + غير معدود."
+          },
+          "masteryTargets": [
+            "obj.w5.g2"
+          ],
+          "evidence": "production",
+          "transfer": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,441 @@
+{
+  "videoId": "v-w5u5",
+  "contentVersion": 1,
+  "reviewStatus": "needs-human-review",
+  "unitId": "w5u5",
+  "level": "A2",
+  "format": "conversation",
+  "formatLabel": "محادثة بعد أسبوع",
+  "title": "بعد أسبوع من النظام: أحسن ولا أوحش؟",
+  "canDo": "تقارن بين أسبوع وأسبوع: أحسن، أوحش، والأحسن خالص",
+  "objectives": [
+    "obj.w5.g1",
+    "obj.w5.g2"
+  ],
+  "estimatedSeconds": 147,
+  "measuredSpokenSeconds": 17.6,
+  "captions": "en",
+  "cast": [
+    {
+      "id": "nadia",
+      "name": "Nadia",
+      "side": "left",
+      "voice": "f"
+    },
+    {
+      "id": "omar",
+      "name": "Omar",
+      "side": "right",
+      "voice": "m"
+    },
+    {
+      "id": "hana",
+      "name": "Hana",
+      "side": "left",
+      "voice": "f"
+    }
+  ],
+  "scenes": [
+    {
+      "sceneId": "s1",
+      "stage": 1,
+      "background": "office",
+      "alt": "عيادة، نادية بتقرا ورقة وعمر قاعد قدامها",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "عمر بقاله أسبوع على نظام أكل جديد، ورايح يقول للدكتورة نادية النتيجة: أحسن ولا أوحش.",
+          "seconds": 4
+        },
+        {
+          "type": "text",
+          "ar": "بعد الدرس هتقدر تقارن بين أسبوع وأسبوع: أحسن، أوحش، والأحسن خالص.",
+          "seconds": 5
+        }
+      ]
+    },
+    {
+      "sceneId": "s2",
+      "stage": 3,
+      "background": "office",
+      "alt": "عمر بيبتسم ونادية بتكتب",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "I feel better today.",
+          "ar": "حاسس إني أحسن النهارده.",
+          "blind": true,
+          "mood": "smile",
+          "gesture": "raise",
+          "listenGesture": "smile",
+          "env": "016851367951898761244653321",
+          "envVoice": "m"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w5u5.c1",
+          "kicker": "توقّع",
+          "prompt": "قبل ما تسمع: عمر قال إنه بقى أحسن. الدكتورة هتقول إيه بعد كده؟",
+          "options": [
+            "Eat more vegetables.",
+            "Do you have change for fifty pounds?",
+            "The train arrives at six."
+          ],
+          "correctAnswers": [
+            "Eat more vegetables."
+          ],
+          "hints": [
+            "بعد التحسن، النصيحة بتزيد الحاجة المفيدة."
+          ],
+          "errorCategories": [
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: Eat more vegetables. — النصيحة اللي بتكمّل التحسن.",
+            "wrongCategory": {
+              "meaning": "التاني عن فكة والتالت عن قطر. الاتنين مش كلام دكتور."
+            },
+            "rule": "لما تحسن، النصيحة بتزيد الحاجة النافعة."
+          },
+          "masteryTargets": [
+            "obj.w5.words5"
+          ],
+          "evidence": "recognition"
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "Eat more vegetables.",
+          "ar": "كل خضار أكتر.",
+          "mood": "neutral",
+          "gesture": "point",
+          "listenGesture": "think",
+          "env": "0000000057601977531771121524532100000000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "branch",
+          "branchId": "v-w5u5.b1",
+          "kicker": "اختار",
+          "prompt": "الدكتورة قالت خضار أكتر، وإنت مش بتحب الخضار. تعمل إيه؟",
+          "options": [
+            {
+              "label": "I will eat vegetables every day.",
+              "goto": "s3",
+              "why": "بدأت بالخضار كل يوم، والأسبوع الجاي حسيت بفرق حقيقي."
+            },
+            {
+              "label": "I do not sleep enough.",
+              "goto": "s2a",
+              "why": "اتكلمت عن النوم بدل الأكل. الأسبوع عدّى وإنت بتأكل نفس الحاجة."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "s2a",
+      "stage": 3,
+      "background": "office",
+      "alt": "عمر بيكح ونادية بتبصله",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "اتكلمت عن النوم بدل الخضار، والأسبوع عدّى من غير أي تغيير في الأكل.",
+          "seconds": 4
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "My cough is worse today.",
+          "ar": "الكحة بتاعتي أوحش النهارده.",
+          "mood": "concern",
+          "gesture": "think",
+          "listenGesture": "concern",
+          "env": "015886211499730343115993100538876310",
+          "envVoice": "m"
+        }
+      ]
+    },
+    {
+      "sceneId": "s3",
+      "stage": 3,
+      "background": "office",
+      "alt": "عمر بيحكي عن يومه ونادية بتسمع",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "I exercise three times a week.",
+          "ar": "بتتمرن تلات مرات في الأسبوع.",
+          "mood": "neutral",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "029975951132117996100487511379965514426942100",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "She is on a diet.",
+          "ar": "هي عاملة دايت.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "neutral",
+          "env": "000000001116982399962599886410100000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "I want a light dinner.",
+          "ar": "عايز عشا خفيف.",
+          "mood": "neutral",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "016564699515738862005422210",
+          "envVoice": "m"
+        }
+      ]
+    },
+    {
+      "sceneId": "s4",
+      "stage": 4,
+      "background": "office",
+      "alt": "نادية بتشرح وعمر بيسمع",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "This is the best restaurant in town.",
+          "ar": "ده أحسن مطعم في البلد.",
+          "mood": "smile",
+          "gesture": "open",
+          "listenGesture": "smile",
+          "env": "000000014473017630551677101289411366424443115776543210000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "text",
+          "ar": "التفضيل: the + صفة + est، أو the most + صفة طويلة. و good → the best.",
+          "seconds": 6
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "I do not sleep enough.",
+          "ar": "أنا مش بنام كفاية.",
+          "mood": "concern",
+          "gesture": "raise",
+          "listenGesture": "concern",
+          "env": "01998256798101157515646872000",
+          "envVoice": "m"
+        },
+        {
+          "type": "text",
+          "ar": "enough بعد الصفة أو الاسم: sleep enough / enough water. ونفيها not enough.",
+          "seconds": 6
+        },
+        {
+          "type": "slow",
+          "note": "اسمع the best — التفضيل بياخد the"
+        }
+      ]
+    },
+    {
+      "sceneId": "s5",
+      "stage": 5,
+      "background": "office",
+      "alt": "وقفة أسئلة على اللي سمعناه",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w5u5.c2",
+          "kicker": "دورك",
+          "prompt": "اكتب بالإنجليزي: «ده أحسن مطعم في البلد».",
+          "correctAnswers": [
+            "This is the best restaurant in town"
+          ],
+          "acceptedVariants": [
+            "this is the best restaurant in town.",
+            "This is the best restaurant in town."
+          ],
+          "hints": [
+            "good → the best، والتفضيل بياخد the."
+          ],
+          "errorCategories": [
+            "meaning",
+            "spelling",
+            "word-order"
+          ],
+          "feedback": {
+            "correct": "صح: This is the best restaurant in town. — the best.",
+            "wrongCategory": {
+              "meaning": "تفضيل بين كل المطاعم، مش مقارنة بين اتنين.",
+              "spelling": "good → best، مش goodest ولا bestest.",
+              "word-order": "This is + the best restaurant + in town."
+            },
+            "rule": "التفضيل: the + صفة + est، و good → the best."
+          },
+          "masteryTargets": [
+            "obj.w5.g1"
+          ],
+          "evidence": "production"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w5u5.c3",
+          "kicker": "دورك",
+          "prompt": "اكتب بالإنجليزي: «أنا مش بنام كفاية».",
+          "correctAnswers": [
+            "I don't sleep enough"
+          ],
+          "acceptedVariants": [
+            "I do not sleep enough",
+            "i don't sleep enough.",
+            "I don't sleep enough."
+          ],
+          "hints": [
+            "enough بعد الفعل، والنفي بـ don't."
+          ],
+          "errorCategories": [
+            "meaning",
+            "word-order",
+            "vocabulary"
+          ],
+          "feedback": {
+            "correct": "صح: I don't sleep enough. — enough بعد الفعل.",
+            "wrongCategory": {
+              "meaning": "المعنى: النوم قليل، مش إنك مش نايم خالص.",
+              "word-order": "I + don't sleep + enough.",
+              "vocabulary": "enough مش too much، لأن المشكلة قلة."
+            },
+            "rule": "enough بعد الفعل أو الاسم: sleep enough / enough water."
+          },
+          "masteryTargets": [
+            "obj.w5.g2"
+          ],
+          "evidence": "production"
+        }
+      ]
+    },
+    {
+      "sceneId": "s6",
+      "stage": 6,
+      "background": "home",
+      "alt": "هانا وعمر في البيت على السفرة",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "The soup is very tasty.",
+          "ar": "الشوربة طعمها حلو جدًا.",
+          "mood": "smile",
+          "gesture": "open",
+          "listenGesture": "smile",
+          "env": "000000003362002991055213266797301156931002554310000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "Fish is cheaper than meat.",
+          "ar": "السمك أرخص من اللحمة.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "think",
+          "env": "00119953327511012782163253334321000",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "You should eat less sugar.",
+          "ar": "لازم تاكل سكر أقل.",
+          "mood": "neutral",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "0000000058522539932367312227525553100000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s7",
+      "stage": 7,
+      "background": "home",
+      "alt": "سؤال في موقف جديد عن نصيحة بالكمية",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w5u5.c4",
+          "kicker": "موقف جديد",
+          "prompt": "صاحبك بيقولك إنه بيتعب بسرعة. اكتب جملة تقول إنه محتاج ياكل خضار أكتر.",
+          "correctAnswers": [
+            "He needs to eat more vegetables"
+          ],
+          "acceptedVariants": [
+            "He should eat more vegetables",
+            "he needs to eat more vegetables.",
+            "He needs to eat more vegetables."
+          ],
+          "hints": [
+            "needs to + الفعل، و more قبل الجمع."
+          ],
+          "errorCategories": [
+            "agreement",
+            "vocabulary",
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: He needs to eat more vegetables. — more vegetables = خضار أكتر.",
+            "wrongCategory": {
+              "agreement": "he معاها needs، والفعل بعد to من غير s.",
+              "vocabulary": "vegetables جمع معدود، فبتاخد more مش much.",
+              "meaning": "المعنى: نصيحة لصاحبك، مش كلام عن نفسك."
+            },
+            "rule": "more + جمع معدود، و he + needs to + فعل."
+          },
+          "masteryTargets": [
+            "obj.w5.g2"
+          ],
+          "evidence": "production",
+          "transfer": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,454 @@
+{
+  "videoId": "v-w5u1",
+  "contentVersion": 1,
+  "reviewStatus": "needs-human-review",
+  "unitId": "w5u1",
+  "level": "A2",
+  "format": "conversation",
+  "formatLabel": "محادثة عند الدكتور",
+  "title": "عند الدكتور: الصداع والحرارة",
+  "canDo": "توصف تعبك للدكتور، وتفهم النصيحة، وتقارن بين حاجتين",
+  "objectives": [
+    "obj.w5.g1",
+    "obj.w5.g2"
+  ],
+  "estimatedSeconds": 149,
+  "measuredSpokenSeconds": 20.3,
+  "captions": "en",
+  "cast": [
+    {
+      "id": "nadia",
+      "name": "Nadia",
+      "side": "left",
+      "voice": "f"
+    },
+    {
+      "id": "omar",
+      "name": "Omar",
+      "side": "right",
+      "voice": "m"
+    },
+    {
+      "id": "hana",
+      "name": "Hana",
+      "side": "left",
+      "voice": "f"
+    }
+  ],
+  "scenes": [
+    {
+      "sceneId": "s1",
+      "stage": 1,
+      "background": "office",
+      "alt": "عيادة فيها مكتب وكرسي، نادية بالبالطو الأبيض وعمر قاعد قدامها",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "عمر عنده صداع رهيب ومش نايم، ورايح للدكتورة نادية. محتاج يقول تعبه في جملة واحدة واضحة.",
+          "seconds": 4
+        },
+        {
+          "type": "text",
+          "ar": "بعد الدرس هتقدر توصف تعبك، وتفهم النصيحة، وتقارن بين حاجتين: أرخص، وأكتر، وأحسن.",
+          "seconds": 5
+        }
+      ]
+    },
+    {
+      "sceneId": "s2",
+      "stage": 3,
+      "background": "office",
+      "alt": "عمر حاطط إيده على دماغه ونادية بتكتب",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "I have a terrible headache.",
+          "ar": "عندي صداع رهيب.",
+          "blind": true,
+          "mood": "concern",
+          "gesture": "think",
+          "listenGesture": "concern",
+          "env": "01776884611489995374226724310000",
+          "envVoice": "m"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w5u1.c1",
+          "kicker": "توقّع",
+          "prompt": "قبل ما تسمع: عمر قال إن عنده صداع رهيب. الدكتورة هتبدأ بإيه؟",
+          "options": [
+            "You should drink more water.",
+            "Do you have change for fifty pounds?",
+            "I paid by card."
+          ],
+          "correctAnswers": [
+            "You should drink more water."
+          ],
+          "hints": [
+            "الدكتورة بتبدأ بأسهل نصيحة قبل الدوا."
+          ],
+          "errorCategories": [
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: You should drink more water. — أول نصيحة في الصداع هي الميّة.",
+            "wrongCategory": {
+              "meaning": "التاني عن فكة والتالت عن دفع. الاتنين مش كلام دكتور."
+            },
+            "rule": "الصداع: ميّة الأول، بعدين راحة، بعدين دوا."
+          },
+          "masteryTargets": [
+            "obj.w5.words1"
+          ],
+          "evidence": "recognition"
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "You should drink more water.",
+          "ar": "لازم تشرب مية أكتر.",
+          "mood": "neutral",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "0000000047324631799437798747964443210000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "branch",
+          "branchId": "v-w5u1.b1",
+          "kicker": "اختار",
+          "prompt": "الدكتورة قالتلك ميّة وراحة. إنت مشغول جدًا. تعمل إيه؟",
+          "options": [
+            {
+              "label": "I will rest for two days.",
+              "goto": "s3",
+              "why": "الراحة نص العلاج. أخدت يومين، والصداع خف."
+            },
+            {
+              "label": "My brother is sick today.",
+              "goto": "s2a",
+              "why": "انشغلت بأخوك ونسيت نفسك. الصداع رجع وضهرك وجعك من القعدة."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "s2a",
+      "stage": 3,
+      "background": "office",
+      "alt": "عمر بيمسك ضهره وهو قاعد على الكرسي",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "شيلت هم أخوك ونسيت الراحة والدوا. الصداع رجع، وضهرك بدأ يوجعك من القعدة.",
+          "seconds": 4
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "I feel pain in my back.",
+          "ar": "حاسس بوجع في ضهري.",
+          "mood": "concern",
+          "gesture": "think",
+          "listenGesture": "concern",
+          "env": "019951177961178543344599992688641000",
+          "envVoice": "m"
+        }
+      ]
+    },
+    {
+      "sceneId": "s3",
+      "stage": 3,
+      "background": "office",
+      "alt": "نادية بتكتب الروشتة وعمر بيسمع",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "You need to rest for two days.",
+          "ar": "محتاج ترتاح يومين.",
+          "mood": "neutral",
+          "gesture": "point",
+          "listenGesture": "think",
+          "env": "000000005799995145378510101311147736553332100000000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "My brother is sick today.",
+          "ar": "أخويا عيان النهارده.",
+          "mood": "concern",
+          "gesture": "open",
+          "listenGesture": "concern",
+          "env": "016883199981765333100461013686531",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "Take this medicine twice a day.",
+          "ar": "خد الدوا ده مرتين في اليوم.",
+          "mood": "neutral",
+          "gesture": "point",
+          "listenGesture": "think",
+          "env": "000000018941059401787641156541169851352588865320000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "I have an appointment with the doctor.",
+          "ar": "عندي ميعاد مع الدكتور.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "neutral",
+          "env": "0199789455520199556458116313885101431",
+          "envVoice": "m"
+        }
+      ]
+    },
+    {
+      "sceneId": "s4",
+      "stage": 4,
+      "background": "office",
+      "alt": "نادية بتشرح وعمر بيسمع",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "Fish is cheaper than meat.",
+          "ar": "السمك أرخص من اللحمة.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "think",
+          "env": "00000000098232995001369802971765555530100000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "text",
+          "ar": "الصفة القصيرة + er + than: cheaper than / healthier than. والمقارنة بتحتاج الطرفين.",
+          "seconds": 6
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "I don't have much time today.",
+          "ar": "معايا وقت قليل النهارده.",
+          "mood": "concern",
+          "gesture": "open",
+          "listenGesture": "concern",
+          "env": "0199896579824861220288743142686421",
+          "envVoice": "m"
+        },
+        {
+          "type": "text",
+          "ar": "much مع غير المعدود (time / water)، و many مع المعدود (days / glasses).",
+          "seconds": 6
+        },
+        {
+          "type": "slow",
+          "note": "اسمع cheaper than — المقارنة ليها طرفين"
+        }
+      ]
+    },
+    {
+      "sceneId": "s5",
+      "stage": 5,
+      "background": "office",
+      "alt": "وقفة أسئلة على اللي سمعناه",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w5u1.c2",
+          "kicker": "دورك",
+          "prompt": "اكتب بالإنجليزي: «السمك أرخص من اللحمة».",
+          "correctAnswers": [
+            "Fish is cheaper than meat"
+          ],
+          "acceptedVariants": [
+            "fish is cheaper than meat.",
+            "Fish is cheaper than meat."
+          ],
+          "hints": [
+            "cheap + er + than."
+          ],
+          "errorCategories": [
+            "meaning",
+            "spelling",
+            "word-order"
+          ],
+          "feedback": {
+            "correct": "صح: Fish is cheaper than meat. — cheaper than = أرخص من.",
+            "wrongCategory": {
+              "meaning": "المقارنة بين السمك واللحمة، والطرفين لازم يكونوا موجودين.",
+              "spelling": "cheap → cheaper، والـ p مش بتتكرر.",
+              "word-order": "Fish + is + cheaper + than + meat."
+            },
+            "rule": "صفة قصيرة + er + than = المقارنة."
+          },
+          "masteryTargets": [
+            "obj.w5.g1"
+          ],
+          "evidence": "production"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w5u1.c3",
+          "kicker": "دورك",
+          "prompt": "اكتب بالإنجليزي: «معايا وقت قليل النهارده».",
+          "correctAnswers": [
+            "I don't have much time today"
+          ],
+          "acceptedVariants": [
+            "I do not have much time today",
+            "i don't have much time today.",
+            "I don't have much time today.",
+            "I have little time today"
+          ],
+          "hints": [
+            "time غير معدود، فبتاخد much مش many."
+          ],
+          "errorCategories": [
+            "meaning",
+            "vocabulary",
+            "word-order"
+          ],
+          "feedback": {
+            "correct": "صح: I don't have much time today. — much مع time.",
+            "wrongCategory": {
+              "meaning": "المعنى: الوقت قليل، مش إنك مشغول في حاجة تانية.",
+              "vocabulary": "much للوقت، و many للساعات المعدودة.",
+              "word-order": "I + don't have + much time + today."
+            },
+            "rule": "much + غير معدود (time / water / money)."
+          },
+          "masteryTargets": [
+            "obj.w5.g2"
+          ],
+          "evidence": "production"
+        }
+      ]
+    },
+    {
+      "sceneId": "s6",
+      "stage": 6,
+      "background": "home",
+      "alt": "هانا في البيت بتمسك دماغها وعمر جايب كوباية مية",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "I have a terrible headache.",
+          "ar": "عندي صداع رهيب.",
+          "mood": "concern",
+          "gesture": "think",
+          "listenGesture": "concern",
+          "env": "000000003686459659201136789937632477665300100000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "You should drink more water.",
+          "ar": "لازم تشربي مية أكتر.",
+          "mood": "neutral",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "01364337313685321158999738999633210",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "Fish is a healthy food.",
+          "ar": "السمك أكل صحي.",
+          "mood": "smile",
+          "gesture": "raise",
+          "listenGesture": "smile",
+          "env": "000000008951176247326891035520066543100000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s7",
+      "stage": 7,
+      "background": "home",
+      "alt": "سؤال في موقف جديد عن حد مشغول",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w5u1.c4",
+          "kicker": "موقف جديد",
+          "prompt": "صاحبك بيقولك إنه مشغول ومش لاقي وقت. اكتب جملة تقول إنه مش عنده وقت كتير.",
+          "correctAnswers": [
+            "He doesn't have much time"
+          ],
+          "acceptedVariants": [
+            "He does not have much time",
+            "he doesn't have much time.",
+            "He doesn't have much time.",
+            "He has little time"
+          ],
+          "hints": [
+            "he معاها doesn't، و time بتاخد much."
+          ],
+          "errorCategories": [
+            "agreement",
+            "vocabulary",
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: He doesn't have much time. — much مع time.",
+            "wrongCategory": {
+              "agreement": "he معاها doesn't، مش don't.",
+              "vocabulary": "many للساعات، و much للوقت.",
+              "meaning": "المعنى: وقته قليل، مش إنه مش عايز."
+            },
+            "rule": "he / she / it + doesn't have + much + غير معدود."
+          },
+          "masteryTargets": [
+            "obj.w5.g2"
+          ],
+          "evidence": "production",
+          "transfer": true
+        }
+      ]
+    }
+  ]
+}

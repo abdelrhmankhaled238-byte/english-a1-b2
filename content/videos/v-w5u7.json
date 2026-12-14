@@ -1,0 +1,452 @@
+{
+  "videoId": "v-w5u7",
+  "contentVersion": 1,
+  "reviewStatus": "needs-human-review",
+  "unitId": "w5u7",
+  "level": "A2",
+  "format": "conversation",
+  "formatLabel": "محادثة في البيت",
+  "title": "بعد يوم طويل: تعبان وجعان وعطشان",
+  "canDo": "توصف إحساسك: جعان، عطشان، نعسان، ضعيف، وتقول إيه اللي بيعمل كده",
+  "objectives": [
+    "obj.w5.g1",
+    "obj.w5.g2"
+  ],
+  "estimatedSeconds": 150,
+  "measuredSpokenSeconds": 20.8,
+  "captions": "en",
+  "cast": [
+    {
+      "id": "nadia",
+      "name": "Nadia",
+      "side": "left",
+      "voice": "f"
+    },
+    {
+      "id": "omar",
+      "name": "Omar",
+      "side": "right",
+      "voice": "m"
+    },
+    {
+      "id": "mona",
+      "name": "Mona",
+      "side": "left",
+      "voice": "f"
+    }
+  ],
+  "scenes": [
+    {
+      "sceneId": "s1",
+      "stage": 1,
+      "background": "home",
+      "alt": "عمر داخل البيت بملابس رياضية ونادية واقفة في المطبخ",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "عمر رجع من الماتش تعبان وجعان وعطشان، ونادية بتسأله هو محتاج إيه بالظبط.",
+          "seconds": 4
+        },
+        {
+          "type": "text",
+          "ar": "بعد الدرس هتقدر توصف إحساسك: جعان، عطشان، نعسان، ضعيف، وتقول إيه اللي بيعمل كده.",
+          "seconds": 5
+        }
+      ]
+    },
+    {
+      "sceneId": "s2",
+      "stage": 3,
+      "background": "home",
+      "alt": "عمر قاعد على الكرسي وحاطط إيده على بطنه",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "I am very hungry now.",
+          "ar": "أنا جعان جدًا دلوقتي.",
+          "blind": true,
+          "mood": "concern",
+          "gesture": "think",
+          "listenGesture": "concern",
+          "env": "007976643999865448553754435654421",
+          "envVoice": "m"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w5u7.c1",
+          "kicker": "توقّع",
+          "prompt": "قبل ما تسمع: عمر رجع من الماتش وقال إنه جعان. نادية هتقول إيه الأول؟",
+          "options": [
+            "You should drink more water.",
+            "I paid by card.",
+            "The train arrives at six."
+          ],
+          "correctAnswers": [
+            "You should drink more water."
+          ],
+          "hints": [
+            "بعد المجهود، الميّة قبل الأكل."
+          ],
+          "errorCategories": [
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: You should drink more water. — الميّة الأول بعد المجهود.",
+            "wrongCategory": {
+              "meaning": "التاني عن دفع والتالت عن قطر. الاتنين مش كلام في البيت بعد ماتش."
+            },
+            "rule": "بعد المجهود: ميّة، بعدين أكل، بعدين راحة."
+          },
+          "masteryTargets": [
+            "obj.w5.words7"
+          ],
+          "evidence": "recognition"
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "You should drink more water.",
+          "ar": "لازم تشرب مية أكتر.",
+          "mood": "neutral",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "0000000047324631799437798747964443210000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "branch",
+          "branchId": "v-w5u7.b1",
+          "kicker": "اختار",
+          "prompt": "نادية قالتلك ميّة الأول، وإنت عايز تاكل على طول. تعمل إيه؟",
+          "options": [
+            {
+              "label": "I will drink water first.",
+              "goto": "s3",
+              "why": "شربت ميّة الأول، وبعدها أكلت، ومعدتك ارتاحت."
+            },
+            {
+              "label": "I ate too much yesterday.",
+              "goto": "s2a",
+              "why": "افتكرت أكل امبارح بدل النهارده، وأكلت تقيل وإنت تعبان."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "s2a",
+      "stage": 3,
+      "background": "home",
+      "alt": "عمر نايم على الكنبة ومغطي نفسه",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "أكلت تقيل وإنت تعبان، والنوم بقى وحش أكتر. الدوا اللي خدته خلّاك نعسان زيادة.",
+          "seconds": 4
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "The medicine makes me sleepy.",
+          "ar": "الدوا بيخليني نعسان.",
+          "mood": "concern",
+          "gesture": "think",
+          "listenGesture": "concern",
+          "env": "0044579774024357983110343100255410221",
+          "envVoice": "m"
+        }
+      ]
+    },
+    {
+      "sceneId": "s3",
+      "stage": 3,
+      "background": "home",
+      "alt": "نادية بتحط كوباية مية وطبق قدام عمر",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "We were thirsty after the match.",
+          "ar": "كنا عطشانين بعد الماتش.",
+          "mood": "neutral",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "01897497200999721058999961164474466531011110",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "Eat more vegetables.",
+          "ar": "كل خضار أكتر.",
+          "mood": "neutral",
+          "gesture": "point",
+          "listenGesture": "think",
+          "env": "0000000057601977531771121524532100000000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "I feel weak after the fever.",
+          "ar": "حاسس إني ضعيف بعد الحرارة.",
+          "mood": "concern",
+          "gesture": "raise",
+          "listenGesture": "concern",
+          "env": "018741049744641188740043441004541331",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "You need to rest for two days.",
+          "ar": "محتاج ترتاح يومين.",
+          "mood": "neutral",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "000000005799995145378510101311147736553332100000000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s4",
+      "stage": 4,
+      "background": "home",
+      "alt": "نادية وعمر قاعدين على السفرة",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "Regular exercise makes you strong.",
+          "ar": "الرياضة المنتظمة بتخليك قوي.",
+          "mood": "smile",
+          "gesture": "open",
+          "listenGesture": "smile",
+          "env": "0000000144996177565575111341056652046641005410137987653320000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "text",
+          "ar": "الصفة القصيرة + er: strong → stronger. المقارنة بتحتاج than: stronger than before.",
+          "seconds": 6
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "I do not sleep enough.",
+          "ar": "أنا مش بنام كفاية.",
+          "mood": "concern",
+          "gesture": "raise",
+          "listenGesture": "concern",
+          "env": "01998256798101157515646872000",
+          "envVoice": "m"
+        },
+        {
+          "type": "text",
+          "ar": "enough بعد الاسم أو الصفة: enough water / good enough. والنفي not enough.",
+          "seconds": 6
+        },
+        {
+          "type": "slow",
+          "note": "اسمع strong — المقارنة منها stronger"
+        }
+      ]
+    },
+    {
+      "sceneId": "s5",
+      "stage": 5,
+      "background": "home",
+      "alt": "وقفة أسئلة على اللي سمعناه",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w5u7.c2",
+          "kicker": "دورك",
+          "prompt": "اكتب بالإنجليزي: «الرياضة بتخليك أقوى».",
+          "correctAnswers": [
+            "Exercise makes you stronger"
+          ],
+          "acceptedVariants": [
+            "Regular exercise makes you stronger",
+            "exercise makes you stronger.",
+            "Exercise makes you stronger."
+          ],
+          "hints": [
+            "strong → stronger، و makes + مفعول + صفة."
+          ],
+          "errorCategories": [
+            "meaning",
+            "spelling",
+            "word-order"
+          ],
+          "feedback": {
+            "correct": "صح: Exercise makes you stronger. — stronger = أقوى.",
+            "wrongCategory": {
+              "meaning": "الجملة عن نتيجة الرياضة، مش عن الرياضة نفسها.",
+              "spelling": "strong → stronger، مش strongger.",
+              "word-order": "Exercise + makes + you + stronger."
+            },
+            "rule": "make + مفعول + صفة مقارنة: makes you stronger."
+          },
+          "masteryTargets": [
+            "obj.w5.g1"
+          ],
+          "evidence": "production"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w5u7.c3",
+          "kicker": "دورك",
+          "prompt": "اكتب بالإنجليزي: «في ناس كتير هنا».",
+          "correctAnswers": [
+            "There are a lot of people here"
+          ],
+          "acceptedVariants": [
+            "there are a lot of people here.",
+            "There are a lot of people here."
+          ],
+          "hints": [
+            "people جمع، فبتاخد are، و a lot of قبلها."
+          ],
+          "errorCategories": [
+            "agreement",
+            "vocabulary",
+            "word-order"
+          ],
+          "feedback": {
+            "correct": "صح: There are a lot of people here. — people جمع فبتاخد are.",
+            "wrongCategory": {
+              "agreement": "people جمع، فبتاخد are مش is.",
+              "vocabulary": "a lot of، مش much، مع الجمع المعدود.",
+              "word-order": "There are + a lot of people + here."
+            },
+            "rule": "There are + جمع معدود، و a lot of قبل الجمع."
+          },
+          "masteryTargets": [
+            "obj.w5.g2"
+          ],
+          "evidence": "production"
+        }
+      ]
+    },
+    {
+      "sceneId": "s6",
+      "stage": 6,
+      "background": "shop",
+      "alt": "منى وعمر في محل بيشتروا أكل",
+      "cast": [
+        "mona",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "mona",
+          "en": "I feel better today.",
+          "ar": "حاسة إني أحسن النهارده.",
+          "mood": "smile",
+          "gesture": "raise",
+          "listenGesture": "smile",
+          "env": "00000001887200778528956511334543210000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "Fish is cheaper than meat.",
+          "ar": "السمك أرخص من اللحمة.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "think",
+          "env": "00119953327511012782163253334321000",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "mona",
+          "en": "You need to rest for two days.",
+          "ar": "محتاج ترتاح يومين.",
+          "mood": "neutral",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "000000005799995145378510101311147736553332100000000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s7",
+      "stage": 7,
+      "background": "shop",
+      "alt": "سؤال في موقف جديد عن كمية ميّة",
+      "cast": [
+        "mona",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w5u7.c4",
+          "kicker": "موقف جديد",
+          "prompt": "صاحبك بيشرب مية قليلة جدًا وبيتعب. اكتب جملة تقول إنه لازم يشرب مية كتير.",
+          "correctAnswers": [
+            "He should drink a lot of water"
+          ],
+          "acceptedVariants": [
+            "he should drink a lot of water.",
+            "He should drink a lot of water.",
+            "He should drink more water"
+          ],
+          "hints": [
+            "a lot of + غير معدود، وبعد should الفعل من غير s."
+          ],
+          "errorCategories": [
+            "agreement",
+            "vocabulary",
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: He should drink a lot of water. — a lot of + غير معدود.",
+            "wrongCategory": {
+              "agreement": "بعد should الفعل من غير s: drink، مش drinks.",
+              "vocabulary": "a lot of water، مش many water.",
+              "meaning": "المعنى: نصيحة لصاحبك، مش كلام عن نفسك."
+            },
+            "rule": "a lot of + غير معدود، و should + فعل أساسي."
+          },
+          "masteryTargets": [
+            "obj.w5.g2"
+          ],
+          "evidence": "production",
+          "transfer": true
+        }
+      ]
+    }
+  ]
+}

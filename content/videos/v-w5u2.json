@@ -1,0 +1,450 @@
+{
+  "videoId": "v-w5u2",
+  "contentVersion": 1,
+  "reviewStatus": "needs-human-review",
+  "unitId": "w5u2",
+  "level": "A2",
+  "format": "conversation",
+  "formatLabel": "محادثة عند الدكتور",
+  "title": "عند الدكتور: الكحة والضهر",
+  "canDo": "توصف وجعك بالتفصيل، وتفهم النصيحة: كام مرة، وكام يوم، وأقل من إيه",
+  "objectives": [
+    "obj.w5.g1",
+    "obj.w5.g2"
+  ],
+  "estimatedSeconds": 150,
+  "measuredSpokenSeconds": 20.6,
+  "captions": "en",
+  "cast": [
+    {
+      "id": "mona",
+      "name": "Mona",
+      "side": "left",
+      "voice": "f"
+    },
+    {
+      "id": "omar",
+      "name": "Omar",
+      "side": "right",
+      "voice": "m"
+    },
+    {
+      "id": "hana",
+      "name": "Hana",
+      "side": "left",
+      "voice": "f"
+    }
+  ],
+  "scenes": [
+    {
+      "sceneId": "s1",
+      "stage": 1,
+      "background": "office",
+      "alt": "عيادة، منى بالبالطو الأبيض وعمر بيمسك ضهره",
+      "cast": [
+        "mona",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "عمر عنده كحة ووجع في ضهره، ورايح للدكتورة منى. عايز نصيحة عملية مش كلام عام.",
+          "seconds": 4
+        },
+        {
+          "type": "text",
+          "ar": "بعد الدرس هتقدر توصف تعبك بالتفصيل، وتفهم النصيحة: كام مرة، وكام يوم، وأقل من إيه.",
+          "seconds": 5
+        }
+      ]
+    },
+    {
+      "sceneId": "s2",
+      "stage": 3,
+      "background": "office",
+      "alt": "عمر بيكح وماسك ضهره ومنى بتسمع",
+      "cast": [
+        "mona",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "I feel pain in my back.",
+          "ar": "حاسس بوجع في ضهري.",
+          "blind": true,
+          "mood": "concern",
+          "gesture": "point",
+          "listenGesture": "concern",
+          "env": "019951177961178543344599992688641000",
+          "envVoice": "m"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w5u2.c1",
+          "kicker": "توقّع",
+          "prompt": "قبل ما تسمع: عمر شكا من ضهره. الدكتورة هتقول إيه في الآخر؟",
+          "options": [
+            "You need to rest for two days.",
+            "Do you have change for fifty pounds?",
+            "This shirt is cheap."
+          ],
+          "correctAnswers": [
+            "You need to rest for two days."
+          ],
+          "hints": [
+            "وجع الضهر بيتعالج بالراحة الأول."
+          ],
+          "errorCategories": [
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: You need to rest for two days. — الراحة هي أول علاج لوجع الضهر.",
+            "wrongCategory": {
+              "meaning": "التاني عن فكة والتالت عن سعر. الاتنين مش كلام دكتور."
+            },
+            "rule": "وجع الضهر: راحة + دوا، مش رياضة زيادة."
+          },
+          "masteryTargets": [
+            "obj.w5.words2"
+          ],
+          "evidence": "recognition"
+        },
+        {
+          "type": "line",
+          "speaker": "mona",
+          "en": "You need to rest for two days.",
+          "ar": "محتاج ترتاح يومين.",
+          "mood": "neutral",
+          "gesture": "point",
+          "listenGesture": "think",
+          "env": "000000005799995145378510101311147736553332100000000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "branch",
+          "branchId": "v-w5u2.b1",
+          "kicker": "اختار",
+          "prompt": "الدكتورة قالت راحة يومين، وإنت بتشتغل كل يوم. تعمل إيه؟",
+          "options": [
+            {
+              "label": "I will rest for two days.",
+              "goto": "s3",
+              "why": "الراحة هنا هي العلاج الأساسي. أخدت يومين، والوجع خف."
+            },
+            {
+              "label": "I exercise three times a week.",
+              "goto": "s2a",
+              "why": "الرياضة مش بديل للراحة وإنت وسط الوجع. ضهرك زاد."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "s2a",
+      "stage": 3,
+      "background": "office",
+      "alt": "عمر بيمسك ضهره بقوة ومنى بتبصله",
+      "cast": [
+        "mona",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "قولتلها إنك بتتمرن، فسيبت الراحة. ضهرك زاد وجع، والصداع كمان رجع.",
+          "seconds": 4
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "My cough is worse today.",
+          "ar": "الكحة بتاعتي أوحش النهارده.",
+          "mood": "concern",
+          "gesture": "think",
+          "listenGesture": "concern",
+          "env": "015886211499730343115993100538876310",
+          "envVoice": "m"
+        }
+      ]
+    },
+    {
+      "sceneId": "s3",
+      "stage": 3,
+      "background": "office",
+      "alt": "منى بتكتب الروشتة وعمر بيحكي عن أكله",
+      "cast": [
+        "mona",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "mona",
+          "en": "Take this medicine twice a day.",
+          "ar": "خد الدوا ده مرتين في اليوم.",
+          "mood": "neutral",
+          "gesture": "point",
+          "listenGesture": "think",
+          "env": "000000018941059401787641156541169851352588865320000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "mona",
+          "en": "You should eat less sugar.",
+          "ar": "لازم تاكل سكر أقل.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "think",
+          "env": "0000000058522539932367312227525553100000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "Do not put sugar in my tea.",
+          "ar": "متحطليش سكر في الشاي بتاعي.",
+          "mood": "neutral",
+          "gesture": "open",
+          "listenGesture": "neutral",
+          "env": "00697994079422299229973465498520156754210",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "mona",
+          "en": "She is on a diet.",
+          "ar": "هي عاملة دايت.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "neutral",
+          "env": "000000001116982399962599886410100000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s4",
+      "stage": 4,
+      "background": "office",
+      "alt": "منى بتشرح وعمر بيسمع",
+      "cast": [
+        "mona",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "mona",
+          "en": "Fish is cheaper than meat.",
+          "ar": "السمك أرخص من اللحمة.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "think",
+          "env": "00000000098232995001369802971765555530100000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "text",
+          "ar": "صفة قصيرة + er + than. وغير المنتظم بيتغير: good → better، bad → worse.",
+          "seconds": 6
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "You should drink more water.",
+          "ar": "لازم تشرب مية أكتر.",
+          "mood": "neutral",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "01364337313685321158999738999633210",
+          "envVoice": "m"
+        },
+        {
+          "type": "text",
+          "ar": "water غير معدود: more water / less water. المعدود بياخد many: many glasses.",
+          "seconds": 6
+        },
+        {
+          "type": "slow",
+          "note": "اسمع worse — مش badder، دي مقارنة شاذة"
+        }
+      ]
+    },
+    {
+      "sceneId": "s5",
+      "stage": 5,
+      "background": "office",
+      "alt": "وقفة أسئلة على اللي سمعناه",
+      "cast": [
+        "mona",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w5u2.c2",
+          "kicker": "دورك",
+          "prompt": "حوّل: My back is bad today. → ضهري أوحش من امبارح.",
+          "correctAnswers": [
+            "My back is worse than yesterday"
+          ],
+          "acceptedVariants": [
+            "my back is worse than yesterday.",
+            "My back is worse than yesterday."
+          ],
+          "hints": [
+            "bad مقارنتها شاذة: worse than."
+          ],
+          "errorCategories": [
+            "meaning",
+            "spelling",
+            "word-order"
+          ],
+          "feedback": {
+            "correct": "صح: My back is worse than yesterday. — worse = أوحش.",
+            "wrongCategory": {
+              "meaning": "المقارنة بين النهارده وامبارح، فمحتاج than yesterday.",
+              "spelling": "bad → worse، مش badder.",
+              "word-order": "My back + is + worse + than + yesterday."
+            },
+            "rule": "good → better، bad → worse، والاتنين بياخدوا than."
+          },
+          "masteryTargets": [
+            "obj.w5.g1"
+          ],
+          "evidence": "production"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w5u2.c3",
+          "kicker": "دورك",
+          "prompt": "اكتب بالإنجليزي: «لازم تشرب مية أكتر».",
+          "correctAnswers": [
+            "You should drink more water"
+          ],
+          "acceptedVariants": [
+            "you should drink more water.",
+            "You should drink more water."
+          ],
+          "hints": [
+            "should + الفعل زي ما هو، و more قبل water."
+          ],
+          "errorCategories": [
+            "meaning",
+            "vocabulary",
+            "word-order"
+          ],
+          "feedback": {
+            "correct": "صح: You should drink more water. — more water، لأن water غير معدود.",
+            "wrongCategory": {
+              "meaning": "المعنى: نصيحة، مش أمر.",
+              "vocabulary": "more water، مش more waters.",
+              "word-order": "You + should + drink + more water."
+            },
+            "rule": "should + فعل، و more + غير معدود."
+          },
+          "masteryTargets": [
+            "obj.w5.g2"
+          ],
+          "evidence": "production"
+        }
+      ]
+    },
+    {
+      "sceneId": "s6",
+      "stage": 6,
+      "background": "home",
+      "alt": "هانا وعمر في البيت بيعملوا شاي",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "I feel better today.",
+          "ar": "حاسة إني أحسن النهارده.",
+          "mood": "smile",
+          "gesture": "raise",
+          "listenGesture": "smile",
+          "env": "00000001887200778528956511334543210000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "You should eat less sugar.",
+          "ar": "لازم تاكلي سكر أقل.",
+          "mood": "neutral",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "01499435534543697313269823531",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "Do not put sugar in my tea.",
+          "ar": "متحطليش سكر في الشاي بتاعي.",
+          "mood": "smile",
+          "gesture": "point",
+          "listenGesture": "smile",
+          "env": "00000001689974013721225723555333443011778432100000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s7",
+      "stage": 7,
+      "background": "home",
+      "alt": "سؤال في موقف جديد عن نصيحة لحد تاني",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w5u2.c4",
+          "kicker": "موقف جديد",
+          "prompt": "صاحبك بيتعب من أقل مجهود وبيشرب مية قليلة. اكتب جملة تقول إنه لازم يشرب مية أكتر.",
+          "correctAnswers": [
+            "He should drink more water"
+          ],
+          "acceptedVariants": [
+            "he should drink more water.",
+            "He should drink more water."
+          ],
+          "hints": [
+            "he معاها should، والفعل من غير s."
+          ],
+          "errorCategories": [
+            "agreement",
+            "vocabulary",
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: He should drink more water. — should + drink من غير s.",
+            "wrongCategory": {
+              "agreement": "بعد should الفعل بيبقى من غير s: drink، مش drinks.",
+              "vocabulary": "more water، مش more waters.",
+              "meaning": "المعنى: نصيحة لصاحبك، مش كلام عن نفسك."
+            },
+            "rule": "he + should + فعل أساسي + more + غير معدود."
+          },
+          "masteryTargets": [
+            "obj.w5.g2"
+          ],
+          "evidence": "production",
+          "transfer": true
+        }
+      ]
+    }
+  ]
+}
