@@ -12,8 +12,8 @@
     "obj.w8.g1",
     "obj.w8.g2"
   ],
-  "estimatedSeconds": 161,
-  "measuredSpokenSeconds": 26.3,
+  "estimatedSeconds": 162,
+  "measuredSpokenSeconds": 26.6,
   "captions": "en",
   "cast": [
     {
@@ -71,13 +71,13 @@
         {
           "type": "line",
           "speaker": "omar",
-          "en": "The book was published last year.",
-          "ar": "الكتاب اتنشر السنة اللي فاتت.",
+          "en": "The book was published in two languages.",
+          "ar": "الكتاب اتنشر بلغتين",
           "blind": true,
           "mood": "neutral",
           "gesture": "open",
           "listenGesture": "think",
-          "env": "004312981045100158539421124788410002443211",
+          "env": "221299501651001495286210024541118857976435212432100",
           "envVoice": "m"
         },
         {
@@ -147,12 +147,12 @@
         {
           "type": "line",
           "speaker": "nadia",
-          "en": "The planet was discovered by scientists.",
-          "ar": "الكوكب اتكشف من العلماء.",
+          "en": "The planet was discovered by a student.",
+          "ar": "الكوكب اتكشف بواحد طالب",
           "mood": "neutral",
           "gesture": "raise",
           "listenGesture": "think",
-          "env": "0000002650126645445510152001695185157510045555513310000000000000",
+          "env": "000000245012444343343104200159525421454421000343344310000000000",
           "envVoice": "f"
         },
         {
@@ -204,12 +204,12 @@
         {
           "type": "line",
           "speaker": "nadia",
-          "en": "He is famous all over the world.",
-          "ar": "هو مشهور في كل العالم.",
+          "en": "The patent was signed by two people.",
+          "ar": "براءة الاختراع اتوقّعت من شخصين",
           "mood": "concern",
           "gesture": "raise",
           "listenGesture": "concern",
-          "env": "0000000029961003776985200169976677365254255665431100000000",
+          "env": "000000338113797495355200469999217640127850584046653100000",
           "envVoice": "f"
         }
       ]
@@ -254,7 +254,7 @@
         },
         {
           "type": "text",
-          "ar": "من غير by الجملة بتحكي عن الحاجة. مع by بتحكي عن اللي عملها: was discovered by scientists.",
+          "ar": "من غير by الجملة بتحكي عن الحاجة. مع by بتحكي عن اللي عملها: was discovered by a student.",
           "seconds": 7
         },
         {
@@ -327,29 +327,28 @@
           "type": "checkpoint",
           "checkpointId": "v-w8u7.c3",
           "kicker": "دورك",
-          "prompt": "كمّل: If I were you, I ____ (read) this book.",
+          "prompt": "صاحبك مش هيدوّر في مصدر تاني. قول إيه اللي كان هيعمله لو كان عنده وقت.",
           "correctAnswers": [
-            "would read"
+            "If he had time, he would check another source"
           ],
           "acceptedVariants": [
-            "would read"
+            "if he had time, he would check another source.",
+            "If he had more time, he would check another source"
           ],
           "hints": [
-            "النتيجة: would + الفعل."
+            "If + had، وبعدها would + check."
           ],
           "errorCategories": [
             "meaning",
-            "spelling",
-            "word-order"
+            "spelling"
           ],
           "feedback": {
-            "correct": "صح: would read — نصيحة بالشرط الثاني.",
+            "correct": "صح: If he had time, he would check another source.",
             "wrongCategory": {
-              "meaning": "نصيحة، مش حقيقة.",
-              "spelling": "read بعد would بيفضل زي ما هو.",
-              "word-order": "would + read."
+              "meaning": "مش هيدوّر بجد، فالحالة خيالية.",
+              "spelling": "check مش chek."
             },
-            "rule": "If I were you, I would + فعل أساسي."
+            "rule": "If + ماضي، would + الفعل، والفاعل بيتغيّر عادي."
           },
           "masteryTargets": [
             "obj.w8.g2"

@@ -12,8 +12,8 @@
     "obj.w9.g1",
     "obj.w9.g2"
   ],
-  "estimatedSeconds": 158,
-  "measuredSpokenSeconds": 23.2,
+  "estimatedSeconds": 159,
+  "measuredSpokenSeconds": 23.7,
   "captions": "en",
   "cast": [
     {
@@ -125,12 +125,12 @@
         {
           "type": "line",
           "speaker": "omar",
-          "en": "The colleague who helped me with the report.",
-          "ar": "الزميل اللي ساعدني في التقرير.",
+          "en": "The colleague who helped me is on holiday.",
+          "ar": "الزميل اللي ساعدني في أجازة",
           "mood": "neutral",
           "gesture": "open",
           "listenGesture": "think",
-          "env": "2621299968731000046259820112354451173683105852100",
+          "env": "461159984775201268559961114465587279953238967433211",
           "envVoice": "m"
         },
         {
@@ -158,12 +158,12 @@
         {
           "type": "line",
           "speaker": "omar",
-          "en": "The man who lives next door is a doctor.",
-          "ar": "الراجل اللي ساكن جنبنا دكتور.",
+          "en": "The man who called you is my manager.",
+          "ar": "الراجل اللي كلمك ده مديري",
           "mood": "neutral",
           "gesture": "point",
           "listenGesture": "think",
-          "env": "004579998556546998642137851100189987651331367520033210",
+          "env": "12667997754551189972234472258754587643213322",
           "envVoice": "m"
         },
         {
@@ -260,12 +260,12 @@
         {
           "type": "line",
           "speaker": "omar",
-          "en": "She said that she would call me.",
-          "ar": "هي قالت إنها هتصل بيا.",
+          "en": "He said that he would send the file.",
+          "ar": "هو قال إنه هيبعت الملف",
           "mood": "neutral",
           "gesture": "open",
           "listenGesture": "think",
-          "env": "0013357211998148512326647311699633321",
+          "env": "47410199821552003352100397443106876442",
           "envVoice": "m"
         },
         {
@@ -324,30 +324,28 @@
           "type": "checkpoint",
           "checkpointId": "v-w9u4.c3",
           "kicker": "دورك",
-          "prompt": "اوصفه بجملة وصل: «الراجل اللي ساكن جنبنا دكتور» (who).",
+          "prompt": "وصف الموظف بجملة وصل: «الموظف اللي رد على التليفون بيشتغل في الاستقبال» (who).",
           "correctAnswers": [
-            "The man who lives next door is a doctor"
+            "The employee who answered the phone works at reception"
           ],
           "acceptedVariants": [
-            "the man who lives next door is a doctor.",
-            "The man who lives next door is a doctor."
+            "the employee who answered the phone works at reception.",
+            "The employee who answered the phone works at reception."
           ],
           "hints": [
-            "who + lives next door."
+            "who + answered، وبعدها works at reception."
           ],
           "errorCategories": [
             "meaning",
-            "word-order",
-            "spelling"
+            "preposition"
           ],
           "feedback": {
-            "correct": "صح: The man who lives next door is a doctor.",
+            "correct": "صح: The employee who answered the phone works at reception.",
             "wrongCategory": {
-              "meaning": "who بتربط الوصف بالراجل.",
-              "word-order": "The man + who lives next door + is a doctor.",
-              "spelling": "lives بالـ s للشخص المفرد."
+              "meaning": "who بتربط الوصف بالموظف.",
+              "preposition": "works at reception، مش in reception."
             },
-            "rule": "who + فعل للشخص، وبعدها الجملة الأساسية."
+            "rule": "who + فعل للشخص، والوصف بيحدد أي موظف."
           },
           "masteryTargets": [
             "obj.w9.g2"
@@ -379,14 +377,14 @@
         },
         {
           "type": "line",
-          "speaker": "omar",
-          "en": "Which one do you mean?",
-          "ar": "أي واحد تقصد؟",
+          "speaker": "hana",
+          "en": "Which team is he in?",
+          "ar": "هو في أنهي تيم؟",
           "mood": "think",
           "gesture": "raise",
           "listenGesture": "think",
-          "env": "5962239976234544456543211",
-          "envVoice": "m"
+          "env": "000001467401101489997411255435654431000000",
+          "envVoice": "f"
         },
         {
           "type": "line",

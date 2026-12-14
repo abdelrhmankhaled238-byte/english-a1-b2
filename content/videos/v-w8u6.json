@@ -13,7 +13,7 @@
     "obj.w8.g2"
   ],
   "estimatedSeconds": 160,
-  "measuredSpokenSeconds": 24.6,
+  "measuredSpokenSeconds": 25.3,
   "captions": "en",
   "cast": [
     {
@@ -114,12 +114,12 @@
         {
           "type": "line",
           "speaker": "omar",
-          "en": "Do you have time to study this week?",
-          "ar": "عندك وقت تذاكري الأسبوع ده؟",
+          "en": "How will you fit the exam into this week?",
+          "ar": "هتدخّل الامتحان في الأسبوع ده إزاي؟",
           "mood": "think",
           "gesture": "raise",
           "listenGesture": "think",
-          "env": "45468799610148876442221007554227411354300",
+          "env": "18974545573029601678732179887345433437211475100",
           "envVoice": "m"
         },
         {
@@ -244,28 +244,28 @@
         {
           "type": "line",
           "speaker": "hana",
-          "en": "The charity was started by a doctor.",
-          "ar": "الجمعية اتعملت بواحد دكتور.",
+          "en": "The charity was started by two nurses.",
+          "ar": "الجمعية اتعملت بممرضتين",
           "mood": "neutral",
           "gesture": "raise",
           "listenGesture": "think",
-          "env": "000000449312366666644551001686673257755216785011343210000000",
+          "env": "00000257701378985864662001797573189740116899889710354310000000000",
           "envVoice": "f"
         },
         {
           "type": "text",
-          "ar": "لما الفاعل مهم بنحطه بعد by: The charity was started by a doctor. من غيره الجملة ناقصة.",
+          "ar": "لما الفاعل مهم بنحطه بعد by: The charity was started by two nurses. من غيره الجملة ناقصة.",
           "seconds": 7
         },
         {
           "type": "line",
           "speaker": "omar",
-          "en": "If I had more time, I would volunteer.",
-          "ar": "لو كان عندي وقت أكتر، كنت تطوعت.",
+          "en": "If I had fewer shifts, I would study more.",
+          "ar": "لو كان عندي شيفتات أقل، كنت ذاكرت أكتر",
           "mood": "neutral",
           "gesture": "open",
           "listenGesture": "think",
-          "env": "3249995478735697112697653211000006999831498865311356432",
+          "env": "45159875347731013699733399610000000000489785211089654433454432",
           "envVoice": "m"
         },
         {
@@ -327,30 +327,28 @@
           "type": "checkpoint",
           "checkpointId": "v-w8u6.c3",
           "kicker": "دورك",
-          "prompt": "اكتب بالشرط الثاني: «لو كان عندي وقت أكتر، كنت تطوعت».",
+          "prompt": "صاحبك مش بيساعد في الجمعية عشان الشغل. قول إيه اللي كان هيعمله لو كان فاضي.",
           "correctAnswers": [
-            "If I had more time, I would volunteer"
+            "If he had time, he would help at the charity"
           ],
           "acceptedVariants": [
-            "if i had more time, i would volunteer.",
-            "If I had more time, I would volunteer."
+            "if he had time, he would help at the charity.",
+            "If he had more time, he would help at the charity"
           ],
           "hints": [
-            "If + had، والنتيجة would + volunteer."
+            "If + had time، وبعدها would + help."
           ],
           "errorCategories": [
             "meaning",
-            "word-order",
-            "spelling"
+            "preposition"
           ],
           "feedback": {
-            "correct": "صح: If I had more time, I would volunteer.",
+            "correct": "صح: If he had time, he would help at the charity.",
             "wrongCategory": {
-              "meaning": "حالة مش حقيقية: الوقت مش موجود دلوقتي.",
-              "word-order": "If I had + more time, + I would volunteer.",
-              "spelling": "بعد would الفعل بيفضل زي ما هو: volunteer."
+              "meaning": "هو مش فاضي بجد، فالحالة مش حقيقية.",
+              "preposition": "help at the charity، مش help in."
             },
-            "rule": "If + ماضي بسيط، would + فعل أساسي."
+            "rule": "الشرط الثاني: حاجة مش موجودة، ونتيجتها بـ would."
           },
           "masteryTargets": [
             "obj.w8.g2"

@@ -12,8 +12,8 @@
     "obj.w9.g1",
     "obj.w9.g2"
   ],
-  "estimatedSeconds": 158,
-  "measuredSpokenSeconds": 22.9,
+  "estimatedSeconds": 156,
+  "measuredSpokenSeconds": 21.3,
   "captions": "en",
   "cast": [
     {
@@ -84,27 +84,27 @@
           "type": "checkpoint",
           "checkpointId": "v-w9u5.c1",
           "kicker": "توقّع",
-          "prompt": "قبل ما تسمع: الاجتماع اتأجل. إيه اللي عمر محتاج يعرفه؟",
+          "prompt": "قبل ما تسمع: نادية بتأجل الاجتماع ومحتاجة تعرف حاجة واحدة من عمر قبل ما تثبّت الميعاد. هتسأله إيه؟",
           "options": [
-            "هل ده بيتعارض مع ميعاد تاني؟",
-            "مين حضر الاجتماع؟",
-            "الاجتماع كان عن إيه؟"
+            "إنت فاضي الاتنين؟",
+            "الاجتماع كان عن إيه؟",
+            "مين هيحضر؟"
           ],
           "correctAnswers": [
-            "هل ده بيتعارض مع ميعاد تاني؟"
+            "إنت فاضي الاتنين؟"
           ],
           "hints": [
-            "التأجيل بيأثر على ميعاد تاني، مش على موضوع الاجتماع."
+            "التأجيل بيصطدم بميعادك إنت."
           ],
           "errorCategories": [
             "meaning"
           ],
           "feedback": {
-            "correct": "صح: التعارض مع ميعاد تاني هو اللي بيضر.",
+            "correct": "صح: هي محتاجة تعرف إذا كان فاضي قبل ما تثبّت.",
             "wrongCategory": {
-              "meaning": "التاني والتالت مش عن أثر التأجيل على ميعادك."
+              "meaning": "التاني والتالت مش عن ميعادك إنت."
             },
-            "rule": "لما ميعاد يتغير، أول سؤال: بيتعارض مع إيه؟"
+            "rule": "لما ميعاد يتغير، أول سؤال لصاحب الميعاد: إنت فاضي؟"
           },
           "masteryTargets": [
             "obj.w9.words5"
@@ -114,56 +114,56 @@
         {
           "type": "line",
           "speaker": "omar",
-          "en": "The plane takes off at six.",
-          "ar": "الطيارة بتقلع الساعة ستة.",
+          "en": "Monday is not possible for me.",
+          "ar": "الاتنين مش ممكن بالنسبالي",
           "mood": "concern",
           "gesture": "raise",
           "listenGesture": "concern",
-          "env": "00410139943316851101999510014300017520000000",
+          "env": "39855878897214788201398610131542002434566421",
           "envVoice": "m"
         },
         {
           "type": "line",
           "speaker": "nadia",
-          "en": "We need to find a solution.",
-          "ar": "محتاجين نلاقي حل.",
+          "en": "The whole team is free on Monday.",
+          "ar": "كل الفريق فاضي الاتنين",
           "mood": "neutral",
           "gesture": "open",
           "listenGesture": "think",
-          "env": "000000005899961550354463310144565221433310000000",
+          "env": "000000237731466211786542000444433456896564321000000",
           "envVoice": "f"
         },
         {
           "type": "line",
           "speaker": "omar",
-          "en": "I found out the truth yesterday.",
-          "ar": "عرفت الحقيقة امبارح.",
+          "en": "Then move it to three, or I miss it.",
+          "ar": "يبقى خلّوها تلاتة، وإلا هفوّت الاجتماع",
           "mood": "neutral",
           "gesture": "open",
           "listenGesture": "think",
-          "env": "01651199974972021116653013895111225421",
+          "env": "38994567853951143136766331100289975335411321",
           "envVoice": "m"
         },
         {
           "type": "line",
           "speaker": "nadia",
-          "en": "They set up a small business.",
-          "ar": "هم عملوا مشروع صغير.",
+          "en": "I will tell them three works.",
+          "ar": "هقولهم إن تلاتة ينفع",
           "mood": "neutral",
           "gesture": "raise",
           "listenGesture": "think",
-          "env": "000000003597100889601520059999436314554100000000000",
+          "env": "00000177648611797499910117763465300100000000000",
           "envVoice": "f"
         },
         {
           "type": "line",
           "speaker": "omar",
-          "en": "The manager set up a new team.",
-          "ar": "المدير عمل فريق جديد.",
+          "en": "Please tell them today.",
+          "ar": "قولهم النهارده",
           "mood": "neutral",
           "gesture": "point",
           "listenGesture": "think",
-          "env": "146799866741562169699235345751114432221",
+          "env": "07992000498657321336542",
           "envVoice": "m"
         },
         {
@@ -204,12 +204,12 @@
         {
           "type": "line",
           "speaker": "nadia",
-          "en": "They put off the meeting until Monday.",
-          "ar": "أجّلوا الاجتماع للاتنين.",
+          "en": "They moved it back to Monday.",
+          "ar": "رجّعوها للاتنين",
           "mood": "concern",
           "gesture": "raise",
           "listenGesture": "concern",
-          "env": "0000002277101658983003445675543333115666556984653210000000",
+          "env": "0000002246556874116417981014455886764210000000",
           "envVoice": "f"
         }
       ]
@@ -244,12 +244,12 @@
         {
           "type": "line",
           "speaker": "nadia",
-          "en": "She said that the meeting was on Monday.",
-          "ar": "هي قالت إن الاجتماع كان الاتنين.",
+          "en": "She said the meeting was at three.",
+          "ar": "هي قالت إن الاجتماع كان تلاتة",
           "mood": "neutral",
           "gesture": "raise",
           "listenGesture": "think",
-          "env": "00000011166006982184016677795643353265454579946654210000000",
+          "env": "0000001114510585358677996554454152010356664320000000",
           "envVoice": "f"
         },
         {
@@ -260,12 +260,12 @@
         {
           "type": "line",
           "speaker": "omar",
-          "en": "The manager who set up the team is new.",
-          "ar": "المدير اللي عمل الفريق جديد.",
+          "en": "The manager who booked the room is on leave.",
+          "ar": "المدير اللي حجز القاعة في أجازة",
           "mood": "neutral",
           "gesture": "open",
           "listenGesture": "think",
-          "env": "1254699966732355311462119989204411145433334421346774311",
+          "env": "1545799857413442123218500036449776455414774234543320",
           "envVoice": "m"
         },
         {
@@ -326,30 +326,28 @@
           "type": "checkpoint",
           "checkpointId": "v-w9u5.c3",
           "kicker": "دورك",
-          "prompt": "اكتب بالإنجليزي: «أجّلنا الاجتماع للاتنين» (put off).",
+          "prompt": "اكتب بالإنجليزي: «أجّلوا الرحلة للجمعة» (put off).",
           "correctAnswers": [
-            "We put off the meeting until Monday"
+            "They put off the trip until Friday"
           ],
           "acceptedVariants": [
-            "we put off the meeting until monday.",
-            "We put off the meeting until Monday."
+            "they put off the trip until Friday.",
+            "They put off the trip until Friday."
           ],
           "hints": [
-            "put off + الحاجة + until + الوقت."
+            "put off + الحاجة + until + الوقت، و put مابتتغيرش في الماضي."
           ],
           "errorCategories": [
             "meaning",
-            "vocabulary",
             "word-order"
           ],
           "feedback": {
-            "correct": "صح: We put off the meeting until Monday.",
+            "correct": "صح: They put off the trip until Friday.",
             "wrongCategory": {
-              "meaning": "المعنى: أجلنا، مش ألغينا.",
-              "vocabulary": "put off = يأجّل، ومابتتغيرش: put off مش putted off.",
-              "word-order": "We + put off + the meeting + until Monday."
+              "meaning": "put off = يأجّل، مش يلغي.",
+              "word-order": "They + put off + the trip + until Friday."
             },
-            "rule": "put off + الحاجة + until + الوقت."
+            "rule": "الفعل المركب: put off + الحاجة + until + الوقت."
           },
           "masteryTargets": [
             "obj.w9.words5"
@@ -371,12 +369,12 @@
         {
           "type": "line",
           "speaker": "hana",
-          "en": "The plane takes off at six.",
-          "ar": "الطيارة بتقلع الساعة ستة.",
+          "en": "The flight is at six.",
+          "ar": "الرحلة الساعة ستة",
           "mood": "neutral",
           "gesture": "open",
           "listenGesture": "think",
-          "env": "000000004771107998921675101888823720001896101100000000000",
+          "env": "0000003363104887317337200004997200100000000000",
           "envVoice": "f"
         },
         {

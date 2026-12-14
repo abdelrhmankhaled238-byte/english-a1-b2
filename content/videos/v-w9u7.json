@@ -13,7 +13,7 @@
     "obj.w9.g2"
   ],
   "estimatedSeconds": 160,
-  "measuredSpokenSeconds": 24.6,
+  "measuredSpokenSeconds": 25.2,
   "captions": "en",
   "cast": [
     {
@@ -260,12 +260,12 @@
         {
           "type": "line",
           "speaker": "omar",
-          "en": "The colleague who trained me is here.",
-          "ar": "الزميل اللي دربني موجود هنا.",
+          "en": "The colleague who trained me is on leave.",
+          "ar": "الزميل اللي دربني في أجازة",
           "mood": "neutral",
           "gesture": "open",
           "listenGesture": "think",
-          "env": "4511799766731136411798965455677641157785421",
+          "env": "53115997954311001442119976432678877428984445544210",
           "envVoice": "m"
         },
         {
@@ -326,30 +326,28 @@
           "type": "checkpoint",
           "checkpointId": "v-w9u7.c3",
           "kicker": "دورك",
-          "prompt": "وصفه بجملة وصل: «الزميل اللي دربني موجود هنا» (who).",
+          "prompt": "وصف المدير بجملة وصل: «المدير اللي عمل المقابلة هو اللي اختارني» (who).",
           "correctAnswers": [
-            "The colleague who trained me is here"
+            "The manager who interviewed me chose me"
           ],
           "acceptedVariants": [
-            "the colleague who trained me is here.",
-            "The colleague who trained me is here."
+            "the manager who interviewed me chose me.",
+            "The manager who interviewed me chose me."
           ],
           "hints": [
-            "who + trained me، وبعدها is here."
+            "who + interviewed، وبعدها chose me."
           ],
           "errorCategories": [
             "meaning",
-            "word-order",
             "spelling"
           ],
           "feedback": {
-            "correct": "صح: The colleague who trained me is here.",
+            "correct": "صح: The manager who interviewed me chose me.",
             "wrongCategory": {
-              "meaning": "who بتحدد أي زميل.",
-              "word-order": "The colleague + who trained me + is here.",
-              "spelling": "train → trained (بس زوّد ed)."
+              "meaning": "who بتربط الوصف بالمدير.",
+              "spelling": "choose → chose."
             },
-            "rule": "who + فعل، وبعدها الجملة الأساسية."
+            "rule": "who + فعل للشخص، والجملة الأساسية بعدها."
           },
           "masteryTargets": [
             "obj.w9.g2"
@@ -381,14 +379,14 @@
         },
         {
           "type": "line",
-          "speaker": "omar",
-          "en": "She is very generous with her time.",
-          "ar": "هي كريمة بوقتها جدًا.",
+          "speaker": "mona",
+          "en": "He is patient with new colleagues.",
+          "ar": "هو صبور مع الزمايل الجدد",
           "mood": "neutral",
           "gesture": "raise",
           "listenGesture": "think",
-          "env": "00122798898842129998742113995676310341266311476643210",
-          "envVoice": "m"
+          "env": "0000010889931032897549751575111999994112899987652110000000000",
+          "envVoice": "f"
         },
         {
           "type": "line",

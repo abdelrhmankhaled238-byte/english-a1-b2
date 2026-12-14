@@ -12,8 +12,8 @@
     "obj.w8.g1",
     "obj.w8.g2"
   ],
-  "estimatedSeconds": 163,
-  "measuredSpokenSeconds": 28.2,
+  "estimatedSeconds": 164,
+  "measuredSpokenSeconds": 28.6,
   "captions": "en",
   "cast": [
     {
@@ -114,12 +114,12 @@
         {
           "type": "line",
           "speaker": "omar",
-          "en": "Do advertisements influence you?",
-          "ar": "الإعلانات بتأثر فيك؟",
+          "en": "Does advertising change what you buy?",
+          "ar": "الإعلان بيغيّر اللي بتشتريه؟",
           "mood": "neutral",
           "gesture": "raise",
           "listenGesture": "think",
-          "env": "3769995275138973355410047761399644101565431",
+          "env": "572599716611899436632476663157357519988631",
           "envVoice": "m"
         },
         {
@@ -244,12 +244,12 @@
         {
           "type": "line",
           "speaker": "nadia",
-          "en": "The advertisement was shown yesterday.",
-          "ar": "الإعلان اتعرض امبارح.",
+          "en": "The advertisement was everywhere last month.",
+          "ar": "الإعلان كان في كل حاجة الشهر اللي فات",
           "mood": "neutral",
           "gesture": "raise",
           "listenGesture": "think",
-          "env": "00000038964799718513555215433422347999955200143454321000000",
+          "env": "000000266799934621466414542344129935756786478730014775420000000000",
           "envVoice": "f"
         },
         {
@@ -260,12 +260,12 @@
         {
           "type": "line",
           "speaker": "omar",
-          "en": "If I were you, I would check the facts.",
-          "ar": "لو أنا مكانك، كنت شيكت على الحقائق.",
+          "en": "If I were you, I would ask who paid for it.",
+          "ar": "لو أنا مكانك، كنت سألت مين دفع تمنه",
           "mood": "neutral",
           "gesture": "open",
           "listenGesture": "think",
-          "env": "41599976744655310000006994651379101511998621000000",
+          "env": "430599976676434331100001799969886111273158762116543100",
           "envVoice": "m"
         },
         {
@@ -327,29 +327,28 @@
           "type": "checkpoint",
           "checkpointId": "v-w8u2.c3",
           "kicker": "دورك",
-          "prompt": "كمّل: If I won the lottery, I ____ (travel) around the world.",
+          "prompt": "صاحبك مش هيسافر السنة دي. قول إيه اللي كان هيحصل لو كان معاه فلوس.",
           "correctAnswers": [
-            "would travel"
+            "If he had the money, he would travel this year"
           ],
           "acceptedVariants": [
-            "would travel"
+            "if he had the money, he would travel this year.",
+            "If he had money, he would travel this year"
           ],
           "hints": [
-            "النتيجة في الشرط الثاني: would + الفعل."
+            "If + had، وبعدها would + travel."
           ],
           "errorCategories": [
             "meaning",
-            "spelling",
-            "word-order"
+            "agreement"
           ],
           "feedback": {
-            "correct": "صح: would travel — حاجة خيالية، فـ would.",
+            "correct": "صح: If he had the money, he would travel this year.",
             "wrongCategory": {
-              "meaning": "مش هنسافر بجد، دي حالة خيالية.",
-              "spelling": "بعد would الفعل بيفضل زي ما هو: travel.",
-              "word-order": "would + travel."
+              "meaning": "مش هيسافر بجد، فالحالة خيالية.",
+              "agreement": "بعد would الفعل بيفضل زي ما هو: travel."
             },
-            "rule": "If + ماضي، would + فعل أساسي."
+            "rule": "If + ماضي، would + فعل أساسي، والفاعل بيتغيّر عادي."
           },
           "masteryTargets": [
             "obj.w8.g2"
@@ -393,12 +392,12 @@
         {
           "type": "line",
           "speaker": "hana",
-          "en": "I saw an advertisement for a new phone.",
-          "ar": "شفت إعلان عن تليفون جديد.",
+          "en": "That advert was paid for by the brand.",
+          "ar": "الإعلان ده دفع تمنه البراند",
           "mood": "smile",
           "gesture": "point",
           "listenGesture": "smile",
-          "env": "00000000798400588899674251135564155310354557873006998543310000000",
+          "env": "00000128999314777526511452001245531014257724225556543332100000000",
           "envVoice": "f"
         }
       ]

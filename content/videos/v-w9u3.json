@@ -13,7 +13,7 @@
     "obj.w9.g2"
   ],
   "estimatedSeconds": 159,
-  "measuredSpokenSeconds": 24.1,
+  "measuredSpokenSeconds": 23.9,
   "captions": "en",
   "cast": [
     {
@@ -260,12 +260,12 @@
         {
           "type": "line",
           "speaker": "omar",
-          "en": "The friend who apologised first kept the relationship.",
-          "ar": "الصاحب اللي اعتذر الأول حافظ على العلاقة.",
+          "en": "The friend who listened first kept the relationship.",
+          "ar": "الصاحب اللي سمع الأول حافظ على العلاقة",
           "mood": "neutral",
           "gesture": "open",
           "listenGesture": "think",
-          "env": "451189865311377401887861378764111018751000158500345735753212311244",
+          "env": "351129997431136537841045310188410115870002847966774223431144",
           "envVoice": "m"
         },
         {
@@ -324,31 +324,28 @@
           "type": "checkpoint",
           "checkpointId": "v-w9u3.c3",
           "kicker": "دورك",
-          "prompt": "وصفه بجملة وصل: «الصاحب اللي اعتذر الأول حافظ على العلاقة» (who).",
+          "prompt": "وصف الجار بجملة وصل: «الجار اللي ساعدني هدّى الموقف» (who).",
           "correctAnswers": [
-            "The friend who apologised first kept the relationship"
+            "The neighbour who helped me calmed the situation down"
           ],
           "acceptedVariants": [
-            "The friend who apologized first kept the relationship",
-            "the friend who apologised first kept the relationship.",
-            "The friend who apologised first kept the relationship."
+            "the neighbour who helped me calmed the situation down.",
+            "The neighbor who helped me calmed the situation down"
           ],
           "hints": [
-            "who + apologised first، وبعدها kept the relationship."
+            "who + helped، وبعدها الجملة الأساسية: calmed the situation down."
           ],
           "errorCategories": [
             "meaning",
-            "word-order",
-            "spelling"
+            "word-order"
           ],
           "feedback": {
-            "correct": "صح: The friend who apologised first kept the relationship.",
+            "correct": "صح: The neighbour who helped me calmed the situation down.",
             "wrongCategory": {
-              "meaning": "who بتحدد أي صاحب.",
-              "word-order": "The friend + who apologised first + kept the relationship.",
-              "spelling": "apologise → apologised (بس زوّد d)."
+              "meaning": "who بتربط الوصف بالجار.",
+              "word-order": "The neighbour + who helped me + calmed the situation down."
             },
-            "rule": "who + فعل، وبعدها الجملة الأساسية."
+            "rule": "who + فعل للشخص، وبعدها الجملة الأساسية."
           },
           "masteryTargets": [
             "obj.w9.g2"
@@ -381,12 +378,12 @@
         {
           "type": "line",
           "speaker": "omar",
-          "en": "He apologised for being late.",
-          "ar": "هو اعتذر إنه اتأخر.",
+          "en": "She said she was sorry about the money.",
+          "ar": "هي قالت إنها آسفة على موضوع الفلوس",
           "mood": "neutral",
           "gesture": "raise",
           "listenGesture": "think",
-          "env": "00599921599959615765311113145787655885310000",
+          "env": "12368219951123546410199876576259604445863321",
           "envVoice": "m"
         },
         {

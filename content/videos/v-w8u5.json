@@ -13,7 +13,7 @@
     "obj.w8.g2"
   ],
   "estimatedSeconds": 161,
-  "measuredSpokenSeconds": 25.8,
+  "measuredSpokenSeconds": 26,
   "captions": "en",
   "cast": [
     {
@@ -244,12 +244,12 @@
         {
           "type": "line",
           "speaker": "nadia",
-          "en": "The new road was opened last month.",
-          "ar": "الطريق الجديد اتفتح الشهر اللي فات.",
+          "en": "The new road was opened in June.",
+          "ar": "الطريق الجديد اتفتح في يونيو",
           "mood": "neutral",
           "gesture": "raise",
           "listenGesture": "think",
-          "env": "00000012469999665366762255135650455356530013543320000000000",
+          "env": "000000236899998754777522441565124433444237999643210000000",
           "envVoice": "f"
         },
         {
@@ -260,12 +260,12 @@
         {
           "type": "line",
           "speaker": "omar",
-          "en": "If I had more money, I would buy a car.",
-          "ar": "لو كان معايا فلوس أكتر، كنت اشتريت عربية.",
+          "en": "If I had more money, I would move closer.",
+          "ar": "لو معايا فلوس أكتر، كنت اتنقلت أقرب",
           "mood": "neutral",
           "gesture": "open",
           "listenGesture": "think",
-          "env": "4618997548733689966985432210000029987731799977301399764210",
+          "env": "33179975485237975686332110000000179979634798310106653112221",
           "envVoice": "m"
         },
         {
@@ -327,30 +327,28 @@
           "type": "checkpoint",
           "checkpointId": "v-w8u5.c3",
           "kicker": "دورك",
-          "prompt": "اكتب بالشرط الثاني: «لو معايا فلوس أكتر، كنت اشتريت عربية».",
+          "prompt": "صاحبك بيقول إنه لو كان ساكن جنب الشغل كان وفّر ساعتين كل يوم. اكتب كلامه بالشرط الثاني.",
           "correctAnswers": [
-            "If I had more money, I would buy a car"
+            "If he lived near work, he would save two hours a day"
           ],
           "acceptedVariants": [
-            "if i had more money, i would buy a car.",
-            "If I had more money, I would buy a car."
+            "if he lived near work, he would save two hours a day.",
+            "If he lived near his work, he would save two hours a day"
           ],
           "hints": [
-            "If + had، والنتيجة would + buy."
+            "live → lived، وبعدها would + save."
           ],
           "errorCategories": [
             "meaning",
-            "word-order",
             "spelling"
           ],
           "feedback": {
-            "correct": "صح: If I had more money, I would buy a car.",
+            "correct": "صح: If he lived near work, he would save two hours a day.",
             "wrongCategory": {
-              "meaning": "حالة مش حقيقية: مش معايا فلوس دلوقتي.",
-              "word-order": "If I had + more money, + I would buy + a car.",
-              "spelling": "بعد would الفعل من غير ed: buy."
+              "meaning": "هو مش ساكن جنب الشغل، فالحالة مش حقيقية.",
+              "spelling": "live → lived (زوّد d)."
             },
-            "rule": "If + ماضي بسيط، would + فعل أساسي."
+            "rule": "If + ماضي، would + الفعل: حساب لحاجة مش موجودة."
           },
           "masteryTargets": [
             "obj.w8.g2"
@@ -382,24 +380,24 @@
         },
         {
           "type": "line",
-          "speaker": "omar",
-          "en": "The traffic is terrible in the morning.",
-          "ar": "الزحمة وحشة الصبح.",
+          "speaker": "hana",
+          "en": "The bus takes two hours every day.",
+          "ar": "الأتوبيس بياخد ساعتين كل يوم",
           "mood": "concern",
           "gesture": "raise",
           "listenGesture": "concern",
-          "env": "016312299984015101541011499875278666765546798542211",
-          "envVoice": "m"
+          "env": "000000127349910015521100127679877442055135336764320000000",
+          "envVoice": "f"
         },
         {
           "type": "line",
           "speaker": "hana",
-          "en": "We need to find a solution.",
-          "ar": "محتاجين نلاقي حل.",
+          "en": "We need to count the real cost.",
+          "ar": "محتاجين نحسب التكلفة الحقيقية",
           "mood": "neutral",
           "gesture": "point",
           "listenGesture": "think",
-          "env": "000000005899961550354463310144565221433310000000",
+          "env": "0000003899994142144511424697401266543210000000000",
           "envVoice": "f"
         }
       ]

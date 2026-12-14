@@ -12,8 +12,8 @@
     "obj.w9.g1",
     "obj.w9.g2"
   ],
-  "estimatedSeconds": 157,
-  "measuredSpokenSeconds": 21.7,
+  "estimatedSeconds": 160,
+  "measuredSpokenSeconds": 24.5,
   "captions": "en",
   "cast": [
     {
@@ -84,27 +84,27 @@
           "type": "checkpoint",
           "checkpointId": "v-w9u6.c1",
           "kicker": "توقّع",
-          "prompt": "قبل ما تسمع: البنزين خلص والاجتماع بعد ساعة. إيه اللي عمر هيسأل عنه؟",
+          "prompt": "قبل ما تسمع: البنزين خلص والاجتماع بعد ساعة. نادية محتاجة تعرف من عمر حاجة واحدة قبل ما تقرر. هتسأله إيه؟",
           "options": [
-            "فيه محطة قريبة ولا لأ؟",
+            "إنت لاحق الاجتماع ولا لأ؟",
             "الاجتماع كان عن إيه؟",
             "مين اللي سايق؟"
           ],
           "correctAnswers": [
-            "فيه محطة قريبة ولا لأ؟"
+            "إنت لاحق الاجتماع ولا لأ؟"
           ],
           "hints": [
-            "أول حاجة بتحل المشكلة هي أقرب محطة."
+            "القرار كله متوقف على إذا كان هيلحق."
           ],
           "errorCategories": [
             "meaning"
           ],
           "feedback": {
-            "correct": "صح: أقرب محطة هي الخطوة العملية الأولى.",
+            "correct": "صح: السؤال الحقيقي: هو لاحق ولا لأ.",
             "wrongCategory": {
               "meaning": "التاني والتالت مش عن الحل."
             },
-            "rule": "تحت الضغط: أول خطوة عملية، مش أول تفسير."
+            "rule": "تحت الضغط: اسأل اللي بيقرر، مش اللي بيشرح."
           },
           "masteryTargets": [
             "obj.w9.words6"
@@ -125,34 +125,34 @@
         {
           "type": "line",
           "speaker": "omar",
-          "en": "She came up with a great idea.",
-          "ar": "هي جابت فكرة عظيمة.",
+          "en": "Twenty minutes each way, and the meeting starts at ten.",
+          "ar": "عشرين دقيقة رايح جاي، والاجتماع بيبدأ عشرة",
           "mood": "smile",
           "gesture": "open",
           "listenGesture": "smile",
-          "env": "00126831498689713614511598859985226897521",
+          "env": "115974444445620002431115654210000014333455344331111686101552001332111",
           "envVoice": "m"
         },
         {
           "type": "line",
           "speaker": "nadia",
-          "en": "How do you deal with stress?",
-          "ar": "بتتعامل مع التوتر إزاي؟",
+          "en": "They will not wait. They started without me last time.",
+          "ar": "مش هيستنوا. بدأوا من غيري المرة اللي فاتت",
           "mood": "think",
           "gesture": "raise",
           "listenGesture": "think",
-          "env": "000000016983578748877655300001699531000000000000",
+          "env": "000000146886789887412355430010000000000000012664101675732255016662497556761001444443310000000",
           "envVoice": "f"
         },
         {
           "type": "line",
           "speaker": "omar",
-          "en": "We need to find a solution.",
-          "ar": "محتاجين نلاقي حل.",
+          "en": "If I call now, they will wait for me.",
+          "ar": "لو كلمتهم دلوقتي، هيستنوني",
           "mood": "neutral",
           "gesture": "point",
           "listenGesture": "think",
-          "env": "017875685362059875353105658952132210",
+          "env": "53079983117997358988753110005999659981004333321",
           "envVoice": "m"
         },
         {
@@ -193,12 +193,12 @@
         {
           "type": "line",
           "speaker": "nadia",
-          "en": "Stress is bad for your health.",
-          "ar": "التوتر وحش لصحتك.",
+          "en": "They started without you.",
+          "ar": "بدأوا من غيرك",
           "mood": "concern",
           "gesture": "raise",
           "listenGesture": "concern",
-          "env": "000000000001477200652117778721055542369975200000000000",
+          "env": "000000237761019978535730589730358876431000000",
           "envVoice": "f"
         }
       ]
@@ -233,12 +233,12 @@
         {
           "type": "line",
           "speaker": "nadia",
-          "en": "He said he would deal with it after the break.",
-          "ar": "هو قال إنه هيتعامل معاها بعد البريك.",
+          "en": "He said he would call them from the road.",
+          "ar": "هو قال إنه هيكلمهم من الطريق",
           "mood": "neutral",
           "gesture": "raise",
           "listenGesture": "think",
-          "env": "00000039700884126676216899867225487511543724788640100000000",
+          "env": "00000058400563124354111399942545303444333689743110000000",
           "envVoice": "f"
         },
         {
@@ -313,30 +313,28 @@
           "type": "checkpoint",
           "checkpointId": "v-w9u6.c3",
           "kicker": "دورك",
-          "prompt": "اكتب بالإنجليزي: «هي جابت فكرة عظيمة» (come up with).",
+          "prompt": "اكتب بالإنجليزي: «هو جاب حل بسيط» (come up with).",
           "correctAnswers": [
-            "She came up with a great idea"
+            "He came up with a simple solution"
           ],
           "acceptedVariants": [
-            "she came up with a great idea.",
-            "She came up with a great idea."
+            "he came up with a simple solution.",
+            "He came up with a simple solution."
           ],
           "hints": [
             "come → came، و up with مابتتغيرش."
           ],
           "errorCategories": [
             "meaning",
-            "vocabulary",
-            "word-order"
+            "vocabulary"
           ],
           "feedback": {
-            "correct": "صح: She came up with a great idea.",
+            "correct": "صح: He came up with a simple solution.",
             "wrongCategory": {
-              "meaning": "المعنى: جابت فكرة، مش رفضتها.",
-              "vocabulary": "come up with = يجيب فكرة.",
-              "word-order": "She + came up with + a great idea."
+              "meaning": "come up with = يجيب فكرة أو حل.",
+              "vocabulary": "up with، مش about."
             },
-            "rule": "come up with + فكرة، والفعل الأساسي بيتصرّف: came."
+            "rule": "come up with + فكرة أو حل، والفعل بيتصرّف: came."
           },
           "masteryTargets": [
             "obj.w9.words6"

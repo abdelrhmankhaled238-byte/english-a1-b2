@@ -114,45 +114,45 @@
         {
           "type": "line",
           "speaker": "omar",
-          "en": "Is that a fact or an opinion?",
-          "ar": "ده حقيقة ولا رأي؟",
+          "en": "Which part is actually wrong?",
+          "ar": "أنهي جزء بالظبط مش صح؟",
           "mood": "think",
           "gesture": "raise",
           "listenGesture": "think",
-          "env": "4414987861039774001000269675661055332211",
+          "env": "47221019973451210488512235664149998521",
           "envVoice": "m"
         },
         {
           "type": "line",
           "speaker": "nadia",
-          "en": "That is a fact, not an opinion.",
-          "ar": "دي حقيقة، مش رأي.",
+          "en": "The second part is not true.",
+          "ar": "الجزء التاني مش صح",
           "mood": "neutral",
           "gesture": "point",
           "listenGesture": "think",
-          "env": "0000000033999454145100588761000000058884786411157795444420000000",
+          "env": "000000348306711469126763133129873101135443221000000",
           "envVoice": "f"
         },
         {
           "type": "line",
           "speaker": "omar",
-          "en": "The government announced a new law.",
-          "ar": "الحكومة أعلنت قانون جديد.",
+          "en": "They should publish it today.",
+          "ar": "لازم ينشروه النهارده",
           "mood": "neutral",
           "gesture": "open",
           "listenGesture": "think",
-          "env": "0056179837565313457898520175445543688886310",
+          "env": "89434531595376213212468752",
           "envVoice": "m"
         },
         {
           "type": "line",
           "speaker": "nadia",
-          "en": "The channel reported the accident.",
-          "ar": "القناة بلّغت عن الحادثة.",
+          "en": "Then the channel should correct the second part.",
+          "ar": "يبقى القناة لازم تصحّح الجزء التاني",
           "mood": "neutral",
           "gesture": "raise",
           "listenGesture": "think",
-          "env": "0000000145911178899645610128746247788711125355420100000000",
+          "env": "000000345989983115665522142011457850100430064056611365410100000000",
           "envVoice": "f"
         },
         {
@@ -244,12 +244,12 @@
         {
           "type": "line",
           "speaker": "nadia",
-          "en": "The news was published yesterday.",
-          "ar": "الخبر اتنشر امبارح.",
+          "en": "The correction was published the same day.",
+          "ar": "التصحيح اتنشر في نفس اليوم",
           "mood": "neutral",
           "gesture": "raise",
           "listenGesture": "think",
-          "env": "00000012689889940156310115524642112564101434654320000000",
+          "env": "000000137213669921335544431013964564110031004578983566654320000000",
           "envVoice": "f"
         },
         {
@@ -327,29 +327,28 @@
           "type": "checkpoint",
           "checkpointId": "v-w8u3.c3",
           "kicker": "دورك",
-          "prompt": "كمّل: If I were you, I ____ (check) the story before sharing it.",
+          "prompt": "صاحبك بيقول إنه لو كان مكان المدير كان غيّر القرار. اكتب كلامه بالشرط الثاني.",
           "correctAnswers": [
-            "would check"
+            "If he were the manager, he would change the decision"
           ],
           "acceptedVariants": [
-            "would check"
+            "if he were the manager, he would change the decision.",
+            "If he was the manager, he would change the decision"
           ],
           "hints": [
-            "النتيجة: would + الفعل."
+            "were مع كل الفاعلين في الشرط الثاني، وبعدها would + الفعل."
           ],
           "errorCategories": [
             "meaning",
-            "spelling",
             "word-order"
           ],
           "feedback": {
-            "correct": "صح: would check — نصيحة بالشرط الثاني.",
+            "correct": "صح: If he were the manager, he would change the decision.",
             "wrongCategory": {
-              "meaning": "دي نصيحة، مش وعد.",
-              "spelling": "بعد would الفعل من غير ed: check.",
-              "word-order": "would + check + the story."
+              "meaning": "هو مش المدير بجد، فالحالة مش واقعية.",
+              "word-order": "If + الفاعل + were، وبعد الفاصلة would + الفعل."
             },
-            "rule": "If I were you, I would + فعل أساسي."
+            "rule": "الشرط الثاني: If + فاعل + were، would + الفعل."
           },
           "masteryTargets": [
             "obj.w8.g2"
@@ -382,12 +381,12 @@
         {
           "type": "line",
           "speaker": "omar",
-          "en": "Is this story true?",
-          "ar": "القصة دي صح؟",
+          "en": "Is that an opinion or a fact?",
+          "ar": "ده رأي ولا حقيقة؟",
           "mood": "neutral",
           "gesture": "raise",
           "listenGesture": "think",
-          "env": "00342146301007997751111997521",
+          "env": "331399585531016654443321039998310486620000",
           "envVoice": "m"
         },
         {

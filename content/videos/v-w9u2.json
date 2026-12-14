@@ -13,7 +13,7 @@
     "obj.w9.g2"
   ],
   "estimatedSeconds": 161,
-  "measuredSpokenSeconds": 26,
+  "measuredSpokenSeconds": 25.7,
   "captions": "en",
   "cast": [
     {
@@ -204,12 +204,12 @@
         {
           "type": "line",
           "speaker": "nadia",
-          "en": "Global warming is a danger for everyone.",
-          "ar": "الاحتباس الحراري خطر على الكل.",
+          "en": "He said the report was clear.",
+          "ar": "هو قال إن التقرير كان واضح",
           "mood": "concern",
           "gesture": "raise",
           "listenGesture": "concern",
-          "env": "00000000479995698634654444445335215579925641046535954876565443200000000",
+          "env": "0000004981069436856401189512651111465544210000000",
           "envVoice": "f"
         }
       ]
@@ -259,14 +259,14 @@
         },
         {
           "type": "line",
-          "speaker": "omar",
-          "en": "The expert who spoke first was clearer.",
-          "ar": "الخبير اللي اتكلم الأول كان أوضح.",
+          "speaker": "nadia",
+          "en": "The expert who wrote the report was clearer.",
+          "ar": "الخبير اللي كتب التقرير كان أوضح",
           "mood": "neutral",
           "gesture": "open",
           "listenGesture": "think",
-          "env": "3689971111886311366111099931007997111551012899532",
-          "envVoice": "m"
+          "env": "00000157999931110486311452588504556301498314621011567665531000000",
+          "envVoice": "f"
         },
         {
           "type": "text",
@@ -326,30 +326,28 @@
           "type": "checkpoint",
           "checkpointId": "v-w9u2.c3",
           "kicker": "دورك",
-          "prompt": "وصف الخبير بجملة وصل: «الخبير اللي اتكلم الأول كان أوضح» (who).",
+          "prompt": "وصف المراسل بجملة وصل: «المراسل اللي كتب الخبر عنده أرقام أكتر» (who).",
           "correctAnswers": [
-            "The expert who spoke first was clearer"
+            "The reporter who wrote the story has more figures"
           ],
           "acceptedVariants": [
-            "the expert who spoke first was clearer.",
-            "The expert who spoke first was clearer."
+            "the reporter who wrote the story has more figures.",
+            "The reporter who wrote the story has more figures."
           ],
           "hints": [
-            "who + spoke first، وبعدها was clearer."
+            "write → wrote، وبعدها الجملة الأساسية: has more figures."
           ],
           "errorCategories": [
             "meaning",
-            "word-order",
             "spelling"
           ],
           "feedback": {
-            "correct": "صح: The expert who spoke first was clearer.",
+            "correct": "صح: The reporter who wrote the story has more figures.",
             "wrongCategory": {
-              "meaning": "who بتربط الوصف بالخبير.",
-              "word-order": "The expert + who spoke first + was clearer.",
-              "spelling": "spoke تصريف تالت من speak."
+              "meaning": "who بتربط الوصف بالمراسل.",
+              "spelling": "write → wrote (شاذ)."
             },
-            "rule": "who + فعل + باقي الوصف، وبعدها الجملة الأساسية."
+            "rule": "who + فعل للشخص، والوصف بييجي قبل الجملة الأساسية."
           },
           "masteryTargets": [
             "obj.w9.g2"

@@ -12,8 +12,8 @@
     "obj.w9.g1",
     "obj.w9.g2"
   ],
-  "estimatedSeconds": 155,
-  "measuredSpokenSeconds": 20.3,
+  "estimatedSeconds": 156,
+  "measuredSpokenSeconds": 21.4,
   "captions": "en",
   "cast": [
     {
@@ -136,12 +136,12 @@
         {
           "type": "line",
           "speaker": "omar",
-          "en": "She said that she would call me.",
-          "ar": "هي قالت إنها هتصل بيا.",
+          "en": "He said that he had finished the report.",
+          "ar": "هو قال إنه خلّص التقرير",
           "mood": "neutral",
           "gesture": "open",
           "listenGesture": "think",
-          "env": "0013357211998148512326647311699633321",
+          "env": "351119961263102556562108945411044463007764100",
           "envVoice": "m"
         },
         {
@@ -260,12 +260,12 @@
         {
           "type": "line",
           "speaker": "omar",
-          "en": "The man who lives next door is a doctor.",
-          "ar": "الراجل اللي ساكن جنبنا دكتور.",
+          "en": "The manager who called me was in a hurry.",
+          "ar": "المدير اللي كلمني كان مستعجل",
           "mood": "neutral",
           "gesture": "open",
           "listenGesture": "think",
-          "env": "004579998556546998642137851100189987651331367520033210",
+          "env": "1275898857411343112521159992444444623434213875431",
           "envVoice": "m"
         },
         {
@@ -324,28 +324,26 @@
           "type": "checkpoint",
           "checkpointId": "v-w9u1.c3",
           "kicker": "دورك",
-          "prompt": "وصفه بجملة وصل: «الراجل اللي ساكن جنبنا دكتور» (who).",
+          "prompt": "وصف الزميلة بجملة وصل: «الزميلة اللي بعتت الملف بتشتغل في الدور التاني» (who).",
           "correctAnswers": [
-            "The man who lives next door is a doctor"
+            "The colleague who sent the file works on the second floor"
           ],
           "acceptedVariants": [
-            "the man who lives next door is a doctor.",
-            "The man who lives next door is a doctor."
+            "the colleague who sent the file works on the second floor.",
+            "The colleague who sent the file works on the second floor."
           ],
           "hints": [
-            "who + الفعل، وبعدها باقي الجملة."
+            "who + الفعل، وبعدها الجملة الأساسية: works on the second floor."
           ],
           "errorCategories": [
             "meaning",
-            "word-order",
-            "spelling"
+            "word-order"
           ],
           "feedback": {
-            "correct": "صح: The man who lives next door is a doctor.",
+            "correct": "صح: The colleague who sent the file works on the second floor.",
             "wrongCategory": {
-              "meaning": "who بتربط الوصف بالراجل.",
-              "word-order": "The man + who lives next door + is a doctor.",
-              "spelling": "lives بالـ s لأنه للراجل."
+              "meaning": "who بتربط الوصف بالزميلة.",
+              "word-order": "The colleague + who sent the file + works on the second floor."
             },
             "rule": "who + فعل للشخص، والجملة الأساسية بتكمّل بعدها."
           },
@@ -380,12 +378,12 @@
         {
           "type": "line",
           "speaker": "omar",
-          "en": "Did you tell her?",
-          "ar": "إنت قلتلها؟",
+          "en": "Did she understand the deadline?",
+          "ar": "هي فهمت الميعاد؟",
           "mood": "think",
           "gesture": "raise",
           "listenGesture": "think",
-          "env": "5625621299943762",
+          "env": "595133569887434210576543431365135654421",
           "envVoice": "m"
         },
         {

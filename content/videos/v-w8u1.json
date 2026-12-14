@@ -13,7 +13,7 @@
     "obj.w8.g2"
   ],
   "estimatedSeconds": 160,
-  "measuredSpokenSeconds": 25.4,
+  "measuredSpokenSeconds": 24.7,
   "captions": "en",
   "cast": [
     {
@@ -243,14 +243,14 @@
       "beats": [
         {
           "type": "line",
-          "speaker": "nadia",
-          "en": "The bridge was built in 2010.",
-          "ar": "الكوبري اتبنى في 2010.",
+          "speaker": "omar",
+          "en": "The photo was taken last year.",
+          "ar": "الصورة اتاخدت السنة اللي فاتت",
           "mood": "neutral",
           "gesture": "point",
           "listenGesture": "think",
-          "env": "0000000026636997237862117973015551178359983467311565554420000000",
-          "envVoice": "f"
+          "env": "441189977976620018950343688863100354321",
+          "envVoice": "m"
         },
         {
           "type": "text",
@@ -327,28 +327,28 @@
           "type": "checkpoint",
           "checkpointId": "v-w8u1.c3",
           "kicker": "دورك",
-          "prompt": "كمّل الشرط الثاني: If I ____ you, I would check the news.",
+          "prompt": "صاحبك مش لاحق يقرا التقرير قبل الاجتماع. قول إيه اللي كان هيعمله لو كان عنده وقت.",
           "correctAnswers": [
-            "were"
+            "If he had time, he would read the report"
           ],
           "acceptedVariants": [
-            "were",
-            "was"
+            "if he had time, he would read the report.",
+            "If he had more time, he would read the report"
           ],
           "hints": [
-            "مع If I في الشرط الثاني بنقول were."
+            "If + ماضي، would + الفعل. الفاعل بقى he، مش I."
           ],
           "errorCategories": [
-            "agreement",
-            "meaning"
+            "meaning",
+            "agreement"
           ],
           "feedback": {
-            "correct": "صح: If I were you — دي الصيغة الثابتة للنصيحة.",
+            "correct": "صح: If he had time, he would read the report. — شرط تاني عن حد تاني.",
             "wrongCategory": {
-              "agreement": "If I were you، بـ were مش am.",
-              "meaning": "الشرط الثاني لحاجة مش واقعية: لو كنت مكانك."
+              "meaning": "الموقف مش واقع دلوقتي، فمحتاج شرط تاني مش مضارع بسيط.",
+              "agreement": "he + had، وبعدها would + الفعل الأساسي."
             },
-            "rule": "If I were you, I would + فعل = نصيحة."
+            "rule": "الشرط الثاني بيشتغل مع أي فاعل: If + ماضي، would + الفعل."
           },
           "masteryTargets": [
             "obj.w8.g2"
@@ -381,23 +381,23 @@
         {
           "type": "line",
           "speaker": "omar",
-          "en": "Is this story true?",
-          "ar": "القصة دي صح؟",
+          "en": "Is the photo from this year?",
+          "ar": "الصورة دي من السنة دي؟",
           "mood": "neutral",
           "gesture": "raise",
           "listenGesture": "think",
-          "env": "00342146301007997751111997521",
+          "env": "463164119999996128655541126952",
           "envVoice": "m"
         },
         {
           "type": "line",
           "speaker": "hana",
-          "en": "That is a fact, not an opinion.",
-          "ar": "دي حقيقة، مش رأي.",
+          "en": "One part is checkable, the rest is opinion.",
+          "ar": "جزء منه بيتشيك، والباقي رأي",
           "mood": "neutral",
           "gesture": "point",
           "listenGesture": "think",
-          "env": "0000000033999454145100588761000000058884786411157795444420000000",
+          "env": "000000347799118961442002582164267642000065587510026243015789544320000000",
           "envVoice": "f"
         }
       ]

@@ -12,8 +12,8 @@
     "obj.w8.g1",
     "obj.w8.g2"
   ],
-  "estimatedSeconds": 161,
-  "measuredSpokenSeconds": 26.1,
+  "estimatedSeconds": 159,
+  "measuredSpokenSeconds": 24.1,
   "captions": "en",
   "cast": [
     {
@@ -114,56 +114,56 @@
         {
           "type": "line",
           "speaker": "omar",
-          "en": "The community asked for a new rule.",
-          "ar": "المجتمع طلب قاعدة جديدة.",
+          "en": "What do you want the rule to say?",
+          "ar": "عايز القاعدة تقول إيه؟",
           "mood": "neutral",
           "gesture": "raise",
           "listenGesture": "think",
-          "env": "4712746665724689999511127634698757976421",
+          "env": "5940145578621633998710110276531",
           "envVoice": "m"
         },
         {
           "type": "line",
           "speaker": "nadia",
-          "en": "Every citizen has the right to vote.",
-          "ar": "كل مواطن عنده حق التصويت.",
+          "en": "No parking at all, even for an hour.",
+          "ar": "مفيش وقوف خالص، ولا حتى ساعة",
           "mood": "neutral",
           "gesture": "point",
           "listenGesture": "think",
-          "env": "0000000299517930174741466535786204549950135269974101000000000",
+          "env": "000000466797211993159994799974200587576214554668654310000000",
           "envVoice": "f"
         },
         {
           "type": "line",
           "speaker": "omar",
-          "en": "The government is building new roads.",
-          "ar": "الحكومة بتبني طرق جديدة.",
+          "en": "That will hurt the shops on the ground floor.",
+          "ar": "ده هيضر المحلات اللي تحت",
           "mood": "neutral",
           "gesture": "open",
           "listenGesture": "think",
-          "env": "017514983654542110363107998486556788548764311000",
+          "env": "7997674214951142227998201047633314887753101478531",
           "envVoice": "m"
         },
         {
           "type": "line",
           "speaker": "nadia",
-          "en": "The population of Egypt is growing.",
-          "ar": "عدد سكان مصر بيزيد.",
+          "en": "Then vote on two versions.",
+          "ar": "يبقى نصوّت على نسختين",
           "mood": "neutral",
           "gesture": "raise",
           "listenGesture": "think",
-          "env": "00000002450169811776665234655311359638500342001468987543320000000",
+          "env": "0000002368799448876754411567416653234444310000000000",
           "envVoice": "f"
         },
         {
           "type": "line",
           "speaker": "omar",
-          "en": "We need to find a solution.",
-          "ar": "محتاجين نلاقي حل.",
+          "en": "Let us ask the shops first.",
+          "ar": "خلينا نسأل المحلات الأول",
           "mood": "neutral",
           "gesture": "point",
           "listenGesture": "think",
-          "env": "017875685362059875353105658952132210",
+          "env": "39796202885100053249861111088621110",
           "envVoice": "m"
         },
         {
@@ -204,12 +204,12 @@
         {
           "type": "line",
           "speaker": "nadia",
-          "en": "It is against the law to park here.",
-          "ar": "الوقوف هنا مخالف للقانون.",
+          "en": "The rule passed without us.",
+          "ar": "القاعدة عدّت من غيرنا",
           "mood": "concern",
           "gesture": "raise",
           "listenGesture": "concern",
-          "env": "000000026544142479810045469984013014861010333210000000",
+          "env": "0000002367589996036764101252157687975200000000000",
           "envVoice": "f"
         }
       ]
@@ -260,12 +260,12 @@
         {
           "type": "line",
           "speaker": "omar",
-          "en": "If we had more money, we would build a new school.",
-          "ar": "لو كان معانا فلوس أكتر، كنا بنينا مدرسة جديدة.",
+          "en": "If we had more space, we would build a garage.",
+          "ar": "لو كان عندنا مساحة أكتر، كنا بنينا جراج",
           "mood": "neutral",
           "gesture": "open",
           "listenGesture": "think",
-          "env": "22015888758922479966898543210158798212999386557611104565421",
+          "env": "23116756883246741107753210011001135888521699947621554688752111",
           "envVoice": "m"
         },
         {
@@ -328,29 +328,28 @@
           "type": "checkpoint",
           "checkpointId": "v-w8u4.c3",
           "kicker": "دورك",
-          "prompt": "كمّل: If we had more money, we ____ (build) a new school.",
+          "prompt": "جارك عنده عربية قديمة ومش عارف يصلحها. قول إيه اللي كان هيعمله لو كان معاه فلوس.",
           "correctAnswers": [
-            "would build"
+            "If he had the money, he would buy a new car"
           ],
           "acceptedVariants": [
-            "would build"
+            "if he had the money, he would buy a new car.",
+            "If he had money, he would buy a new car"
           ],
           "hints": [
-            "النتيجة: would + الفعل."
+            "If + had، وبعدها would + buy."
           ],
           "errorCategories": [
             "meaning",
-            "spelling",
-            "word-order"
+            "agreement"
           ],
           "feedback": {
-            "correct": "صح: would build — الحالة مش حقيقية.",
+            "correct": "صح: If he had the money, he would buy a new car.",
             "wrongCategory": {
-              "meaning": "مش معانا فلوس، فالحالة خيالية.",
-              "spelling": "بعد would الفعل بيفضل زي ما هو: build.",
-              "word-order": "would + build."
+              "meaning": "مفيش فلوس دلوقتي، فالحالة خيالية.",
+              "agreement": "he + had، مش has."
             },
-            "rule": "If + ماضي، would + فعل أساسي."
+            "rule": "الشرط الثاني بيوصف حاجة مش موجودة دلوقتي."
           },
           "masteryTargets": [
             "obj.w8.g2"
@@ -372,34 +371,34 @@
         {
           "type": "line",
           "speaker": "hana",
-          "en": "Education is important for society.",
-          "ar": "التعليم مهم للمجتمع.",
+          "en": "Our building has forty flats.",
+          "ar": "عمارتنا فيها أربعين شقة",
           "mood": "neutral",
           "gesture": "open",
           "listenGesture": "think",
-          "env": "0000000079717115674325444157411985652014203300799963444310000000",
+          "env": "000000799649994878666401005766820179976300000000000000",
           "envVoice": "f"
         },
         {
           "type": "line",
           "speaker": "omar",
-          "en": "Every citizen has the right to vote.",
-          "ar": "كل مواطن عنده حق التصويت.",
+          "en": "The vote is on Thursday.",
+          "ar": "التصويت يوم الخميس",
           "mood": "neutral",
           "gesture": "raise",
           "listenGesture": "think",
-          "env": "018936851027646323334662037399741013146631000",
+          "env": "487239993114247742100999610055411",
           "envVoice": "m"
         },
         {
           "type": "line",
           "speaker": "hana",
-          "en": "Our community helps poor families.",
-          "ar": "مجتمعنا بيساعد الأسر الفقيرة.",
+          "en": "I will ask the shops what they need.",
+          "ar": "هسأل المحلات محتاجة إيه",
           "mood": "smile",
           "gesture": "point",
           "listenGesture": "smile",
-          "env": "000000019994028999853542478410101776004666543332000000000000",
+          "env": "00000189978789972001043225885010056101444456544210000000",
           "envVoice": "f"
         }
       ]
