@@ -2,6 +2,7 @@ import { el, icon } from '../ui.js';
 import { tasksFor, isDone, dayDone, currentDay } from '../plan.js';
 import { dueCards } from '../srs.js';
 import { dueObjectives } from './review.js';
+import { VIDEOS } from '../videos.js';
 import { fmt, ratio } from '../ui.js';
 import { challenges, recommendations } from '../challenges.js';
 import { unitForDay } from '../units.js';
@@ -60,6 +61,25 @@ export function todayScreen(ctx) {
     ])
   ]) : null;
 
+  /* One tap to the video lessons. A single card, one row per lesson, so the entry screen he
+     settled on keeps its shape: it sits right under the unit card and nothing else moves. */
+  const videos = state.videos || {};
+  const videoCard = VIDEOS.length ? el('div', { class: 'card stack' }, [
+    el('p', { class: 'card-title', text: 'دروس الفيديو' }),
+    el('p', { class: 'card-sub', text: `${fmt.n(VIDEOS.length)} دروس بمشاهد متحركة، وكل درس فيه وقفة على اللي اتعلمته.` }),
+    el('div', { class: 'rows' }, VIDEOS.map((v) => {
+      const seen = videos[v.id] || {};
+      const status = seen.runs ? 'خلصته' : seen.lastBeat ? 'كمّل' : 'ابدأ';
+      return el('button', { class: 'rowitem', onclick: () => ctx.go(`#/video/${v.id}`) }, [
+        el('span', { class: 'rowitem-main' }, [
+          el('b', { text: `${v.level} · ${v.title}` }),
+          el('small', { text: 'محادثة متحركة · مشهد تفاعلي في الآخر' })
+        ]),
+        el('span', { class: 'pill' + (seen.runs ? ' good' : ''), text: status })
+      ]);
+    }))
+  ]) : null;
+
   const ch = challenges(state, course);
   const tips = recommendations(state, course);
   const chCard = el('div', { class: 'card stack' }, [
@@ -92,6 +112,7 @@ export function todayScreen(ctx) {
   return [
     ...(setupBanner ? [setupBanner] : []),
     ...(unitCard ? [unitCard] : []),
+    ...(videoCard ? [videoCard] : []),
     chCard,
     whyCard,
     el('div', { class: 'card' }, [
