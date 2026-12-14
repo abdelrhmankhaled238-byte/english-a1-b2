@@ -67,7 +67,10 @@
           "en": "What is your name?",
           "ar": "اسمك إيه؟",
           "env": "000000147856305899876443320000000",
-          "envVoice": "f"
+          "envVoice": "f",
+          "mood": "think",
+          "gesture": "open",
+          "listenGesture": "think"
         },
         {
           "type": "line",
@@ -75,7 +78,9 @@
           "en": "Hello. My name is Omar.",
           "ar": "أهلاً. اسمي عمر.",
           "env": "38699997521002999577746628986568631",
-          "envVoice": "m"
+          "envVoice": "m",
+          "mood": "smile",
+          "gesture": "open"
         },
         {
           "type": "line",
@@ -83,7 +88,9 @@
           "en": "Please sit down here.",
           "ar": "اتفضل اقعد هنا.",
           "env": "000001699700393018989899466665531000000",
-          "envVoice": "f"
+          "envVoice": "f",
+          "mood": "smile",
+          "gesture": "open"
         },
         {
           "type": "line",
@@ -91,7 +98,9 @@
           "en": "Thanks for your help.",
           "ar": "شكرًا على مساعدتك.",
           "env": "79865115979647997200",
-          "envVoice": "m"
+          "envVoice": "m",
+          "mood": "smile",
+          "gesture": "open"
         }
       ]
     },
@@ -111,7 +120,9 @@
           "en": "That man is a doctor.",
           "ar": "الراجل ده دكتور.",
           "env": "01298722566776531032351588620024310",
-          "envVoice": "m"
+          "envVoice": "m",
+          "mood": "neutral",
+          "gesture": "point"
         },
         {
           "type": "text",
@@ -124,7 +135,9 @@
           "en": "My sister is a student.",
           "ar": "أختي طالبة.",
           "env": "00000049877104510276622410057634421100000000",
-          "envVoice": "f"
+          "envVoice": "f",
+          "mood": "neutral",
+          "gesture": "raise"
         },
         {
           "type": "text",
@@ -237,7 +250,9 @@
           "en": "He is my best friend.",
           "ar": "هو أعز صاحب ليا.",
           "env": "46898425774269961011058743210",
-          "envVoice": "m"
+          "envVoice": "m",
+          "mood": "neutral",
+          "gesture": "raise"
         },
         {
           "type": "line",
@@ -245,7 +260,9 @@
           "en": "Welcome to our home.",
           "ar": "أهلاً بيك في بيتنا.",
           "env": "0000002696116441266742577763210000000",
-          "envVoice": "f"
+          "envVoice": "f",
+          "mood": "smile",
+          "gesture": "open"
         },
         {
           "type": "line",
@@ -253,7 +270,9 @@
           "en": "My mother is at home.",
           "ar": "أمي في البيت.",
           "env": "79965995599993299432598742211",
-          "envVoice": "m"
+          "envVoice": "m",
+          "mood": "neutral",
+          "gesture": "raise"
         }
       ]
     },

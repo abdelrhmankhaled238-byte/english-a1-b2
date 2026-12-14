@@ -199,9 +199,18 @@ function speak(text, voice, rate, token) {
       currentAudio = audio;
       audio.onended = () => done('neural');
       audio.onerror = () => done('neural');
-      audio.play().then(() => {}).catch(() => {
+      audio.play().then(() => {}).catch((err) => {
         if (token !== runToken) return done('stopped');
-        deviceVoice(text, rate, token).then(done);
+        /* A rejected play() is usually a pause or a policy block, not a missing recording: try the
+           same clip once more, and only then say the device voice is being used. */
+        setTimeout(() => {
+          if (token !== runToken) return done('stopped');
+          audio.play().then(() => {}).catch(() => {
+            if (token !== runToken) return done('stopped');
+            console.warn('recorded clip refused, falling back to the device voice', err && err.name, text);
+            deviceVoice(text, rate, token).then(done);
+          });
+        }, 220);
       });
       return;
     }
