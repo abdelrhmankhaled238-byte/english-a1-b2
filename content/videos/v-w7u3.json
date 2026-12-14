@@ -1,6 +1,6 @@
 {
   "videoId": "v-w7u3",
-  "contentVersion": 2,
+  "contentVersion": 3,
   "reviewStatus": "needs-human-review",
   "unitId": "w7u3",
   "level": "B1",
@@ -47,7 +47,7 @@
       "beats": [
         {
           "type": "text",
-          "ar": "منى مسحت الملف المشترك بالغلط، والاجتماع مع العميل بعد نص ساعة. النسخة القديمة فيها سعر غلط.",
+          "ar": "النسخة اتبعت امبارح، والعميل طلب اجتماع على السعر. منى مسحت الملف، والنسخة القديمة فيها سعر غلط، والاجتماع بعد نص ساعة.",
           "seconds": 7
         },
         {
@@ -134,6 +134,17 @@
         {
           "type": "line",
           "speaker": "omar",
+          "en": "The price changed after his call.",
+          "ar": "السعر اتغير بعد مكالمته.",
+          "mood": "concern",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "envVoice": "m",
+          "env": "541189751102475443105776301775631012898521"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
           "en": "If we send the old numbers, the client will see the wrong price.",
           "ar": "لو بعتنا الأرقام القديمة، العميل هيشوف سعر غلط.",
           "mood": "concern",
@@ -179,6 +190,11 @@
               "label": "We have to tell him before the meeting.",
               "goto": "s2b",
               "why": "قولتوا الحقيقة قبل الاجتماع، والعميل حرّك الميعاد ساعة."
+            },
+            {
+              "label": "Move the meeting by an hour and say nothing.",
+              "goto": "s2c",
+              "why": "حرّكتوا الاجتماع ساعة من غير ما تقولوا السبب. الملف خلص، لكن العميل شاف سعرين في الإيميلات وسأل أنهي واحد الصح."
             }
           ]
         }
@@ -237,6 +253,34 @@
           "listenGesture": "rest",
           "env": "00000068999810467783996134102789985310000000",
           "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s2c",
+      "stage": 3,
+      "background": "office",
+      "alt": "عمر بيكتب إيميل والعميل رد عليه",
+      "cast": [
+        "mona",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "حرّكتوا الاجتماع ساعة من غير ما تقولوا السبب. الملف خلص، لكن العميل شاف سعرين في الإيميلات وسأل أنهي واحد الصح.",
+          "seconds": 7
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "He saw two prices in the emails.",
+          "ar": "شاف سعرين في الإيميلات.",
+          "mood": "concern",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "envVoice": "m",
+          "env": "58301996119951149972145213544544466555554321000"
         }
       ]
     },

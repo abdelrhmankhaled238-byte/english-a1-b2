@@ -1,6 +1,6 @@
 {
   "videoId": "v-w7u7",
-  "contentVersion": 2,
+  "contentVersion": 3,
   "reviewStatus": "needs-human-review",
   "unitId": "w7u7",
   "level": "B1",
@@ -47,7 +47,7 @@
       "beats": [
         {
           "type": "text",
-          "ar": "الامتحان بكرة، وصاحبهم غالبًا هيتأخر. عمر وعد إنهم يذاكروا مع بعض، ومنى عايزة تبدأ.",
+          "ar": "العرض اتبعت، والسفر خلص، والامتحان بكرة. عمر مجهّز ولا حاجة، وصاحبه غالبًا هيتأخر.",
           "seconds": 7
         },
         {
@@ -77,6 +77,17 @@
           "listenGesture": "rest",
           "env": "000000006989701597573466735674567753100000000000",
           "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "I spent the whole week on Al-Nour.",
+          "ar": "الأسبوع كله راح على النور.",
+          "mood": "concern",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "envVoice": "m",
+          "env": "178100099511521599935761387346675344321"
         },
         {
           "type": "checkpoint",
@@ -168,6 +179,11 @@
               "label": "Then we start now, and he catches up when he arrives.",
               "goto": "s2b",
               "why": "بدأتوا ٦، ولما وصل لحق بيكم. خلصتوا وحدتين."
+            },
+            {
+              "label": "Let us call him and start at six on video.",
+              "goto": "s2c",
+              "why": "اتصلتوا بيه وبدأتوا ٦، وهو سمع من الباص. خلصتوا وحدة واحدة مش اتنين، بس محدش اتساب."
             }
           ]
         }
@@ -226,6 +242,34 @@
           "listenGesture": "rest",
           "env": "00000035899106989321024665544431010352116776346211699654331000000",
           "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s2c",
+      "stage": 3,
+      "background": "classroom",
+      "alt": "منى وعمر على لابتوب والتليفون جانبهم",
+      "cast": [
+        "mona",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "اتصلتوا بيه وبدأتوا ٦، وهو سمع من الباص. خلصتوا وحدة واحدة مش اتنين، بس محدش اتساب.",
+          "seconds": 7
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "He heard half of it, and we finished one unit.",
+          "ar": "سمع نص الكلام، وخلصنا وحدة.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "envVoice": "m",
+          "env": "46795599844698413982453100000233467215967421139965656432210"
         }
       ]
     },
@@ -438,6 +482,11 @@
           ],
           "evidence": "production",
           "transfer": true
+        },
+        {
+          "type": "text",
+          "ar": "أسبوع النور خلص: العرض اتبعت، والسفر خلص، والامتحان بكرة الصبح. عمر خد قراره، والامتحان هو اللي هيرد عليه.",
+          "seconds": 8
         }
       ]
     }

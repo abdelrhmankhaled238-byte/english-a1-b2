@@ -1,6 +1,6 @@
 {
   "videoId": "v-w7u2",
-  "contentVersion": 2,
+  "contentVersion": 3,
   "reviewStatus": "needs-human-review",
   "unitId": "w7u2",
   "level": "B1",
@@ -47,7 +47,7 @@
       "beats": [
         {
           "type": "text",
-          "ar": "منى لازم تبعت تقرير من حساب عمر قبل ٦، ولو ما بعتوش هتتحاسب. الحساب مش بتاعها.",
+          "ar": "عرض النور مشي امبارح، والنهاردة منى محتاجة تبعت النسخة النهائية من حساب عمر قبل ٦، وإلا هتتحاسب.",
           "seconds": 7
         },
         {
@@ -134,6 +134,17 @@
         {
           "type": "line",
           "speaker": "omar",
+          "en": "The final file is in that account.",
+          "ar": "الملف النهائي في الحساب ده.",
+          "mood": "neutral",
+          "gesture": "point",
+          "listenGesture": "rest",
+          "envVoice": "m",
+          "env": "4721499864862119888665442131353477753125531100"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
           "en": "If the audit sees my name, I will answer for it.",
           "ar": "لو المراجعة شافت اسمي، أنا اللي هجاوب.",
           "mood": "concern",
@@ -179,6 +190,11 @@
               "label": "I can export the file and send it to you.",
               "goto": "s2b",
               "why": "رفضت الباسورد وقدّمت حل. التقرير مشي، والحساب فضل سليم."
+            },
+            {
+              "label": "Ask IT to give you access to the shared folder.",
+              "goto": "s2c",
+              "why": "طلبت وصول رسمي من الـIT بدل الباسورد. الحساب فضل سليم، بس الرد جه سبعة، فالتقرير اتبعت متأخر."
             }
           ]
         }
@@ -237,6 +253,34 @@
           "listenGesture": "rest",
           "env": "0000014878741100000000000000449752248874011000478877887899842666655410100000000",
           "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s2c",
+      "stage": 3,
+      "background": "office",
+      "alt": "منى على تليفونها بتكلم الدعم الفني",
+      "cast": [
+        "mona",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "منى طلبت من الـIT وصول لمجلد الشغل بدل الباسورد. الحساب فضل سليم، بس الرد جه سبعة، والتقرير اتبعت متأخر.",
+          "seconds": 7
+        },
+        {
+          "type": "line",
+          "speaker": "mona",
+          "en": "IT answered at seven, so it went late.",
+          "ar": "الـIT ردوا سبعة، فاتبع متأخر.",
+          "mood": "concern",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "envVoice": "f",
+          "env": "0000008962015665578921342410001794343332000000046774148831234443100000000000"
         }
       ]
     },

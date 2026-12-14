@@ -1,6 +1,6 @@
 {
   "videoId": "v-w7u6",
-  "contentVersion": 2,
+  "contentVersion": 3,
   "reviewStatus": "needs-human-review",
   "unitId": "w7u6",
   "level": "B1",
@@ -47,7 +47,7 @@
       "beats": [
         {
           "type": "text",
-          "ar": "التكييف في بيت عمر باظ، وأمه بتقعد في البيت في الحر. منى جاية تزور بكرة ١٠.",
+          "ar": "بعد أسبوع النور والسفر، عمر رجع لقى التكييف باظ وأمه في الحر. منى جاية تزور بكرة ١٠.",
           "seconds": 7
         },
         {
@@ -122,6 +122,17 @@
         },
         {
           "type": "line",
+          "speaker": "omar",
+          "en": "I was away all week, and she was alone.",
+          "ar": "كنت مسافر الأسبوع كله، وهي كانت لوحدها.",
+          "mood": "concern",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "envVoice": "m",
+          "env": "289955279679986459998632564200000000232122544324437885211"
+        },
+        {
+          "type": "line",
           "speaker": "mona",
           "en": "Then the visit has to wait until it is fixed.",
           "ar": "يبقى الزيارة لازم تستنى لحد ما يتصلح.",
@@ -168,6 +179,11 @@
               "label": "Let's meet at a cafe instead, and let your mother rest.",
               "goto": "s2b",
               "why": "قابلوا في قهوة، وأم عمر ارتاحت لحد ما التكييف اتصلح."
+            },
+            {
+              "label": "Come at five, after the repairman.",
+              "goto": "s2c",
+              "why": "أجّلتوا الزيارة لخمسة. الفني اتأخر لسبعة، فالزيارة حصلت في الحر برضه، بس قعدتوا نص ساعة."
             }
           ]
         }
@@ -226,6 +242,34 @@
           "listenGesture": "rest",
           "env": "789694208988720455762345444321",
           "envVoice": "m"
+        }
+      ]
+    },
+    {
+      "sceneId": "s2c",
+      "stage": 3,
+      "background": "home",
+      "alt": "منى قاعدة في البيت وعمر جانبها",
+      "cast": [
+        "mona",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "أجّلتوا الزيارة لخمسة عشان الفني. الفني جه سبعة، فالزيارة حصلت في الحر برضه، بس قعدتوا نص ساعة.",
+          "seconds": 7
+        },
+        {
+          "type": "line",
+          "speaker": "mona",
+          "en": "The repairman came at seven, so we sat in the heat.",
+          "ar": "الفني جه سبعة، فقعدنا في الحر.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "envVoice": "f",
+          "env": "00000026657501553335721344441001893444332000001564474005775454431585420100000000"
         }
       ]
     },

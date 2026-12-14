@@ -1,6 +1,6 @@
 {
   "videoId": "v-w7u1",
-  "contentVersion": 2,
+  "contentVersion": 3,
   "reviewStatus": "needs-human-review",
   "unitId": "w7u1",
   "level": "B1",
@@ -47,7 +47,7 @@
       "beats": [
         {
           "type": "text",
-          "ar": "العميل هيتصل بعمر الساعة ١١. تليفونه على ٤٪، والشاحن في العربية تحت، والتقرير لازم يخلص النهاردة.",
+          "ar": "أول يوم في عرض شركة النور: التقرير لازم يخلص، والعميل هيتصل ١١. تليفون عمر على ٤٪، والشاحن في العربية تحت.",
           "seconds": 7
         },
         {
@@ -77,6 +77,17 @@
           "listenGesture": "rest",
           "env": "017983699665667661389845510008976520",
           "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "mona",
+          "en": "Al-Nour want the report before the call.",
+          "ar": "النور عايزين التقرير قبل المكالمة.",
+          "mood": "think",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "envVoice": "f",
+          "env": "000000676579964764134441016641001641047743312889753100000"
         },
         {
           "type": "checkpoint",
@@ -179,6 +190,11 @@
               "label": "I will take the call in the car and finish the report after.",
               "goto": "s2b",
               "why": "حميت العميل، ومنى غطّت الخط. التقرير هيتأخر ساعة وبس."
+            },
+            {
+              "label": "I will call him now and move the call to two.",
+              "goto": "s2c",
+              "why": "اتصلت بالعميل وطلبت مكالمة الساعة ٢. وافق، والتقرير خلص قبلها بعشر دقايق، بس مدير منى سأل ليه الميعاد اتغيّر."
             }
           ]
         }
@@ -237,6 +253,34 @@
           "listenGesture": "rest",
           "env": "000000489995210000000000000488663129947414467730341013433333310000000",
           "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s2c",
+      "stage": 3,
+      "background": "office",
+      "alt": "منى وعمر في المكتب بعد ما مكالمة العميل اتأجلت",
+      "cast": [
+        "mona",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "اتصلت بالعميل وطلبت مكالمة الساعة ٢. وافق، والتقرير خلص قبلها بعشر دقايق. مدير منى سأل ليه الميعاد اتغيّر.",
+          "seconds": 7
+        },
+        {
+          "type": "line",
+          "speaker": "mona",
+          "en": "The client agreed to two. My manager asked why.",
+          "ar": "العميل وافق على ٢. مديري سأل ليه.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "envVoice": "f",
+          "env": "000000234701476668614114664112201367765431000000000000017888998555673254555400111368876533210000000"
         }
       ]
     },

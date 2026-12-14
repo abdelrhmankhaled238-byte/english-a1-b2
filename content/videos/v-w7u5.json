@@ -1,6 +1,6 @@
 {
   "videoId": "v-w7u5",
-  "contentVersion": 2,
+  "contentVersion": 3,
   "reviewStatus": "needs-human-review",
   "unitId": "w7u5",
   "level": "B1",
@@ -47,7 +47,7 @@
       "beats": [
         {
           "type": "text",
-          "ar": "رحلة عمر اتلغت، والاجتماع في المدينة التانية بكرة ٩. البديل: باص رخيص بيوصل ٨:٣٠، أو طيارة بـ ٢٠٠٠ زيادة.",
+          "ar": "امبارح وزنت الفلوس ضد الوقت. النهاردة العاصفة لغت الرحلة، والاجتماع بكرة ٩، والاختيار رجع تاني.",
           "seconds": 7
         },
         {
@@ -77,6 +77,17 @@
           "listenGesture": "rest",
           "env": "01797114999731672153104986313213781341421127543221",
           "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "mona",
+          "en": "The storm does not care about our plan.",
+          "ar": "العاصفة مش فارقة معاها خطتنا.",
+          "mood": "neutral",
+          "gesture": "open",
+          "listenGesture": "rest",
+          "envVoice": "f",
+          "env": "00000033860014654593743777610114676599866201244444321000000"
         },
         {
           "type": "checkpoint",
@@ -168,6 +179,11 @@
               "label": "Book the morning flight, and I will pay the difference.",
               "goto": "s2b",
               "why": "دفعت ألفين زيادة، ووصلت ٨. الاجتماع بدأ بيك."
+            },
+            {
+              "label": "Ask the client to join the meeting by video.",
+              "goto": "s2c",
+              "why": "العميل وافق على فيديو من المحطة، بس النت قطع مرتين، وآخر عشر دقايق — قرار السعر — فاتوا عليه."
             }
           ]
         }
@@ -226,6 +242,34 @@
           "listenGesture": "rest",
           "env": "0000004999649998841183247876201100003696885578672105545554310000000",
           "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s2c",
+      "stage": 3,
+      "background": "street",
+      "alt": "عمر واقف في المحطة وماسك اللابتوب",
+      "cast": [
+        "mona",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "العميل وافق على مكالمة فيديو من المحطة. النت قطع مرتين، وآخر عشر دقايق — قرار السعر — فاتوا عليه.",
+          "seconds": 7
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "The connection dropped twice, and I missed the price decision.",
+          "ar": "النت قطع مرتين، وفاتني قرار السعر.",
+          "mood": "concern",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "envVoice": "m",
+          "env": "421677995121432126893010119985310010134664456301610039951003113311111"
         }
       ]
     },

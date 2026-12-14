@@ -1,6 +1,6 @@
 {
   "videoId": "v-w7u4",
-  "contentVersion": 2,
+  "contentVersion": 3,
   "reviewStatus": "needs-human-review",
   "unitId": "w7u4",
   "level": "B1",
@@ -47,7 +47,7 @@
       "beats": [
         {
           "type": "text",
-          "ar": "العربية عايزة تصليح بـ ٣٠٠٠، والقطر بـ ٤٠٠ بس بيوصل بعد الاجتماع. السفر بكرة.",
+          "ar": "بعد اجتماع امبارح، العميل عايز الاجتماع الجاي في مكتبه بكرة. تصليح العربية ٣٠٠٠، والقطر ٤٠٠ بس بيوصل بعد الاجتماع.",
           "seconds": 7
         },
         {
@@ -77,6 +77,17 @@
           "listenGesture": "rest",
           "env": "019986977811798149547605501599987421",
           "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "mona",
+          "en": "The client wants us there in person.",
+          "ar": "العميل عايزنا هناك بنفسنا.",
+          "mood": "neutral",
+          "gesture": "open",
+          "listenGesture": "rest",
+          "envVoice": "f",
+          "env": "00000033511177556346998163004655441157710165542000000"
         },
         {
           "type": "checkpoint",
@@ -179,6 +190,11 @@
               "label": "Let's repair the car and leave tonight.",
               "goto": "s2b",
               "why": "دفعوا ٣٠٠٠، بس وصلوا قبل الاجتماع بساعتين."
+            },
+            {
+              "label": "Ask Sara from the office to take the first hour.",
+              "goto": "s2c",
+              "why": "سارة حضرت أول ساعة، ووصلتوا بالقطر ٨. وفّرتوا ٣٠٠٠، بس سارة مكانش معاها الأرقام، والعميل سأل أسئلة مردّتش."
             }
           ]
         }
@@ -237,6 +253,34 @@
           "listenGesture": "rest",
           "env": "0000002699974999762110118879999865204667776544320000000",
           "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s2c",
+      "stage": 3,
+      "background": "street",
+      "alt": "منى وعمر في محطة القطر بالليل",
+      "cast": [
+        "mona",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "سارة حضرت أول ساعة، ووصلتوا بالقطر ٨. وفّرتوا ٣٠٠٠، بس سارة مكانش معاها الأرقام، والعميل سأل أسئلة مردّتش.",
+          "seconds": 7
+        },
+        {
+          "type": "line",
+          "speaker": "mona",
+          "en": "Sara could not answer the price questions.",
+          "ar": "سارة مردّتش على أسئلة السعر.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "envVoice": "f",
+          "env": "000000000699694058548798204555103313012675110166210235443200000000000"
         }
       ]
     },
