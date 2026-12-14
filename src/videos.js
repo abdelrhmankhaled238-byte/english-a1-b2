@@ -14,6 +14,7 @@ export const VIDEOS = [
   { id: 'v-w2u3', unitId: 'w2u3', level: 'A1', format: 'conversation', title: "الروتين اليومي: السوق والمواعيد", seconds: 80 },
   { id: 'v-w2u4', unitId: 'w2u4', level: 'A1', format: 'conversation', title: "الروتين اليومي: بعد الشغل", seconds: 85 },
   { id: 'v-w2u5', unitId: 'w2u5', level: 'A1', format: 'conversation', title: "الروتين اليومي: المواصلات والسؤال", seconds: 80 },
+  { id: 'v-w2u6', unitId: 'w2u6', level: 'A1', format: 'conversation', title: "الروتين اليومي: السؤال والنفي", seconds: 90 },
   { id: 'v-w4u1', unitId: 'w4u1', level: 'A2', format: 'conversation', title: "في المحل: السعر والمقاس", seconds: 95 },
   { id: 'v-w4u2', unitId: 'w4u2', level: 'A2', format: 'conversation', title: "في المحطة: التذكرة والميعاد", seconds: 100 },
   { id: 'v-w4u3', unitId: 'w4u3', level: 'A2', format: 'conversation', title: "في المحل: المقاس والسعر", seconds: 95 },
@@ -57,6 +58,8 @@ export const VIDEOS = [
   { id: 'v-w9u6', unitId: 'w9u6', level: 'B1', format: 'conversation', title: "خلص البنزين على الطريق", seconds: 100 },
   { id: 'v-w9u7', unitId: 'w9u7', level: 'B1', format: 'conversation', title: "متوتر قبل المقابلة", seconds: 105 },
   { id: 'v-w10u1', unitId: 'w10u1', level: 'B2', format: 'conversation', title: "قرار مهني: آخد المخاطرة ولا لأ؟", seconds: 100 },
+  { id: 'v-w11u1', unitId: 'w11u1', level: 'B2', format: 'conversation', title: "خبر علمي: نصدّق إيه؟", seconds: 159 },
+  { id: 'v-w12u1', unitId: 'w12u1', level: 'B2', format: 'conversation', title: "مقابلة شغل: احكي عن نفسك", seconds: 163 },
 ];
 
 export function videoById(id) {

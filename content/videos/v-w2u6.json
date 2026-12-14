@@ -1,0 +1,365 @@
+{
+  "videoId": "v-w2u6",
+  "unitId": "w2u6",
+  "level": "A1",
+  "title": "الروتين اليومي: السؤال والنفي",
+  "format": "conversation",
+  "formatLabel": "محادثة في الشغل",
+  "captions": "both",
+  "contentVersion": 1,
+  "estimatedSeconds": 90,
+  "objectives": [
+    "obj.w2.g2",
+    "obj.w2.words6"
+  ],
+  "canDo": "تسأل حد بيعمل حاجة ولا لأ، وتنفي بالمضارع البسيط: Do you…? / I do not…",
+  "reviewStatus": "needs-human-review",
+  "cast": [
+    {
+      "id": "hana",
+      "name": "Hana",
+      "side": "left",
+      "voice": "f"
+    },
+    {
+      "id": "omar",
+      "name": "Omar",
+      "side": "right",
+      "voice": "m"
+    }
+  ],
+  "scenes": [
+    {
+      "sceneId": "s1",
+      "stage": 1,
+      "background": "home",
+      "alt": "تقويم على الحيطة وجمبه كوبايتين شاي",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "هانا بتسأل عمر عن أسبوعه، وهو بيرد بالنفي لما الحاجة مش بتحصل.",
+          "seconds": 4
+        },
+        {
+          "type": "text",
+          "ar": "بعد الدرس ده هتسأل: Do you work on Friday? وهتنفي: I do not work on Friday.",
+          "seconds": 5
+        }
+      ]
+    },
+    {
+      "sceneId": "s2",
+      "stage": 3,
+      "background": "home",
+      "alt": "هانا بتشاور على التقويم",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "Do you work on Friday?",
+          "ar": "بتشتغل يوم الجمعة؟",
+          "blind": true,
+          "mood": "think",
+          "gesture": "point",
+          "listenGesture": "think",
+          "env": "00000035554465127775117987366420000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "I do not work on Friday.",
+          "ar": "أنا مش بشتغل يوم الجمعة.",
+          "mood": "smile",
+          "gesture": "open",
+          "listenGesture": "smile",
+          "env": "385144686499820677521017875233211",
+          "envVoice": "m"
+        }
+      ]
+    },
+    {
+      "sceneId": "s3",
+      "stage": 4,
+      "background": "home",
+      "alt": "هانا بتسأل وعمر بيشرب شاي",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w2u6.c1",
+          "kicker": "وقفة",
+          "prompt": "اسأل صاحبك إذا كان بيشتغل يوم الجمعة.",
+          "correctAnswers": [
+            "Do you work on Friday"
+          ],
+          "acceptedVariants": [
+            "do you work on friday",
+            "Do you work on Friday?",
+            "Do you work on friday"
+          ],
+          "hints": [
+            "السؤال بـ Do you + الفعل من غير s."
+          ],
+          "errorCategories": [
+            "question-form",
+            "agreement"
+          ],
+          "feedback": {
+            "correct": "صح: Do you work on Friday? — Do you + الفعل.",
+            "wrongCategory": {
+              "question-form": "السؤال بيبدأ بـ Do: Do you work…",
+              "agreement": "بعد do الفعل بيرجع لأصله: work مش works."
+            },
+            "rule": "Do you + الفعل الأساسي…؟"
+          },
+          "masteryTargets": [
+            "obj.w2.g2"
+          ],
+          "evidence": "production"
+        }
+      ]
+    },
+    {
+      "sceneId": "s4",
+      "stage": 5,
+      "background": "home",
+      "alt": "بنت بتدرس على مكتب بالليل",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "Does she study at night?",
+          "ar": "هي بتدرس بالليل؟",
+          "mood": "think",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "168998512325941199575665522468710",
+          "envVoice": "m"
+        },
+        {
+          "type": "branch",
+          "branchId": "v-w2u6.b1",
+          "kicker": "اختار",
+          "prompt": "صاحبك سألك: Does he drink coffee? وهو بيشرب شاي. ترد إيه؟",
+          "options": [
+            {
+              "label": "He does not drink coffee.",
+              "goto": "s4a",
+              "why": "نفي عن حد تاني: does not + الفعل الأصلي."
+            },
+            {
+              "label": "Do you work on Friday?",
+              "goto": "s4b",
+              "why": "ده سؤال تاني، مش رد على سؤاله."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "s4a",
+      "stage": 5,
+      "background": "home",
+      "alt": "هانا بتوافق وعمر بيشرب شاي",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "رد مناسب: does not + الفعل الأصلي، والكلام عن الشخص اللي اتسأل عنه.",
+          "seconds": 3
+        },
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "He does not drink coffee.",
+          "ar": "هو مش بيشرب قهوة.",
+          "mood": "smile",
+          "gesture": "nod",
+          "listenGesture": "smile",
+          "env": "0000004844415974310134430125520143210000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s4b",
+      "stage": 5,
+      "background": "home",
+      "alt": "عمر بتبصله هانا بتركيز",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "الرد مش على سؤاله: هو سأل عن القهوة، وإنت سألت سؤال تاني.",
+          "seconds": 4
+        },
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "He does not drink coffee.",
+          "ar": "هو مش بيشرب قهوة.",
+          "mood": "think",
+          "gesture": "nod",
+          "listenGesture": "think",
+          "env": "0000004844415974310134430125520143210000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s5",
+      "stage": 6,
+      "background": "home",
+      "alt": "باب شقة وعيلتين واقفين",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "Do they live near the school?",
+          "ar": "هما ساكنين قريب من المدرسة؟",
+          "mood": "think",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "000000259849866798578674262011688630000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w2u6.c2",
+          "kicker": "وقفة",
+          "prompt": "اسأل إذا كانوا ساكنين قريب من المدرسة.",
+          "correctAnswers": [
+            "Do they live near the school"
+          ],
+          "acceptedVariants": [
+            "do they live near the school",
+            "Do they live near the school?",
+            "Do they live near school"
+          ],
+          "hints": [
+            "Do they + الفعل، و near = قريب من."
+          ],
+          "errorCategories": [
+            "question-form",
+            "article"
+          ],
+          "feedback": {
+            "correct": "صح: Do they live near the school? — Do they + الفعل.",
+            "wrongCategory": {
+              "question-form": "السؤال بـ Do they، مش They live…؟",
+              "article": "near the school، والـ the موجودة."
+            },
+            "rule": "Do + الفاعل + الفعل + near + المكان؟"
+          },
+          "masteryTargets": [
+            "obj.w2.g2"
+          ],
+          "evidence": "production"
+        }
+      ]
+    },
+    {
+      "sceneId": "s6",
+      "stage": 7,
+      "background": "home",
+      "alt": "تليفزيون مقفول الصبح",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w2u6.c3",
+          "kicker": "توقّع",
+          "prompt": "إيه الجملة اللي فيها نفي؟",
+          "options": [
+            "I do not work on Friday.",
+            "Do you work on Friday?",
+            "Does she study at night?"
+          ],
+          "correctAnswers": [
+            "I do not work on Friday."
+          ],
+          "hints": [
+            "دور على do not."
+          ],
+          "errorCategories": [
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: I do not work on Friday. — دي الجملة المنفية.",
+            "wrongCategory": {
+              "meaning": "التانيتين سؤال، مفيش نفي فيهم."
+            },
+            "rule": "النفي: do not / does not + الفعل."
+          },
+          "masteryTargets": [
+            "obj.w2.g2"
+          ],
+          "evidence": "recognition"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w2u6.c4",
+          "kicker": "موقف جديد",
+          "prompt": "صاحبك بيسأل عن أخوك الصغير: Does he drink coffee? جاوب بالنفي.",
+          "correctAnswers": [
+            "He does not drink coffee"
+          ],
+          "acceptedVariants": [
+            "he does not drink coffee",
+            "He doesn't drink coffee",
+            "He does not drink coffee."
+          ],
+          "hints": [
+            "he = does not، والفعل بيرجع لأصله: drink."
+          ],
+          "errorCategories": [
+            "agreement",
+            "tense"
+          ],
+          "feedback": {
+            "correct": "صح: He does not drink coffee. — does not + drink.",
+            "wrongCategory": {
+              "agreement": "he بياخد does not مش do not.",
+              "tense": "بعد does not الفعل بيرجع أصلي: drink."
+            },
+            "rule": "he / she / it + does not + الفعل الأساسي."
+          },
+          "masteryTargets": [
+            "obj.w2.g2"
+          ],
+          "evidence": "production",
+          "transfer": true
+        }
+      ]
+    }
+  ]
+}
