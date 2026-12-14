@@ -31,8 +31,17 @@ for(const file of fs.readdirSync('content/videos').filter(f=>f.endsWith('.json')
         /* spoken length comes from the shipped envelope (40 ms per digit), never from a manifest */
         if(typeof b.env==='string' && b.env.length) spoken += b.env.length * 0.04;
         else probs.push(`${at}: line without an envelope`);
-        const ok=F.has(fnv(norm(b.en))) && M.has(fnv(norm(b.en)));
+        const h=fnv(norm(b.en));
+        const ok=F.has(h) && M.has(h);
         if(ok) clip++; else probs.push(`${at}: line has NO clip -> ${b.en}`);
+        /* the index can say yes while the file is gone (a bad merge, a lost asset): the player would
+           then fall back to the device voice silently, so the file itself is checked too */
+        if(ok){
+          for(const v of ['f','m']){
+            const file=`assets/a/${v}/${h}.mp3`;
+            if(!fs.existsSync(file)) probs.push(`${at}: clip listed in the index but missing on disk -> ${file}`);
+          }
+        }
         if(!b.ar) probs.push(`${at}: line without Arabic gloss`);
         if(!(s.cast||[]).includes(b.speaker)) probs.push(`${at}: speaker ${b.speaker} not on stage`);
         const max = v.level==='A1'?9:v.level==='A2'?12:v.level==='B1'?16:22;
