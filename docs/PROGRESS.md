@@ -6,6 +6,52 @@ runs.
 
 ---
 
+## Stage: the objects stand on the floor, and the bag comes down from the rooftops — integrating agent, 14 Dec 2026
+
+### Done
+
+- **What was wrong, one cause for both defects.** The unit's two objects were drawn from the top-left
+  corner of a wall slot: `PROP_SLOTS` held x/y points around y 52-120, so an object hung at wall
+  height with no base under it and no shadow. In `street` the only free "wall" was the sky above the
+  rooftops, which is why the week's bag floated over the houses.
+- **What changed** (`src/screens/video.js` only, plus this file): every object is drawn upward from
+  its own base at (0,0), so the point it is placed at is the point where it touches the ground; each
+  carries a two-layer shadow ellipse under that base; and each height is chosen against the figures,
+  who are 162 px from head (y 84) to feet (y 246): bag 46, folders on a low stool 52, A-frame price
+  sign 74, side table with the phone on it 76, menu stand 92, grandfather clock 118, drip stand with
+  wheels 122. `PROP_SLOTS` is now one floor point per place, inside the band between the two figures
+  (their silhouettes take x 60-148 and x 242-330), so an object is never behind a person and never in
+  the corner the camera crops.
+- **Why the floor point is 232 and not the figures' own 246.** On a line beat the camera scales 1.12
+  about the speaker, which puts y 246 exactly on the frame's bottom edge and cuts a base and its
+  shadow off. An object 14 px behind that line keeps both inside the frame and reads as standing
+  slightly further back, which is what furniture behind two people does anyway.
+- **The ward's own drip stand came out** (`ward()`): all 18 hospital scenes are in week 5, whose
+  stage object is a drip stand, so the template's decorative pole stood beside it as a second one.
+  The bed, the rail and the curtain are untouched.
+- **The runtime error behind the reverted attempt, named.** `e3642f2` deleted `WEEK_PROPS`,
+  `UNIT_TONES` and `TONE_FALLBACK` while `unitStage()` still read them, so the first `drawScene` threw
+  `ReferenceError: Can't find variable: WEEK_PROPS`. It was thrown inside `build()`, which runs in the
+  lesson-fetch `.then()`, so the `.catch` under it showed «الدرس مش عارف يفتح» and the network looked
+  innocent. That commit's slots also put every base at y 296 in a 260-tall frame, off-screen. All
+  three constants are still in the file now, and `unitStage()` reads them unchanged.
+- **Tested** at 390x844 in headless Chrome on the local build, one lesson per place, each opened on a
+  line beat with an empty console and every object standing on its shadow: `v-w1u1` classroom,
+  `v-w1u2` home, `v-w3u1` street, `v-w4u1` shop, `v-w4u7` restaurant, `v-w5u1` hospital, `v-w6u1`
+  office, `v-w7u5` airport. `node tools/check-videos.mjs` exits 0 for all 66. Build `b91-202612141437`.
+
+### Not done, or limited
+
+- **Two objects on one floor point is a compromise.** They stand 57 px apart, so a pair reads as one
+  arrangement rather than two pieces of furniture with room between them. One object per scene would
+  compose better, but it would drop one of the two the week is about.
+- **The shop has no floor to stand on.** The counter is the whole lower half of that template, so the
+  sign and the bag stand in front of its front panel and the shadow is the only thing saying "floor".
+- **A text beat covers the bottom 40% of the frame** with its card, so the objects are hidden while
+  narration is on screen. That is the card, not the objects; on a line beat the whole set is visible.
+
+---
+
 ## Career English stage 2: the shared service core, and the gate removed — Career English agent, 14 Dec 2026
 
 ### Done, and tested on the deployed build at 390x844

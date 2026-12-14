@@ -91,7 +91,9 @@ function cafe(g) {
 }
 
 function ward(g) {
-  /* A bed rail, a drip stand and a curtain: the room reads as a ward before a word is spoken. */
+  /* A bed, a rail and a curtain: the room reads as a ward before a word is spoken. The template's
+     own drip stand came out, because every hospital scene in the course is in the sick week, whose
+     stage object is a drip stand: two of them stood side by side at the same wall. */
   g.appendChild(svg('rect', { x: 0, y: 0, width: 390, height: 260, fill: '#eef3f4' }));
   g.appendChild(svg('rect', { x: 0, y: 196, width: 390, height: 64, fill: '#dfe8ea' }));
   g.appendChild(svg('path', { d: 'M226 34q10 0 10 10v168q0 10-10 10', stroke: '#cdd9dc', 'stroke-width': 7, fill: 'none' }));
@@ -100,9 +102,6 @@ function ward(g) {
   g.appendChild(svg('rect', { x: 22, y: 168, width: 150, height: 14, rx: 5, fill: '#c9d6da' }));
   g.appendChild(svg('rect', { x: 22, y: 182, width: 150, height: 40, rx: 4, fill: '#d7e2e5' }));
   g.appendChild(svg('rect', { x: 34, y: 150, width: 44, height: 20, rx: 5, fill: '#fbfdfd' }));
-  g.appendChild(svg('path', { d: 'M186 96v96', stroke: '#b9c8cc', 'stroke-width': 4, fill: 'none' }));
-  g.appendChild(svg('rect', { x: 178, y: 150, width: 18, height: 26, rx: 4, fill: '#e9f2f4' }));
-  g.appendChild(svg('path', { d: 'M186 92q-9 0-9 9v6', stroke: '#b9c8cc', 'stroke-width': 4, fill: 'none' }));
 }
 function gate(g) {
   /* A gate desk and a departure board: the place is the airport, not a generic room. */
@@ -143,35 +142,83 @@ function dining(g) {
    identity on top: an accent colour of its own and two objects that say what the week is about
    before a word is read. A drip stand in the sick week, a price board in the shopping week. The
    cast is never touched here, so the two leads read the same in every lesson. */
+/* Every object stands on the floor, not on the wall. Each one is drawn upward from its own base at
+   (0,0), so the point it is placed at is the point where it touches the ground, and each carries a
+   soft shadow under that base. Heights are chosen against the figures (their feet are at y 246 and
+   their heads at y 84, so a person is 162 px tall): a bag is knee height, a side table is waist
+   height, a grandfather clock is shoulder height, a drip stand is taller than the person. Nothing
+   here is drawn above the floor line: an object that floats is what made the old set read as
+   stickers hung on a wall. */
+function floorShadow(g, rx) {
+  g.appendChild(svg('ellipse', { cx: 0, cy: 1, rx: rx + 4, ry: 4.8, fill: '#3b3229', opacity: '.12' }));
+  g.appendChild(svg('ellipse', { cx: 0, cy: 0, rx: rx * 0.6, ry: 2.6, fill: '#3b3229', opacity: '.22' }));
+}
+
 const PROPS = {
+  /* a grandfather clock, 118 px, with a plinth: the tallest object of the set */
   clock: (g) => {
-    g.appendChild(svg('circle', { cx: 23, cy: 23, r: 19, fill: '#fbfaf7', stroke: '#8b8074', 'stroke-width': 2 }));
-    g.appendChild(svg('path', { d: 'M23 11v12l8 6', stroke: '#5d5348', 'stroke-width': 2.4, fill: 'none', 'stroke-linecap': 'round' }));
+    floorShadow(g, 17);
+    g.appendChild(svg('rect', { x: -17, y: -118, width: 34, height: 112, rx: 3, fill: '#7a5a3a' }));
+    g.appendChild(svg('rect', { x: -13, y: -114, width: 26, height: 56, rx: 2, fill: '#8f6c47' }));
+    g.appendChild(svg('circle', { cx: 0, cy: -86, r: 11, fill: '#fbfaf7', stroke: '#5f4529', 'stroke-width': 1.4 }));
+    g.appendChild(svg('path', { d: 'M0 -97v11l7 5', stroke: '#5d5348', 'stroke-width': 2, fill: 'none', 'stroke-linecap': 'round' }));
+    g.appendChild(svg('path', { d: 'M0 -54v28', stroke: '#d9cdb8', 'stroke-width': 2, fill: 'none' }));
+    g.appendChild(svg('circle', { cx: 0, cy: -23, r: 4.5, fill: '#d9cdb8' }));
+    g.appendChild(svg('rect', { x: -19, y: -7, width: 38, height: 7, rx: 2, fill: '#5f4529' }));
   },
+  /* a bag set down on the ground, 46 px: knee height, strap hanging above the mouth */
   bag: (g) => {
-    g.appendChild(svg('rect', { x: 6, y: 16, width: 34, height: 26, rx: 5, fill: '#c98f5f' }));
-    g.appendChild(svg('path', { d: 'M15 16v-5q8-6 16 0v5', stroke: '#a8724a', 'stroke-width': 2.6, fill: 'none' }));
+    floorShadow(g, 17);
+    g.appendChild(svg('path', { d: 'M-9 -40q0-7 9-7t9 7', stroke: '#8a5f3b', 'stroke-width': 2.4, fill: 'none' }));
+    g.appendChild(svg('path', { d: 'M-16 -40h32l3 32q0 8-8 8h-22q-8 0-8-8z', fill: '#c98f5f' }));
+    g.appendChild(svg('rect', { x: -16, y: -37, width: 32, height: 6, fill: '#b87d4e' }));
+    g.appendChild(svg('rect', { x: -5, y: -24, width: 10, height: 7, rx: 2, fill: '#b87d4e' }));
   },
+  /* a stack of folders on a low stool, 52 px: papers need something under them to stand up */
   papers: (g) => {
-    g.appendChild(svg('rect', { x: 5, y: 10, width: 34, height: 30, rx: 3, fill: '#fbfaf7', stroke: '#b9b0a1', 'stroke-width': 1.6 }));
-    [18, 24, 30].forEach((y) => g.appendChild(svg('rect', { x: 11, y, width: 22, height: 2.6, rx: 1.3, fill: '#b9b0a1' })));
+    floorShadow(g, 18);
+    g.appendChild(svg('rect', { x: -17, y: -30, width: 34, height: 6, rx: 2, fill: '#b3936f' }));
+    g.appendChild(svg('rect', { x: -13, y: -24, width: 5, height: 24, fill: '#a8845f' }));
+    g.appendChild(svg('rect', { x: 8, y: -24, width: 5, height: 24, fill: '#a8845f' }));
+    g.appendChild(svg('rect', { x: -15, y: -38, width: 30, height: 8, rx: 2, fill: '#cfc6b6' }));
+    g.appendChild(svg('rect', { x: -13, y: -44, width: 29, height: 7, rx: 2, fill: '#e6ddcc' }));
+    g.appendChild(svg('rect', { x: -11, y: -52, width: 27, height: 9, rx: 2, fill: '#fbfaf7', stroke: '#b9b0a1', 'stroke-width': 1.1 }));
+    g.appendChild(svg('rect', { x: -6, y: -48, width: 17, height: 2, fill: '#b9b0a1' }));
   },
+  /* a side table with the phone standing on it, 76 px: the object needs something to stand on */
   phone: (g) => {
-    g.appendChild(svg('rect', { x: 12, y: 8, width: 22, height: 34, rx: 5, fill: '#2f4a55' }));
-    g.appendChild(svg('rect', { x: 15, y: 13, width: 16, height: 22, rx: 2, fill: '#9fd6cc' }));
+    floorShadow(g, 20);
+    g.appendChild(svg('rect', { x: -20, y: -56, width: 40, height: 7, rx: 2, fill: '#c9a882' }));
+    g.appendChild(svg('rect', { x: -16, y: -49, width: 5, height: 49, fill: '#b3936f' }));
+    g.appendChild(svg('rect', { x: 11, y: -49, width: 5, height: 49, fill: '#b3936f' }));
+    g.appendChild(svg('rect', { x: -7, y: -76, width: 15, height: 21, rx: 3, fill: '#2f4a55' }));
+    g.appendChild(svg('rect', { x: -5, y: -73, width: 11, height: 14, rx: 1, fill: '#9fd6cc' }));
   },
+  /* an A-frame price sign standing on the pavement, 74 px */
   price: (g) => {
-    g.appendChild(svg('rect', { x: 4, y: 12, width: 36, height: 26, rx: 3, fill: '#fbfaf7', stroke: '#8b8074', 'stroke-width': 1.6 }));
-    g.appendChild(svg('text', { x: 22, y: 30, 'text-anchor': 'middle', 'font-size': 12, fill: '#8a5a2b', text: '10%' }));
+    floorShadow(g, 19);
+    g.appendChild(svg('path', { d: 'M-18 0l12-74h12L18 0z', fill: '#d9cdb8' }));
+    g.appendChild(svg('rect', { x: -14, y: -66, width: 28, height: 26, rx: 2, fill: '#fbfaf7', stroke: '#8b8074', 'stroke-width': 1.3 }));
+    g.appendChild(svg('text', { x: 0, y: -48, 'text-anchor': 'middle', 'font-size': 10, fill: '#8a5a2b', text: '10%' }));
   },
+  /* a menu stand, 92 px: a post with its board, taller than the table it belongs to */
   menu: (g) => {
-    g.appendChild(svg('rect', { x: 8, y: 8, width: 28, height: 34, rx: 3, fill: '#3d2f26' }));
-    [17, 24, 31].forEach((y) => g.appendChild(svg('rect', { x: 13, y, width: 18, height: 2.4, rx: 1.2, fill: '#e9dcc9' })));
+    floorShadow(g, 18);
+    g.appendChild(svg('path', { d: 'M-14 0l5-12h18l5 12z', fill: '#6b5642' }));
+    g.appendChild(svg('rect', { x: -2, y: -86, width: 4, height: 74, fill: '#6b5642' }));
+    g.appendChild(svg('rect', { x: -14, y: -92, width: 28, height: 34, rx: 3, fill: '#3d2f26' }));
+    [-82, -74, -66].forEach((y) => g.appendChild(svg('rect', { x: -10, y, width: 20, height: 2.4, rx: 1.2, fill: '#e9dcc9' })));
   },
+  /* a drip stand with wheels, 122 px: the one object taller than the person standing next to it */
   drip: (g) => {
-    g.appendChild(svg('path', { d: 'M30 6v10q0 4-4 4H16v30', stroke: '#9aa9ad', 'stroke-width': 3, fill: 'none', 'stroke-linecap': 'round' }));
-    g.appendChild(svg('rect', { x: 12, y: 18, width: 12, height: 18, rx: 5, fill: '#e9f2f4', stroke: '#9aa9ad', 'stroke-width': 1.6 }));
-    g.appendChild(svg('rect', { x: 6, y: 44, width: 30, height: 4, rx: 2, fill: '#9aa9ad' }));
+    floorShadow(g, 15);
+    g.appendChild(svg('circle', { cx: -11, cy: -3, r: 3.4, fill: '#7d8b8f' }));
+    g.appendChild(svg('circle', { cx: 11, cy: -3, r: 3.4, fill: '#7d8b8f' }));
+    g.appendChild(svg('path', { d: 'M-13 -7h26', stroke: '#9aa9ad', 'stroke-width': 3, 'stroke-linecap': 'round' }));
+    g.appendChild(svg('path', { d: 'M0 -7V-108', stroke: '#9aa9ad', 'stroke-width': 3, 'stroke-linecap': 'round' }));
+    g.appendChild(svg('path', { d: 'M0 -108q0-6-6-6h-5', stroke: '#9aa9ad', 'stroke-width': 3, fill: 'none', 'stroke-linecap': 'round' }));
+    g.appendChild(svg('rect', { x: -25, y: -114, width: 14, height: 22, rx: 6, fill: '#e9f2f4', stroke: '#9aa9ad', 'stroke-width': 1.4 }));
+    g.appendChild(svg('path', { d: 'M-18 -92v12', stroke: '#9aa9ad', 'stroke-width': 1.6, fill: 'none' }));
   }
 };
 
@@ -187,15 +234,24 @@ const TONE_FALLBACK = '#0c6b60';
 
 /* Where an object can stand in each place, worked out from that template's own furniture so nothing
    is ever drawn behind a plant, a desk or a counter. Two slots per place, wall line first. */
+/* Where the unit's two objects stand, per place: one point on the floor line, between the two
+   figures. Their silhouettes take x 60-148 and x 242-330, so the pair sits inside x 148-242 and is
+   never drawn behind a person; the camera's 1.12 zoom on either speaker crops the far corner, never
+   the middle, so nothing that carries the week's meaning is ever cut off. The point moves by a few
+   pixels per place where that template's own furniture sits under it. */
+const FLOOR = 232;                    /* the figures' feet are at y 246; an object stands 14 px
+                                         behind that line, because the camera crops the frame at the
+                                         waist on a line beat and a base at 246 loses its shadow off
+                                         the bottom edge */
 const PROP_SLOTS = {
-  classroom: [[6, 104], [336, 104]],   /* board ends at y104, desks start at y150, plant at 342/166 */
-  shop: [[8, 52], [210, 52]],          /* counter is the whole floor from y150, shelf starts at x268 */
-  office: [[188, 54], [150, 210]],     /* desk 30-180, window 246-358, plant 26-54 at y156-222 */
-  home: [[6, 108], [336, 108]],        /* wall panels end at y86, the table is centred from y150 */
-  street: [[10, 14], [334, 14]],       /* houses start at y64, so the sky is the only free wall */
-  hospital: [[196, 24], [340, 120]],   /* curtain from x226, bed 22-172 from y150, drip stand at 178 */
-  airport: [[186, 30], [200, 126]],    /* board 30-178, window 238-360, desk 0-140 from y146 */
-  restaurant: [[10, 118], [336, 118]]  /* menu board 116-202, lamps at y40-64, table from y166 */
+  classroom: 196,   /* the desks end at y193, so the floor in front of them is clear */
+  shop: 194,        /* the counter is the whole floor from y150; the objects stand in front of it */
+  office: 198,      /* desk 30-180, plant 26-54, the window is above */
+  home: 194,        /* the table is centred from y150; the pair stands in front of its leg */
+  street: 196,      /* the pavement: a bag set down here rests on the ground beside the figure */
+  hospital: 198,    /* bed 22-172, the ward's own drip stand at 178-196, curtain from 226 */
+  airport: 196,     /* the gate desk is 0-140 from y146, the window above */
+  restaurant: 194   /* the table is centred from y166 */
 };
 
 /* The unit's stage dressing: accent + objects, derived from the unit id alone so it is the same on
@@ -545,15 +601,18 @@ function build(host, ctx, lesson, videoId) {
        people, so nothing the learner reads ever changes */
     bg.appendChild(svg('rect', { x: 0, y: 0, width: 390, height: 260, fill: stageUnit.tone, opacity: '0.05' }));
     bg.appendChild(svg('rect', { x: 0, y: 0, width: 390, height: 9, fill: stageUnit.tone, opacity: '0.9' }));
-    const propAt = PROP_SLOTS[scene.background] || PROP_SLOTS.home;
+    const floorX = PROP_SLOTS[scene.background] || PROP_SLOTS.home;
+    const pair = svg('g', { transform: `translate(${floorX} ${FLOOR})` });
     stageUnit.props.forEach((name, i) => {
       const draw = PROPS[name];
       if (!draw) return;
-      const slot = propAt[i] || propAt[0];
-      const g2 = svg('g', { transform: `translate(${slot[0]} ${slot[1]})`, opacity: '0.95' });
+      /* the two objects stand side by side on the same floor point: the first to its left, the
+         second to its right, so a pair reads as one arrangement and neither lands on a figure */
+      const g2 = svg('g', { transform: `translate(${i === 0 ? -30 : 27} 0)` });
       draw(g2);
-      bg.appendChild(g2);
+      pair.appendChild(g2);
     });
+    bg.appendChild(pair);
     cam.appendChild(bg);
     const speaking = beat.type === 'line' ? beat.speaker : null;
     (scene.cast || []).forEach((id, i) => {
