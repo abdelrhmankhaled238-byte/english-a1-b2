@@ -1,0 +1,446 @@
+{
+  "videoId": "v-w12u1",
+  "contentVersion": 1,
+  "reviewStatus": "needs-human-review",
+  "unitId": "w12u1",
+  "level": "B2",
+  "format": "conversation",
+  "formatLabel": "مقابلة شغل",
+  "title": "مقابلة شغل: احكي عن نفسك",
+  "canDo": "تعرض خبرتك في مقابلة: موقف ونتيجة ودرس، وتفهم السؤال الحقيقي وتدافع عن موقفك",
+  "objectives": [
+    "obj.b2.inversion",
+    "obj.b2.cleft",
+    "obj.b2.collocation"
+  ],
+  "estimatedSeconds": 163,
+  "measuredSpokenSeconds": 27.9,
+  "captions": "off",
+  "cast": [
+    {
+      "id": "nadia",
+      "name": "Nadia",
+      "side": "left",
+      "voice": "f"
+    },
+    {
+      "id": "omar",
+      "name": "Omar",
+      "side": "right",
+      "voice": "m"
+    },
+    {
+      "id": "hana",
+      "name": "Hana",
+      "side": "left",
+      "voice": "f"
+    }
+  ],
+  "scenes": [
+    {
+      "sceneId": "s1",
+      "stage": 1,
+      "background": "office",
+      "alt": "غرفة مقابلة، نادية ورا مكتب وعمر قدامها ورقته في إيده",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "عمر في مقابلة شغل. المحاوِرة سابته يجب على سؤال واحد صعب، وسؤاله التاني مش اللي بيبان على السطح.",
+          "seconds": 4
+        },
+        {
+          "type": "text",
+          "ar": "بعد الدرس هتقدر تحكي عن موقف ونتيجة ودرس، وتفهم السؤال الحقيقي، وتدافع عن موقفك بتأكيد واضح.",
+          "seconds": 5
+        }
+      ]
+    },
+    {
+      "sceneId": "s2",
+      "stage": 3,
+      "background": "office",
+      "alt": "نادية بتبص لعمر وبتكتب في الورقة",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "Tell me about something that went wrong and what you did about it.",
+          "ar": "احكيلي عن حاجة غلطت فيها وعملت إيه.",
+          "blind": true,
+          "mood": "neutral",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "000001478445769981001776045446732785214899999654323444883256267563656443200000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w12u1.c1",
+          "kicker": "توقّع",
+          "prompt": "قبل ما تسمع: المحاوِرة طلبت منه يحكي عن حاجة غلطت. إيه اللي بتدوّر عليه فعلاً؟",
+          "options": [
+            "هل يقدر يحكي عن فشل من غير ما يجمّله؟",
+            "هل فاكر اسم المشروع؟",
+            "هل اشتغل في شركة كبيرة؟"
+          ],
+          "correctAnswers": [
+            "هل يقدر يحكي عن فشل من غير ما يجمّله؟"
+          ],
+          "hints": [
+            "السؤال عن الغلطة مش عن التفاصيل، عن طريقة الحكي."
+          ],
+          "errorCategories": [
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: بتدوّر على الصدق والوعي، مش على اسم المشروع.",
+            "wrongCategory": {
+              "meaning": "التاني تفصيلة، والتالت عن تاريخ الشغل. الاتنين مش قصد السؤال."
+            },
+            "rule": "سؤال الغلطة بيقيس الوعي: إيه اللي فهمته، مش إيه اللي حصل."
+          },
+          "masteryTargets": [
+            "obj.b2.collocation"
+          ],
+          "evidence": "recognition"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "Not only had I underestimated the testing time, I had also told nobody.",
+          "ar": "مش بس قللت من وقت الاختبار، كمان مكتبتش لحد.",
+          "mood": "concern",
+          "gesture": "raise",
+          "listenGesture": "concern",
+          "env": "278857985467887976543458951001334331320264103332125543211000576772389961153113766333563155632211",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "What would you do differently if you repeated that project?",
+          "ar": "هتعمل إيه غير كده لو رجعت نفس المشروع؟",
+          "mood": "think",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "0000002698235355235521630163344442013444111563721995001466512564111000000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "Why should we take you rather than another candidate?",
+          "ar": "ليه ناخدك إنت مش حد تاني؟",
+          "mood": "neutral",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "00000034998422445751487116557973741544444655401556855255430000000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "What I bring is judgment under pressure.",
+          "ar": "اللي بجيبه معايا هو حكم سليم تحت ضغط.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "think",
+          "env": "498941598544210399511254120674630037411231",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "What I learned from that project was patience.",
+          "ar": "اللي اتعلمته من المشروع ده كان الصبر.",
+          "mood": "neutral",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "5978755675421033367300168751432100231001453112211000",
+          "envVoice": "m"
+        },
+        {
+          "type": "branch",
+          "branchId": "v-w12u1.b1",
+          "kicker": "اختار",
+          "prompt": "المحاوِرة بتسأل: هتعمل إيه غير كده؟ ترد بإيه؟",
+          "options": [
+            {
+              "label": "I would name the risk in week one.",
+              "goto": "s2b",
+              "why": "جوابك كان قرار محدد: تسمية الخطر من أول أسبوع. المحاوِرة كتبت ملاحظة."
+            },
+            {
+              "label": "I would work harder next time.",
+              "goto": "s2a",
+              "why": "إجابة عامة عن المجهود، والسؤال كان عن قرار. المحاوِرة سألت تاني."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "s2a",
+      "stage": 3,
+      "background": "office",
+      "alt": "نادية بتحط القلم وعمر بيبص للورقة",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "الإجابة العامة خلت المحاوِرة تسأل تاني: كانت بتسأل عن قرار، مش عن مجهود.",
+          "seconds": 4
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "That is not an answer.",
+          "ar": "دي مش إجابة.",
+          "mood": "concern",
+          "gesture": "point",
+          "listenGesture": "concern",
+          "env": "000000336995872799967643456610154421000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s2b",
+      "stage": 3,
+      "background": "office",
+      "alt": "نادية بتكتب ملاحظة وعمر بيكمل",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "جوابك كان قرار محدد: تسمية الخطر من أول أسبوع. ده اللي المحاوِرة كتبته.",
+          "seconds": 4
+        }
+      ]
+    },
+    {
+      "sceneId": "s3",
+      "stage": 4,
+      "background": "office",
+      "alt": "نادية بتقفل الورقة وعمر بيسمع",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "Rarely have I seen such a clear plan.",
+          "ar": "نادرًا ما شفت خطة واضحة كده.",
+          "mood": "smile",
+          "gesture": "raise",
+          "listenGesture": "smile",
+          "env": "0000002378997975348859710199960383142111677212254444431000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "text",
+          "ar": "بعد Never / Rarely / Not only بنقدّم الفعل المساعد: Rarely have I seen… / Not only had I underestimated…",
+          "seconds": 7
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "It was the plan, not the apology, that convinced her.",
+          "ar": "الخطة هي اللي أقنعتها، مش الاعتذار.",
+          "mood": "neutral",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "67493173016987553210124899302454102999755123321100137851014542764100135421",
+          "envVoice": "m"
+        },
+        {
+          "type": "text",
+          "ar": "الجملة الانشطارية بتأكد جزء: It was the plan that… / What I learned was… — التأكيد بيقع على اللي بعد was.",
+          "seconds": 7
+        },
+        {
+          "type": "slow",
+          "note": "اسمع Rarely have I — الفعل المساعد جه قبل الفاعل"
+        }
+      ]
+    },
+    {
+      "sceneId": "s4",
+      "stage": 5,
+      "background": "office",
+      "alt": "وقفة أسئلة على اللي سمعناه",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w12u1.c2",
+          "kicker": "دورك",
+          "prompt": "اكتب بالقلب: «أول مرة أشوف مكان بالجمال ده» (Never have I…).",
+          "correctAnswers": [
+            "Never have I seen such a beautiful place"
+          ],
+          "acceptedVariants": [
+            "never have i seen such a beautiful place.",
+            "Never have I seen such a beautiful place."
+          ],
+          "hints": [
+            "Never + have + I + التصريف التالت."
+          ],
+          "errorCategories": [
+            "word-order",
+            "meaning",
+            "spelling"
+          ],
+          "feedback": {
+            "correct": "صح: Never have I seen such a beautiful place. — الفعل المساعد قبل الفاعل.",
+            "wrongCategory": {
+              "word-order": "بعد Never بنقول have I، مش I have.",
+              "meaning": "الجملة عن مكان جميل، والتأكيد على إنه أول مرة.",
+              "spelling": "see → seen (التصريف التالت)."
+            },
+            "rule": "Never / Rarely / Not only + فعل مساعد + فاعل + الفعل."
+          },
+          "masteryTargets": [
+            "obj.b2.inversion"
+          ],
+          "evidence": "production"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w12u1.c3",
+          "kicker": "دورك",
+          "prompt": "اكتب بتعبير مركب: «هتحمّل مسؤولية الغلطة» (take responsibility).",
+          "correctAnswers": [
+            "I will take responsibility for the mistake"
+          ],
+          "acceptedVariants": [
+            "I'll take responsibility for the mistake",
+            "i will take responsibility for the mistake.",
+            "I will take responsibility for the mistake."
+          ],
+          "hints": [
+            "take responsibility for + الحاجة."
+          ],
+          "errorCategories": [
+            "vocabulary",
+            "meaning",
+            "word-order"
+          ],
+          "feedback": {
+            "correct": "صح: I will take responsibility for the mistake. — take responsibility for.",
+            "wrongCategory": {
+              "vocabulary": "بنقول take responsibility، مش make responsibility.",
+              "meaning": "المعنى: هتحمّل المسؤولية، مش هتلوم حد.",
+              "word-order": "I + will + take responsibility + for the mistake."
+            },
+            "rule": "take responsibility for + الغلطة."
+          },
+          "masteryTargets": [
+            "obj.b2.collocation"
+          ],
+          "evidence": "production"
+        }
+      ]
+    },
+    {
+      "sceneId": "s5",
+      "stage": 6,
+      "background": "home",
+      "alt": "هانا وعمر في البيت بعد المقابلة",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "I am nervous before interviews.",
+          "ar": "بتوتر قبل المقابلات.",
+          "mood": "concern",
+          "gesture": "open",
+          "listenGesture": "concern",
+          "env": "0000000179986676579859711035211897458414531244432000000000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "What mattered was what you did next.",
+          "ar": "اللي كان مهم هو اللي عملته بعد كده.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "think",
+          "env": "895259996753134117835762695124672001110",
+          "envVoice": "m"
+        }
+      ]
+    },
+    {
+      "sceneId": "s6",
+      "stage": 7,
+      "background": "home",
+      "alt": "سؤال في موقف جديد عن درس اتعلمه",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w12u1.c4",
+          "kicker": "موقف جديد",
+          "prompt": "صاحبك عنده مقابلة بكرة ومحتاج جملة انشطارية يقول بيها الدرس اللي اتعلمه. ساعده: «اللي اتعلمته كان الصبر».",
+          "correctAnswers": [
+            "What I learned was patience"
+          ],
+          "acceptedVariants": [
+            "what i learned was patience.",
+            "What I learned was patience."
+          ],
+          "hints": [
+            "What I learned + was + الدرس."
+          ],
+          "errorCategories": [
+            "meaning",
+            "word-order",
+            "spelling"
+          ],
+          "feedback": {
+            "correct": "صح: What I learned was patience. — الجملة الانشطارية بتأكد الدرس.",
+            "wrongCategory": {
+              "meaning": "المعنى: الدرس كان الصبر، مش إنه اتعلم الصبر بس.",
+              "word-order": "What I learned + was + patience.",
+              "spelling": "learn → learned (بس زوّد ed)."
+            },
+            "rule": "What I learned was + الدرس. التأكيد على الدرس نفسه."
+          },
+          "masteryTargets": [
+            "obj.b2.cleft"
+          ],
+          "evidence": "production",
+          "transfer": true
+        }
+      ]
+    }
+  ]
+}

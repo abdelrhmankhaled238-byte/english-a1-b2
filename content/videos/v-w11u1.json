@@ -1,0 +1,448 @@
+{
+  "videoId": "v-w11u1",
+  "contentVersion": 1,
+  "reviewStatus": "needs-human-review",
+  "unitId": "w11u1",
+  "level": "B2",
+  "format": "conversation",
+  "formatLabel": "مناقشة خبر علمي",
+  "title": "خبر علمي: نصدّق إيه؟",
+  "canDo": "تفرّق بين الدعوى والدليل، وتناقش دراسة بحدودها، وتتكلم بحرص مش بحسم",
+  "objectives": [
+    "obj.b2.speculation",
+    "obj.b2.gerund-infinitive",
+    "obj.b2.evaluate"
+  ],
+  "estimatedSeconds": 159,
+  "measuredSpokenSeconds": 24.2,
+  "captions": "off",
+  "cast": [
+    {
+      "id": "nadia",
+      "name": "Nadia",
+      "side": "left",
+      "voice": "f"
+    },
+    {
+      "id": "omar",
+      "name": "Omar",
+      "side": "right",
+      "voice": "m"
+    },
+    {
+      "id": "hana",
+      "name": "Hana",
+      "side": "left",
+      "voice": "f"
+    }
+  ],
+  "scenes": [
+    {
+      "sceneId": "s1",
+      "stage": 1,
+      "background": "office",
+      "alt": "مكتب فيه لابتوبات، عمر بيوري نادية مقاله على الشاشة",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "عمر قرا عنوان خبر: «النوم أقل من ست ساعات بيخليك تنسى». مقتنع بيه، ونادية بتقرا الدراسة اللي وراه.",
+          "seconds": 4
+        },
+        {
+          "type": "text",
+          "ar": "بعد الدرس هتقدر تفرّق بين الدعوى والدليل، وتقول تخمينك بـ must / might / can't have، وتتكلم بحرص.",
+          "seconds": 5
+        }
+      ]
+    },
+    {
+      "sceneId": "s2",
+      "stage": 3,
+      "background": "office",
+      "alt": "عمر بيقرا من الشاشة ونادية بتبص",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "I read an interesting article yesterday.",
+          "ar": "قريت مقال عجبني امبارح.",
+          "blind": true,
+          "mood": "smile",
+          "gesture": "open",
+          "listenGesture": "smile",
+          "env": "017864667628742562331045359878228837941024244311",
+          "envVoice": "m"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w11u1.c1",
+          "kicker": "توقّع",
+          "prompt": "قبل ما تسمع: عمر قرا مقال عن النوم والذاكرة واقتنع بيه. نادية قرأت الدراسة اللي وراه. هترد بإيه؟",
+          "options": [
+            "There is no evidence for this theory.",
+            "How much does this cost?",
+            "This cake is too sweet."
+          ],
+          "correctAnswers": [
+            "There is no evidence for this theory."
+          ],
+          "hints": [
+            "اللي بيقرا الدراسة بيرجع للدليل، مش للعنوان."
+          ],
+          "errorCategories": [
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: There is no evidence for this theory. — أول حاجة بترد بيها هي الدليل.",
+            "wrongCategory": {
+              "meaning": "التاني عن سعر والتالت عن أكل. الاتنين مش رد على خبر علمي."
+            },
+            "rule": "الخبر العلمي: الدعوى الأول، بعدين الدليل، بعدين حدود الدراسة."
+          },
+          "masteryTargets": [
+            "obj.b2.evaluate"
+          ],
+          "evidence": "recognition"
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "There is no evidence for this theory.",
+          "ar": "مفيش دليل على النظرية دي.",
+          "mood": "concern",
+          "gesture": "raise",
+          "listenGesture": "concern",
+          "env": "0000000137655215567666993553543100153442000244333332100000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "I am certain that he is right.",
+          "ar": "أنا متأكد إنه صح.",
+          "mood": "neutral",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "02998775101596133354123588522378743100",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "They decided to check the sleep with a device.",
+          "ar": "قرروا يقيسوا النوم بجهاز.",
+          "mood": "neutral",
+          "gesture": "point",
+          "listenGesture": "think",
+          "env": "0000004399567105876993155122991114720169801671352741599753100000000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "They avoided asking the same question twice.",
+          "ar": "تجنبوا يسألوا نفس السؤال مرتين.",
+          "mood": "neutral",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "398752698773457663115344410675342017862113311057421000",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "They must have measured it badly.",
+          "ar": "أكيد قاسوه بطريقة غلط.",
+          "mood": "think",
+          "gesture": "think",
+          "listenGesture": "think",
+          "env": "0000001258788892015752688956956831166579437655420000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "branch",
+          "branchId": "v-w11u1.b1",
+          "kicker": "اختار",
+          "prompt": "نادية قالت إن مفيش دليل. ترد بإيه؟",
+          "options": [
+            {
+              "label": "What does the study actually show?",
+              "goto": "s2b",
+              "why": "سألت عن الدراسة نفسها، فالنقاش بقى عن الدليل مش عن الرأي."
+            },
+            {
+              "label": "Everyone knows that already.",
+              "goto": "s2a",
+              "why": "الحسم من غير سؤال خلّى النقاش يقف: نادية سابت الموضوع."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "s2a",
+      "stage": 3,
+      "background": "office",
+      "alt": "نادية بتقفل اللابتوب وعمر بيبص للشاشة",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "الحسم من غير سؤال خلّى النقاش يقف. نادية قفلت الدراسة وكمّلت شغلها.",
+          "seconds": 4
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "We need to analyse the data carefully.",
+          "ar": "لازم نحلل البيانات بحرص.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "think",
+          "env": "0000000037999640152347896566531004313653611135540154333210000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s2b",
+      "stage": 3,
+      "background": "office",
+      "alt": "نادية بتفتح الدراسة وعمر بيقرا معاها",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "سألت عن الدراسة نفسها، فبقى فيه حاجة يتناقشوا فيها: مين اتدرس، وإزاي اتجمع الدليل.",
+          "seconds": 4
+        }
+      ]
+    },
+    {
+      "sceneId": "s3",
+      "stage": 4,
+      "background": "office",
+      "alt": "نادية بتشرح وعمر بيسمع",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "The theory has been tested many times.",
+          "ar": "النظرية اتجربت مرات كتير.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "think",
+          "env": "0000000027300699899856620355521159410162567777411466655443200000000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "text",
+          "ar": "الدعوى حاجة، والدليل حاجة: «makes you forget» دعوى قوية، والدراسة تلات أسابيع على 120 متطوع.",
+          "seconds": 7
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "I partly agree with you.",
+          "ar": "أنا موافقك جزئيًا.",
+          "mood": "neutral",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "0299311489972456555621587654312444211",
+          "envVoice": "m"
+        },
+        {
+          "type": "text",
+          "ar": "الفرق في النبرة: I am certain حسم، و I partly agree حرص. اللي بيزن حاجة بيقول «جزئيًا» وبيسمّي الحدود.",
+          "seconds": 7
+        },
+        {
+          "type": "slow",
+          "note": "اسمع partly — كلمة واحدة بتغيّر درجة التأكيد"
+        }
+      ]
+    },
+    {
+      "sceneId": "s4",
+      "stage": 5,
+      "background": "office",
+      "alt": "وقفة أسئلة على اللي سمعناه",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w11u1.c2",
+          "kicker": "دورك",
+          "prompt": "كمّل التخمين: They tested it twice, so the result ____ a coincidence.",
+          "correctAnswers": [
+            "can't have been"
+          ],
+          "acceptedVariants": [
+            "cannot have been",
+            "can't have been a coincidence",
+            "can not have been"
+          ],
+          "hints": [
+            "اختبارين ورا بعض = مستحيل تكون صدفة: can't have + التصريف التالت."
+          ],
+          "errorCategories": [
+            "meaning",
+            "spelling",
+            "word-order"
+          ],
+          "feedback": {
+            "correct": "صح: can't have been. — مستحيل حصل، والدليل قوي.",
+            "wrongCategory": {
+              "meaning": "مستحيل، مش ممكن: can't مش might.",
+              "spelling": "can't have been — been مش was.",
+              "word-order": "can't + have + been."
+            },
+            "rule": "must have (أكيد) / might have (ممكن) / can't have (مستحيل)."
+          },
+          "masteryTargets": [
+            "obj.b2.speculation"
+          ],
+          "evidence": "production"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w11u1.c3",
+          "kicker": "دورك",
+          "prompt": "اكتب بالإنجليزي: «أنا مهتم أتعلم لغات» (interested in + ing).",
+          "correctAnswers": [
+            "I am interested in learning languages"
+          ],
+          "acceptedVariants": [
+            "I'm interested in learning languages",
+            "i am interested in learning languages.",
+            "I am interested in learning languages."
+          ],
+          "hints": [
+            "بعد حرف الجر in دايمًا -ing."
+          ],
+          "errorCategories": [
+            "meaning",
+            "spelling",
+            "word-order"
+          ],
+          "feedback": {
+            "correct": "صح: I am interested in learning languages. — in + learning.",
+            "wrongCategory": {
+              "meaning": "بعد interested بنقول in + الحاجة اللي بتحبها.",
+              "spelling": "learn → learning (بس زوّد ing).",
+              "word-order": "I am interested + in + learning + languages."
+            },
+            "rule": "بعد حروف الجر دايمًا -ing: interested in learning."
+          },
+          "masteryTargets": [
+            "obj.b2.gerund-infinitive"
+          ],
+          "evidence": "production"
+        }
+      ]
+    },
+    {
+      "sceneId": "s5",
+      "stage": 6,
+      "background": "home",
+      "alt": "هانا وعمر في البيت، هانا بتوري إعلان على موبايلها",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "I saw an advertisement for a new phone.",
+          "ar": "شفت إعلان عن تليفون جديد.",
+          "mood": "smile",
+          "gesture": "open",
+          "listenGesture": "smile",
+          "env": "00000000798400588899674251135564155310354557873006998543310000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "What conclusion can we draw?",
+          "ar": "إيه الاستنتاج اللي نوصله؟",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "think",
+          "env": "019811255119964365531343354115899851",
+          "envVoice": "m"
+        }
+      ]
+    },
+    {
+      "sceneId": "s6",
+      "stage": 7,
+      "background": "home",
+      "alt": "سؤال في موقف جديد عن دعوى من غير دليل",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w11u1.c4",
+          "kicker": "موقف جديد",
+          "prompt": "صاحبك مصدّق إعلان دواء من غير دراسة. قول له رأيك بجملة واحدة عن الدليل.",
+          "correctAnswers": [
+            "There is no evidence for this claim"
+          ],
+          "acceptedVariants": [
+            "There is no evidence for this claim.",
+            "there is no evidence for this claim.",
+            "There is no evidence for that claim"
+          ],
+          "hints": [
+            "الدعوى = claim، والدليل = evidence."
+          ],
+          "errorCategories": [
+            "meaning",
+            "vocabulary",
+            "word-order"
+          ],
+          "feedback": {
+            "correct": "صح: There is no evidence for this claim. — دعوى من غير دليل.",
+            "wrongCategory": {
+              "meaning": "المعنى: مفيش دليل، مش إن الدوا وحش.",
+              "vocabulary": "claim للدعوى، و evidence للدليل.",
+              "word-order": "There is no evidence + for this claim."
+            },
+            "rule": "evidence for + الدعوى، والـ claim بتتسمّى قبل ما تتحكم عليها."
+          },
+          "masteryTargets": [
+            "obj.b2.evaluate"
+          ],
+          "evidence": "production",
+          "transfer": true
+        }
+      ]
+    }
+  ]
+}
