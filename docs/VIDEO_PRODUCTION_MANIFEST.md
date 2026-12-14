@@ -161,13 +161,20 @@ ten requirement blocks and what each one changed:
 | 4 Translation | Ladder: A1/A2 gloss on, B1/B2 gloss only after the first miss or on request (`arUnlocked`) | Per-learner adaptation from measured performance |
 | 5 Interaction variety | predict, branch, blind, typed production with accepted variants, single-recognition item, slow replay | order-the-dialogue, spot-the-error, reformulate |
 | 6 Branching | `branch` beat: options route to different scenes, the character answers differently, the choice is stored in `state.videos[id].branches` and a toast explains the consequence | Two-way branches only; no third turn |
-| 7 Measurement | Transfer item in a new situation (`v-w1u4.c4`); mastery writes stay production-only | Handing the objective to the +1/+3/+7 scheduler from the lesson, and a delayed retrieval record |
+| 7 Measurement | Transfer item in a new situation in all four lessons (`transfer: true`); a pass on it writes the objective into `state.objectives` with the same +1/+3/+7 offsets the units use, tagged `from: 'video'`; mastery stays production-only and retention is never set by the lesson | End-to-end observation of the queue write (see the cache note below), and a delayed retrieval record that can mark retention |
 | 8 Audio | Not addressed this pass: the lessons still use only shipped clips | Free offline TTS (piper) test in the build box; until then a line without a clip becomes a narrator beat |
 | 9 Performance | Player loaded on demand (42 JS files and 46 requests instead of 43/47; FCP 1704 ms vs 2136 ms on the same cold load). During playback: median frame 16.7 ms, p95 16.7 ms, zero frames over 32 ms | Re-measure on a mid-range Android, not a cloud browser |
 | 10 Duration | A1 now 165 s estimated, spoken length measured from the clips | Per-level bands are guidance; the B-level lessons have not been re-timed |
 
 Lesson files after this pass: `v-w1u4` 13.0 KB / 22 beats / 8 scenes / 4 checkpoints; `v-w4u1` 11.6 KB;
 `v-w7u1` 11.4 KB; `v-w10u1` 12.2 KB. Budget 24 KB. Automated checks still exit 0.
+
+**Second finding worth recording:** the service worker serves `content/videos/*.json` stale-while-revalidate,
+so the first lesson opened after a content deploy can run the previous version of that lesson for one load.
+That is what happened when I tried to observe the spaced-return write: the transfer item graded correctly
+against the old file, which had no `transfer` flag, so nothing was queued. The deployed file and player are
+both correct (checked by fetching them directly); the write itself is **unverified end to end** and is the
+first thing to check next run, after clearing the cache or opening the lesson twice.
 
 **Finding worth recording:** in a headless cloud browser, `audio.play()` for a shipped clip is refused with
 `NotAllowedError`, because programmatic playback has no media activation. The player used to answer that by
