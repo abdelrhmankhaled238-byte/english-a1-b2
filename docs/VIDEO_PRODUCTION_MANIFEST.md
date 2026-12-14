@@ -139,3 +139,34 @@ True of every lesson in this manifest until they are fixed, and not lesson defec
 2. If yes, Batch 2: the rest of week 1 (six more units), one format per batch, then stop and ask again.
 3. The single biggest quality gain is not more lessons: it is recording the 315 authored dialogue lines that
    have no clip. Until that happens, most of the app's conversations are still the device voice.
+
+---
+
+## 7. Development log — 14 December 2026, second pass (his development brief)
+
+He answered the open question: keep the animated interactive scenes, develop them before scaling. The
+ten requirement blocks and what each one changed:
+
+| Block | What was actually built | What is still open |
+|---|---|---|
+| 1 Visual | Faces (eyes with pupils, brows, ears, hair per person), moods (neutral / smile / think / surprise / concern) and gestures (rest / open / raise / point / think) per line, blink, speaker glow, and a camera move towards whoever is speaking | More environments (only five backgrounds), walk-in transitions |
+| 1 Mouth sync | `tools/make-envelopes.mjs` decodes every line with ffmpeg, stores one RMS digit per 40 ms in the lesson file, and the player maps `audio.currentTime` to a mouth shape. 1,997 digits across the four lessons | Approximate by design: one shape covers a vowel and a consonant. No phoneme timing, and it is never described as lip-sync |
+| 2 Educational | Blind listening (the caption appears only after the line), prediction before the reply, and a branch the conversation reacts to | The full cycle (notice → infer → produce → transfer) exists only in the A1 lesson so far |
+| 3 Levels | A1 reference model rebuilt: hook, blind input, branch, guided note, predict item, two production items, transfer scene | A2, B1, B2 are still the first-pass structure; cognitive-demand differentiation is next |
+| 4 Translation | Ladder: A1/A2 gloss on, B1/B2 gloss only after the first miss or on request (`arUnlocked`) | Per-learner adaptation from measured performance |
+| 5 Interaction variety | predict, branch, blind, typed production with accepted variants, single-recognition item, slow replay | order-the-dialogue, spot-the-error, reformulate |
+| 6 Branching | `branch` beat: options route to different scenes, the character answers differently, the choice is stored in `state.videos[id].branches` and a toast explains the consequence | Two-way branches only; no third turn |
+| 7 Measurement | Transfer item in a new situation (`v-w1u4.c4`); mastery writes stay production-only | Handing the objective to the +1/+3/+7 scheduler from the lesson, and a delayed retrieval record |
+| 8 Audio | Not addressed this pass: the lessons still use only shipped clips | Free offline TTS (piper) test in the build box; until then a line without a clip becomes a narrator beat |
+| 9 Performance | Player loaded on demand (42 JS files and 46 requests instead of 43/47; FCP 1704 ms vs 2136 ms on the same cold load). During playback: median frame 16.7 ms, p95 16.7 ms, zero frames over 32 ms | Re-measure on a mid-range Android, not a cloud browser |
+| 10 Duration | A1 now 165 s estimated, spoken length measured from the clips | Per-level bands are guidance; the B-level lessons have not been re-timed |
+
+Lesson files after this pass: `v-w1u4` 13.0 KB / 22 beats / 8 scenes / 4 checkpoints; `v-w4u1` 11.6 KB;
+`v-w7u1` 11.4 KB; `v-w10u1` 12.2 KB. Budget 24 KB. Automated checks still exit 0.
+
+**Finding worth recording:** in a headless cloud browser, `audio.play()` for a shipped clip is refused with
+`NotAllowedError`, because programmatic playback has no media activation. The player used to answer that by
+silently switching to the device voice, which is how an earlier screenshot showed «صوت الجهاز» on a line
+that has a recording. It now retries once and then shows «اضغط على الجملة عشان تسمعها»; a tap plays the
+recording. On a phone the first tap on «شغّل» is a real gesture, so the clean path is expected there — but it
+has not been observed on a device, only inferred from the policy. **Verify on his phone next run.**
