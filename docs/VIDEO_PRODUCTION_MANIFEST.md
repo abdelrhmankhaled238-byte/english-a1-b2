@@ -30,12 +30,17 @@ No batch starts before the previous one has a reviewed score and a recorded deci
 
 ## 2. Lessons
 
-| ID | Unit | Level | Format | Spoken | Session | Beats | Checkpoints | Recorded clips | Status | Score |
-|---|---|---|---|---|---|---|---|---|---|---|
-| `v-w1u4` | `w1u4` | A1 | conversation | 38.4 s | ~2.3 min | 18 | 4 (3 production, 1 recognition) | 9/9 lines | live | 95/100 |
-| `v-w4u1` | `w4u1` | A2 | conversation | 46.4 s | ~2.4 min | 20 | 4 (3 production, 1 recognition) | 11/11 lines | live | 95/100 |
-| `v-w7u1` | `w7u1` | B1 | conversation | 50.1 s | ~2.5 min | 20 | 4 (3 production, 1 recognition) | 11/11 lines | live | 93/100 |
-| `v-w10u1` | `w10u1` | B2 | conversation | 57.6 s | ~2.7 min | 18 | 4 (3 production, 1 recognition) | 11/11 lines | live | 94/100 |
+| ID | Unit | Level | Format | Spoken | Session | Beats | Scenes | Checkpoints | Branch | Recorded clips | Status |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| `v-w1u4` | `w1u4` | A1 | conversation | 44 s | ~2.8 min | 22 | 8 | 4 (3 prod, 1 rec) | yes | 11/11 | live, reference model |
+| `v-w4u1` | `w4u1` | A2 | conversation | 51 s | ~2.9 min | 23 | 8 | 4 (3 prod, 1 rec) | yes | 12/12 | live, reference model |
+| `v-w7u1` | `w7u1` | B1 | conversation | 52 s | ~3.2 min | 23 | 8 | 4 (3 prod, 1 rec) | yes | 11/11 | live, reference model |
+| `v-w10u1` | `w10u1` | B2 | conversation | 61 s | ~3.6 min | 23 | 8 | 4 (3 prod, 1 rec) | yes | 12/12 | live, reference model |
+
+Scores from the first pass (95 / 95 / 93 / 94) are **not** re-issued for this pass: the reference models
+have not been re-scored against the rubric, and the two visual deductions (frame crop, beat card over the
+speakers) are now partly fixed by the taller checkpoint frame and the bottom-aligned card. Re-score before
+Batch 2.
 
 Spoken length is measured with `ffprobe` over the shipped mp3 files (`measuredSpokenSeconds` in each lesson
 file). Session length adds ~25 s per checkpoint. **Every character line is a shipped recorded clip in both
