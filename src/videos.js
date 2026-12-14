@@ -5,6 +5,7 @@ export const VIDEOS = [
   { id: 'v-w1u1', unitId: 'w1u1', level: 'A1', format: 'conversation', title: "أول لقاء: سلّم وعرّف نفسك", seconds: 105 },
   { id: 'v-w1u4', unitId: 'w1u4', level: 'A1', format: 'conversation', title: "أول يوم في الفصل: عرّف نفسك", seconds: 165 },
   { id: 'v-w1u5', unitId: 'w1u5', level: 'A1', format: 'conversation', title: "يومي: بعمل إيه كل يوم", seconds: 120 },
+  { id: 'v-w1u6', unitId: 'w1u6', level: 'A1', format: 'conversation', title: "بسكن فين وبدرس إيه", seconds: 115 },
   { id: 'v-w4u1', unitId: 'w4u1', level: 'A2', format: 'conversation', title: "في المحل: السعر والمقاس", seconds: 175 },
   { id: 'v-w7u1', unitId: 'w7u1', level: 'B1', format: 'conversation', title: "قبل السفر: نصيحة وشرط", seconds: 195 },
   { id: 'v-w10u1', unitId: 'w10u1', level: 'B2', format: 'conversation', title: "قرار مهني: آخد المخاطرة ولا لأ؟", seconds: 215 },

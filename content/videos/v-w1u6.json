@@ -1,0 +1,364 @@
+{
+  "videoId": "v-w1u6",
+  "unitId": "w1u6",
+  "level": "A1",
+  "title": "بسكن فين وبدرس إيه",
+  "format": "conversation",
+  "formatLabel": "محادثة في الحي",
+  "captions": "both",
+  "contentVersion": 1,
+  "estimatedSeconds": 115,
+  "objectives": [
+    "obj.a1.livestudy",
+    "obj.a1.adjective",
+    "obj.a1.places"
+  ],
+  "canDo": "تقول بتسكن فين وبتدرس إيه، وتوصف حاجة بكلمة واحدة (كبير/صغير/كويس)",
+  "reviewStatus": "needs-human-review",
+  "cast": [
+    {
+      "id": "hana",
+      "name": "Hana",
+      "side": "left",
+      "voice": "f"
+    },
+    {
+      "id": "omar",
+      "name": "Omar",
+      "side": "right",
+      "voice": "m"
+    }
+  ],
+  "scenes": [
+    {
+      "sceneId": "s1",
+      "stage": 1,
+      "background": "street",
+      "alt": "شارع فيه بيوت وعمارات، هانا وعمر ماشيين",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "هانا وعمر ماشيين في الحي، وكل واحد بيتكلم عن بيته ودراسته.",
+          "seconds": 4
+        },
+        {
+          "type": "text",
+          "ar": "بعد الدرس ده هتقول ساكن فين وبتدرس إيه، وتوصف حاجة بكلمة واحدة: big / small / good.",
+          "seconds": 5
+        }
+      ]
+    },
+    {
+      "sceneId": "s2",
+      "stage": 3,
+      "background": "street",
+      "alt": "هانا بتأشر على عمارة سكنية",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "We live in Alexandria.",
+          "ar": "إحنا ساكنين في إسكندرية.",
+          "blind": true,
+          "mood": "smile",
+          "gesture": "point",
+          "listenGesture": "smile",
+          "env": "00000001379979944995467878632265664344444310000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "I study English every day.",
+          "ar": "بدرس إنجليزي كل يوم.",
+          "mood": "think",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "0189831104995445644446323455254216666531",
+          "envVoice": "m"
+        }
+      ]
+    },
+    {
+      "sceneId": "s3",
+      "stage": 4,
+      "background": "home",
+      "alt": "عمر قاعد على مكتب فيه كتاب",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w1u6.c1",
+          "kicker": "وقفة",
+          "prompt": "قول إنك بتدرس إنجليزي كل يوم.",
+          "correctAnswers": [
+            "I study English every day"
+          ],
+          "acceptedVariants": [
+            "i study english every day",
+            "I study English every day.",
+            "I study English everyday"
+          ],
+          "hints": [
+            "أنا = I، والفعل زي ما هو: study."
+          ],
+          "errorCategories": [
+            "tense",
+            "word-order"
+          ],
+          "feedback": {
+            "correct": "صح: I study English every day. — فعل بسيط + كل يوم.",
+            "wrongCategory": {
+              "tense": "مع I الفعل بييجي بسيط: I study، مش I studying.",
+              "word-order": "الترتيب: I + study + English + every day."
+            },
+            "rule": "I + study + المادة + every day."
+          },
+          "masteryTargets": [
+            "obj.a1.livestudy"
+          ],
+          "evidence": "production"
+        }
+      ]
+    },
+    {
+      "sceneId": "s4",
+      "stage": 5,
+      "background": "street",
+      "alt": "بيت كبير قدامه شجرة",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "This is a big house.",
+          "ar": "ده بيت كبير.",
+          "mood": "smile",
+          "gesture": "point",
+          "listenGesture": "smile",
+          "env": "000000003489313845941699931157874100000000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "branch",
+          "branchId": "v-w1u6.b1",
+          "kicker": "اختار",
+          "prompt": "عايز تقول إن عندك عربية صغيرة. تقول إيه؟",
+          "options": [
+            {
+              "label": "I have a small car.",
+              "goto": "s4a",
+              "why": "I have + الوصف + الاسم: الجملة بقت عن عربيتك إنت."
+            },
+            {
+              "label": "This is a good book.",
+              "goto": "s4b",
+              "why": "الجملة عن كتاب مش عن عربية، فهي هتسأل تاني."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "s4a",
+      "stage": 5,
+      "background": "street",
+      "alt": "عمر واقف جانب عربية صغيرة",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "رد مناسب: الصفة قبل الاسم، والجملة عن حاجتك إنت.",
+          "seconds": 3
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "I have a small car.",
+          "ar": "عندي عربية صغيرة.",
+          "mood": "happy",
+          "gesture": "point",
+          "listenGesture": "smile",
+          "env": "01685479454111389997301199987411",
+          "envVoice": "m"
+        }
+      ]
+    },
+    {
+      "sceneId": "s4b",
+      "stage": 5,
+      "background": "street",
+      "alt": "هانا بتبصله ومش فاهمة",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "الرد مش على السؤال: هي سألت عن عربيتك، مش عن كتاب.",
+          "seconds": 4
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "I have a small car.",
+          "ar": "عندي عربية صغيرة.",
+          "mood": "think",
+          "gesture": "point",
+          "listenGesture": "think",
+          "env": "01685479454111389997301199987411",
+          "envVoice": "m"
+        }
+      ]
+    },
+    {
+      "sceneId": "s5",
+      "stage": 6,
+      "background": "home",
+      "alt": "هانا بتقرأ كتاب على الكنبة",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "This is a good book.",
+          "ar": "ده كتاب كويس.",
+          "mood": "happy",
+          "gesture": "nod",
+          "listenGesture": "smile",
+          "env": "00000000449910872751399862599500100000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w1u6.c2",
+          "kicker": "وقفة",
+          "prompt": "الكتاب عاجبك. قول إنه كتاب كويس.",
+          "correctAnswers": [
+            "This is a good book"
+          ],
+          "acceptedVariants": [
+            "this is a good book",
+            "This is a good book.",
+            "It is a good book"
+          ],
+          "hints": [
+            "الإشارة = This is، وبعدها a + الصفة + الاسم."
+          ],
+          "errorCategories": [
+            "article",
+            "word-order"
+          ],
+          "feedback": {
+            "correct": "صح: This is a good book. — إشارة + وصف + اسم.",
+            "wrongCategory": {
+              "article": "قبل الاسم المفرد بنستخدم a: a good book.",
+              "word-order": "الصفة قبل الاسم: good book، مش book good."
+            },
+            "rule": "This is + a + صفة + اسم."
+          },
+          "masteryTargets": [
+            "obj.a1.adjective"
+          ],
+          "evidence": "production"
+        }
+      ]
+    },
+    {
+      "sceneId": "s6",
+      "stage": 7,
+      "background": "home",
+      "alt": "شباك بيبان منه الشارع والعمارات",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w1u6.c3",
+          "kicker": "توقّع",
+          "prompt": "إيه الجملة اللي بتقول ساكنين فين؟",
+          "options": [
+            "We live in Alexandria.",
+            "This is a big house.",
+            "I study English every day."
+          ],
+          "correctAnswers": [
+            "We live in Alexandria."
+          ],
+          "hints": [
+            "دور على فعل السكن."
+          ],
+          "errorCategories": [
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: We live in Alexandria. — live = يسكن.",
+            "wrongCategory": {
+              "meaning": "التانية عن بيت كبير، والتالتة عن الدراسة. السكن = live."
+            },
+            "rule": "live in + البلد أو المدينة = يسكن في."
+          },
+          "masteryTargets": [
+            "obj.a1.places"
+          ],
+          "evidence": "recognition"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w1u6.c4",
+          "kicker": "موقف جديد",
+          "prompt": "واحد جديد في الشغل سألك ساكن فين. جاوب بجملة واحدة.",
+          "correctAnswers": [
+            "We live in Alexandria"
+          ],
+          "acceptedVariants": [
+            "we live in alexandria",
+            "We live in Alexandria.",
+            "I live in Alexandria"
+          ],
+          "hints": [
+            "نفس جملة السكن، بس السؤال جاي من حد جديد."
+          ],
+          "errorCategories": [
+            "preposition"
+          ],
+          "feedback": {
+            "correct": "صح: We live in Alexandria. — نفس المهارة في سؤال جديد.",
+            "wrongCategory": {
+              "preposition": "بعد live بنستخدم in: live in Alexandria."
+            },
+            "rule": "live in + المكان."
+          },
+          "masteryTargets": [
+            "obj.a1.places"
+          ],
+          "evidence": "production",
+          "transfer": true
+        }
+      ]
+    }
+  ]
+}
