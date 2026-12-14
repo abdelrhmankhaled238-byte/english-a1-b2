@@ -1,6 +1,6 @@
 {
   "videoId": "v-w10u1",
-  "contentVersion": 1,
+  "contentVersion": 2,
   "reviewStatus": "needs-human-review",
   "unitId": "w10u1",
   "level": "B2",
@@ -13,7 +13,7 @@
     "obj.b2.third-conditional",
     "obj.b2.wish-past"
   ],
-  "estimatedSeconds": 160,
+  "estimatedSeconds": 215,
   "captions": "off",
   "cast": [
     {
@@ -67,40 +67,52 @@
           "speaker": "omar",
           "en": "My employer offered me a promotion.",
           "ar": "صاحب الشغل عرض عليّ ترقية.",
+          "blind": true,
           "env": "00489864311898889999961242244677102755565321221",
-          "envVoice": "m",
-          "mood": "neutral",
-          "gesture": "raise"
+          "envVoice": "m"
         },
         {
-          "type": "line",
-          "speaker": "nadia",
-          "en": "My workload has doubled this month.",
-          "ar": "شغلي اتضاعف الشهر ده.",
-          "env": "0000000058876477501266522356310169747521430034442100000000000",
-          "envVoice": "f",
-          "mood": "neutral",
-          "gesture": "point"
-        },
-        {
-          "type": "line",
-          "speaker": "omar",
-          "en": "The main disadvantage is the long hours.",
-          "ar": "أكبر عيب هو ساعات العمل الطويلة.",
-          "env": "001556677766639327414777541564211231004535899975336777654311000",
-          "envVoice": "m",
-          "mood": "neutral",
-          "gesture": "raise"
-        },
+          "type": "branch",
+          "branchId": "v-w10u1.b1",
+          "kicker": "اختار",
+          "prompt": "عمر بيسألك رأيك. تبدأ بإيه؟",
+          "options": [
+            {
+              "label": "In my opinion, this is the best option.",
+              "goto": "s2a",
+              "why": "رأي واضح من الأول، وبعده السبب. ده اللي المستمع محتاجه."
+            },
+            {
+              "label": "As far as I am concerned, it is too risky.",
+              "goto": "s2b",
+              "why": "رأي مضاد. المحادثة هتتحول لجدال، وهتسمع السبب من الناحية التانية."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "s2b",
+      "stage": 3,
+      "background": "office",
+      "alt": "عمر بياخد الناحية التانية والنقاش بيكمل",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
         {
           "type": "line",
           "speaker": "nadia",
           "en": "On the other hand, the salary is low.",
           "ar": "من ناحية تانية، المرتب قليل.",
           "env": "0000000089887787684466554431000327500477576676541124655421000000",
-          "envVoice": "f",
-          "mood": "neutral",
-          "gesture": "raise"
+          "envVoice": "f"
+        },
+        {
+          "type": "text",
+          "ar": "خدت الناحية التانية، فالنقاش محتاج رأي واضح منك في الآخر.",
+          "seconds": 4
         },
         {
           "type": "line",
@@ -108,19 +120,51 @@
           "en": "In my opinion, this is the best option.",
           "ar": "في رأيي، ده أحسن اختيار.",
           "env": "0144579987741145433332210001685124310621997210899821122211",
-          "envVoice": "m",
-          "mood": "neutral",
-          "gesture": "point"
+          "envVoice": "m"
         },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "My workload has doubled this month.",
+          "ar": "شغلي اتضاعف الشهر ده.",
+          "env": "0000000058876477501266522356310169747521430034442100000000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s2a",
+      "stage": 3,
+      "background": "office",
+      "alt": "نادية بتعترض على رأي عمر",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
         {
           "type": "line",
           "speaker": "nadia",
           "en": "As far as I am concerned, it is too risky.",
           "ar": "بالنسبة ليّا، ده خطر زيادة.",
           "env": "00000000799301068878717889951563004666554200000005748300119985477510101554210000000",
-          "envVoice": "f",
-          "mood": "neutral",
-          "gesture": "raise"
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "The main disadvantage is the long hours.",
+          "ar": "أكبر عيب هو ساعات العمل الطويلة.",
+          "env": "001556677766639327414777541564211231004535899975336777654311000",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "On the other hand, the salary is low.",
+          "ar": "من ناحية تانية، المرتب قليل.",
+          "env": "0000000089887787684466554431000327500477576676541124655421000000",
+          "envVoice": "f"
         }
       ]
     },
@@ -368,5 +412,6 @@
       ]
     }
   ],
-  "measuredSpokenSeconds": 57.6
+  "measuredSpokenSeconds": 57.6,
+  "referenceModel": true
 }

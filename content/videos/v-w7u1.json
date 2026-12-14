@@ -1,6 +1,6 @@
 {
   "videoId": "v-w7u1",
-  "contentVersion": 1,
+  "contentVersion": 2,
   "reviewStatus": "needs-human-review",
   "unitId": "w7u1",
   "level": "B1",
@@ -12,7 +12,7 @@
     "obj.w7.g1",
     "obj.w7.g2"
   ],
-  "estimatedSeconds": 150,
+  "estimatedSeconds": 195,
   "captions": "en",
   "cast": [
     {
@@ -66,40 +66,52 @@
           "speaker": "omar",
           "en": "There is a delay of one hour.",
           "ar": "في تأخير ساعة.",
+          "blind": true,
           "env": "0128998376148537886678215985576553421",
-          "envVoice": "m",
-          "mood": "neutral",
-          "gesture": "raise"
+          "envVoice": "m"
         },
         {
-          "type": "line",
-          "speaker": "mona",
-          "en": "You should check your flight before you leave.",
-          "ar": "لازم تتأكد من رحلتك قبل ما تخرج.",
-          "env": "000000004894247312584015620039961036200555443457753310000000000",
-          "envVoice": "f",
-          "mood": "neutral",
-          "gesture": "raise"
-        },
+          "type": "branch",
+          "branchId": "v-w7u1.b1",
+          "kicker": "اختار",
+          "prompt": "عمر مسافر بكرة وفيه تأخير. تنصحه بإيه؟",
+          "options": [
+            {
+              "label": "You should check your flight before you leave.",
+              "goto": "s2a",
+              "why": "نصيحة عملية: يتأكد من الرحلة قبل ما يخرج."
+            },
+            {
+              "label": "I must finish the report today.",
+              "goto": "s2b",
+              "why": "ده مش نصيحة ليه، ده كلام عن نفسك. المحادثة هتاخد اتجاه تاني."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "s2b",
+      "stage": 3,
+      "background": "office",
+      "alt": "عمر بيتكلم عن شغله بدل ما يرد على النصيحة",
+      "cast": [
+        "mona",
+        "omar"
+      ],
+      "beats": [
         {
           "type": "line",
           "speaker": "omar",
-          "en": "It might rain this evening.",
-          "ar": "يمكن تمطر النهاردة بالليل.",
-          "env": "00424998329975449511456422321",
-          "envVoice": "m",
-          "mood": "neutral",
-          "gesture": "point"
+          "en": "I must finish the report today.",
+          "ar": "لازم أخلّص التقرير النهاردة.",
+          "env": "02897587211089565210458921199501517876421",
+          "envVoice": "m"
         },
         {
-          "type": "line",
-          "speaker": "mona",
-          "en": "If it rains, we will stay at home.",
-          "ar": "لو مطرت، هنقعد في البيت.",
-          "env": "000000007803853689965553000002676720038885215998654310000000",
-          "envVoice": "f",
-          "mood": "neutral",
-          "gesture": "raise"
+          "type": "text",
+          "ar": "إنت قلت اللي في دماغك، بس ما ساعدتوش. منى هترجع للسؤال العملي.",
+          "seconds": 4
         },
         {
           "type": "line",
@@ -107,9 +119,43 @@
           "en": "Hurry up or you will miss the train.",
           "ar": "استعجل وإلا هتفوتك القطر.",
           "env": "000000008998864996015876554767760037021776554410000000",
-          "envVoice": "f",
-          "mood": "neutral",
-          "gesture": "raise"
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s2a",
+      "stage": 3,
+      "background": "office",
+      "alt": "عمر بيسمع نصيحة منى",
+      "cast": [
+        "mona",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "mona",
+          "en": "You should check your flight before you leave.",
+          "ar": "لازم تتأكد من رحلتك قبل ما تخرج.",
+          "env": "000000004894247312584015620039961036200555443457753310000000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "It might rain this evening.",
+          "ar": "يمكن تمطر النهاردة بالليل.",
+          "env": "00424998329975449511456422321",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "mona",
+          "en": "If it rains, we will stay at home.",
+          "ar": "لو مطرت، هنقعد في البيت.",
+          "env": "000000007803853689965553000002676720038885215998654310000000",
+          "envVoice": "f"
         },
         {
           "type": "line",
@@ -117,9 +163,7 @@
           "en": "Call me as soon as you arrive.",
           "ar": "كلّمني أول ما توصل.",
           "env": "00000011799569755100599997247798567766555420000000000",
-          "envVoice": "f",
-          "mood": "neutral",
-          "gesture": "raise"
+          "envVoice": "f"
         }
       ]
     },
@@ -152,16 +196,6 @@
           "type": "text",
           "ar": "الشرط الأول: If + مضارع بسيط، وبعدها will + الفعل.",
           "seconds": 5
-        },
-        {
-          "type": "line",
-          "speaker": "mona",
-          "en": "If it rains, we will stay at home.",
-          "ar": "لو مطرت، هنقعد في البيت.",
-          "env": "000000007803853689965553000002676720038885215998654310000000",
-          "envVoice": "f",
-          "mood": "neutral",
-          "gesture": "raise"
         },
         {
           "type": "slow",
@@ -369,5 +403,6 @@
       ]
     }
   ],
-  "measuredSpokenSeconds": 50.1
+  "measuredSpokenSeconds": 50.1,
+  "referenceModel": true
 }
