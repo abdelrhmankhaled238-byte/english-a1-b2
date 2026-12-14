@@ -349,6 +349,7 @@ function build(host, ctx, lesson, videoId) {
     progressBar.style.width = `${Math.round(((index + 1) / beats.length) * 100)}%`;
     clear(overlay);
     overlay.classList.add('is-hidden');
+    stageWrap.classList.remove('is-checkpoint');
     prefs.lastBeat = index;
     prefs.lastAt = Date.now();
     ctx.save();
@@ -426,6 +427,7 @@ function build(host, ctx, lesson, videoId) {
 
   function openCheckpoint(cp) {
     clear(overlay);
+    stageWrap.classList.add('is-checkpoint');
     overlay.classList.remove('is-hidden');
     const card = el('div', { class: 'vid-cp' });
     card.appendChild(el('p', { class: 'vid-cp-kicker', text: cp.kicker || 'وقفة' }));
@@ -528,6 +530,7 @@ function build(host, ctx, lesson, videoId) {
     prefs.lastBeat = 0;
     ctx.save();
     clear(overlay);
+    stageWrap.classList.add('is-checkpoint');
     overlay.classList.remove('is-hidden');
     overlay.appendChild(el('div', { class: 'vid-cp' }, [
       el('p', { class: 'vid-cp-kicker', text: 'خلص الدرس' }),

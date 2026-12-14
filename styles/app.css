@@ -300,3 +300,5 @@ bdi.num { white-space: nowrap; }
 .vid-cp-feedback:empty { display: none; }
 .vid-invite { border: 1px solid var(--accent); background: var(--accent-wash); }
 .vid-slow-note { position: absolute; bottom: var(--s3); inset-inline: var(--s3); background: var(--surface); border-radius: var(--r-pill); padding: var(--s2) var(--s3); font-size: var(--fs-small); color: var(--ink-2); text-align: center; box-shadow: var(--shadow-1); }
+.vid-frame.is-checkpoint { aspect-ratio: auto; min-height: 340px; }
+.vid-frame.is-checkpoint .vid-overlay { align-items: stretch; padding: var(--s3); }
