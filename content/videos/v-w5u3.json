@@ -48,7 +48,7 @@
       "beats": [
         {
           "type": "text",
-          "ar": "نادية بتطبخ شوربة وعمر بيدوق. الملح كتير، والغدا لازم يخلص قبل ما الضيوف يوصلوا.",
+          "ar": "التلاتا. عمر في البيت بيرتاح زي ما الدكتورة قالت، ونادية بتطبخ شوربة — والملح كتير.",
           "seconds": 4
         },
         {
@@ -156,6 +156,11 @@
           "envVoice": "f"
         },
         {
+          "type": "text",
+          "ar": "هو داق، وقال الحقيقة. وهي كانت واثقة في طعمها.",
+          "seconds": 3
+        },
+        {
           "type": "branch",
           "branchId": "v-w5u3.b1",
           "kicker": "اختار",
@@ -170,6 +175,11 @@
               "label": "I like white cheese with tomatoes.",
               "goto": "s2a",
               "why": "غيّرت الموضوع، والملح فضل في الشوربة والضيوف داقوها."
+            },
+            {
+              "label": "These vegetables are fresh.",
+              "goto": "s2c",
+              "why": "مدحت الخضار بدل ما تتكلم عن الملح — الكلام حلو، والشوربة زي ما هي."
             }
           ]
         }
@@ -204,6 +214,38 @@
       ]
     },
     {
+      "sceneId": "s2c",
+      "stage": 3,
+      "background": "home",
+      "alt": "نادية بتحرك الحلة وعمر جانبها",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "مدحت الخضار، ففرحت — والملح فضل في الشوربة، والضيوف داقوها زي ما هي.",
+          "seconds": 4
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "Cook the vegetables in a little oil.",
+          "ar": "اطبخ الخضار في شوية زيت.",
+          "mood": "neutral",
+          "gesture": "point",
+          "env": "000000017921197396020445774157876673776789766531000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "text",
+          "ar": "المدح بيفتح الجو، والملاحظة هي اللي بتصلّح الأكل.",
+          "seconds": 3
+        }
+      ]
+    },
+    {
       "sceneId": "s2b",
       "stage": 3,
       "background": "home",
@@ -230,6 +272,11 @@
         "omar"
       ],
       "beats": [
+        {
+          "type": "text",
+          "ar": "وقعدوا ياكلوا، والكلام بقى عن الكمية: شوية زيت، شوية ملح.",
+          "seconds": 4
+        },
         {
           "type": "line",
           "speaker": "omar",
@@ -357,6 +404,11 @@
       ],
       "beats": [
         {
+          "type": "text",
+          "ar": "وبعد الغدا، نزل السوق مع هانا يشتري حاجات أخف.",
+          "seconds": 3
+        },
+        {
           "type": "line",
           "speaker": "hana",
           "en": "Orange juice is my favourite.",
@@ -446,6 +498,11 @@
           ],
           "evidence": "production",
           "transfer": true
+        },
+        {
+          "type": "text",
+          "ar": "وسألته عن التفاح اللي في المطبخ — كام واحدة بالظبط.",
+          "seconds": 3
         }
       ]
     }

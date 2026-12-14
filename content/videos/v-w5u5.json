@@ -48,7 +48,7 @@
       "beats": [
         {
           "type": "text",
-          "ar": "عمر بقاله أسبوع على نظام أكل جديد، ورايح يقول للدكتورة نادية النتيجة: أحسن ولا أوحش.",
+          "ar": "الخميس. أسبوع كامل على النظام الجديد، ورايح للدكتورة نادية يقول النتيجة.",
           "seconds": 4
         },
         {
@@ -156,6 +156,11 @@
           "envVoice": "m"
         },
         {
+          "type": "text",
+          "ar": "الدكتورة سمعت، وشافت الفرق، وقالت الحاجة اللي لسه ناقصة.",
+          "seconds": 4
+        },
+        {
           "type": "branch",
           "branchId": "v-w5u5.b1",
           "kicker": "اختار",
@@ -170,6 +175,11 @@
               "label": "I do not sleep enough.",
               "goto": "s2a",
               "why": "اتكلمت عن النوم بدل الأكل. الأسبوع عدّى وإنت بتأكل نفس الحاجة."
+            },
+            {
+              "label": "I want a light dinner.",
+              "goto": "s2c",
+              "why": "حل وسط: عشا خفيف، بس الخضار لسه مش في الصورة."
             }
           ]
         }
@@ -204,6 +214,38 @@
       ]
     },
     {
+      "sceneId": "s2c",
+      "stage": 3,
+      "background": "office",
+      "alt": "نادية بتكتب في الملف وعمر قاعد",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "وافقت على عشا خفيف، فالأسبوع الجاي بقى أخف — والخضار لسه مكانها.",
+          "seconds": 4
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "Eat more vegetables.",
+          "ar": "كل خضار أكتر.",
+          "mood": "neutral",
+          "gesture": "point",
+          "env": "0000000057601977531771121524532100000000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "text",
+          "ar": "الحل الوسط بيمشي، بس بيمشي نص الطريق.",
+          "seconds": 3
+        }
+      ]
+    },
+    {
       "sceneId": "s2b",
       "stage": 3,
       "background": "office",
@@ -230,6 +272,11 @@
         "omar"
       ],
       "beats": [
+        {
+          "type": "text",
+          "ar": "وشرحتله إزاي يقول أحسن وأوحش من غير ما يغلط.",
+          "seconds": 3
+        },
         {
           "type": "line",
           "speaker": "nadia",
@@ -360,6 +407,11 @@
       ],
       "beats": [
         {
+          "type": "text",
+          "ar": "وفي البيت، بقى هو اللي بيقول لهانا: سكر أقل.",
+          "seconds": 3
+        },
+        {
           "type": "line",
           "speaker": "hana",
           "en": "The soup is very tasty.",
@@ -439,6 +491,11 @@
           ],
           "evidence": "production",
           "transfer": true
+        },
+        {
+          "type": "text",
+          "ar": "وصاحبها بقى بيسأله هو، مش الدكتورة.",
+          "seconds": 3
         }
       ]
     }
