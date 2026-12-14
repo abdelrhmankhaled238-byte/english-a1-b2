@@ -59,6 +59,56 @@ runs.
 
 ---
 
+## Career English stage 2, second half: the two service tracks and the mission step — Career English agent, 14 Dec 2026
+
+The customer-service track and the call-centre track are both on the deployed build, ungated like
+interviews, and the daily mission now carries one optional career step.
+
+### What shipped
+
+- `content/units/cs01..cs13.json`, the written customer-service track in three weeks (read the
+  ticket, the four moves, ask for what is missing, a written no; tone, articles and plurals,
+  I have checked vs I check, one sentence one action, long explanations; public replies, the
+  five-line handover, chat register, six tickets under the clock). Built by
+  `tools/make-career-tracks.py`.
+- `content/units/cc01..cc18.json`, the voice call-centre track in three weeks (opening in 20
+  seconds, numbers digit by digit, names and emails, pacing, confirming what you heard, a script in
+  your own words; interrupting, the angry caller, a spoken no, hold and return, escalation, word
+  stress; identity checks, the metrics, the closing summary, the wrap note, objections, a full
+  call). Built by `tools/make-career-calls.py`.
+- `diag-service` / `exam-service` and `diag-calls` / `exam-calls` in `content/career/exam.json`.
+  The written assessment is a queue of six tickets with a 30-minute clock; the voice one is a
+  single 12-minute call in six stages. Both use the existing `scoreExam` and the six dimensions.
+- Both tracks are `ready: true` in `content/career/index.json` with `weeksList` and `families`;
+  their titles live there, never in `src/units.js`, so no career unit can become a plan day.
+- Track-aware copy in `src/screens/career.js`: the assessment card, its button and the progress
+  line read from the exam (`title`, `cta`, `short`) instead of saying "interview" on every track,
+  and the diagnostic card shows its own intro and length.
+- `nextStep(career, state)` in `src/career.js`, called from `withCareer` in the career screens,
+  saves the next unfinished step of a started track as `state.careerNext`. `src/screens/today.js`
+  pushes it into the mission as one optional task (`id: 'career'`), so it shows the «ركّز» pill,
+  never counts toward `dayDone`, and taps straight into the lesson or the assessment.
+
+### Verified on the deployed build at 390x844
+
+- Hub with both tracks open and tappable at A1; the level stays a label («مستوى مقترح B1+», «من B2»).
+- Service track: diagnostic card, three weeks, lesson cs02 scene, ticket 1 of 6 with the clock.
+- Service assessment with the model answer on every ticket: 91%, pass, per-part breakdown; a
+  thinner set of answers: 62%, hold, with the missing move named per ticket.
+- Calls track: diagnostic, three weeks, lesson cc08 (angry caller), and the 12-minute call at 86%,
+  pass, after the opening stage's floor was lowered to ten words (it is short by design).
+- Daily mission at #/today shows row 3 as «درس: سطر من الـ CV ... · إنجليزي الشغل · مقابلات الشغل ·
+  ركّز», and tapping it opens `#/unit/ci02/career/interviews`.
+
+### Limited, and said so in the app
+
+- Neither assessment records or scores the learner's voice: the browser in the cloud cannot be
+  trusted with a microphone, so the call assessment scores the written script of the call (order,
+  commitments, numbers, dates) and the result screen says that plainly. Voice work is drilled in
+  the lessons, each ending with what you say out loud against a model answer.
+- The customer-service track has no work scenes and no shift: its assessment is the queue itself.
+  The track page hides the scenes card when a track has none, so nothing reads as missing.
+
 ## Career English stage 2: the shared service core, and the gate removed — Career English agent, 14 Dec 2026
 
 ### Done, and tested on the deployed build at 390x844
