@@ -12,6 +12,12 @@ export const VIDEOS = [
   { id: 'v-w2u3', unitId: 'w2u3', level: 'A1', format: 'conversation', title: "الروتين اليومي: السوق والمواعيد", seconds: 135 },
   { id: 'v-w2u4', unitId: 'w2u4', level: 'A1', format: 'conversation', title: "الروتين اليومي: بعد الشغل", seconds: 135 },
   { id: 'v-w4u1', unitId: 'w4u1', level: 'A2', format: 'conversation', title: "في المحل: السعر والمقاس", seconds: 175 },
+  { id: 'v-w4u2', unitId: 'w4u2', level: 'A2', format: 'conversation', title: "في المحطة: التذكرة والميعاد", seconds: 150 },
+  { id: 'v-w4u3', unitId: 'w4u3', level: 'A2', format: 'conversation', title: "في المحل: المقاس والسعر", seconds: 147 },
+  { id: 'v-w4u4', unitId: 'w4u4', level: 'A2', format: 'conversation', title: "على الكاشير: أدفع إزاي؟", seconds: 148 },
+  { id: 'v-w4u5', unitId: 'w4u5', level: 'A2', format: 'conversation', title: "الخصم والجو: أشتري دلوقتي؟", seconds: 149 },
+  { id: 'v-w4u6', unitId: 'w4u6', level: 'A2', format: 'conversation', title: "أجازة على البحر: النهارده وامبارح", seconds: 150 },
+  { id: 'v-w4u7', unitId: 'w4u7', level: 'A2', format: 'conversation', title: "حكاية رحلة دبي", seconds: 150 },
   { id: 'v-w7u1', unitId: 'w7u1', level: 'B1', format: 'conversation', title: "قبل السفر: نصيحة وشرط", seconds: 195 },
   { id: 'v-w10u1', unitId: 'w10u1', level: 'B2', format: 'conversation', title: "قرار مهني: آخد المخاطرة ولا لأ؟", seconds: 215 },
 ];
