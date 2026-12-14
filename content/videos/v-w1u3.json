@@ -98,6 +98,37 @@
       ],
       "beats": [
         {
+          "type": "checkpoint",
+          "checkpointId": "v-w1u3.c3",
+          "kicker": "توقّع",
+          "prompt": "قبل ما تسمع: هانا بتعرّف عمر على عيلتها. هو سألها عن إخواتها. هتقول إيه؟",
+          "options": [
+            "How many brothers do you have?",
+            "I have two sisters.",
+            "There are four people in my family."
+          ],
+          "correctAnswers": [
+            "How many brothers do you have?"
+          ],
+          "hints": [
+            "دور على How many."
+          ],
+          "errorCategories": [
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: I have two sisters. — دي اللي بترد على السؤال بعدد.",
+            "wrongCategory": {
+              "meaning": "التانية سؤال مش إجابة، والتالتة بتحكي عن عدد العيلة كلها مش الإخوات."
+            },
+            "rule": "السؤال عن العدد بيبدأ بـ How many، والإجابة بعدد + الجمع."
+          },
+          "masteryTargets": [
+            "obj.a1.howmany"
+          ],
+          "evidence": "recognition"
+        },
+        {
           "type": "line",
           "speaker": "hana",
           "en": "I have two sisters.",
@@ -299,37 +330,6 @@
         "omar"
       ],
       "beats": [
-        {
-          "type": "checkpoint",
-          "checkpointId": "v-w1u3.c3",
-          "kicker": "توقّع",
-          "prompt": "إيه الجملة اللي بتسأل عن عدد؟",
-          "options": [
-            "How many brothers do you have?",
-            "I have two sisters.",
-            "There are four people in my family."
-          ],
-          "correctAnswers": [
-            "How many brothers do you have?"
-          ],
-          "hints": [
-            "دور على How many."
-          ],
-          "errorCategories": [
-            "meaning"
-          ],
-          "feedback": {
-            "correct": "صح: How many brothers do you have? — دي السؤال.",
-            "wrongCategory": {
-              "meaning": "التانيتين بيجاوبوا بعدد، مش بيسألوا."
-            },
-            "rule": "How many + جمع = سؤال عن العدد."
-          },
-          "masteryTargets": [
-            "obj.a1.howmany"
-          ],
-          "evidence": "recognition"
-        },
         {
           "type": "checkpoint",
           "checkpointId": "v-w1u3.c4",

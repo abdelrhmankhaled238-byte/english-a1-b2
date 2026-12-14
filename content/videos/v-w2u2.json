@@ -198,6 +198,37 @@
           "seconds": 3
         },
         {
+          "type": "checkpoint",
+          "checkpointId": "v-w2u2.c3",
+          "kicker": "توقّع",
+          "prompt": "قبل ما تسمع: عمر حكى إن أمه بتطبخ فراخ يوم الجمعة. هانا هتقول حاجة هي مش بتعملها بالليل. هتقول إيه؟",
+          "options": [
+            "I do not drink coffee at night.",
+            "She eats fruit every day.",
+            "The children drink milk in the morning."
+          ],
+          "correctAnswers": [
+            "I do not drink coffee at night."
+          ],
+          "hints": [
+            "دور على do not."
+          ],
+          "errorCategories": [
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: I do not drink coffee at night. — دي الجملة المنفية.",
+            "wrongCategory": {
+              "meaning": "التانيتين إثبات، مفيش فيهم نفي."
+            },
+            "rule": "النفي في المضارع البسيط: do not + الفعل."
+          },
+          "masteryTargets": [
+            "obj.w2.g2"
+          ],
+          "evidence": "recognition"
+        },
+        {
           "type": "line",
           "speaker": "hana",
           "en": "I do not drink coffee at night.",
@@ -299,37 +330,6 @@
         "omar"
       ],
       "beats": [
-        {
-          "type": "checkpoint",
-          "checkpointId": "v-w2u2.c3",
-          "kicker": "توقّع",
-          "prompt": "إيه الجملة اللي فيها نفي؟",
-          "options": [
-            "I do not drink coffee at night.",
-            "She eats fruit every day.",
-            "The children drink milk in the morning."
-          ],
-          "correctAnswers": [
-            "I do not drink coffee at night."
-          ],
-          "hints": [
-            "دور على do not."
-          ],
-          "errorCategories": [
-            "meaning"
-          ],
-          "feedback": {
-            "correct": "صح: I do not drink coffee at night. — دي الجملة المنفية.",
-            "wrongCategory": {
-              "meaning": "التانيتين إثبات، مفيش فيهم نفي."
-            },
-            "rule": "النفي في المضارع البسيط: do not + الفعل."
-          },
-          "masteryTargets": [
-            "obj.w2.g2"
-          ],
-          "evidence": "recognition"
-        },
         {
           "type": "checkpoint",
           "checkpointId": "v-w2u2.c4",

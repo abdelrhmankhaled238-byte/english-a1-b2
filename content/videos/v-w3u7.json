@@ -240,6 +240,37 @@
       ],
       "beats": [
         {
+          "type": "checkpoint",
+          "checkpointId": "v-w3u7.c3",
+          "kicker": "توقّع",
+          "prompt": "قبل ما تسمع: هانا وصفت المكان والباب على الشمال. عمر هيقول إنه هيمشي. هيقول إيه؟",
+          "options": [
+            "Can you walk there?",
+            "Where is the nearest bank?",
+            "The door is on the left."
+          ],
+          "correctAnswers": [
+            "Can you walk there?"
+          ],
+          "hints": [
+            "دور على السؤال عن المشي والمسافة."
+          ],
+          "errorCategories": [
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: Can you walk there? — دي السؤال عن المسافة.",
+            "wrongCategory": {
+              "meaning": "التانية سؤال مكان، والتالتة بتقول حاجة فين."
+            },
+            "rule": "Can you walk there? = ينفع تمشي؟"
+          },
+          "masteryTargets": [
+            "obj.w3.g2"
+          ],
+          "evidence": "recognition"
+        },
+        {
           "type": "line",
           "speaker": "omar",
           "en": "Can you walk there?",
@@ -295,37 +326,6 @@
         "omar"
       ],
       "beats": [
-        {
-          "type": "checkpoint",
-          "checkpointId": "v-w3u7.c3",
-          "kicker": "توقّع",
-          "prompt": "إيه الجملة اللي بتسأل عن المسافة؟",
-          "options": [
-            "Can you walk there?",
-            "Where is the nearest bank?",
-            "The door is on the left."
-          ],
-          "correctAnswers": [
-            "Can you walk there?"
-          ],
-          "hints": [
-            "دور على السؤال عن المشي والمسافة."
-          ],
-          "errorCategories": [
-            "meaning"
-          ],
-          "feedback": {
-            "correct": "صح: Can you walk there? — دي السؤال عن المسافة.",
-            "wrongCategory": {
-              "meaning": "التانية سؤال مكان، والتالتة بتقول حاجة فين."
-            },
-            "rule": "Can you walk there? = ينفع تمشي؟"
-          },
-          "masteryTargets": [
-            "obj.w3.g2"
-          ],
-          "evidence": "recognition"
-        },
         {
           "type": "checkpoint",
           "checkpointId": "v-w3u7.c4",

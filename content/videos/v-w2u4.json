@@ -198,6 +198,37 @@
           "seconds": 3
         },
         {
+          "type": "checkpoint",
+          "checkpointId": "v-w2u4.c3",
+          "kicker": "توقّع",
+          "prompt": "قبل ما تسمع: عمر قال إنه بيقرا كتاب كل ليلة. هانا هتحكي عن يوم الجمعة. هتقول إيه؟",
+          "options": [
+            "The boys play football on Friday.",
+            "She cleans the house on Saturday.",
+            "He reads a book every night."
+          ],
+          "correctAnswers": [
+            "The boys play football on Friday."
+          ],
+          "hints": [
+            "دور على فاعل بأكتر من واحد."
+          ],
+          "errorCategories": [
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: The boys play football on Friday. — boys جمع، والفعل من غير s.",
+            "wrongCategory": {
+              "meaning": "التانيتين فاعلهم مفرد: she و he."
+            },
+            "rule": "الجمع + الفعل من غير s، والمفرد + الفعل + s."
+          },
+          "masteryTargets": [
+            "obj.w2.g1"
+          ],
+          "evidence": "recognition"
+        },
+        {
           "type": "line",
           "speaker": "hana",
           "en": "The boys play football on Friday.",
@@ -299,37 +330,6 @@
         "omar"
       ],
       "beats": [
-        {
-          "type": "checkpoint",
-          "checkpointId": "v-w2u4.c3",
-          "kicker": "توقّع",
-          "prompt": "إيه الجملة اللي الفاعل فيها جمع؟",
-          "options": [
-            "The boys play football on Friday.",
-            "She cleans the house on Saturday.",
-            "He reads a book every night."
-          ],
-          "correctAnswers": [
-            "The boys play football on Friday."
-          ],
-          "hints": [
-            "دور على فاعل بأكتر من واحد."
-          ],
-          "errorCategories": [
-            "meaning"
-          ],
-          "feedback": {
-            "correct": "صح: The boys play football on Friday. — boys جمع، والفعل من غير s.",
-            "wrongCategory": {
-              "meaning": "التانيتين فاعلهم مفرد: she و he."
-            },
-            "rule": "الجمع + الفعل من غير s، والمفرد + الفعل + s."
-          },
-          "masteryTargets": [
-            "obj.w2.g1"
-          ],
-          "evidence": "recognition"
-        },
         {
           "type": "checkpoint",
           "checkpointId": "v-w2u4.c4",

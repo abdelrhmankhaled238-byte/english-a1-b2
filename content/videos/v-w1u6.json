@@ -63,6 +63,37 @@
       ],
       "beats": [
         {
+          "type": "checkpoint",
+          "checkpointId": "v-w1u6.c3",
+          "kicker": "توقّع",
+          "prompt": "قبل ما تسمع: هانا بتعرّف عمر على نفسها. هو سألها ساكنة فين. هتقول إيه؟",
+          "options": [
+            "We live in Alexandria.",
+            "This is a big house.",
+            "I study English every day."
+          ],
+          "correctAnswers": [
+            "We live in Alexandria."
+          ],
+          "hints": [
+            "دور على فعل السكن."
+          ],
+          "errorCategories": [
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: We live in Alexandria. — live = يسكن.",
+            "wrongCategory": {
+              "meaning": "التانية عن بيت كبير، والتالتة عن الدراسة. السكن = live."
+            },
+            "rule": "live in + البلد أو المدينة = يسكن في."
+          },
+          "masteryTargets": [
+            "obj.a1.places"
+          ],
+          "evidence": "recognition"
+        },
+        {
           "type": "line",
           "speaker": "hana",
           "en": "We live in Alexandria.",
@@ -290,37 +321,6 @@
         "omar"
       ],
       "beats": [
-        {
-          "type": "checkpoint",
-          "checkpointId": "v-w1u6.c3",
-          "kicker": "توقّع",
-          "prompt": "إيه الجملة اللي بتقول ساكنين فين؟",
-          "options": [
-            "We live in Alexandria.",
-            "This is a big house.",
-            "I study English every day."
-          ],
-          "correctAnswers": [
-            "We live in Alexandria."
-          ],
-          "hints": [
-            "دور على فعل السكن."
-          ],
-          "errorCategories": [
-            "meaning"
-          ],
-          "feedback": {
-            "correct": "صح: We live in Alexandria. — live = يسكن.",
-            "wrongCategory": {
-              "meaning": "التانية عن بيت كبير، والتالتة عن الدراسة. السكن = live."
-            },
-            "rule": "live in + البلد أو المدينة = يسكن في."
-          },
-          "masteryTargets": [
-            "obj.a1.places"
-          ],
-          "evidence": "recognition"
-        },
         {
           "type": "checkpoint",
           "checkpointId": "v-w1u6.c4",

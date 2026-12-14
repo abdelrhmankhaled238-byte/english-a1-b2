@@ -186,6 +186,37 @@
           "seconds": 3
         },
         {
+          "type": "checkpoint",
+          "checkpointId": "v-w2u3.c3",
+          "kicker": "توقّع",
+          "prompt": "قبل ما تسمع: عمر قال إن المحل بيفتح الساعة تسعة. هانا هتكمّل بمواعيد مكان تاني. هتقول إيه؟",
+          "options": [
+            "The bank closes at three.",
+            "Vegetables are good for you.",
+            "My mother cooks very well."
+          ],
+          "correctAnswers": [
+            "The bank closes at three."
+          ],
+          "hints": [
+            "دور على الساعة."
+          ],
+          "errorCategories": [
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: The bank closes at three. — ده ميعاد قفل البنك.",
+            "wrongCategory": {
+              "meaning": "التانيتين مش عن مواعيد خالص."
+            },
+            "rule": "الميعاد بيتبني بـ at + الساعة."
+          },
+          "masteryTargets": [
+            "obj.w2.words3"
+          ],
+          "evidence": "recognition"
+        },
+        {
           "type": "line",
           "speaker": "hana",
           "en": "The bank closes at three.",
@@ -287,37 +318,6 @@
         "omar"
       ],
       "beats": [
-        {
-          "type": "checkpoint",
-          "checkpointId": "v-w2u3.c3",
-          "kicker": "توقّع",
-          "prompt": "إيه الجملة اللي بتتكلم عن ميعاد؟",
-          "options": [
-            "The class starts at ten.",
-            "Vegetables are good for you.",
-            "My mother cooks very well."
-          ],
-          "correctAnswers": [
-            "The class starts at ten."
-          ],
-          "hints": [
-            "دور على الساعة."
-          ],
-          "errorCategories": [
-            "meaning"
-          ],
-          "feedback": {
-            "correct": "صح: The class starts at ten. — starts at = بيبدأ الساعة.",
-            "wrongCategory": {
-              "meaning": "التانية عن الخضار والتالتة عن الطبخ، مفيش ميعاد فيهم."
-            },
-            "rule": "at + الساعة = في ميعاد محدد."
-          },
-          "masteryTargets": [
-            "obj.w2.words3"
-          ],
-          "evidence": "recognition"
-        },
         {
           "type": "checkpoint",
           "checkpointId": "v-w2u3.c4",

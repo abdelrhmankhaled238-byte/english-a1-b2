@@ -75,6 +75,37 @@
           "envVoice": "f"
         },
         {
+          "type": "checkpoint",
+          "checkpointId": "v-w2u7.c3",
+          "kicker": "توقّع",
+          "prompt": "قبل ما تسمع: هانا بتسأل عمر عن يومه. سألته بياخد فطاره الساعة كام. هو هيرد إزاي؟",
+          "options": [
+            "I have breakfast at seven.",
+            "What time do you have breakfast?",
+            "My family has dinner together."
+          ],
+          "correctAnswers": [
+            "I have breakfast at seven."
+          ],
+          "hints": [
+            "دور على السؤال اللي فيه Does."
+          ],
+          "errorCategories": [
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: I have breakfast at seven. — ده رد عن ميعاد الفطار.",
+            "wrongCategory": {
+              "meaning": "التانية سؤال، والتالتة عن العشا."
+            },
+            "rule": "at + الساعة للميعاد."
+          },
+          "masteryTargets": [
+            "obj.w2.g2"
+          ],
+          "evidence": "recognition"
+        },
+        {
           "type": "line",
           "speaker": "omar",
           "en": "I have breakfast at seven.",
@@ -295,37 +326,6 @@
         "omar"
       ],
       "beats": [
-        {
-          "type": "checkpoint",
-          "checkpointId": "v-w2u7.c3",
-          "kicker": "توقّع",
-          "prompt": "إيه الجملة اللي بتسأل عن العيلة؟",
-          "options": [
-            "Does your family eat together?",
-            "My family has dinner together.",
-            "I do not work on Saturday."
-          ],
-          "correctAnswers": [
-            "Does your family eat together?"
-          ],
-          "hints": [
-            "دور على السؤال اللي فيه Does."
-          ],
-          "errorCategories": [
-            "meaning"
-          ],
-          "feedback": {
-            "correct": "صح: Does your family eat together? — دي السؤال عن العيلة.",
-            "wrongCategory": {
-              "meaning": "التانيتين خبر ونفي، مش سؤال."
-            },
-            "rule": "Does + الفاعل المفرد + الفعل؟"
-          },
-          "masteryTargets": [
-            "obj.w2.g2"
-          ],
-          "evidence": "recognition"
-        },
         {
           "type": "checkpoint",
           "checkpointId": "v-w2u7.c4",

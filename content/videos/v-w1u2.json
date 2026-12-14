@@ -252,6 +252,37 @@
       ],
       "beats": [
         {
+          "type": "checkpoint",
+          "checkpointId": "v-w1u2.c3",
+          "kicker": "توقّع",
+          "prompt": "قبل ما تسمع: هانا بتتعرف على عمر وعيلته. عايزة تعرف عنه حاجة شخصية. هتسأله إيه؟",
+          "options": [
+            "Are you married?",
+            "My sister is at home.",
+            "Your family is big."
+          ],
+          "correctAnswers": [
+            "Are you married?"
+          ],
+          "hints": [
+            "دور على الجملة اللي بتبدأ بفعل."
+          ],
+          "errorCategories": [
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: Are you married? — دي الوحيدة اللي سؤال.",
+            "wrongCategory": {
+              "meaning": "التانيتين خبر، مفيش سؤال فيهم."
+            },
+            "rule": "السؤال بيبدأ بـ Are أو Is أو Do."
+          },
+          "masteryTargets": [
+            "obj.a1.isare"
+          ],
+          "evidence": "recognition"
+        },
+        {
           "type": "line",
           "speaker": "hana",
           "en": "Are you married?",
@@ -312,37 +343,6 @@
           "listenGesture": "smile",
           "env": "39961158211158767417732269853221",
           "envVoice": "m"
-        },
-        {
-          "type": "checkpoint",
-          "checkpointId": "v-w1u2.c3",
-          "kicker": "توقّع",
-          "prompt": "إيه الجملة اللي بتسأل سؤال؟",
-          "options": [
-            "Are you married?",
-            "My sister is at home.",
-            "Your family is big."
-          ],
-          "correctAnswers": [
-            "Are you married?"
-          ],
-          "hints": [
-            "دور على الجملة اللي بتبدأ بفعل."
-          ],
-          "errorCategories": [
-            "meaning"
-          ],
-          "feedback": {
-            "correct": "صح: Are you married? — دي الوحيدة اللي سؤال.",
-            "wrongCategory": {
-              "meaning": "التانيتين خبر، مفيش سؤال فيهم."
-            },
-            "rule": "السؤال بيبدأ بـ Are أو Is أو Do."
-          },
-          "masteryTargets": [
-            "obj.a1.isare"
-          ],
-          "evidence": "recognition"
         },
         {
           "type": "checkpoint",

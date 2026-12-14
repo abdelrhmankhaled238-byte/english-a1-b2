@@ -62,6 +62,37 @@
       ],
       "beats": [
         {
+          "type": "checkpoint",
+          "checkpointId": "v-w2u5.c3",
+          "kicker": "توقّع",
+          "prompt": "قبل ما تسمع: هانا عايزة تعرف مواصلات عمر. هتسأله إزاي بيروح الشغل. هتقول إيه؟",
+          "options": [
+            "How do you go to work?",
+            "I go to work at eight.",
+            "My sister goes to school by bus."
+          ],
+          "correctAnswers": [
+            "How do you go to work?"
+          ],
+          "hints": [
+            "دور على علامة السؤال و do."
+          ],
+          "errorCategories": [
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: How do you go to work? — دي الوحيدة اللي سؤال.",
+            "wrongCategory": {
+              "meaning": "التانيتين إثبات، مفيش سؤال فيهم."
+            },
+            "rule": "السؤال: How + do + you + الفعل."
+          },
+          "masteryTargets": [
+            "obj.w2.g2"
+          ],
+          "evidence": "recognition"
+        },
+        {
           "type": "line",
           "speaker": "hana",
           "en": "How do you go to work?",
@@ -289,37 +320,6 @@
         "omar"
       ],
       "beats": [
-        {
-          "type": "checkpoint",
-          "checkpointId": "v-w2u5.c3",
-          "kicker": "توقّع",
-          "prompt": "إيه الجملة اللي بتسأل سؤال؟",
-          "options": [
-            "How do you go to work?",
-            "I go to work at eight.",
-            "My sister goes to school by bus."
-          ],
-          "correctAnswers": [
-            "How do you go to work?"
-          ],
-          "hints": [
-            "دور على علامة السؤال و do."
-          ],
-          "errorCategories": [
-            "meaning"
-          ],
-          "feedback": {
-            "correct": "صح: How do you go to work? — دي الوحيدة اللي سؤال.",
-            "wrongCategory": {
-              "meaning": "التانيتين إثبات، مفيش سؤال فيهم."
-            },
-            "rule": "السؤال: How + do + you + الفعل."
-          },
-          "masteryTargets": [
-            "obj.w2.g2"
-          ],
-          "evidence": "recognition"
-        },
         {
           "type": "checkpoint",
           "checkpointId": "v-w2u5.c4",

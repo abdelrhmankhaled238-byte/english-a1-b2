@@ -240,6 +240,37 @@
       ],
       "beats": [
         {
+          "type": "checkpoint",
+          "checkpointId": "v-w3u6.c3",
+          "kicker": "توقّع",
+          "prompt": "قبل ما تسمع: هانا قالت إن المكان خمس دقايق مشي. عمر هيسأل سؤال عن المسافة. هيقول إيه؟",
+          "options": [
+            "How far is it?",
+            "Is there a supermarket near here?",
+            "It is five minutes on foot."
+          ],
+          "correctAnswers": [
+            "How far is it?"
+          ],
+          "hints": [
+            "دور على How far."
+          ],
+          "errorCategories": [
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: How far is it? — دي السؤال عن المسافة.",
+            "wrongCategory": {
+              "meaning": "التانية سؤال وجود، والتالتة إجابة عن المسافة."
+            },
+            "rule": "How far = المسافة."
+          },
+          "masteryTargets": [
+            "obj.w3.g2"
+          ],
+          "evidence": "recognition"
+        },
+        {
           "type": "line",
           "speaker": "omar",
           "en": "How far is it?",
@@ -290,37 +321,6 @@
         "omar"
       ],
       "beats": [
-        {
-          "type": "checkpoint",
-          "checkpointId": "v-w3u6.c3",
-          "kicker": "توقّع",
-          "prompt": "إيه الجملة اللي بتسأل عن المسافة؟",
-          "options": [
-            "How far is it?",
-            "Is there a supermarket near here?",
-            "It is five minutes on foot."
-          ],
-          "correctAnswers": [
-            "How far is it?"
-          ],
-          "hints": [
-            "دور على How far."
-          ],
-          "errorCategories": [
-            "meaning"
-          ],
-          "feedback": {
-            "correct": "صح: How far is it? — دي السؤال عن المسافة.",
-            "wrongCategory": {
-              "meaning": "التانية سؤال وجود، والتالتة إجابة عن المسافة."
-            },
-            "rule": "How far = المسافة."
-          },
-          "masteryTargets": [
-            "obj.w3.g2"
-          ],
-          "evidence": "recognition"
-        },
         {
           "type": "checkpoint",
           "checkpointId": "v-w3u6.c4",

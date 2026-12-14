@@ -75,6 +75,37 @@
           "envVoice": "m"
         },
         {
+          "type": "checkpoint",
+          "checkpointId": "v-w3u3.c3",
+          "kicker": "توقّع",
+          "prompt": "قبل ما تسمع: عمر سأل هانا إذا كان يقدر يركن هنا. هي هترد. هتقول إيه؟",
+          "options": [
+            "You can't park here.",
+            "Can I park here?",
+            "There is a car park behind the bank."
+          ],
+          "correctAnswers": [
+            "You can't park here."
+          ],
+          "hints": [
+            "دور على can't."
+          ],
+          "errorCategories": [
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: You can't park here. — دي المنع.",
+            "wrongCategory": {
+              "meaning": "التانية سؤال، والتالتة بتقول مكان."
+            },
+            "rule": "can't = مش مسموح / مش قادر."
+          },
+          "masteryTargets": [
+            "obj.w3.g1"
+          ],
+          "evidence": "recognition"
+        },
+        {
           "type": "line",
           "speaker": "hana",
           "en": "You can't park here.",
@@ -290,37 +321,6 @@
         "omar"
       ],
       "beats": [
-        {
-          "type": "checkpoint",
-          "checkpointId": "v-w3u3.c3",
-          "kicker": "توقّع",
-          "prompt": "إيه الجملة اللي بتقول إن الحاجة ممنوعة؟",
-          "options": [
-            "You can't park here.",
-            "Can I park here?",
-            "There is a car park behind the bank."
-          ],
-          "correctAnswers": [
-            "You can't park here."
-          ],
-          "hints": [
-            "دور على can't."
-          ],
-          "errorCategories": [
-            "meaning"
-          ],
-          "feedback": {
-            "correct": "صح: You can't park here. — دي المنع.",
-            "wrongCategory": {
-              "meaning": "التانية سؤال، والتالتة بتقول مكان."
-            },
-            "rule": "can't = مش مسموح / مش قادر."
-          },
-          "masteryTargets": [
-            "obj.w3.g1"
-          ],
-          "evidence": "recognition"
-        },
         {
           "type": "checkpoint",
           "checkpointId": "v-w3u3.c4",

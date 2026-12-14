@@ -75,6 +75,37 @@
           "envVoice": "f"
         },
         {
+          "type": "checkpoint",
+          "checkpointId": "v-w1u7.c3",
+          "kicker": "توقّع",
+          "prompt": "قبل ما تسمع: هانا قالت إنها مبسوطة النهاردة. عمر هيتكلم عن الجو. هيقول إيه؟",
+          "options": [
+            "The weather is bad today.",
+            "I am happy today.",
+            "The tea is too hot."
+          ],
+          "correctAnswers": [
+            "The weather is bad today."
+          ],
+          "hints": [
+            "دور على كلمة الجو."
+          ],
+          "errorCategories": [
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: The weather is bad today. — weather = الجو.",
+            "wrongCategory": {
+              "meaning": "التانية عن إحساسك، والتالتة عن الشاي. الجو = weather."
+            },
+            "rule": "weather = الجو، وبيتوصف بـ bad / good."
+          },
+          "masteryTargets": [
+            "obj.a1.weather"
+          ],
+          "evidence": "recognition"
+        },
+        {
           "type": "line",
           "speaker": "omar",
           "en": "The weather is bad today.",
@@ -290,37 +321,6 @@
         "omar"
       ],
       "beats": [
-        {
-          "type": "checkpoint",
-          "checkpointId": "v-w1u7.c3",
-          "kicker": "توقّع",
-          "prompt": "إيه الجملة اللي بتتكلم عن الجو؟",
-          "options": [
-            "The weather is bad today.",
-            "I am happy today.",
-            "The tea is too hot."
-          ],
-          "correctAnswers": [
-            "The weather is bad today."
-          ],
-          "hints": [
-            "دور على كلمة الجو."
-          ],
-          "errorCategories": [
-            "meaning"
-          ],
-          "feedback": {
-            "correct": "صح: The weather is bad today. — weather = الجو.",
-            "wrongCategory": {
-              "meaning": "التانية عن إحساسك، والتالتة عن الشاي. الجو = weather."
-            },
-            "rule": "weather = الجو، وبيتوصف بـ bad / good."
-          },
-          "masteryTargets": [
-            "obj.a1.weather"
-          ],
-          "evidence": "recognition"
-        },
         {
           "type": "checkpoint",
           "checkpointId": "v-w1u7.c4",

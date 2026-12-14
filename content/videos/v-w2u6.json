@@ -74,6 +74,37 @@
           "envVoice": "f"
         },
         {
+          "type": "checkpoint",
+          "checkpointId": "v-w2u6.c3",
+          "kicker": "توقّع",
+          "prompt": "قبل ما تسمع: هانا سألت عمر إذا كان بيشتغل يوم الجمعة. هو مش بيشتغل. هيرد إزاي؟",
+          "options": [
+            "I do not work on Friday.",
+            "Do you work on Friday?",
+            "Does she study at night?"
+          ],
+          "correctAnswers": [
+            "I do not work on Friday."
+          ],
+          "hints": [
+            "دور على do not."
+          ],
+          "errorCategories": [
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: I do not work on Friday. — دي الجملة المنفية.",
+            "wrongCategory": {
+              "meaning": "التانيتين سؤال، مفيش نفي فيهم."
+            },
+            "rule": "النفي: do not / does not + الفعل."
+          },
+          "masteryTargets": [
+            "obj.w2.g2"
+          ],
+          "evidence": "recognition"
+        },
+        {
           "type": "line",
           "speaker": "omar",
           "en": "I do not work on Friday.",
@@ -289,37 +320,6 @@
         "omar"
       ],
       "beats": [
-        {
-          "type": "checkpoint",
-          "checkpointId": "v-w2u6.c3",
-          "kicker": "توقّع",
-          "prompt": "إيه الجملة اللي فيها نفي؟",
-          "options": [
-            "I do not work on Friday.",
-            "Do you work on Friday?",
-            "Does she study at night?"
-          ],
-          "correctAnswers": [
-            "I do not work on Friday."
-          ],
-          "hints": [
-            "دور على do not."
-          ],
-          "errorCategories": [
-            "meaning"
-          ],
-          "feedback": {
-            "correct": "صح: I do not work on Friday. — دي الجملة المنفية.",
-            "wrongCategory": {
-              "meaning": "التانيتين سؤال، مفيش نفي فيهم."
-            },
-            "rule": "النفي: do not / does not + الفعل."
-          },
-          "masteryTargets": [
-            "obj.w2.g2"
-          ],
-          "evidence": "recognition"
-        },
         {
           "type": "checkpoint",
           "checkpointId": "v-w2u6.c4",

@@ -154,6 +154,37 @@
       ],
       "beats": [
         {
+          "type": "checkpoint",
+          "checkpointId": "v-w1u5.c3",
+          "kicker": "توقّع",
+          "prompt": "قبل ما تسمع: هانا حكت عن شاي الصبح. عمر هيكمّل يومه. هو هيقول إيه عن العشا؟",
+          "options": [
+            "We eat dinner at eight.",
+            "I drink tea in the morning.",
+            "I go to work by bus."
+          ],
+          "correctAnswers": [
+            "We eat dinner at eight."
+          ],
+          "hints": [
+            "دور على فعل النوم."
+          ],
+          "errorCategories": [
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: We eat dinner at eight. — ده اللي بيوصف ميعاد العشا.",
+            "wrongCategory": {
+              "meaning": "التانية كلام هانا عن الصبح، والتالتة عن المواصلات."
+            },
+            "rule": "بنحكي عن يومنا بترتيب: الصبح، وبعدين العشا."
+          },
+          "masteryTargets": [
+            "obj.a1.dailyverbs"
+          ],
+          "evidence": "recognition"
+        },
+        {
           "type": "line",
           "speaker": "omar",
           "en": "We eat dinner at eight.",
@@ -301,37 +332,6 @@
         "omar"
       ],
       "beats": [
-        {
-          "type": "checkpoint",
-          "checkpointId": "v-w1u5.c3",
-          "kicker": "توقّع",
-          "prompt": "إيه الجملة اللي بتتكلم عن النوم؟",
-          "options": [
-            "The baby sleeps all night.",
-            "I go to work by bus.",
-            "I drink water every day."
-          ],
-          "correctAnswers": [
-            "The baby sleeps all night."
-          ],
-          "hints": [
-            "دور على فعل النوم."
-          ],
-          "errorCategories": [
-            "meaning"
-          ],
-          "feedback": {
-            "correct": "صح: The baby sleeps all night. — sleeps = بينام.",
-            "wrongCategory": {
-              "meaning": "التانية عن الشغل والتالتة عن الشرب. النوم = sleeps."
-            },
-            "rule": "sleeps = بينام، وبتيجي مع he / she / it."
-          },
-          "masteryTargets": [
-            "obj.a1.dailyverbs"
-          ],
-          "evidence": "recognition"
-        },
         {
           "type": "checkpoint",
           "checkpointId": "v-w1u5.c4",

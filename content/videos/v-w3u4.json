@@ -189,6 +189,37 @@
           "seconds": 4
         },
         {
+          "type": "checkpoint",
+          "checkpointId": "v-w3u4.c3",
+          "kicker": "توقّع",
+          "prompt": "قبل ما تسمع: عمر مش لاقي المحطة. هانا هتطلب منه حاجة تساعدها. هتقول إيه؟",
+          "options": [
+            "Can you show me on the map?",
+            "I can't find the station.",
+            "The bakery is near the station."
+          ],
+          "correctAnswers": [
+            "Can you show me on the map?"
+          ],
+          "hints": [
+            "دور على Can you."
+          ],
+          "errorCategories": [
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: Can you show me on the map? — دي طلب.",
+            "wrongCategory": {
+              "meaning": "التانية وصف مشكلة، والتالتة بتقول مكان."
+            },
+            "rule": "Can you + الفعل؟ = طلب مؤدب."
+          },
+          "masteryTargets": [
+            "obj.w3.g1"
+          ],
+          "evidence": "recognition"
+        },
+        {
           "type": "line",
           "speaker": "hana",
           "en": "Can you show me on the map?",
@@ -290,37 +321,6 @@
         "omar"
       ],
       "beats": [
-        {
-          "type": "checkpoint",
-          "checkpointId": "v-w3u4.c3",
-          "kicker": "توقّع",
-          "prompt": "إيه الجملة اللي بتطلب من حد يعمل حاجة؟",
-          "options": [
-            "Can you show me on the map?",
-            "I can't find the station.",
-            "The bakery is near the station."
-          ],
-          "correctAnswers": [
-            "Can you show me on the map?"
-          ],
-          "hints": [
-            "دور على Can you."
-          ],
-          "errorCategories": [
-            "meaning"
-          ],
-          "feedback": {
-            "correct": "صح: Can you show me on the map? — دي طلب.",
-            "wrongCategory": {
-              "meaning": "التانية وصف مشكلة، والتالتة بتقول مكان."
-            },
-            "rule": "Can you + الفعل؟ = طلب مؤدب."
-          },
-          "masteryTargets": [
-            "obj.w3.g1"
-          ],
-          "evidence": "recognition"
-        },
         {
           "type": "checkpoint",
           "checkpointId": "v-w3u4.c4",

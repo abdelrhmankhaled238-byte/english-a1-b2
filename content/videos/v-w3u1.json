@@ -75,6 +75,37 @@
           "envVoice": "f"
         },
         {
+          "type": "checkpoint",
+          "checkpointId": "v-w3u1.c3",
+          "kicker": "توقّع",
+          "prompt": "قبل ما تسمع: هانا طلبت مساعدة من عمر ووقفت مش عارفة حاجة. هو هيدلها على البنك. هيقول إيه؟",
+          "options": [
+            "There is a bank next to the market.",
+            "The keys are on the table.",
+            "My room is small but nice."
+          ],
+          "correctAnswers": [
+            "There is a bank next to the market."
+          ],
+          "hints": [
+            "دور على there is."
+          ],
+          "errorCategories": [
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: There is a bank next to the market. — فيه بنك جانب السوق.",
+            "wrongCategory": {
+              "meaning": "التانيتين عن حاجات في البيت، مش عن الشارع."
+            },
+            "rule": "There is + حاجة + next to + المكان."
+          },
+          "masteryTargets": [
+            "obj.w3.g1"
+          ],
+          "evidence": "recognition"
+        },
+        {
           "type": "line",
           "speaker": "omar",
           "en": "There is a bank next to the market.",
@@ -300,37 +331,6 @@
           "listenGesture": "think",
           "env": "0000000055960169931987667631167626642100000",
           "envVoice": "f"
-        },
-        {
-          "type": "checkpoint",
-          "checkpointId": "v-w3u1.c3",
-          "kicker": "توقّع",
-          "prompt": "إيه الجملة اللي بتقول فيه إيه جانب السوق؟",
-          "options": [
-            "There is a bank next to the market.",
-            "The keys are on the table.",
-            "My room is small but nice."
-          ],
-          "correctAnswers": [
-            "There is a bank next to the market."
-          ],
-          "hints": [
-            "دور على there is."
-          ],
-          "errorCategories": [
-            "meaning"
-          ],
-          "feedback": {
-            "correct": "صح: There is a bank next to the market. — فيه بنك جانب السوق.",
-            "wrongCategory": {
-              "meaning": "التانيتين عن حاجات في البيت، مش عن الشارع."
-            },
-            "rule": "There is + حاجة + next to + المكان."
-          },
-          "masteryTargets": [
-            "obj.w3.g1"
-          ],
-          "evidence": "recognition"
         },
         {
           "type": "checkpoint",

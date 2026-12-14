@@ -75,6 +75,37 @@
           "envVoice": "f"
         },
         {
+          "type": "checkpoint",
+          "checkpointId": "v-w3u5.c3",
+          "kicker": "توقّع",
+          "prompt": "قبل ما تسمع: هانا قالت إنها ساكنة في الدور التالت. عمر هيوصف لها حاجة جوه العمارة. هيقول إيه؟",
+          "options": [
+            "The lift is next to the stairs.",
+            "Which floor do you live on?",
+            "How many rooms are there?"
+          ],
+          "correctAnswers": [
+            "The lift is next to the stairs."
+          ],
+          "hints": [
+            "دور على كلمة floor."
+          ],
+          "errorCategories": [
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: The lift is next to the stairs. — ده وصف مكان جوه العمارة.",
+            "wrongCategory": {
+              "meaning": "التانيتين أسئلة مش وصف."
+            },
+            "rule": "next to = جانب."
+          },
+          "masteryTargets": [
+            "obj.w3.g2"
+          ],
+          "evidence": "recognition"
+        },
+        {
           "type": "line",
           "speaker": "omar",
           "en": "The lift is next to the stairs.",
@@ -290,37 +321,6 @@
         "omar"
       ],
       "beats": [
-        {
-          "type": "checkpoint",
-          "checkpointId": "v-w3u5.c3",
-          "kicker": "توقّع",
-          "prompt": "إيه الجملة اللي بتسأل عن الدور؟",
-          "options": [
-            "Which floor do you live on?",
-            "How many rooms are there?",
-            "The lift is next to the stairs."
-          ],
-          "correctAnswers": [
-            "Which floor do you live on?"
-          ],
-          "hints": [
-            "دور على كلمة floor."
-          ],
-          "errorCategories": [
-            "meaning"
-          ],
-          "feedback": {
-            "correct": "صح: Which floor do you live on? — دي السؤال عن الدور.",
-            "wrongCategory": {
-              "meaning": "التانية عن عدد الأوض، والتالتة بتقول مكان الأسانسير."
-            },
-            "rule": "Which floor…? = أي دور؟"
-          },
-          "masteryTargets": [
-            "obj.w3.g2"
-          ],
-          "evidence": "recognition"
-        },
         {
           "type": "checkpoint",
           "checkpointId": "v-w3u5.c4",

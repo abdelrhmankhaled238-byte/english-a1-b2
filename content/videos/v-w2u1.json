@@ -153,6 +153,37 @@
       ],
       "beats": [
         {
+          "type": "checkpoint",
+          "checkpointId": "v-w2u1.c3",
+          "kicker": "توقّع",
+          "prompt": "قبل ما تسمع: هانا بتتكلم عن مواعيد الأكل في بيتها. عمر هيكمّل عن بيته. هيقول إيه؟",
+          "options": [
+            "My family has dinner together.",
+            "We have breakfast at eight.",
+            "I study English in the evening."
+          ],
+          "correctAnswers": [
+            "My family has dinner together."
+          ],
+          "hints": [
+            "دور على الفاعل المفرد."
+          ],
+          "errorCategories": [
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: My family has dinner together. — family مفرد فبتاخد has.",
+            "wrongCategory": {
+              "meaning": "التانية فيها We والتالتة فيها I، والاتنين بياخدوا have."
+            },
+            "rule": "he / she / it و family (مفرد) بياخدوا has."
+          },
+          "masteryTargets": [
+            "obj.w2.g1"
+          ],
+          "evidence": "recognition"
+        },
+        {
           "type": "line",
           "speaker": "omar",
           "en": "My family has dinner together.",
@@ -300,37 +331,6 @@
         "omar"
       ],
       "beats": [
-        {
-          "type": "checkpoint",
-          "checkpointId": "v-w2u1.c3",
-          "kicker": "توقّع",
-          "prompt": "إيه الجملة اللي فيها has مش have؟",
-          "options": [
-            "My family has dinner together.",
-            "We have breakfast at eight.",
-            "I study English in the evening."
-          ],
-          "correctAnswers": [
-            "My family has dinner together."
-          ],
-          "hints": [
-            "دور على الفاعل المفرد."
-          ],
-          "errorCategories": [
-            "meaning"
-          ],
-          "feedback": {
-            "correct": "صح: My family has dinner together. — family مفرد فبتاخد has.",
-            "wrongCategory": {
-              "meaning": "التانية فيها We والتالتة فيها I، والاتنين بياخدوا have."
-            },
-            "rule": "he / she / it و family (مفرد) بياخدوا has."
-          },
-          "masteryTargets": [
-            "obj.w2.g1"
-          ],
-          "evidence": "recognition"
-        },
         {
           "type": "checkpoint",
           "checkpointId": "v-w2u1.c4",

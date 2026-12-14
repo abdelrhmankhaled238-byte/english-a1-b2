@@ -63,6 +63,37 @@
       ],
       "beats": [
         {
+          "type": "checkpoint",
+          "checkpointId": "v-w3u2.c3",
+          "kicker": "توقّع",
+          "prompt": "قبل ما تسمع: هانا بتوصف شقتها. عمر هيسألها عن الأوض. هتقول إيه؟",
+          "options": [
+            "There are two rooms in my flat.",
+            "I can see the school from here.",
+            "My phone is in the bag."
+          ],
+          "correctAnswers": [
+            "There are two rooms in my flat."
+          ],
+          "hints": [
+            "دور على there are."
+          ],
+          "errorCategories": [
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: There are two rooms in my flat. — فيها أوضتين.",
+            "wrongCategory": {
+              "meaning": "التانية عن الشوف والتالتة عن التليفون."
+            },
+            "rule": "There are + جمع + في المكان."
+          },
+          "masteryTargets": [
+            "obj.w3.g1"
+          ],
+          "evidence": "recognition"
+        },
+        {
           "type": "line",
           "speaker": "hana",
           "en": "There are two rooms in my flat.",
@@ -290,37 +321,6 @@
         "omar"
       ],
       "beats": [
-        {
-          "type": "checkpoint",
-          "checkpointId": "v-w3u2.c3",
-          "kicker": "توقّع",
-          "prompt": "إيه الجملة اللي بتقول فيه إيه في الشقة؟",
-          "options": [
-            "There are two rooms in my flat.",
-            "I can see the school from here.",
-            "My phone is in the bag."
-          ],
-          "correctAnswers": [
-            "There are two rooms in my flat."
-          ],
-          "hints": [
-            "دور على there are."
-          ],
-          "errorCategories": [
-            "meaning"
-          ],
-          "feedback": {
-            "correct": "صح: There are two rooms in my flat. — فيها أوضتين.",
-            "wrongCategory": {
-              "meaning": "التانية عن الشوف والتالتة عن التليفون."
-            },
-            "rule": "There are + جمع + في المكان."
-          },
-          "masteryTargets": [
-            "obj.w3.g1"
-          ],
-          "evidence": "recognition"
-        },
         {
           "type": "checkpoint",
           "checkpointId": "v-w3u2.c4",
