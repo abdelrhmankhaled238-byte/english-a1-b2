@@ -1,0 +1,52 @@
+{
+  "videoId": "v-w1u5",
+  "unitId": "w1u5",
+  "level": "A1",
+  "title": "يومي: بعمل إيه كل يوم",
+  "format": "conversation",
+  "formatLabel": "محادثة في البيت",
+  "captions": "both",
+  "contentVersion": 1,
+  "estimatedSeconds": 120,
+  "objectives": ["obj.a1.present", "obj.a1.dailyverbs", "obj.a1.timephrase"],
+  "canDo": "تحكي عن يومك بأفعال بسيطة، وتسأل حد عن يومه",
+  "reviewStatus": "needs-human-review",
+  "cast": [
+    { "id": "hana", "name": "Hana", "side": "left", "voice": "f" },
+    { "id": "omar", "name": "Omar", "side": "right", "voice": "m" }
+  ],
+  "scenes": [
+    { "sceneId": "s1", "stage": 1, "background": "home", "alt": "مطبخ صغير فيه تليفزيون وكوباية شاي", "cast": ["hana", "omar"], "beats": [
+      { "type": "text", "ar": "هانا وعمر قاعدين في المطبخ الصبح، وكل واحد بيحكي عن يومه.", "seconds": 4 },
+      { "type": "text", "ar": "بعد الدرس ده هتحكي يومك بأفعال بسيطة: go / drink / eat، ومعاها وقت.", "seconds": 5 }
+    ]},
+    { "sceneId": "s2", "stage": 3, "background": "home", "alt": "عمر لابس شنطة وواقف عند الباب", "cast": ["hana", "omar"], "beats": [
+      { "type": "line", "speaker": "omar", "en": "I go to work at eight.", "ar": "بروح الشغل الساعة تمانية.", "blind": true, "mood": "think", "gesture": "open", "listenGesture": "think", "env": "", "envVoice": "m" },
+      { "type": "line", "speaker": "hana", "en": "I go to work by bus.", "ar": "بروح الشغل بالاتوبيس.", "mood": "smile", "gesture": "point", "listenGesture": "smile", "env": "", "envVoice": "f" }
+    ]},
+    { "sceneId": "s3", "stage": 4, "background": "home", "alt": "هانا بتمسك كوباية شاي قدام الشباك", "cast": ["hana", "omar"], "beats": [
+      { "type": "line", "speaker": "hana", "en": "I drink tea in the morning.", "ar": "بشرب شاي الصبح.", "mood": "happy", "gesture": "nod", "listenGesture": "smile", "env": "", "envVoice": "f" },
+      { "type": "checkpoint", "checkpointId": "v-w1u5.c1", "kicker": "وقفة", "prompt": "قول إنك بتشرب شاي الصبح.", "correctAnswers": ["I drink tea in the morning"], "acceptedVariants": ["i drink tea in the morning", "I drink tea in the morning.", "I drink tea in morning"], "hints": ["أنا = I، وبعدها الفعل drink زي ما هو."], "errorCategories": ["tense", "article"], "feedback": { "correct": "صح: I drink tea in the morning. — فعل بسيط ووقت محدّد.", "wrongCategory": { "tense": "مع I الفعل بييجي زي ما هو: I drink، مش I drinking.", "article": "in the morning فيها the، وهي ثابتة كده." }, "rule": "I + فعل بسيط + وقت: I drink tea in the morning." }, "masteryTargets": ["obj.a1.present"], "evidence": "production" }
+    ]},
+    { "sceneId": "s4", "stage": 5, "background": "home", "alt": "سفرة عليها طبق عشاء", "cast": ["hana", "omar"], "beats": [
+      { "type": "line", "speaker": "omar", "en": "We eat dinner at eight.", "ar": "بنتعشى الساعة تمانية.", "mood": "smile", "gesture": "open", "listenGesture": "smile", "env": "", "envVoice": "m" },
+      { "type": "branch", "branchId": "v-w1u5.b1", "kicker": "اختار", "prompt": "هي قالت بتشرب شاي الصبح. ترد بإيه عن يومك؟", "options": [{ "label": "We eat dinner at eight.", "goto": "s4a", "why": "رد بفعل ووقت، فاليوم بقى مفهوم للاتنين." }, { "label": "The baby sleeps all night.", "goto": "s4b", "why": "الجملة عن الطفل مش عن يومك، فهي هتسأل تاني." }] }
+    ]},
+    { "sceneId": "s4a", "stage": 5, "background": "home", "alt": "هانا بتضحك وعمر بيأكل", "cast": ["hana", "omar"], "beats": [
+      { "type": "text", "ar": "رد مناسب: فعل + وقت، والمحادثة ماشية.", "seconds": 3 },
+      { "type": "line", "speaker": "hana", "en": "We eat dinner at eight.", "ar": "بنتعشى الساعة تمانية.", "mood": "happy", "gesture": "nod", "listenGesture": "smile", "env": "", "envVoice": "f" }
+    ]},
+    { "sceneId": "s4b", "stage": 5, "background": "home", "alt": "هانا بتبصله بتركيز", "cast": ["hana", "omar"], "beats": [
+      { "type": "text", "ar": "الرد بعيد عن السؤال: هي سألت عن يومك إنت، مش عن الطفل.", "seconds": 4 },
+      { "type": "line", "speaker": "hana", "en": "We eat dinner at eight.", "ar": "بنتعشى الساعة تمانية.", "mood": "think", "gesture": "open", "listenGesture": "think", "env": "", "envVoice": "f" }
+    ]},
+    { "sceneId": "s5", "stage": 6, "background": "home", "alt": "عمر بيمسك كوباية مياه", "cast": ["hana", "omar"], "beats": [
+      { "type": "line", "speaker": "omar", "en": "I drink water every day.", "ar": "بشرب مياه كل يوم.", "mood": "smile", "gesture": "point", "listenGesture": "smile", "env": "", "envVoice": "m" },
+      { "type": "checkpoint", "checkpointId": "v-w1u5.c2", "kicker": "وقفة", "prompt": "قول إنك بتشرب مياه كل يوم.", "correctAnswers": ["I drink water every day"], "acceptedVariants": ["i drink water every day", "I drink water every day.", "I drink water everyday"], "hints": ["every day = كل يوم، وبعد الفعل."], "errorCategories": ["word-order", "tense"], "feedback": { "correct": "صح: I drink water every day.", "wrongCategory": { "word-order": "الترتيب: I + drink + water + every day.", "tense": "مع I الفعل بييجي بسيط: drink." }, "rule": "الفعل البسيط + التكرار في الآخر: every day." }, "masteryTargets": ["obj.a1.dailyverbs"], "evidence": "production" }
+    ]},
+    { "sceneId": "s6", "stage": 7, "background": "home", "alt": "غرفة نوم فيها سرير صغير", "cast": ["hana", "omar"], "beats": [
+      { "type": "checkpoint", "checkpointId": "v-w1u5.c3", "kicker": "توقّع", "prompt": "إيه الجملة اللي بتتكلم عن النوم؟", "options": ["The baby sleeps all night.", "I go to work by bus.", "I drink water every day."], "correctAnswers": ["The baby sleeps all night."], "hints": ["دور على فعل النوم."], "errorCategories": ["meaning"], "feedback": { "correct": "صح: The baby sleeps all night. — sleeps = بينام.", "wrongCategory": { "meaning": "التانية عن الشغل والتالتة عن الشرب. النوم = sleeps." }, "rule": "sleeps = بينام، وبتيجي مع he / she / it." }, "masteryTargets": ["obj.a1.dailyverbs"], "evidence": "recognition" },
+      { "type": "checkpoint", "checkpointId": "v-w1u5.c4", "kicker": "موقف جديد", "prompt": "صاحبك بيسألك بتروح الشغل إزاي. جاوب بجملة واحدة.", "correctAnswers": ["I go to work by bus"], "acceptedVariants": ["i go to work by bus", "I go to work by bus.", "I go to work by the bus"], "hints": ["بـ = by، وبعدها المواصلة من غير the."], "errorCategories": ["preposition", "article"], "feedback": { "correct": "صح: I go to work by bus. — نفس المهارة في سؤال جديد.", "wrongCategory": { "preposition": "المواصلات بتاخد by: by bus / by car.", "article": "by bus من غير the." }, "rule": "by + مواصلة، من غير the." }, "masteryTargets": ["obj.a1.present"], "evidence": "production", "transfer": true }
+    ]}
+  ]
+}

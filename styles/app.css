@@ -265,7 +265,11 @@ bdi.num { white-space: nowrap; }
 .vid-head { align-items: flex-start; }
 .vid-level { font-size: var(--fs-micro); color: var(--accent); font-weight: 600; letter-spacing: .02em; }
 .vid-title { font-size: var(--fs-h); font-weight: 700; color: var(--ink); }
-.vid-frame { position: relative; border-radius: var(--r-lg); overflow: hidden; background: var(--surface-2); box-shadow: var(--shadow-1); aspect-ratio: 3 / 2; }
+.vid-frame { position: relative; border-radius: var(--r-lg); overflow: hidden; background: var(--surface-2); box-shadow: var(--shadow-1); aspect-ratio: 3 / 2;
+  /* The stage is 3:2 and must fit the screen whole. On a wide, short viewport a full-width frame is
+     taller than the window, which pushed the bottom of the composition (faces, table) off screen.
+     The width is capped so the frame's height stays inside the viewport at 3:2, and it centres. */
+  width: min(100%, calc(64vh * 1.5)); margin-inline: auto; }
 .vid-stage, .vid-svg { display: block; width: 100%; height: 100%; }
 .vid-stage { background: #eef1f2; }
 .vid-person { transition: transform .18s ease; }
