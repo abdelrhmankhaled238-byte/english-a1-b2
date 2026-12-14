@@ -4,7 +4,8 @@
    flat list of seven «وحدة جديدة» cards, all tagged «جديد» and none of them tied to a day. The
    question he actually asks is "إيه شغلي النهارده، وإيه اللي بعده", so the plan is now built
    the other way round: one row per day, and the day's unit is the row's title. The week's
-   header carries the progress, the current week is open, and everything else folds away. */
+   header carries the progress, and the week he is on is pinned open: its days can never be folded
+   away, so «مهام» is always one row under the week's name. Only the weeks he is not on fold. */
 import { el, fmt, icon, toast } from '../ui.js';
 import { bestOf } from './weektests.js';
 import { CHECKPOINT_WEEKS, checkpointBest } from './checkpoints.js';
@@ -173,24 +174,38 @@ function weekHead(ctx, week) {
 
 /* Under the header: the meter, and the two facts that belong with it — how many of the week's
    units are closed, and whether the week is open yet. Kept out of the header itself so the
-   week's title gets the full width instead of wrapping around a pill. */
-function weekMetaRow(head) {
+   week's title gets the full width instead of wrapping around a pill. The week he is on says so
+   here, because it is the one week that cannot be folded. */
+function weekMetaRow(head, here) {
   return el('div', { class: 'plan-week-meter' }, [
     el('div', { class: 'meter' }, [el('i', { style: `width: ${fmt.pct(head.done, head.total)}%` })]),
     el('div', { class: 'plan-week-count' }, [
       el('span', { class: 'card-sub', text: `${fmt.n(head.done)} من ${fmt.n(head.total)} وحدة` }),
+      here ? el('span', { class: 'pill now', text: 'إنت هنا' }) : null,
       head.lock.open ? null : el('span', { class: 'pill', text: 'مقفول' })
     ])
   ]);
 }
 
-/* One week in the list: a header that folds the days away, the meter under it, and the days
-   inside. The week he is on starts open, so the first thing under the fold is his own day. */
-function weekSection(ctx, week, openByDefault) {
+/* One week in the list. The week he is on is pinned: its header is not a button, its days are
+   always rendered, and no tap can fold them away — losing the day rows and with them every
+   «مهام» button is exactly what he hit. Every other week folds, and opens on tap. */
+function weekSection(ctx, week, opts) {
+  const open = !!opts.open;
+  const pinned = !!opts.pinned;
   const head = weekHead(ctx, week);
-  const section = el('section', { class: 'card plan-week' + (openByDefault ? ' is-open' : '') });
+  const section = el('section', {
+    class: 'card plan-week' + (open || pinned ? ' is-open' : '') + (pinned ? ' is-here' : '')
+  });
   const body = weekBody(ctx, week, !head.lock.open);
-  if (!openByDefault) body.classList.add('is-hidden');
+  if (!open && !pinned) body.classList.add('is-hidden');
+
+  if (pinned) {
+    section.appendChild(el('div', { class: 'plan-week-head plan-week-head-static' }, [head.node]));
+    section.appendChild(weekMetaRow(head, true));
+    section.appendChild(body);
+    return section;
+  }
 
   const chev = el('span', {
     class: 'plan-chev',
@@ -200,7 +215,7 @@ function weekSection(ctx, week, openByDefault) {
 
   const toggle = el('button', {
     class: 'plan-week-head',
-    'aria-expanded': openByDefault ? 'true' : 'false',
+    'aria-expanded': open ? 'true' : 'false',
     onclick: () => {
       const open = !body.classList.contains('is-hidden');
       body.classList.toggle('is-hidden', open);
@@ -278,7 +293,10 @@ export function learnScreen(ctx, params) {
 
   const here = currentDay(ctx.state, ctx.course);
   const weeks = el('div', { class: 'stack' });
-  ctx.course.weeks.forEach((week) => weeks.appendChild(weekSection(ctx, week, here.week === week.n)));
+  ctx.course.weeks.forEach((week) => weeks.appendChild(weekSection(ctx, week, {
+    open: here.week === week.n,
+    pinned: here.week === week.n
+  })));
   host.appendChild(weeks);
   host.appendChild(otherCard(ctx));
   return host;
@@ -294,7 +312,7 @@ function weekScreen(ctx, week) {
   const lock = head.lock;
   host.appendChild(el('section', { class: 'card plan-week is-open' }, [
     el('div', { class: 'plan-week-head plan-week-head-static' }, [head.node]),
-    weekMetaRow(head),
+    weekMetaRow(head, false),
     weekBody(ctx, week, !lock.open)
   ]));
   if (!lock.open) {
