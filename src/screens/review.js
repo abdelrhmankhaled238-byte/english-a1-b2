@@ -37,16 +37,22 @@ function loadLesson(videoId) {
     .catch(() => null);
 }
 
+/* The review asks the transfer item: same skill, new situation, typed production. A recognition or
+   prediction item would let a tap stand in for recall, and `retention` must mean retrieval, so it is
+   never used here. Falls back to any typed production checkpoint for the same objective. */
 function itemFor(lesson, objectiveId) {
   if (!lesson) return null;
+  let fallback = null;
   for (const scene of lesson.scenes || []) {
     for (const beat of scene.beats || []) {
       if (beat.type !== 'checkpoint') continue;
       if (!(beat.masteryTargets || []).includes(objectiveId)) continue;
-      return { beat, scene };
+      if (Array.isArray(beat.options) && beat.options.length) continue;
+      if (beat.transfer) return { beat, scene };
+      if (!fallback && beat.evidence === 'production') fallback = { beat, scene };
     }
   }
-  return null;
+  return fallback;
 }
 
 export function reviewScreen(ctx) {
