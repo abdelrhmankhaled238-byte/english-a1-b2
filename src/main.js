@@ -247,7 +247,7 @@ boot();
    2. skipWaiting + clients.claim in the worker, with one reload when the new worker takes over;
    3. a visible «تحديث» button whenever the running build differs from the deployed sw.js, so a shell
       the automatic path cannot reach is still one tap from fixed, with no settings navigation. */
-const BUILD = '20261214j';
+const BUILD = '20261214k';
 const MIDWORK = ['#/video', '#/session', '#/unit', '#/review', '#/chant', '#/weektest'];
 
 function updateButton() {
@@ -306,12 +306,15 @@ if ('serviceWorker' in navigator) {
     checkBuild();
   });
   /* A new worker taking over means new code is live. Reload once so it is used, but never in the
-     middle of a lesson or a session: there the button is offered instead of pulling the screen. */
+     middle of a lesson or a session: there the build is re-checked and the button offered instead of
+     pulling the screen out from under him. A page that had no controller when it loaded (first
+     install, or right after a manual update) has nothing to refresh, so it is left alone. */
+  const hadController = !!navigator.serviceWorker.controller;
   let reloaded = false;
   navigator.serviceWorker.addEventListener('controllerchange', () => {
-    if (reloaded) return;
+    if (reloaded || !hadController) return;
     reloaded = true;
-    if (MIDWORK.some((h) => location.hash.startsWith(h))) { updateButton(); return; }
+    if (MIDWORK.some((h) => location.hash.startsWith(h))) { checkBuild(); return; }
     location.reload();
   });
 }
