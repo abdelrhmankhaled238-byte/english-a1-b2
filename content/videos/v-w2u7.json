@@ -1,0 +1,366 @@
+{
+  "videoId": "v-w2u7",
+  "unitId": "w2u7",
+  "level": "A1",
+  "title": "مراجعة الأسبوع: يوم كامل",
+  "format": "conversation",
+  "formatLabel": "محادثة مراجعة",
+  "captions": "both",
+  "contentVersion": 1,
+  "estimatedSeconds": 90,
+  "objectives": [
+    "obj.w2.g1",
+    "obj.w2.g2",
+    "obj.w2.words7"
+  ],
+  "canDo": "تحكي يومك وتسأل غيرك عن يومه، وتنفي اللي مش بتحمله في يومك",
+  "reviewStatus": "needs-human-review",
+  "cast": [
+    {
+      "id": "hana",
+      "name": "Hana",
+      "side": "left",
+      "voice": "f"
+    },
+    {
+      "id": "omar",
+      "name": "Omar",
+      "side": "right",
+      "voice": "m"
+    }
+  ],
+  "scenes": [
+    {
+      "sceneId": "s1",
+      "stage": 1,
+      "background": "home",
+      "alt": "مطبخ الصبح وفيه فطار وتقويم",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "آخر يوم في الأسبوع: هانا وعمر بيراجعوا يومهم كله من الصبح للعشا.",
+          "seconds": 4
+        },
+        {
+          "type": "text",
+          "ar": "بعد الدرس ده هتسأل وتنفي وتجاوب في نفس المحادثة: Do you…? / I do not…",
+          "seconds": 5
+        }
+      ]
+    },
+    {
+      "sceneId": "s2",
+      "stage": 3,
+      "background": "home",
+      "alt": "فطار على الطربيزة والساعة سبعة",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "What time do you have breakfast?",
+          "ar": "بتفطر الساعة كام؟",
+          "blind": true,
+          "mood": "think",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "0000003697001566696456559610586010776200010000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "I have breakfast at seven.",
+          "ar": "بفطر الساعة سبعة.",
+          "mood": "smile",
+          "gesture": "point",
+          "listenGesture": "smile",
+          "env": "6864872169711043104410007832211",
+          "envVoice": "m"
+        }
+      ]
+    },
+    {
+      "sceneId": "s3",
+      "stage": 4,
+      "background": "home",
+      "alt": "سفرة عشا وعليها أطباق",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w2u7.c1",
+          "kicker": "وقفة",
+          "prompt": "اسأل صاحبك بيفطر الساعة كام.",
+          "correctAnswers": [
+            "What time do you have breakfast"
+          ],
+          "acceptedVariants": [
+            "what time do you have breakfast",
+            "What time do you have breakfast?",
+            "What time do you have breakfast"
+          ],
+          "hints": [
+            "السؤال: What time + do you + الفعل."
+          ],
+          "errorCategories": [
+            "question-form",
+            "word-order"
+          ],
+          "feedback": {
+            "correct": "صح: What time do you have breakfast? — سؤال عن الوقت.",
+            "wrongCategory": {
+              "question-form": "السؤال محتاج do: What time do you have…",
+              "word-order": "الترتيب: What time + do + you + have."
+            },
+            "rule": "What time + do you + الفعل؟"
+          },
+          "masteryTargets": [
+            "obj.w2.g2"
+          ],
+          "evidence": "production"
+        }
+      ]
+    },
+    {
+      "sceneId": "s4",
+      "stage": 5,
+      "background": "home",
+      "alt": "عيلة قاعدة على سفرة واحدة",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "Does your family eat together?",
+          "ar": "عيلتك بتاكل مع بعض؟",
+          "mood": "think",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "00000068632772048866689535640156289718751000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "branch",
+          "branchId": "v-w2u7.b1",
+          "kicker": "اختار",
+          "prompt": "هي سألت: Does your family eat together? عيلتك بتاكل مع بعض فعلًا. ترد إيه؟",
+          "options": [
+            {
+              "label": "My family has dinner together.",
+              "goto": "s4a",
+              "why": "إجابة عن السؤال بنفس الفاعل: family + has."
+            },
+            {
+              "label": "I do not work on Saturday.",
+              "goto": "s4b",
+              "why": "ده كلام عن الشغل، مش إجابة عن العيلة."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "s4a",
+      "stage": 5,
+      "background": "home",
+      "alt": "هانا بتوافق على الكلام",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "رد مناسب: نفس فاعل السؤال، و has مع family.",
+          "seconds": 3
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "My family has dinner together.",
+          "ar": "عيلتي بتتعشى مع بعض.",
+          "mood": "happy",
+          "gesture": "nod",
+          "listenGesture": "smile",
+          "env": "79831498775555446310574641132168623321",
+          "envVoice": "m"
+        }
+      ]
+    },
+    {
+      "sceneId": "s4b",
+      "stage": 5,
+      "background": "home",
+      "alt": "هانا بتبصله ومش فاهمة",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "الرد بعيد: هي سألت عن العيلة، وإنت رديت عن الشغل.",
+          "seconds": 4
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "My family has dinner together.",
+          "ar": "عيلتي بتتعشى مع بعض.",
+          "mood": "think",
+          "gesture": "nod",
+          "listenGesture": "think",
+          "env": "79831498775555446310574641132168623321",
+          "envVoice": "m"
+        }
+      ]
+    },
+    {
+      "sceneId": "s5",
+      "stage": 6,
+      "background": "home",
+      "alt": "تقويم عليه يوم السبت معلّم",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "Do you work on Saturday?",
+          "ar": "بتشتغل يوم السبت؟",
+          "mood": "think",
+          "gesture": "point",
+          "listenGesture": "think",
+          "env": "000000156664674028997038966367520000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w2u7.c2",
+          "kicker": "وقفة",
+          "prompt": "قول إنك مش بتشتغل يوم السبت.",
+          "correctAnswers": [
+            "I do not work on Saturday"
+          ],
+          "acceptedVariants": [
+            "i do not work on saturday",
+            "I don't work on Saturday",
+            "I do not work on Saturday."
+          ],
+          "hints": [
+            "النفي: do not + الفعل الأصلي، واليوم بياخد on."
+          ],
+          "errorCategories": [
+            "tense",
+            "preposition"
+          ],
+          "feedback": {
+            "correct": "صح: I do not work on Saturday.",
+            "wrongCategory": {
+              "tense": "بعد do not الفعل بيرجع أصلي: work.",
+              "preposition": "on Saturday، مش in."
+            },
+            "rule": "do not + الفعل، و on + يوم الأسبوع."
+          },
+          "masteryTargets": [
+            "obj.w2.g2"
+          ],
+          "evidence": "production"
+        }
+      ]
+    },
+    {
+      "sceneId": "s6",
+      "stage": 7,
+      "background": "home",
+      "alt": "غدا في شنطة المدرسة وساعة الحيطة",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w2u7.c3",
+          "kicker": "توقّع",
+          "prompt": "إيه الجملة اللي بتسأل عن العيلة؟",
+          "options": [
+            "Does your family eat together?",
+            "My family has dinner together.",
+            "I do not work on Saturday."
+          ],
+          "correctAnswers": [
+            "Does your family eat together?"
+          ],
+          "hints": [
+            "دور على السؤال اللي فيه Does."
+          ],
+          "errorCategories": [
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: Does your family eat together? — دي السؤال عن العيلة.",
+            "wrongCategory": {
+              "meaning": "التانيتين خبر ونفي، مش سؤال."
+            },
+            "rule": "Does + الفاعل المفرد + الفعل؟"
+          },
+          "masteryTargets": [
+            "obj.w2.g2"
+          ],
+          "evidence": "recognition"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w2u7.c4",
+          "kicker": "موقف جديد",
+          "prompt": "صاحبك بيسأل عن أختك: Does she eat at school? جاوب بالإثبات بجملة واحدة.",
+          "correctAnswers": [
+            "She has lunch at school"
+          ],
+          "acceptedVariants": [
+            "she has lunch at school",
+            "She has lunch at school.",
+            "She eats lunch at school"
+          ],
+          "hints": [
+            "she + has، والأكل في المدرسة = at school."
+          ],
+          "errorCategories": [
+            "agreement",
+            "preposition"
+          ],
+          "feedback": {
+            "correct": "صح: She has lunch at school. — نفس مهارة الأسبوع في موقف جديد.",
+            "wrongCategory": {
+              "agreement": "she بياخد has مش have.",
+              "preposition": "at school، مش in school للفعل اليومي."
+            },
+            "rule": "he / she + has + الوجبة + at school."
+          },
+          "masteryTargets": [
+            "obj.w2.g1"
+          ],
+          "evidence": "production",
+          "transfer": true
+        }
+      ]
+    }
+  ]
+}
