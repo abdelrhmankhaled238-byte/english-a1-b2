@@ -52,4 +52,13 @@ for (const f of fs.readdirSync(dir).filter((x) => x.endsWith('.json'))) {
   console.log(`${v.videoId}: ${lines} lines with envelopes, ${fs.statSync(p).size} bytes`);
   lines = 0;
 }
+/* The player asks for the lesson with ?v=<contentVersion> so a deploy is never half-visible: the
+   index is fetched network-first, and a lesson URL changes whenever the lesson does. */
+const index = {};
+for (const f of fs.readdirSync(dir).filter((x) => x.endsWith('.json'))) {
+  const v = JSON.parse(fs.readFileSync(`${dir}/${f}`, 'utf8'));
+  index[v.videoId] = v.contentVersion || 1;
+}
+fs.writeFileSync(`${dir}/index.json`, JSON.stringify(index, null, 2) + '\n');
+console.log('version index:', JSON.stringify(index));
 console.log('envelope digits written:', total);

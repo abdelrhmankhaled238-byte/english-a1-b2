@@ -258,7 +258,16 @@ export function videoScreen(ctx, params) {
       ]));
       return;
     }
-    const url = new URL(`content/videos/${videoId}.json`, document.baseURI).href;
+    /* Version-stamped lesson URL: the index is fetched network-first, so a content deploy is visible
+       on the next open instead of one load later. If the index cannot be reached, the plain URL is
+       used and the cached lesson still plays offline. */
+    const base = new URL('content/videos/', document.baseURI).href;
+    const stamp = fetch(base + 'index.json', { cache: 'no-store' })
+      .then((r) => (r.ok ? r.json() : null))
+      .then((idx) => (idx && idx[videoId] ? idx[videoId] : null))
+      .catch(() => null);
+    stamp.then((v) => {
+    const url = base + videoId + '.json' + (v ? `?v=${v}` : '');
     fetch(url)
       .then((r) => (r.ok ? r.json() : Promise.reject(new Error(String(r.status)))))
       .then((lesson) => { clear(host); build(host, ctx, lesson, videoId); })
@@ -271,6 +280,7 @@ export function videoScreen(ctx, params) {
           el('button', { class: 'btn', onclick: () => ctx.render(), text: 'جرّب تاني' })
         ]));
       });
+    });
   });
 
   return host;
