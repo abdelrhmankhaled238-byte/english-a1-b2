@@ -1,0 +1,364 @@
+{
+  "videoId": "v-w1u7",
+  "unitId": "w1u7",
+  "level": "A1",
+  "title": "حاسس بإيه؟",
+  "format": "conversation",
+  "formatLabel": "محادثة في البيت",
+  "captions": "both",
+  "contentVersion": 1,
+  "estimatedSeconds": 120,
+  "objectives": [
+    "obj.a1.feelings",
+    "obj.a1.weather",
+    "obj.a1.askhow"
+  ],
+  "canDo": "تقول إنت حاسس بإيه وتوصف حاجة سخنة ولا باردة، وتسأل حد عن حاله",
+  "reviewStatus": "needs-human-review",
+  "cast": [
+    {
+      "id": "hana",
+      "name": "Hana",
+      "side": "left",
+      "voice": "f"
+    },
+    {
+      "id": "omar",
+      "name": "Omar",
+      "side": "right",
+      "voice": "m"
+    }
+  ],
+  "scenes": [
+    {
+      "sceneId": "s1",
+      "stage": 1,
+      "background": "home",
+      "alt": "شباك بيبان منه مطر، هانا وعمر قاعدين",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "الدنيا مطر برة، وهانا وعمر قاعدين في البيت.",
+          "seconds": 4
+        },
+        {
+          "type": "text",
+          "ar": "بعد الدرس ده هتقول حاسس بإيه، وتوصف حاجة سخنة ولا باردة: I am happy / The tea is hot.",
+          "seconds": 5
+        }
+      ]
+    },
+    {
+      "sceneId": "s2",
+      "stage": 3,
+      "background": "home",
+      "alt": "هانا بتبتسم وعمر بيبص للشباك",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "I am happy today.",
+          "ar": "أنا مبسوطة النهارده.",
+          "blind": true,
+          "mood": "happy",
+          "gesture": "open",
+          "listenGesture": "smile",
+          "env": "00000001799766345870593175799875420000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "The weather is bad today.",
+          "ar": "الجو وحش النهارده.",
+          "mood": "think",
+          "gesture": "point",
+          "listenGesture": "think",
+          "env": "00584997399463109989720164675321",
+          "envVoice": "m"
+        }
+      ]
+    },
+    {
+      "sceneId": "s3",
+      "stage": 4,
+      "background": "home",
+      "alt": "هانا رافعة كوباية شاي وقدامها بخار",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w1u7.c1",
+          "kicker": "وقفة",
+          "prompt": "قول إنك مبسوط النهارده.",
+          "correctAnswers": [
+            "I am happy today"
+          ],
+          "acceptedVariants": [
+            "i am happy today",
+            "I am happy today.",
+            "I'm happy today"
+          ],
+          "hints": [
+            "أنا = I، وبعدها am + الصفة."
+          ],
+          "errorCategories": [
+            "be",
+            "word-order"
+          ],
+          "feedback": {
+            "correct": "صح: I am happy today. — I معاها am دايمًا.",
+            "wrongCategory": {
+              "be": "مع I بنقول am: I am happy.",
+              "word-order": "الترتيب: I + am + الصفة + today."
+            },
+            "rule": "I am + إحساس."
+          },
+          "masteryTargets": [
+            "obj.a1.feelings"
+          ],
+          "evidence": "production"
+        }
+      ]
+    },
+    {
+      "sceneId": "s4",
+      "stage": 5,
+      "background": "home",
+      "alt": "كوباية شاي على الطربيزة وبخار طالع منها",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "The tea is too hot.",
+          "ar": "الشاي سخن أوي.",
+          "mood": "think",
+          "gesture": "point",
+          "listenGesture": "think",
+          "env": "00000000347601299975100167661139975310100000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "branch",
+          "branchId": "v-w1u7.b1",
+          "kicker": "اختار",
+          "prompt": "الشاي سخن أوي ومش قادر تشربه. تقول إيه؟",
+          "options": [
+            {
+              "label": "The tea is too hot.",
+              "goto": "s4a",
+              "why": "وصف الحاجة نفسها بيوضّح المشكلة على طول."
+            },
+            {
+              "label": "The water is cold.",
+              "goto": "s4b",
+              "why": "ده كلام عن حاجة تانية، فهي مش هتفهم إن الشاي هو المشكلة."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "s4a",
+      "stage": 5,
+      "background": "home",
+      "alt": "عمر بيسيب الكوباية",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "رد مناسب: وصف الحاجة اللي قدامك هو اللي بيخلّي الكلام واضح.",
+          "seconds": 3
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "The tea is too hot.",
+          "ar": "الشاي سخن أوي.",
+          "mood": "think",
+          "gesture": "nod",
+          "listenGesture": "think",
+          "env": "01561137999951015894457520000",
+          "envVoice": "m"
+        }
+      ]
+    },
+    {
+      "sceneId": "s4b",
+      "stage": 5,
+      "background": "home",
+      "alt": "هانا بتبصله ومش فاهمة",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "الرد مش على الموقف: هي بتتكلم عن الشاي، وإنت جبت سيرة الميّة.",
+          "seconds": 4
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "The tea is too hot.",
+          "ar": "الشاي سخن أوي.",
+          "mood": "think",
+          "gesture": "nod",
+          "listenGesture": "think",
+          "env": "01561137999951015894457520000",
+          "envVoice": "m"
+        }
+      ]
+    },
+    {
+      "sceneId": "s5",
+      "stage": 6,
+      "background": "home",
+      "alt": "عمر مرتاح على الكنبة وعينه تعبانة",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "He is very tired now.",
+          "ar": "هو تعبان أوي دلوقتي.",
+          "mood": "tired",
+          "gesture": "rest",
+          "listenGesture": "think",
+          "env": "005999721119997311699972234544311",
+          "envVoice": "m"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w1u7.c2",
+          "kicker": "وقفة",
+          "prompt": "قول إنه تعبان أوي دلوقتي.",
+          "correctAnswers": [
+            "He is very tired now"
+          ],
+          "acceptedVariants": [
+            "he is very tired now",
+            "He is very tired now.",
+            "He's very tired now"
+          ],
+          "hints": [
+            "هو = he، والفعل اللي معاه is."
+          ],
+          "errorCategories": [
+            "be",
+            "agreement"
+          ],
+          "feedback": {
+            "correct": "صح: He is very tired now. — he معاها is.",
+            "wrongCategory": {
+              "be": "مع he بنقول is: he is tired.",
+              "agreement": "he is، مش he are."
+            },
+            "rule": "he / she / it + is + إحساس."
+          },
+          "masteryTargets": [
+            "obj.a1.feelings"
+          ],
+          "evidence": "production"
+        }
+      ]
+    },
+    {
+      "sceneId": "s6",
+      "stage": 7,
+      "background": "home",
+      "alt": "شباك عليه مطر وبرق خفيف",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w1u7.c3",
+          "kicker": "توقّع",
+          "prompt": "إيه الجملة اللي بتتكلم عن الجو؟",
+          "options": [
+            "The weather is bad today.",
+            "I am happy today.",
+            "The tea is too hot."
+          ],
+          "correctAnswers": [
+            "The weather is bad today."
+          ],
+          "hints": [
+            "دور على كلمة الجو."
+          ],
+          "errorCategories": [
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: The weather is bad today. — weather = الجو.",
+            "wrongCategory": {
+              "meaning": "التانية عن إحساسك، والتالتة عن الشاي. الجو = weather."
+            },
+            "rule": "weather = الجو، وبيتوصف بـ bad / good."
+          },
+          "masteryTargets": [
+            "obj.a1.weather"
+          ],
+          "evidence": "recognition"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w1u7.c4",
+          "kicker": "موقف جديد",
+          "prompt": "زميلك في الشغل سألك عامل إيه. قول إنك مبسوط النهارده.",
+          "correctAnswers": [
+            "I am happy today"
+          ],
+          "acceptedVariants": [
+            "i am happy today",
+            "I am happy today.",
+            "I'm happy today"
+          ],
+          "hints": [
+            "نفس الإحساس، بس السؤال جاي من زميل مش من حد في البيت."
+          ],
+          "errorCategories": [
+            "be"
+          ],
+          "feedback": {
+            "correct": "صح: I am happy today. — نفس المهارة في موقف جديد.",
+            "wrongCategory": {
+              "be": "مع I بنقول am، مهما كان المكان."
+            },
+            "rule": "I am + إحساس، في أي موقف."
+          },
+          "masteryTargets": [
+            "obj.a1.feelings"
+          ],
+          "evidence": "production",
+          "transfer": true
+        }
+      ]
+    }
+  ]
+}

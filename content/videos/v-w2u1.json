@@ -1,0 +1,372 @@
+{
+  "videoId": "v-w2u1",
+  "unitId": "w2u1",
+  "level": "A1",
+  "title": "الروتين اليومي: يومي من الصبح",
+  "format": "conversation",
+  "formatLabel": "محادثة في البيت",
+  "captions": "both",
+  "contentVersion": 1,
+  "estimatedSeconds": 145,
+  "objectives": [
+    "obj.w2.g1",
+    "obj.w2.words1"
+  ],
+  "canDo": "تحكي روتينك بالمضارع البسيط: تصحى، تفطر، تشتغل وتتعشى، وتقولها لغيرك",
+  "reviewStatus": "needs-human-review",
+  "cast": [
+    {
+      "id": "hana",
+      "name": "Hana",
+      "side": "left",
+      "voice": "f"
+    },
+    {
+      "id": "omar",
+      "name": "Omar",
+      "side": "right",
+      "voice": "m"
+    }
+  ],
+  "scenes": [
+    {
+      "sceneId": "s1",
+      "stage": 1,
+      "background": "home",
+      "alt": "مطبخ الصبح فيه طربيزة وعيش",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "عمر بيحكي لهانا عن يومه، من أول ما يصحى لحد العشا.",
+          "seconds": 4
+        },
+        {
+          "type": "text",
+          "ar": "بعد الدرس ده هتحكي روتينك بالمضارع البسيط: I wake up / I have breakfast.",
+          "seconds": 5
+        }
+      ]
+    },
+    {
+      "sceneId": "s2",
+      "stage": 3,
+      "background": "home",
+      "alt": "ساعة على الحيطة بتقول سبعة",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "I wake up at seven every day.",
+          "ar": "بصحى الساعة سبعة كل يوم.",
+          "blind": true,
+          "mood": "tired",
+          "gesture": "rest",
+          "listenGesture": "think",
+          "env": "0299799718931420004983547945751577541",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "We have breakfast at eight.",
+          "ar": "بنتفطر الساعة تمانية.",
+          "mood": "smile",
+          "gesture": "open",
+          "listenGesture": "smile",
+          "env": "00000000698478300793104740146224775301100000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s3",
+      "stage": 4,
+      "background": "home",
+      "alt": "هانا بتحكي وعمر بيسمع",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "She eats lunch at school.",
+          "ar": "هي بتتاكل في المدرسة.",
+          "mood": "smile",
+          "gesture": "point",
+          "listenGesture": "smile",
+          "env": "0000000012257993013568931240011146664210000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w2u1.c1",
+          "kicker": "وقفة",
+          "prompt": "قول إنها بتتاكل في المدرسة.",
+          "correctAnswers": [
+            "She eats lunch at school"
+          ],
+          "acceptedVariants": [
+            "she eats lunch at school",
+            "She eats lunch at school.",
+            "She has lunch at school"
+          ],
+          "hints": [
+            "she بياخد الفعل + s: eats."
+          ],
+          "errorCategories": [
+            "agreement",
+            "word-order"
+          ],
+          "feedback": {
+            "correct": "صح: She eats lunch at school. — she + الفعل بـ s.",
+            "wrongCategory": {
+              "agreement": "مع she الفعل بياخد s: she eats.",
+              "word-order": "الترتيب: She + eats + lunch + at school."
+            },
+            "rule": "he / she / it + الفعل + s في المضارع البسيط."
+          },
+          "masteryTargets": [
+            "obj.w2.g1"
+          ],
+          "evidence": "production"
+        }
+      ]
+    },
+    {
+      "sceneId": "s4",
+      "stage": 5,
+      "background": "home",
+      "alt": "سفرة عشا وعليها أطباق",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "My family has dinner together.",
+          "ar": "عيلتي بتتعشى مع بعض.",
+          "mood": "happy",
+          "gesture": "open",
+          "listenGesture": "smile",
+          "env": "018996216987555555751007765412247842421",
+          "envVoice": "m"
+        },
+        {
+          "type": "branch",
+          "branchId": "v-w2u1.b1",
+          "kicker": "اختار",
+          "prompt": "عايز تقول إن عيلتك بتتعشى مع بعض. تقول إيه؟",
+          "options": [
+            {
+              "label": "My family has dinner together.",
+              "goto": "s4a",
+              "why": "family مفرد، فبتاخد has، والجملة عن العيلة كلها."
+            },
+            {
+              "label": "I buy fresh bread every morning.",
+              "goto": "s4b",
+              "why": "الجملة عن العيش، مش عن العشا مع العيلة."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "s4a",
+      "stage": 5,
+      "background": "home",
+      "alt": "هانا بتوافق على الكلام",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "رد مناسب: family مفرد فبتاخد has، والكلام عن العيلة كلها.",
+          "seconds": 3
+        },
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "My family has dinner together.",
+          "ar": "عيلتي بتتعشى مع بعض.",
+          "mood": "smile",
+          "gesture": "nod",
+          "listenGesture": "smile",
+          "env": "000000004666400566434696346521147997301414991565420000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s4b",
+      "stage": 5,
+      "background": "home",
+      "alt": "هانا بتبصله بتركيز",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "الرد بعيد: هي سألت عن العشا مع العيلة، وإنت اتكلمت عن العيش.",
+          "seconds": 4
+        },
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "My family has dinner together.",
+          "ar": "عيلتي بتتعشى مع بعض.",
+          "mood": "think",
+          "gesture": "nod",
+          "listenGesture": "think",
+          "env": "000000004666400566434696346521147997301414991565420000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s5",
+      "stage": 6,
+      "background": "shop",
+      "alt": "فرن صغير فيه عيش طالع من الفرن",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "I buy fresh bread every morning.",
+          "ar": "بشتري عيش طازة كل صباح.",
+          "mood": "smile",
+          "gesture": "point",
+          "listenGesture": "smile",
+          "env": "016862089985211893210189732018937675567853211",
+          "envVoice": "m"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w2u1.c2",
+          "kicker": "وقفة",
+          "prompt": "قول إنك بتشتري عيش طازة كل صباح.",
+          "correctAnswers": [
+            "I buy fresh bread every morning"
+          ],
+          "acceptedVariants": [
+            "i buy fresh bread every morning",
+            "I buy fresh bread every morning.",
+            "I buy fresh bread every day"
+          ],
+          "hints": [
+            "الصفة قبل الاسم: fresh bread."
+          ],
+          "errorCategories": [
+            "word-order"
+          ],
+          "feedback": {
+            "correct": "صح: I buy fresh bread every morning.",
+            "wrongCategory": {
+              "word-order": "الصفة قبل الاسم: fresh bread، مش bread fresh."
+            },
+            "rule": "الصفة قبل الاسم، والفعل مع I زي ما هو."
+          },
+          "masteryTargets": [
+            "obj.w2.words1"
+          ],
+          "evidence": "production"
+        }
+      ]
+    },
+    {
+      "sceneId": "s6",
+      "stage": 7,
+      "background": "home",
+      "alt": "نور لمبة والكتب مفتوحة على الطربيزة",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w2u1.c3",
+          "kicker": "توقّع",
+          "prompt": "إيه الجملة اللي فيها has مش have؟",
+          "options": [
+            "My family has dinner together.",
+            "We have breakfast at eight.",
+            "I study English in the evening."
+          ],
+          "correctAnswers": [
+            "My family has dinner together."
+          ],
+          "hints": [
+            "دور على الفاعل المفرد."
+          ],
+          "errorCategories": [
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: My family has dinner together. — family مفرد فبتاخد has.",
+            "wrongCategory": {
+              "meaning": "التانية فيها We والتالتة فيها I، والاتنين بياخدوا have."
+            },
+            "rule": "he / she / it و family (مفرد) بياخدوا has."
+          },
+          "masteryTargets": [
+            "obj.w2.g1"
+          ],
+          "evidence": "recognition"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w2u1.c4",
+          "kicker": "موقف جديد",
+          "prompt": "صاحبك سألك بتعمل إيه في المسا. قول إنك بتدرس إنجليزي بالليل.",
+          "correctAnswers": [
+            "I study English in the evening"
+          ],
+          "acceptedVariants": [
+            "i study english in the evening",
+            "I study English in the evening.",
+            "I study English at night"
+          ],
+          "hints": [
+            "in the evening = بالليل بدري، at night = بالليل."
+          ],
+          "errorCategories": [
+            "preposition"
+          ],
+          "feedback": {
+            "correct": "صح: I study English in the evening. — نفس المهارة في سؤال جديد.",
+            "wrongCategory": {
+              "preposition": "in the evening، والـ the موجودة."
+            },
+            "rule": "in the evening = بالمسا، والفعل مع I زي ما هو."
+          },
+          "masteryTargets": [
+            "obj.w2.g1"
+          ],
+          "evidence": "production",
+          "transfer": true
+        }
+      ]
+    }
+  ]
+}
