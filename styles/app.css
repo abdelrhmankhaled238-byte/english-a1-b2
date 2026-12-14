@@ -333,3 +333,6 @@ bdi.num { white-space: nowrap; }
 .vid-frame.is-checkpoint { min-height: 380px; }
 .vid-cp.has-speak { gap: var(--s2); }
 .vid-cp.has-speak .vid-cp-feedback .pill { font-size: var(--fs-micro); }
+.vid-cp { overflow-x: hidden; }
+.speak-block, .speak-row, .speak-sheet, .speak-compare { min-width: 0; max-width: 100%; }
+.speak-block .btn, .speak-sheet .btn { white-space: normal; }

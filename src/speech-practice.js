@@ -151,6 +151,10 @@ export function mountSpeaking(host, opts) {
   const ask = () => {
     if (opts.introSeen) { start(); return; }
     row.classList.add('is-hidden');
+    /* The sheet says the same thing the block says, so the block's own copy steps aside while it
+       is open instead of stacking a second copy into a card that has to fit a phone screen. */
+    head.classList.add('is-hidden');
+    note.classList.add('is-hidden');
     const sheet = el('div', { class: 'speak-sheet' });
     sheet.appendChild(el('p', { class: 'speak-head', text: 'هنسجل صوتك هنا' }));
     sheet.appendChild(el('p', { class: 'speak-note', text: 'الميكروفون بيتفتح لما تدوس زرار التسجيل، والتسجيل بيفضل على جهازك. مش بنبعته لأي حاجة، وممكن تقفله في أي وقت.' }));
@@ -158,10 +162,17 @@ export function mountSpeaking(host, opts) {
     sheetRow.appendChild(el('button', { class: 'btn btn-primary btn-block', onclick: () => {
       if (opts.onIntroSeen) opts.onIntroSeen();
       sheet.remove();
+      head.classList.remove('is-hidden');
+      note.classList.remove('is-hidden');
       row.classList.remove('is-hidden');
       start();
     } }, ['تمام، سجّل']));
-    sheetRow.appendChild(el('button', { class: 'btn btn-ghost btn-block', onclick: () => { sheet.remove(); renderRow(); } }, ['مش دلوقتي']));
+    sheetRow.appendChild(el('button', { class: 'btn btn-ghost btn-block', onclick: () => {
+      sheet.remove();
+      head.classList.remove('is-hidden');
+      note.classList.remove('is-hidden');
+      renderRow();
+    } }, ['مش دلوقتي']));
     sheet.appendChild(sheetRow);
     wrap.appendChild(sheet);
   };
