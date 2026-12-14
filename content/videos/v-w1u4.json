@@ -65,25 +65,33 @@
           "type": "line",
           "speaker": "hana",
           "en": "What is your name?",
-          "ar": "اسمك إيه؟"
+          "ar": "اسمك إيه؟",
+          "env": "000000147856305899876443320000000",
+          "envVoice": "f"
         },
         {
           "type": "line",
           "speaker": "omar",
           "en": "Hello. My name is Omar.",
-          "ar": "أهلاً. اسمي عمر."
+          "ar": "أهلاً. اسمي عمر.",
+          "env": "38699997521002999577746628986568631",
+          "envVoice": "m"
         },
         {
           "type": "line",
           "speaker": "hana",
           "en": "Please sit down here.",
-          "ar": "اتفضل اقعد هنا."
+          "ar": "اتفضل اقعد هنا.",
+          "env": "000001699700393018989899466665531000000",
+          "envVoice": "f"
         },
         {
           "type": "line",
           "speaker": "omar",
           "en": "Thanks for your help.",
-          "ar": "شكرًا على مساعدتك."
+          "ar": "شكرًا على مساعدتك.",
+          "env": "79865115979647997200",
+          "envVoice": "m"
         }
       ]
     },
@@ -101,7 +109,9 @@
           "type": "line",
           "speaker": "omar",
           "en": "That man is a doctor.",
-          "ar": "الراجل ده دكتور."
+          "ar": "الراجل ده دكتور.",
+          "env": "01298722566776531032351588620024310",
+          "envVoice": "m"
         },
         {
           "type": "text",
@@ -112,7 +122,9 @@
           "type": "line",
           "speaker": "hana",
           "en": "My sister is a student.",
-          "ar": "أختي طالبة."
+          "ar": "أختي طالبة.",
+          "env": "00000049877104510276622410057634421100000000",
+          "envVoice": "f"
         },
         {
           "type": "text",
@@ -223,19 +235,25 @@
           "type": "line",
           "speaker": "omar",
           "en": "He is my best friend.",
-          "ar": "هو أعز صاحب ليا."
+          "ar": "هو أعز صاحب ليا.",
+          "env": "46898425774269961011058743210",
+          "envVoice": "m"
         },
         {
           "type": "line",
           "speaker": "hana",
           "en": "Welcome to our home.",
-          "ar": "أهلاً بيك في بيتنا."
+          "ar": "أهلاً بيك في بيتنا.",
+          "env": "0000002696116441266742577763210000000",
+          "envVoice": "f"
         },
         {
           "type": "line",
           "speaker": "omar",
           "en": "My mother is at home.",
-          "ar": "أمي في البيت."
+          "ar": "أمي في البيت.",
+          "env": "79965995599993299432598742211",
+          "envVoice": "m"
         }
       ]
     },

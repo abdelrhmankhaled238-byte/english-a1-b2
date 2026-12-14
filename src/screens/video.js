@@ -99,26 +99,88 @@ const BACKGROUNDS = {
 /* --- people: a head, a shirt and a mouth that moves only while that person is speaking ------ */
 
 const LOOKS = {
-  hana: { skin: '#e8bf9a', hair: '#3b2a20', shirt: '#0c6b60' },
-  omar: { skin: '#d9a878', hair: '#241a13', shirt: '#3a5f8a' },
-  nadia: { skin: '#e2b48f', hair: '#2a1d16', shirt: '#9c4a5a' },
-  mona: { skin: '#e6bd97', hair: '#3a2a1e', shirt: '#5b7a4a' }
+  hana: { skin: '#e8bf9a', shade: '#d5a67f', hair: '#3b2a20', shirt: '#0c6b60', style: 'long' },
+  omar: { skin: '#d9a878', shade: '#c4925f', hair: '#241a13', shirt: '#3a5f8a', style: 'short' },
+  nadia: { skin: '#e2b48f', shade: '#cd9c73', hair: '#2a1d16', shirt: '#9c4a5a', style: 'bun' },
+  mona: { skin: '#e6bd97', shade: '#d2a679', hair: '#3a2a1e', shirt: '#5b7a4a', style: 'long' }
 };
 
-function person(who, side, speaking) {
+function hairPath(style, hair) {
+  if (style === 'bun') {
+    return [svg('path', { d: 'M-34 122q2-40 34-40t34 40q-10-22-34-22t-34 22z', fill: hair }),
+      svg('circle', { cx: 0, cy: 84, r: 11, fill: hair })];
+  }
+  if (style === 'long') {
+    return [svg('path', { d: 'M-35 126q0-46 35-46t35 46q-6-24-35-24t-35 24z', fill: hair }),
+      svg('path', { d: 'M-35 120q-6 30 0 52 8-4 10-30z', fill: hair }),
+      svg('path', { d: 'M35 120q6 30 0 52-8-4-10-30z', fill: hair })];
+  }
+  return [svg('path', { d: 'M-33 120q3-38 33-38t33 38q-12-20-33-20t-33 20z', fill: hair })];
+}
+
+function mouthPath(open, smile) {
+  const w = 7 + open * 0.5;
+  const h = 1 + open * 1.15;
+  if (open <= 0) return `M${-w} 0q${w} ${smile ? 3.4 : 1.4} ${w * 2} 0`;
+  return `M${-w} 0q${w} ${h * 2} ${w * 2} 0q${-w} ${-h * 0.5} ${-w * 2} 0z`;
+}
+
+const ARMS = {
+  rest: ['M-38 200q-14 14-12 40', 'M38 200q14 14 12 40'],
+  open: ['M-38 198q-22 10-30 30', 'M38 198q22 10 30 30'],
+  raise: ['M-38 200q-14 14-12 40', 'M38 196q18-14 30-32'],
+  point: ['M-38 200q-14 14-12 40', 'M38 198q26-2 44-6'],
+  think: ['M-38 200q-14 14-12 40', 'M38 202q-4 22-22 24']
+};
+
+/* A person is a group of shapes that can be re-posed without rebuilding the DOM: the mouth path
+   is rewritten from the audio envelope, the brows from the mood, the eyes blink on a timer. */
+function person(who, side, opts = {}) {
   const look = LOOKS[who] || LOOKS.omar;
-  const x = side === 'left' ? 108 : 282;
-  const g = svg('g', { class: 'vid-person' + (speaking ? ' is-speaking' : ''), transform: `translate(${x} 0)` });
-  g.appendChild(svg('rect', { x: -34, y: 176, width: 68, height: 62, rx: 18, fill: look.shirt }));
-  g.appendChild(svg('path', { d: 'M-34 196q-16 8-14 30', stroke: look.shirt, 'stroke-width': 13, fill: 'none', 'stroke-linecap': 'round' }));
-  g.appendChild(svg('path', { d: 'M34 196q16 8 14 30', stroke: look.shirt, 'stroke-width': 13, fill: 'none', 'stroke-linecap': 'round' }));
-  g.appendChild(svg('rect', { x: -8, y: 162, width: 16, height: 18, fill: look.skin }));
-  g.appendChild(svg('circle', { cx: 0, cy: 128, r: 32, fill: look.skin }));
-  g.appendChild(svg('path', { d: 'M-32 122q4-38 32-38t32 38q-14-16-32-16t-32 16z', fill: look.hair }));
-  g.appendChild(svg('circle', { cx: -11, cy: 126, r: 2.6, fill: '#241a13' }));
-  g.appendChild(svg('circle', { cx: 11, cy: 126, r: 2.6, fill: '#241a13' }));
-  g.appendChild(svg('ellipse', { cx: 0, cy: 141, rx: 7, ry: 3.2, fill: '#7d3b3b', class: 'vid-mouth' }));
+  const x = side === 'left' ? 104 : 286;
+  const flip = side === 'left' ? 1 : -1;
+  const g = svg('g', { class: 'vid-person' + (opts.speaking ? ' is-speaking' : ''), 'data-who': who, transform: `translate(${x} 0)` });
+  const arms = ARMS[opts.gesture] || ARMS.rest;
+  arms.forEach((d) => g.appendChild(svg('path', { d, stroke: look.shirt, 'stroke-width': 13, fill: 'none', 'stroke-linecap': 'round' })));
+  g.appendChild(svg('path', { d: 'M-40 246q-3-46 14-58 12-9 26-9t26 9q17 12 14 58z', fill: look.shirt }));
+  g.appendChild(svg('rect', { x: -9, y: 156, width: 18, height: 24, rx: 6, fill: look.shade }));
+
+  const head = svg('g', { class: 'vid-head-g', transform: `translate(${(opts.headTurn || 0) * flip} 0)` });
+  head.appendChild(svg('circle', { cx: 0, cy: 124, r: 33, fill: look.skin }));
+  head.appendChild(svg('ellipse', { cx: -33, cy: 128, rx: 5, ry: 7, fill: look.shade }));
+  head.appendChild(svg('ellipse', { cx: 33, cy: 128, rx: 5, ry: 7, fill: look.shade }));
+  hairPath(look.style, look.hair).forEach((n) => head.appendChild(n));
+
+  const browUp = opts.mood === 'surprise' ? -4 : opts.mood === 'think' ? -2 : 0;
+  const browTilt = opts.mood === 'concern' ? 2 : 0;
+  head.appendChild(svg('path', { d: `M-19 ${113 + browUp + browTilt}q7-4 14-1`, stroke: look.hair, 'stroke-width': 2.6, fill: 'none', 'stroke-linecap': 'round' }));
+  head.appendChild(svg('path', { d: `M5 ${112 + browUp}q7-3 14 1`, stroke: look.hair, 'stroke-width': 2.6, fill: 'none', 'stroke-linecap': 'round' }));
+
+  const eye = (dx) => {
+    const eg = svg('g', { class: 'vid-eye', transform: `translate(${dx} 124)` });
+    eg.appendChild(svg('ellipse', { class: 'vid-eye-white', cx: 0, cy: 0, rx: 5.2, ry: 4.6, fill: '#ffffff' }));
+    eg.appendChild(svg('circle', { cx: 0.9 * flip, cy: 0.4, r: 2.4, fill: '#2b211a' }));
+    eg.appendChild(svg('path', { d: 'M-5.4 -3.4q5.4-2.6 10.8 0', stroke: '#2b211a', 'stroke-width': 1.5, fill: 'none' }));
+    return eg;
+  };
+  head.appendChild(eye(-11)); head.appendChild(eye(11));
+  head.appendChild(svg('path', { d: 'M0 128q2 6-2 7', stroke: look.shade, 'stroke-width': 2, fill: 'none', 'stroke-linecap': 'round' }));
+
+  const mouth = svg('path', { class: 'vid-mouth', d: mouthPath(0, opts.mood === 'smile'), fill: '#8c3f3f' });
+  mouth.setAttribute('transform', 'translate(0 143)');
+  head.appendChild(mouth);
+  g.appendChild(head);
+  g.__mouth = mouth;
+  g.__mood = opts.mood || 'neutral';
   return g;
+}
+
+/* Blink and idle sway are CSS; the mood changes the brows; only the mouth is per-frame. */
+function setMouth(node, level) {
+  if (!node || !node.__mouth) return;
+  if (node.__level === level) return;
+  node.__level = level;
+  node.__mouth.setAttribute('d', mouthPath(level, node.__mood === 'smile'));
 }
 
 /* --- audio: the shipped clip when the line has one, the device voice otherwise -------------- */
@@ -217,6 +279,8 @@ function build(host, ctx, lesson, videoId) {
   let playing = false;
   let token = 0;
   let timer = null;
+  let mouthRaf = null;
+  let blinkTimer = null;
   const answered = {};
 
   const stage = el('div', { class: 'vid-stage' });
@@ -295,19 +359,56 @@ function build(host, ctx, lesson, videoId) {
 
   function drawScene(item) {
     const scene = item.scene;
+    const beat = item.beat;
     stage.innerHTML = '';
     const root = svg('svg', { viewBox: '0 0 390 260', class: 'vid-svg', role: 'img', 'aria-label': scene.alt || 'مشهد' });
+    const cam = svg('g', { class: 'vid-cam' });
     const bg = svg('g', {});
     (BACKGROUNDS[scene.background] || BACKGROUNDS.classroom)(bg);
-    root.appendChild(bg);
+    cam.appendChild(bg);
+    const speaking = beat.type === 'line' ? beat.speaker : null;
     (scene.cast || []).forEach((id, i) => {
       const c = byId[id] || { id };
-      root.appendChild(person(id, c.side || (i === 0 ? 'left' : 'right'), false));
+      const side = c.side || (i === 0 ? 'left' : 'right');
+      const mood = beat.moods && beat.moods[id] ? beat.moods[id] : (id === speaking ? (beat.mood || 'neutral') : 'neutral');
+      const gesture = id === speaking ? (beat.gesture || 'raise') : (beat.listenGesture || 'rest');
+      cam.appendChild(person(id, side, { speaking: id === speaking, mood, gesture, headTurn: id === speaking ? 0 : 3 }));
     });
+    root.appendChild(cam);
     if (scene.note) {
-      root.appendChild(svg('text', { x: 195, y: 248, 'text-anchor': 'middle', 'font-size': 12, fill: '#6a6259', text: scene.note }));
+      root.appendChild(svg('text', { x: 195, y: 250, 'text-anchor': 'middle', 'font-size': 11, fill: '#6a6259', text: scene.note }));
     }
     stage.appendChild(root);
+    applyCamera(item);
+  }
+
+  function applyCamera(item) {
+    const cam = stage.querySelector('.vid-cam');
+    if (!cam) return;
+    const beat = item.beat;
+    const who = beat.type === 'line' ? (byId[beat.speaker] || {}) : null;
+    const x = who ? (who.side === 'left' ? 104 : 286) : 195;
+    const zoom = who ? 1.12 : 1.02;
+    cam.style.transformOrigin = `${x}px 152px`;
+    cam.style.transform = `scale(${zoom}) translate(${(195 - x) * 0.32}px, ${who ? 2 : 0}px)`;
+  }
+
+  /* The mouth follows the recording: the build step stored one digit per 40 ms of audio, and
+     audio.currentTime picks the digit. Approximate on purpose, never claimed as lip-sync. */
+  function startMouth(beat, my) {
+    const node = stage.querySelector(`.vid-person[data-who="${beat.speaker}"]`);
+    if (!node) return;
+    const env = beat.env || '';
+    const started = performance.now();
+    const step = () => {
+      if (my !== token) { setMouth(node, 0); return; }
+      const t = currentAudio ? currentAudio.currentTime : (performance.now() - started) / 1000;
+      const level = env ? Number(env[Math.min(env.length - 1, Math.floor(t / 0.04))]) || 0
+        : Math.round(4 + 4 * Math.sin(t * 17));
+      setMouth(node, level);
+      mouthRaf = requestAnimationFrame(step);
+    };
+    mouthRaf = requestAnimationFrame(step);
   }
 
   function highlightSpeaker(id) {
@@ -328,6 +429,8 @@ function build(host, ctx, lesson, videoId) {
     token = runToken;
     clearTimeout(timer);
     timer = null;
+    if (mouthRaf) { cancelAnimationFrame(mouthRaf); mouthRaf = null; }
+    stage.querySelectorAll('.vid-person').forEach((n) => setMouth(n, 0));
     if (currentAudio) { try { currentAudio.pause(); currentAudio.currentTime = 0; } catch {} currentAudio = null; }
     try { window.speechSynthesis?.cancel(); } catch {}
     highlightSpeaker(null);
@@ -360,6 +463,7 @@ function build(host, ctx, lesson, videoId) {
       if (pref.captions === 'off') prefs.heardFirst = true;
       highlightSpeaker(item.beat.speaker);
       const voice = c.voice || (c.side === 'right' ? 'm' : 'f');
+      startMouth(item.beat, my);
       speak(item.beat.en, voice, pref.speed, my).then((kind) => {
         if (my !== token) return;
         if (kind === 'device') { voiceTag.textContent = 'صوت الجهاز'; voiceTag.classList.remove('is-hidden'); }
@@ -541,6 +645,15 @@ function build(host, ctx, lesson, videoId) {
     ]));
   }
 
+  blinkTimer = setInterval(() => {
+    const people = stage.querySelectorAll('.vid-person');
+    if (!people.length) return;
+    const node = people[Math.floor(Math.random() * people.length)];
+    node.classList.add('is-blinking');
+    setTimeout(() => node.classList.remove('is-blinking'), 140);
+  }, 2600);
+  window.addEventListener('hashchange', () => { clearInterval(blinkTimer); stop(); }, { once: true });
+
   const resumeAt = Number(prefs.lastBeat) || 0;
   if (resumeAt > 0 && resumeAt < beats.length - 1) {
     show(resumeAt);
@@ -550,5 +663,4 @@ function build(host, ctx, lesson, videoId) {
   }
   setPlayIcon();
 
-  window.addEventListener('hashchange', () => stop(), { once: true });
 }

@@ -66,37 +66,49 @@
           "type": "line",
           "speaker": "omar",
           "en": "My employer offered me a promotion.",
-          "ar": "صاحب الشغل عرض عليّ ترقية."
+          "ar": "صاحب الشغل عرض عليّ ترقية.",
+          "env": "00489864311898889999961242244677102755565321221",
+          "envVoice": "m"
         },
         {
           "type": "line",
           "speaker": "nadia",
           "en": "My workload has doubled this month.",
-          "ar": "شغلي اتضاعف الشهر ده."
+          "ar": "شغلي اتضاعف الشهر ده.",
+          "env": "0000000058876477501266522356310169747521430034442100000000000",
+          "envVoice": "f"
         },
         {
           "type": "line",
           "speaker": "omar",
           "en": "The main disadvantage is the long hours.",
-          "ar": "أكبر عيب هو ساعات العمل الطويلة."
+          "ar": "أكبر عيب هو ساعات العمل الطويلة.",
+          "env": "001556677766639327414777541564211231004535899975336777654311000",
+          "envVoice": "m"
         },
         {
           "type": "line",
           "speaker": "nadia",
           "en": "On the other hand, the salary is low.",
-          "ar": "من ناحية تانية، المرتب قليل."
+          "ar": "من ناحية تانية، المرتب قليل.",
+          "env": "0000000089887787684466554431000327500477576676541124655421000000",
+          "envVoice": "f"
         },
         {
           "type": "line",
           "speaker": "omar",
           "en": "In my opinion, this is the best option.",
-          "ar": "في رأيي، ده أحسن اختيار."
+          "ar": "في رأيي، ده أحسن اختيار.",
+          "env": "0144579987741145433332210001685124310621997210899821122211",
+          "envVoice": "m"
         },
         {
           "type": "line",
           "speaker": "nadia",
           "en": "As far as I am concerned, it is too risky.",
-          "ar": "بالنسبة ليّا، ده خطر زيادة."
+          "ar": "بالنسبة ليّا، ده خطر زيادة.",
+          "env": "00000000799301068878717889951563004666554200000005748300119985477510101554210000000",
+          "envVoice": "f"
         }
       ]
     },
@@ -119,7 +131,9 @@
           "type": "line",
           "speaker": "omar",
           "en": "I regret not studying harder.",
-          "ar": "أنا نادم إني ماذاكرتش أكتر."
+          "ar": "أنا نادم إني ماذاكرتش أكتر.",
+          "env": "0199675179933479710089775554437983531",
+          "envVoice": "m"
         },
         {
           "type": "text",
@@ -130,7 +144,9 @@
           "type": "line",
           "speaker": "nadia",
           "en": "If only I had more time.",
-          "ar": "يا ريت كان عندي وقت أكتر."
+          "ar": "يا ريت كان عندي وقت أكتر.",
+          "env": "000000005840089899988424994445541135765433210000000",
+          "envVoice": "f"
         },
         {
           "type": "slow",
@@ -230,19 +246,25 @@
           "type": "line",
           "speaker": "nadia",
           "en": "She resigned to start her own business.",
-          "ar": "استقالت عشان تبدأ مشروعها."
+          "ar": "استقالت عشان تبدأ مشروعها.",
+          "env": "00000000111665751476799244016851355456896685234331000000000000",
+          "envVoice": "f"
         },
         {
           "type": "line",
           "speaker": "omar",
           "en": "Starting a business is a risk.",
-          "ar": "إنك تبدأ مشروع ده خطر."
+          "ar": "إنك تبدأ مشروع ده خطر.",
+          "env": "001110399855323362059811355300023166741178710000000",
+          "envVoice": "m"
         },
         {
           "type": "line",
           "speaker": "nadia",
           "en": "The job has many benefits.",
-          "ar": "الشغل فيه مزايا كتير."
+          "ar": "الشغل فيه مزايا كتير.",
+          "env": "00000000336621588974246421345897336673035410000000000000",
+          "envVoice": "f"
         },
         {
           "type": "checkpoint",

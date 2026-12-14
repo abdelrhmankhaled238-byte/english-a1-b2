@@ -65,37 +65,49 @@
           "type": "line",
           "speaker": "omar",
           "en": "There is a delay of one hour.",
-          "ar": "في تأخير ساعة."
+          "ar": "في تأخير ساعة.",
+          "env": "0128998376148537886678215985576553421",
+          "envVoice": "m"
         },
         {
           "type": "line",
           "speaker": "mona",
           "en": "You should check your flight before you leave.",
-          "ar": "لازم تتأكد من رحلتك قبل ما تخرج."
+          "ar": "لازم تتأكد من رحلتك قبل ما تخرج.",
+          "env": "000000004894247312584015620039961036200555443457753310000000000",
+          "envVoice": "f"
         },
         {
           "type": "line",
           "speaker": "omar",
           "en": "It might rain this evening.",
-          "ar": "يمكن تمطر النهاردة بالليل."
+          "ar": "يمكن تمطر النهاردة بالليل.",
+          "env": "00424998329975449511456422321",
+          "envVoice": "m"
         },
         {
           "type": "line",
           "speaker": "mona",
           "en": "If it rains, we will stay at home.",
-          "ar": "لو مطرت، هنقعد في البيت."
+          "ar": "لو مطرت، هنقعد في البيت.",
+          "env": "000000007803853689965553000002676720038885215998654310000000",
+          "envVoice": "f"
         },
         {
           "type": "line",
           "speaker": "mona",
           "en": "Hurry up or you will miss the train.",
-          "ar": "استعجل وإلا هتفوتك القطر."
+          "ar": "استعجل وإلا هتفوتك القطر.",
+          "env": "000000008998864996015876554767760037021776554410000000",
+          "envVoice": "f"
         },
         {
           "type": "line",
           "speaker": "mona",
           "en": "Call me as soon as you arrive.",
-          "ar": "كلّمني أول ما توصل."
+          "ar": "كلّمني أول ما توصل.",
+          "env": "00000011799569755100599997247798567766555420000000000",
+          "envVoice": "f"
         }
       ]
     },
@@ -118,7 +130,9 @@
           "type": "line",
           "speaker": "omar",
           "en": "I must finish the report today.",
-          "ar": "لازم أخلّص التقرير النهاردة."
+          "ar": "لازم أخلّص التقرير النهاردة.",
+          "env": "02897587211089565210458921199501517876421",
+          "envVoice": "m"
         },
         {
           "type": "text",
@@ -129,7 +143,9 @@
           "type": "line",
           "speaker": "mona",
           "en": "If it rains, we will stay at home.",
-          "ar": "لو مطرت، هنقعد في البيت."
+          "ar": "لو مطرت، هنقعد في البيت.",
+          "env": "000000007803853689965553000002676720038885215998654310000000",
+          "envVoice": "f"
         },
         {
           "type": "slow",
@@ -230,19 +246,25 @@
           "type": "line",
           "speaker": "omar",
           "en": "We have a problem with the car.",
-          "ar": "عندنا مشكلة في العربية."
+          "ar": "عندنا مشكلة في العربية.",
+          "env": "019986977811798149547605501599987421",
+          "envVoice": "m"
         },
         {
           "type": "line",
           "speaker": "mona",
           "en": "It is dangerous to drive fast.",
-          "ar": "خطر إنك تسوق بسرعة."
+          "ar": "خطر إنك تسوق بسرعة.",
+          "env": "0000000178574103579642667301331355667410067644331000100000000",
+          "envVoice": "f"
         },
         {
           "type": "line",
           "speaker": "omar",
           "en": "We need to find a solution.",
-          "ar": "محتاجين نلاقي حل."
+          "ar": "محتاجين نلاقي حل.",
+          "env": "017875685362059875353105658952132210",
+          "envVoice": "m"
         },
         {
           "type": "checkpoint",

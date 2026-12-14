@@ -65,37 +65,49 @@
           "type": "line",
           "speaker": "omar",
           "en": "How much does this shirt cost?",
-          "ar": "القميص ده بكام؟"
+          "ar": "القميص ده بكام؟",
+          "env": "00797594220861099313269931003884210000",
+          "envVoice": "m"
         },
         {
           "type": "line",
           "speaker": "nadia",
           "en": "This shirt is cheap.",
-          "ar": "القميص ده رخيص."
+          "ar": "القميص ده رخيص.",
+          "env": "000000004489423288377300123998740011000000",
+          "envVoice": "f"
         },
         {
           "type": "line",
           "speaker": "omar",
           "en": "Can I try this jacket?",
-          "ar": "أقدر أجرّب الجاكيت ده؟"
+          "ar": "أقدر أجرّب الجاكيت ده؟",
+          "env": "003698322996263101599841541",
+          "envVoice": "m"
         },
         {
           "type": "line",
           "speaker": "nadia",
           "en": "What size do you wear?",
-          "ar": "بتلبس مقاس كام؟"
+          "ar": "بتلبس مقاس كام؟",
+          "env": "00000002589500047775201666567865310000000",
+          "envVoice": "f"
         },
         {
           "type": "line",
           "speaker": "nadia",
           "en": "There is a ten percent discount.",
-          "ar": "في خصم عشرة في المية."
+          "ar": "في خصم عشرة في المية.",
+          "env": "000000014699863371136673164005554101661004554321000000000",
+          "envVoice": "f"
         },
         {
           "type": "line",
           "speaker": "omar",
           "en": "I paid by card.",
-          "ar": "دفعت بالكارت."
+          "ar": "دفعت بالكارت.",
+          "env": "0179720118763127841112999854311",
+          "envVoice": "m"
         }
       ]
     },
@@ -113,7 +125,9 @@
           "type": "line",
           "speaker": "omar",
           "en": "Yesterday I went to the market.",
-          "ar": "امبارح رحت السوق."
+          "ar": "امبارح رحت السوق.",
+          "env": "0179721144599888869841232755997213100",
+          "envVoice": "m"
         },
         {
           "type": "text",
@@ -124,7 +138,9 @@
           "type": "line",
           "speaker": "nadia",
           "en": "We are staying at a small hotel.",
-          "ar": "إحنا قاعدين في فندق صغير."
+          "ar": "إحنا قاعدين في فندق صغير.",
+          "env": "000000004789820047668956410189997335401389875310000000",
+          "envVoice": "f"
         },
         {
           "type": "text",
@@ -230,19 +246,25 @@
           "type": "line",
           "speaker": "nadia",
           "en": "The hotel was clean and cheap.",
-          "ar": "الفندق كان نضيف ورخيص."
+          "ar": "الفندق كان نضيف ورخيص.",
+          "env": "0000000045793497138999555210128997556412389630010000000",
+          "envVoice": "f"
         },
         {
           "type": "line",
           "speaker": "omar",
           "en": "We had a nice trip to Luxor.",
-          "ar": "كانت رحلة حلوة للأقصر."
+          "ar": "كانت رحلة حلوة للأقصر.",
+          "env": "0159869959655898621119930003537751013321",
+          "envVoice": "m"
         },
         {
           "type": "line",
           "speaker": "nadia",
           "en": "Do not forget your passport.",
-          "ar": "متنساش الباسبور بتاعك."
+          "ar": "متنساش الباسبور بتاعك.",
+          "env": "00000001599965100663563143025763100355420100000000",
+          "envVoice": "f"
         },
         {
           "type": "checkpoint",

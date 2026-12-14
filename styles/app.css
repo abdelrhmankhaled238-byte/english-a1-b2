@@ -269,10 +269,12 @@ bdi.num { white-space: nowrap; }
 .vid-stage, .vid-svg { display: block; width: 100%; height: 100%; }
 .vid-stage { background: #eef1f2; }
 .vid-person { transition: transform .18s ease; }
-.vid-person.is-speaking { transform-box: fill-box; }
+.vid-cam { transition: transform 1.1s cubic-bezier(.4, 0, .2, 1); will-change: transform; }
 .vid-mouth { transform-box: fill-box; transform-origin: center; }
-.vid-person.is-speaking .vid-mouth { animation: vidTalk .3s steps(2, end) infinite; }
-@keyframes vidTalk { 0%, 100% { transform: scaleY(1); } 50% { transform: scaleY(.35); } }
+.vid-eye-white { transform-box: fill-box; transform-origin: center; transition: transform .09s ease; }
+.vid-person.is-blinking .vid-eye-white { transform: scaleY(.08); }
+.vid-person { transition: filter .25s ease; }
+.vid-person.is-speaking { filter: drop-shadow(0 2px 6px rgba(24, 20, 16, .18)); }
 .vid-overlay { position: absolute; inset: 0; display: flex; align-items: flex-end; justify-content: center; padding: var(--s2); background: rgba(20, 18, 15, .45); }
 .vid-text-beat { background: var(--surface); border-radius: var(--r-md); padding: var(--s4); text-align: center; box-shadow: var(--shadow-2); }
 .vid-beat-ar { font-size: var(--fs-body); color: var(--ink); line-height: var(--lh-body); }
