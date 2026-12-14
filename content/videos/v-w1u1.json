@@ -1,0 +1,384 @@
+{
+  "videoId": "v-w1u1",
+  "unitId": "w1u1",
+  "level": "A1",
+  "title": "أول لقاء: سلّم وعرّف نفسك",
+  "format": "conversation",
+  "formatLabel": "محادثة في الفصل",
+  "captions": "both",
+  "contentVersion": 1,
+  "estimatedSeconds": 105,
+  "objectives": [
+    "obj.a1.greet",
+    "obj.a1.polite"
+  ],
+  "canDo": "تسلّم على حد، تعرّف نفسك، وتشكر وتعتذر بأدب",
+  "reviewStatus": "needs-human-review",
+  "cast": [
+    {
+      "id": "hana",
+      "name": "Hana",
+      "side": "left",
+      "voice": "f"
+    },
+    {
+      "id": "omar",
+      "name": "Omar",
+      "side": "right",
+      "voice": "m"
+    }
+  ],
+  "scenes": [
+    {
+      "sceneId": "s1",
+      "stage": 1,
+      "background": "classroom",
+      "alt": "فصل فيه سبورة ومقاعد، عمر واقف عند الباب وهانا قاعدة",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "عمر أول يوم في كورس إنجليزي، وواقف عند الباب مش عارف يبدأ إزاي.",
+          "seconds": 4
+        },
+        {
+          "type": "text",
+          "ar": "بعد الدرس ده هتسلّم وتعرّف نفسك وتشكر بأدب: Hello / Thanks / Welcome.",
+          "seconds": 5
+        }
+      ]
+    },
+    {
+      "sceneId": "s2",
+      "stage": 3,
+      "background": "classroom",
+      "alt": "هانا بتعدّل الكرسي وعمر واقف جانبها",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "Hello, my name is Omar.",
+          "ar": "أهلاً، اسمي عمر.",
+          "blind": true,
+          "mood": "smile",
+          "gesture": "wave",
+          "listenGesture": "smile",
+          "env": "38699997521002999577746628986568631",
+          "envVoice": "m"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w1u1.c1",
+          "kicker": "توقّع",
+          "prompt": "قبل ما تسمع: بعد ما عمر عرّف نفسه، هانا هتقول إيه؟",
+          "options": [
+            "Please sit down here.",
+            "Thanks for your help.",
+            "Goodbye. See you tomorrow."
+          ],
+          "correctAnswers": [
+            "Please sit down here."
+          ],
+          "hints": [
+            "هي بتقابله أول مرة، فبتعمله إيه؟"
+          ],
+          "errorCategories": [
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: Please sit down here. — دعوة إنه يقعد، وده اللي بيجي بعد التعارف.",
+            "wrongCategory": {
+              "meaning": "التاني شكر، والتالت وداع. الاتنين مش رد على تعارف."
+            },
+            "rule": "بعد التعارف: دعوة أو سؤال. Please sit down here. = اتفضل اقعد."
+          },
+          "masteryTargets": [
+            "obj.a1.greet"
+          ],
+          "evidence": "recognition"
+        },
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "Please sit down here.",
+          "ar": "اتفضل اقعد هنا.",
+          "mood": "smile",
+          "gesture": "open",
+          "listenGesture": "smile",
+          "env": "000001699700393018989899466665531000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s3",
+      "stage": 4,
+      "background": "classroom",
+      "alt": "عمر بيساعد هانا في الكتابة",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "Thanks for your help.",
+          "ar": "شكراً على مساعدتك.",
+          "mood": "happy",
+          "gesture": "nod",
+          "listenGesture": "smile",
+          "env": "79865115979647997200",
+          "envVoice": "m"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w1u1.c2",
+          "kicker": "وقفة",
+          "prompt": "صاحبك ساعدك في الواجب. اشكره بجملة واحدة.",
+          "correctAnswers": [
+            "Thanks for your help"
+          ],
+          "acceptedVariants": [
+            "thanks for your help",
+            "Thanks for your help.",
+            "Thank you for your help",
+            "Thanks for helping me"
+          ],
+          "hints": [
+            "شكر = Thanks، وبعدها for + اللي ساعدك فيه."
+          ],
+          "errorCategories": [
+            "word-order",
+            "preposition"
+          ],
+          "feedback": {
+            "correct": "صح: Thanks for your help. — شكر مباشر ومحدد.",
+            "wrongCategory": {
+              "word-order": "الترتيب: Thanks + for + your help.",
+              "preposition": "بعد thanks بنستخدم for مش to."
+            },
+            "rule": "Thanks for + الحاجة اللي اتساعدت فيها."
+          },
+          "masteryTargets": [
+            "obj.a1.polite"
+          ],
+          "evidence": "production"
+        }
+      ]
+    },
+    {
+      "sceneId": "s4",
+      "stage": 5,
+      "background": "street",
+      "alt": "هانا وعمر على الرصيف، الشمس غايبة",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "Goodbye. See you tomorrow.",
+          "ar": "مع السلامة. أشوفك بكرة.",
+          "mood": "smile",
+          "gesture": "wave",
+          "listenGesture": "smile",
+          "env": "78427999964210015434411767999765421",
+          "envVoice": "m"
+        },
+        {
+          "type": "branch",
+          "branchId": "v-w1u1.b1",
+          "kicker": "اختار",
+          "prompt": "عمر قال مع السلامة. ترد بإيه؟",
+          "options": [
+            {
+              "label": "Goodbye. See you tomorrow.",
+              "goto": "s4a",
+              "why": "رد الوداع بيرجّع نفس الجملة، والمحادثة بتقفل بأدب."
+            },
+            {
+              "label": "Please sit down here.",
+              "goto": "s4b",
+              "why": "الدعوة للقعاد مش رد على وداع، فمش هتفهم إنت بتقول إيه."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "s4a",
+      "stage": 5,
+      "background": "street",
+      "alt": "هانا بترد على عمر وهي بتمشي",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "رد مناسب: رجّعت نفس الوداع، فالكلام قفل بشكل طبيعي.",
+          "seconds": 3
+        },
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "Goodbye. See you tomorrow.",
+          "ar": "مع السلامة. أشوفك بكرة.",
+          "mood": "smile",
+          "gesture": "wave",
+          "listenGesture": "smile",
+          "env": "0000021762998764200467721498875554210000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s4b",
+      "stage": 5,
+      "background": "street",
+      "alt": "هانا واقفة ومش فاهمة، وعمر لسه بيمشي",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "الرد مش مناسب: هي ماشية، فمفيش حد هيقعد. هانا هتعيد الوداع.",
+          "seconds": 4
+        },
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "Goodbye. See you tomorrow.",
+          "ar": "مع السلامة. أشوفك بكرة.",
+          "mood": "think",
+          "gesture": "wave",
+          "listenGesture": "think",
+          "env": "0000021762998764200467721498875554210000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s5",
+      "stage": 6,
+      "background": "home",
+      "alt": "هانا فاتحة باب البيت وعمر داخل",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "Welcome to our home.",
+          "ar": "أهلاً بيك في بيتنا.",
+          "mood": "happy",
+          "gesture": "open",
+          "listenGesture": "smile",
+          "env": "0000002696116441266742577763210000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w1u1.c3",
+          "kicker": "وقفة",
+          "prompt": "واحد داخل بيتك أول مرة. رحّب بيه بجملة واحدة.",
+          "correctAnswers": [
+            "Welcome to our home"
+          ],
+          "acceptedVariants": [
+            "welcome to our home",
+            "Welcome to our home.",
+            "Welcome to my home",
+            "Welcome home"
+          ],
+          "hints": [
+            "الترحيب = Welcome، وبعدها to + المكان."
+          ],
+          "errorCategories": [
+            "preposition",
+            "article"
+          ],
+          "feedback": {
+            "correct": "صح: Welcome to our home. — ترحيب للي داخل عندك.",
+            "wrongCategory": {
+              "preposition": "بعد welcome بنستخدم to مش in.",
+              "article": "our home = بيتنا، my home = بيتي، والاتنين صح حسب مين بيدخل."
+            },
+            "rule": "Welcome to + المكان. بتتقال للي داخل عندك، مش لما إنت تدخل."
+          },
+          "masteryTargets": [
+            "obj.a1.polite"
+          ],
+          "evidence": "production"
+        }
+      ]
+    },
+    {
+      "sceneId": "s6",
+      "stage": 7,
+      "background": "home",
+      "alt": "جارة بتمد إيدها بكيس سوق",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "موقف جديد: جارتك جابت لك حاجة من السوق. نفس المهارة، مكان تاني.",
+          "seconds": 4
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w1u1.c4",
+          "kicker": "موقف جديد",
+          "prompt": "جارتك جابت لك حاجة من السوق. اشكرها بجملة واحدة.",
+          "correctAnswers": [
+            "Thanks for your help"
+          ],
+          "acceptedVariants": [
+            "thanks for your help",
+            "Thanks for your help.",
+            "Thank you for your help",
+            "Thanks for helping me"
+          ],
+          "hints": [
+            "نفس الشكر اللي قلته لصاحبك، بس المكان اتغير."
+          ],
+          "errorCategories": [
+            "word-order",
+            "preposition"
+          ],
+          "feedback": {
+            "correct": "صح: Thanks for your help. — نفس المهارة في موقف جديد.",
+            "wrongCategory": {
+              "word-order": "الترتيب: Thanks + for + your help.",
+              "preposition": "بعد thanks بنستخدم for."
+            },
+            "rule": "الشكر مش مرتبط بمكان: Thanks for + المساعدة."
+          },
+          "masteryTargets": [
+            "obj.a1.polite"
+          ],
+          "evidence": "production",
+          "transfer": true
+        }
+      ]
+    }
+  ]
+}
