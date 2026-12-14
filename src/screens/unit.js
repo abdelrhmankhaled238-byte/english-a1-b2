@@ -520,13 +520,19 @@ export function unitScreen(ctx, params) {
       drawTray(); drawLine();
       slot.appendChild(line);
       slot.appendChild(tray);
-      slot.appendChild(el('button', {
+      /* One verdict per answer. The check button stays in the DOM after a verdict, so a second
+         tap (or an impatient double tap on a phone) used to append a second «صح» and a second
+         «التالي» to the same card. It is removed the moment the answer is settled. */
+      const check = el('button', {
         class: 'btn btn-primary btn-block',
         onclick: () => {
+          if (check.dataset.settled) return;
           const typed = chosen.map((i) => activity.tiles[i]).join(' ');
           const verdict = classify(typed, activity.correctAnswers, activity.errorCategories);
           record.attempts += 1;
+          const settle = () => { check.dataset.settled = '1'; check.remove(); };
           if (verdict.ok) {
+            settle();
             slot.appendChild(el('p', { class: 'pill good', text: activity.feedback.correct }));
             slot.appendChild(el('button', { class: 'btn btn-primary btn-block', onclick: () => finish(true, null, typed) }, ['التالي']));
             return;
@@ -540,9 +546,11 @@ export function unitScreen(ctx, params) {
             el('p', { class: 'card-title', text: activity.feedback.wrongCategory?.[verdict.category] || 'شوف الصح' }),
             el('p', { class: 'card-sub', dir: 'ltr', text: activity.correctAnswers[0] })
           ]));
+          settle();
           slot.appendChild(el('button', { class: 'btn btn-primary btn-block', onclick: () => finish(false, verdict.category, typed) }, ['التالي']));
         }
-      }, ['تحقق']));
+      }, ['تحقق']);
+      slot.appendChild(check);
       return;
     }
 
@@ -558,13 +566,16 @@ export function unitScreen(ctx, params) {
     const actions = el('div', { class: 'stack' });
     const drawActions = () => {
       clear(actions);
-      actions.appendChild(el('button', {
+      const check = el('button', {
         class: 'btn btn-primary btn-block',
         onclick: () => {
+          if (check.dataset.settled) return;
           const typed = input.value;
           const verdict = classify(typed, [...(activity.correctAnswers || []), ...(activity.acceptedVariants || [])], activity.errorCategories);
           record.attempts += 1;
+          const settle = () => { check.dataset.settled = '1'; check.remove(); };
           if (verdict.ok) {
+            settle();
             actions.appendChild(el('p', { class: 'pill good', text: activity.feedback.correct }));
             actions.appendChild(el('button', { class: 'btn btn-primary btn-block', onclick: () => finish(true, null, typed) }, ['التالي']));
             return;
@@ -584,9 +595,11 @@ export function unitScreen(ctx, params) {
             el('p', { class: 'card-sub', dir: 'ltr', text: activity.correctAnswers[0] }),
             el('p', { class: 'card-sub', text: 'السؤال ده هيرجعلك في المراجعة.' })
           ]));
+          settle();
           actions.appendChild(el('button', { class: 'btn btn-primary btn-block', onclick: () => finish(false, verdict.category, typed) }, ['التالي']));
         }
-      }, ['تحقق']));
+      }, ['تحقق']);
+      actions.appendChild(check);
     };
     drawActions();
     slot.appendChild(input);
