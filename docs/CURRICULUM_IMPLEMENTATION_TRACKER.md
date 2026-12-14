@@ -245,3 +245,26 @@ week's target structure, Egyptian Arabic glosses, and one listening pick answere
 All 63 non-B2 units now open on an authored scene. Weeks 10-12 open on their reading stage by
  design. Next jobs are the docs, the schema validation and regression sweep, then the third item
  for the four objectives whose retry still repeats. Weeks 10-12 open on their reading stage by design, not on a scene.
+
+---
+
+## Video layer (added 14 December 2026)
+
+A separate strand, so it is not confused with the unit rebuild above.
+
+- `docs/VIDEO_LEARNING_FOUNDATION.md` — what the evidence supports, cited; where the brief asks for more
+  than it gives; the caption decision and what would change it.
+- `docs/VIDEO_CURRICULUM_AUDIT.md` — the app counted for this purpose. The two numbers that matter:
+  **96.9%** of the units' input items have a shipped recorded clip, **12.3%** of their authored dialogue
+  lines do. The video layer is built on the first number and is honest about the second.
+- `docs/VIDEO_PRODUCTION_STANDARD.md` — the eight stages on a phone, the timeline format, seven producible
+  formats, the 100-point rubric (90 to ship, nine critical errors), and the steps that would need an
+  external video service.
+- `docs/VIDEO_PRODUCTION_MANIFEST.md` — the resumable record: what is built, its score, its open items.
+
+Rule the video layer keeps: a lesson replaces at most the situation and input stages of a unit, adds one
+transfer beat, and never replaces retrieval, guided practice, the mastery check or the review schedule.
+
+State: Batch 1 (four lessons, one per level: `v-w1u4`, `v-w4u1`, `v-w7u1`, `v-w10u1`) is built, checked with
+`node tools/check-videos.mjs`, driven on a 390x844 viewport and live. Batch 2 (the rest of week 1) waits on
+his verdict on Batch 1.
