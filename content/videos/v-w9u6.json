@@ -1,6 +1,6 @@
 {
   "videoId": "v-w9u6",
-  "contentVersion": 1,
+  "contentVersion": 2,
   "reviewStatus": "needs-human-review",
   "unitId": "w9u6",
   "level": "B1",
@@ -48,7 +48,7 @@
       "beats": [
         {
           "type": "text",
-          "ar": "العربية وقفت والبنزين خلص، والأرقام مع عمر، والاجتماع بدأ. الفريق مستني منه حاجة واحدة: هو معاهم ولا لأ.",
+          "ar": "نفس الاجتماع: عمر وقف في الطريق والبنزين خلص، والأرقام معاه، والاجتماع بدأ.",
           "seconds": 4
         },
         {
@@ -125,6 +125,17 @@
         {
           "type": "line",
           "speaker": "omar",
+          "en": "The manager is waiting for these numbers.",
+          "ar": "المدير مستني الأرقام دي.",
+          "mood": "concern",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "envVoice": "m",
+          "env": "1365799666412465565112699664133144123465323321110"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
           "en": "The team is waiting for your numbers.",
           "ar": "الفريق مستني الأرقام بتاعتك",
           "mood": "concern",
@@ -170,6 +181,11 @@
               "label": "I will stay quiet and hope.",
               "goto": "s2a",
               "why": "سكتّ، واستنوا عليك، والأرقام اتأجلت. المرة الجاية محدش حسب حسابك."
+            },
+            {
+              "label": "I will take a taxi and join late.",
+              "goto": "s2c",
+              "why": "خدت تاكسي ووصلت متأخر ٢٥ دقيقة. الأرقام اتقرأت من غيرك، بس قدرت ترد على الأسئلة."
             }
           ]
         }
@@ -217,6 +233,34 @@
           "type": "text",
           "ar": "قولت لهم على طول إنك مش هتلحق. عرضوا الأرقام من غيرك، وعرفوا إنك بتقول الحقيقة، فبقى ليك دور تاني.",
           "seconds": 4
+        }
+      ]
+    },
+    {
+      "sceneId": "s2c",
+      "stage": 3,
+      "background": "street",
+      "alt": "عمر في تاكسي والأرقام على اللابتوب",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "خدت تاكسي ووصلت متأخر ٢٥ دقيقة. الأرقام اتقرأت من غيرك، بس ردّيت على الأسئلة.",
+          "seconds": 7
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "They read the numbers, and you answered the questions.",
+          "ar": "قرّوا الأرقام، وانت ردّيت على الأسئلة.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "envVoice": "f",
+          "env": "00000022398859992076667552554410000468556334661144131117621134544310000000000"
         }
       ]
     },

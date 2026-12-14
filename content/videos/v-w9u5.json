@@ -1,6 +1,6 @@
 {
   "videoId": "v-w9u5",
-  "contentVersion": 1,
+  "contentVersion": 2,
   "reviewStatus": "needs-human-review",
   "unitId": "w9u5",
   "level": "B1",
@@ -48,7 +48,7 @@
       "beats": [
         {
           "type": "text",
-          "ar": "الاجتماع اتأجل للاتنين، وعمر عنده طيارة نفس اليوم الساعة ستة. محدش سأله قبل ما يحددوا.",
+          "ar": "المدير حرّك الاجتماع للاتنين، وعمر عنده طيارة نفس اليوم. محدش سأله قبل ما يحددوا.",
           "seconds": 4
         },
         {
@@ -79,6 +79,17 @@
           "listenGesture": "think",
           "env": "0000002277101658983003445675543333115666556984653210000000",
           "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "The manager moved it without asking me.",
+          "ar": "المدير حرّكها من غير ما يسألني.",
+          "mood": "concern",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "envVoice": "m",
+          "env": "115568984762245445663156348369984486511033332211"
         },
         {
           "type": "checkpoint",
@@ -181,6 +192,11 @@
               "label": "I will find out later.",
               "goto": "s2a",
               "why": "استنيت، والاجتماع اتظبط على الاتنين، وسافرت من غير ما تحضر."
+            },
+            {
+              "label": "I will book the evening flight and stay.",
+              "goto": "s2c",
+              "why": "غيّرت طيارتك للمسا، وحضرت الاجتماع. الفرق ٨٠٠ جنيه، ووصلت البيت بعد نص الليل."
             }
           ]
         }
@@ -228,6 +244,34 @@
           "type": "text",
           "ar": "قولت لهم بدري، فالاجتماع اتحرك لتلات. حضرت وطرت في وقتك.",
           "seconds": 4
+        }
+      ]
+    },
+    {
+      "sceneId": "s2c",
+      "stage": 3,
+      "background": "office",
+      "alt": "عمر بيحجز طيارة على اللابتوب",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "غيّرت الطيارة للمسا وحضرت الاجتماع. الفرق كان ٨٠٠ جنيه، ووصل البيت بعد نص الليل.",
+          "seconds": 7
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "I paid eight hundred more and got home at midnight.",
+          "ar": "دفعت ٨٠٠ زيادة ووصلت نص الليل.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "envVoice": "m",
+          "env": "793168547497344653362135567653324997323986356236844553210"
         }
       ]
     },

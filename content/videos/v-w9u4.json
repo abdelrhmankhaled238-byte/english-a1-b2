@@ -1,6 +1,6 @@
 {
   "videoId": "v-w9u4",
-  "contentVersion": 1,
+  "contentVersion": 2,
   "reviewStatus": "needs-human-review",
   "unitId": "w9u4",
   "level": "B1",
@@ -48,7 +48,7 @@
       "beats": [
         {
           "type": "text",
-          "ar": "في الشغل اتنين زمايل بنفس الاسم. عمر بعت ملف لـ«الزميل اللي ساعدني»، والملف راح للشخص الغلط.",
+          "ar": "التقرير اللي المدير طلبه لازم يروح لزميل معين — وفيه اتنين بنفس الاسم، والملف راح للغلط.",
           "seconds": 4
         },
         {
@@ -125,6 +125,17 @@
         {
           "type": "line",
           "speaker": "omar",
+          "en": "The one the manager asked for.",
+          "ar": "اللي المدير طلبه.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "envVoice": "m",
+          "env": "4634998566655899587326787877311101787652"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
           "en": "The colleague who helped me is on holiday.",
           "ar": "الزميل اللي ساعدني في أجازة",
           "mood": "neutral",
@@ -181,6 +192,11 @@
               "label": "He will understand.",
               "goto": "s2a",
               "why": "محددتش، والملف راح لزميل تاني، والمراجعة اتأخرت يومين."
+            },
+            {
+              "label": "I will send it to both and let them sort it out.",
+              "goto": "s2c",
+              "why": "بعتت الملف للاتنين وسيبتهم يتفاهموا. رجعوا بنسختين مختلفتين، والمراجعة خدت يومين زيادة."
             }
           ]
         }
@@ -228,6 +244,34 @@
           "type": "text",
           "ar": "قلت اسم التيم، فالكلام وصل لصاحبه من أول مرة.",
           "seconds": 4
+        }
+      ]
+    },
+    {
+      "sceneId": "s2c",
+      "stage": 3,
+      "background": "office",
+      "alt": "نادية وعمر قدام شاشتين فيهم نسختين",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "بعتت الملف للاتنين وسيبتهم يتفاهموا. رجعوا بنسختين مختلفتين، والمراجعة خدت يومين زيادة.",
+          "seconds": 7
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "Two versions came back, and neither is final.",
+          "ar": "رجعت نسختين، ومفيش واحدة نهائية.",
+          "mood": "concern",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "envVoice": "f",
+          "env": "0000013997368852665201355647998773010000147999964666510015555544421000000"
         }
       ]
     },

@@ -1,6 +1,6 @@
 {
   "videoId": "v-w9u2",
-  "contentVersion": 1,
+  "contentVersion": 2,
   "reviewStatus": "needs-human-review",
   "unitId": "w9u2",
   "level": "B1",
@@ -48,7 +48,7 @@
       "beats": [
         {
           "type": "text",
-          "ar": "في ندوة عن المناخ، خبير قال إن البنزين هو السبب الوحيد. نادية نقلت كلامه، وعمر مش متأكد.",
+          "ar": "المدير بعت نادية ندوة المناخ بدل الاجتماع. الخبير قال إن البنزين هو السبب الوحيد، ونادية نقلت الكلام.",
           "seconds": 4
         },
         {
@@ -136,6 +136,17 @@
         {
           "type": "line",
           "speaker": "omar",
+          "en": "Words change when they travel.",
+          "ar": "الكلام بيتغير وهو بينتقل.",
+          "mood": "think",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "envVoice": "m",
+          "env": "49974211028754551137556611189874221"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
           "en": "Global warming is a danger for everyone.",
           "ar": "الاحتباس الحراري خطر على الكل.",
           "mood": "neutral",
@@ -181,6 +192,11 @@
               "label": "Let us share it as it is.",
               "goto": "s2a",
               "why": "نشرت الكلام، والخبير بعدها قال إنه قصده سبب واحد من كذا سبب. التصحيح مجاش لحد."
+            },
+            {
+              "label": "I will send them the recording of the talk.",
+              "goto": "s2c",
+              "why": "بعتت تسجيل الندوة زي ما هو. أربعين دقيقة محدش سمعها، والنسخة الغلط فضلت تنتشر."
             }
           ]
         }
@@ -228,6 +244,34 @@
           "type": "text",
           "ar": "سألته، وقال إنه كان بيشرح سبب واحد من أسباب كتير. النقل بقى دقيق.",
           "seconds": 4
+        }
+      ]
+    },
+    {
+      "sceneId": "s2c",
+      "stage": 3,
+      "background": "office",
+      "alt": "نادية وعمر حوالين لابتوب فيه ملف صوتي",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "بعتت تسجيل الندوة زي ما هو للفريق. أربعين دقيقة، ومحدش سمعه، والنسخة الغلط فضلت تنتشر.",
+          "seconds": 7
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "Nobody listens to forty minutes.",
+          "ar": "محدش بيسمع أربعين دقيقة.",
+          "mood": "neutral",
+          "gesture": "open",
+          "listenGesture": "rest",
+          "envVoice": "m",
+          "env": "39983986455468511333102200784654433200000"
         }
       ]
     },

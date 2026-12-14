@@ -1,6 +1,6 @@
 {
   "videoId": "v-w9u7",
-  "contentVersion": 1,
+  "contentVersion": 2,
   "reviewStatus": "needs-human-review",
   "unitId": "w9u7",
   "level": "B1",
@@ -48,7 +48,7 @@
       "beats": [
         {
           "type": "text",
-          "ar": "عمر عنده مقابلة بكرة، وهانا بتعمله تدريب. سألته عن نقطة قوته، فرد بكلام عام.",
+          "ar": "الكلام اللي بدأ من المدير أول الأسبوع رجع في آخر يوم: «إنت أحسن مرشح». هانا بتدرب عمر على المقابلة.",
           "seconds": 4
         },
         {
@@ -79,6 +79,17 @@
           "listenGesture": "think",
           "env": "00000069765654676277100252016997546426524567300000000000",
           "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "The manager said I was the best candidate.",
+          "ar": "المدير قال إني أحسن مرشح.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "envVoice": "m",
+          "env": "144699969622672116969989768206411996200014666442244310"
         },
         {
           "type": "checkpoint",
@@ -181,6 +192,11 @@
               "label": "I will say I am good at everything.",
               "goto": "s2a",
               "why": "الجواب العام خلّى هانا تسأل تاني وتالت، ومن غير موقف الكلام مش بيقنع."
+            },
+            {
+              "label": "I will show the numbers from the project.",
+              "goto": "s2c",
+              "why": "عرضت أرقام المشروع بدل ما تحكي موقف. الأرقام كانت قوية، بس هانا سألت: مين عمل إيه؟ فحكيت القصة في الآخر."
             }
           ]
         }
@@ -228,6 +244,34 @@
           "type": "text",
           "ar": "حكيت موقف واحد ونتيجته، فالسؤال وقف عند كده، وهانا كتبت الجملة زي ما هي.",
           "seconds": 4
+        }
+      ]
+    },
+    {
+      "sceneId": "s2c",
+      "stage": 3,
+      "background": "office",
+      "alt": "هانا وعمر في تدريب مقابلة قدام شاشة",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "عرضت أرقام المشروع بدل ما تحكي موقف. الأرقام كانت قوية، بس هانا سألت: مين عمل إيه؟ فحكيت القصة في الآخر.",
+          "seconds": 7
+        },
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "The numbers are strong, but who did what?",
+          "ar": "الأرقام قوية، بس مين عمل إيه؟",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "envVoice": "f",
+          "env": "0000001226787437741431001479996433200006971105634622259852010000000"
         }
       ]
     },
@@ -445,6 +489,11 @@
           ],
           "evidence": "production",
           "transfer": true
+        },
+        {
+          "type": "text",
+          "ar": "كلام المدير لف على خمس ناس واتغيّر في كل مرة، ورجعله في الآخر: إنت أحسن مرشح. الكلام بيتغيّر، والدليل بيفضل.",
+          "seconds": 8
         }
       ]
     }

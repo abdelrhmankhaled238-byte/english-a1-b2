@@ -1,6 +1,6 @@
 {
   "videoId": "v-w8u7",
-  "contentVersion": 1,
+  "contentVersion": 2,
   "reviewStatus": "needs-human-review",
   "unitId": "w8u7",
   "level": "B1",
@@ -48,7 +48,7 @@
       "beats": [
         {
           "type": "text",
-          "ar": "كتاب جديد بيقول إن التليفون اخترعه واحد تاني غير اللي كل الناس عارفاه. عمر مقتنع، ونادية بتدوّر.",
+          "ar": "آخر يوم في أسبوع الكوبري: عمر قري كتاب بيقول إن التليفون مش اختراع جراهام بيل، ومقتنع بيه.",
           "seconds": 4
         },
         {
@@ -79,6 +79,17 @@
           "listenGesture": "think",
           "env": "221299501651001495286210024541118857976435212432100",
           "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "And it is the fourth source this week.",
+          "ar": "وده رابع مصدر الأسبوع ده.",
+          "mood": "think",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "envVoice": "f",
+          "env": "0000005899963661005200078862000466400043100244310110000000"
         },
         {
           "type": "checkpoint",
@@ -181,6 +192,11 @@
               "label": "The book says it, so it is true.",
               "goto": "s2a",
               "why": "اعتمدت على كتاب واحد، وطلع فيه غلط في النسبة. اللي دوّر عرف."
+            },
+            {
+              "label": "I will email a historian and ask.",
+              "goto": "s2c",
+              "why": "بعتت إيميل لمؤرخ. رد بعد يومين: الاسمين على براءة الاختراع، والكاتب اختار واحد بس. الإجابة أدق، بس خدت يومين."
             }
           ]
         }
@@ -228,6 +244,34 @@
           "type": "text",
           "ar": "لقيتوا براءة الاختراع: الاسم اللي الكتاب ناسيه هو اللي مسجّل.",
           "seconds": 4
+        }
+      ]
+    },
+    {
+      "sceneId": "s2c",
+      "stage": 3,
+      "background": "office",
+      "alt": "نادية بتقرا رد على الإيميل",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "بعتت إيميل لمؤرخ وسألته. رد بعد يومين: الاسمين على براءة الاختراع، والكتاب اختار واحد بس.",
+          "seconds": 7
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "Both names are on the patent, and the book chose one.",
+          "ar": "الاسمين على البراءة، والكتاب اختار واحد.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "envVoice": "f",
+          "env": "000000239986101798774465554115995155410000003685527601014677612443331000000"
         }
       ]
     },
@@ -446,6 +490,11 @@
           ],
           "evidence": "production",
           "transfer": true
+        },
+        {
+          "type": "text",
+          "ar": "أسبوع الكوبري خلص: الخبر كان قديم، والتقرير اتصحّح، والوقوف اتظبط. وآخر درس: الكتاب دعوى، والدليل حاجة تانية.",
+          "seconds": 8
         }
       ]
     }

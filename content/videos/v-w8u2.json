@@ -1,6 +1,6 @@
 {
   "videoId": "v-w8u2",
-  "contentVersion": 1,
+  "contentVersion": 2,
   "reviewStatus": "needs-human-review",
   "unitId": "w8u2",
   "level": "B1",
@@ -48,7 +48,7 @@
       "beats": [
         {
           "type": "text",
-          "ar": "نادية بتقول إن الإعلانات مش بتأثر فيها، وهي ماسكة تليفون اشترته بعد إعلان شافته.",
+          "ar": "الخبر اللي انتشر عن الكوبري كان إعلان مدفوع. نادية بتقول إن الإعلانات مش بتأثر فيها، وهي ماسكة تليفون اشترته بعد إعلان.",
           "seconds": 4
         },
         {
@@ -136,6 +136,17 @@
         {
           "type": "line",
           "speaker": "omar",
+          "en": "That advert was about the bridge works.",
+          "ar": "الإعلان ده كان عن شغل الكوبري.",
+          "mood": "neutral",
+          "gesture": "point",
+          "listenGesture": "rest",
+          "envVoice": "m",
+          "env": "596316765215751014314177503311898412268741011010"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
           "en": "I saw an advertisement for a new phone.",
           "ar": "شفت إعلان عن تليفون جديد.",
           "mood": "neutral",
@@ -181,6 +192,11 @@
               "label": "You are wrong about everything.",
               "goto": "s2a",
               "why": "اتهمتها بدل ما تسمّي التناقض، فسكتت وسابت الموضوع."
+            },
+            {
+              "label": "I bought mine after an advert too.",
+              "goto": "s2c",
+              "why": "قولتلها إنك اشتريت تليفونك بعد إعلان برضه. سكتت، وبعدها حكتلك عن الإعلان اللي شافته. النقاش خد الليل كله."
             }
           ]
         }
@@ -228,6 +244,34 @@
           "type": "text",
           "ar": "سمّيت الفرق بهدوء: الشراء حقيقة، والكلام عن التأثير رأي. وافقت إن الإعلان لعب دور.",
           "seconds": 4
+        }
+      ]
+    },
+    {
+      "sceneId": "s2c",
+      "stage": 3,
+      "background": "home",
+      "alt": "نادية وعمر قاعدين والتليفونات في إيديهم",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "قولتلها إنك اشتريت تليفونك بعد إعلان برضه. سكتت، وبعدها حكتلك عن الإعلان اللي شافته. النقاش خد الليل كله.",
+          "seconds": 7
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "So we are both influenced, and we both deny it.",
+          "ar": "يبقى احنا الاتنين متأثرين، والاتنين بننكر.",
+          "mood": "neutral",
+          "gesture": "open",
+          "listenGesture": "rest",
+          "envVoice": "f",
+          "env": "000000002564456641476541024795103443332000000245445314653001154455444320000000000"
         }
       ]
     },

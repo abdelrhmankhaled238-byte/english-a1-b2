@@ -1,6 +1,6 @@
 {
   "videoId": "v-w8u1",
-  "contentVersion": 1,
+  "contentVersion": 2,
   "reviewStatus": "needs-human-review",
   "unitId": "w8u1",
   "level": "B1",
@@ -48,7 +48,7 @@
       "beats": [
         {
           "type": "text",
-          "ar": "نادية شافت بوست بيقول إن الكوبري اتقفل، والزحمة هتبقى أسوأ. عمر عايز يشاركه على طول.",
+          "ar": "بوست بيقول إن الكوبري هيتقفل من بكرة، والزحمة هتبقى أسوأ. عمر عايز يشاركه على طول.",
           "seconds": 4
         },
         {
@@ -136,6 +136,17 @@
         {
           "type": "line",
           "speaker": "omar",
+          "en": "The works start tomorrow, and the traffic will be worse.",
+          "ar": "الشغل بيبدأ بكرة، والزحمة هتبقى أسوأ.",
+          "mood": "concern",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "envVoice": "m",
+          "env": "27749993111104994025578865542110001446501169761141176127642488411110"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
           "en": "The bridge was built in 2010.",
           "ar": "الكوبري اتبنى في 2010.",
           "mood": "neutral",
@@ -181,6 +192,11 @@
               "label": "I will share it now.",
               "goto": "s2a",
               "why": "شاركت الخبر، وطلع غلط. اتلغي بعد يوم، بس ناس كتير كانت قرأته."
+            },
+            {
+              "label": "Let us drive past the bridge and look.",
+              "goto": "s2c",
+              "why": "رحتوا شفتوا الكوبري بنفسكم: كان فاتح، بس في سور وشغل بيبدأ على الناحية التانية. الخبر كان قديم، والشغل حقيقي."
             }
           ]
         }
@@ -228,6 +244,34 @@
           "type": "text",
           "ar": "لقيتوا الخبر الرسمي على صفحة الوزارة: الكوبري شغال، والصورة قديمة من سنة فاتت.",
           "seconds": 4
+        }
+      ]
+    },
+    {
+      "sceneId": "s2c",
+      "stage": 3,
+      "background": "street",
+      "alt": "نادية وعمر في العربية على الكوبري",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "رحتوا الكوبري بنفسكم. كان فاتح، بس في سور وشغل بيبدأ على الناحية التانية. الخبر كان قديم، والشغل حقيقي.",
+          "seconds": 7
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "The bridge is open, but the work is real.",
+          "ar": "الكوبري فاتح، بس الشغل حقيقي.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "envVoice": "f",
+          "env": "000000037634999366278612544331005930685898204742225799876420000000"
         }
       ]
     },

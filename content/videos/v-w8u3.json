@@ -1,6 +1,6 @@
 {
   "videoId": "v-w8u3",
-  "contentVersion": 1,
+  "contentVersion": 2,
   "reviewStatus": "needs-human-review",
   "unitId": "w8u3",
   "level": "B1",
@@ -48,7 +48,7 @@
       "beats": [
         {
           "type": "text",
-          "ar": "تقرير على القناة قال حاجتين: واحدة صح وواحدة غلط. نادية عايزة تصلّح، وعمر شايف إن ده مش وقته.",
+          "ar": "القناة نشرت تقرير عن الكوبري، وفيه جزء غلط. نادية عايزة تصحّح، وعمر شايف إن ده مش وقته.",
           "seconds": 4
         },
         {
@@ -125,6 +125,17 @@
         {
           "type": "line",
           "speaker": "nadia",
+          "en": "The part about when the bridge closed.",
+          "ar": "الجزء اللي عن ميعاد قفل الكوبري.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "envVoice": "f",
+          "env": "000000244014655649984124553135511101476543100010000000"
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
           "en": "The second part is not true.",
           "ar": "الجزء التاني مش صح",
           "mood": "neutral",
@@ -181,6 +192,11 @@
               "label": "It is not our problem.",
               "goto": "s2a",
               "why": "سيبتها، والتقرير الغلط فضل على الشاشة أسبوع."
+            },
+            {
+              "label": "I will publish the correction with the source myself.",
+              "goto": "s2c",
+              "why": "نشرت التصحيح لوحدك ومعاه المصدر. الجزء الغلط اتشال في نفس اليوم، بس القناة زعلت إنك عديت عليهم."
             }
           ]
         }
@@ -228,6 +244,34 @@
           "type": "text",
           "ar": "طلبت تصحيح بمصدر، والقناة صحّحت الجزء الغلط في نفس اليوم.",
           "seconds": 4
+        }
+      ]
+    },
+    {
+      "sceneId": "s2c",
+      "stage": 3,
+      "background": "office",
+      "alt": "نادية بتكتب تصحيح على اللابتوب",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "نشرت التصحيح لوحدك ومعاه المصدر. الجزء الغلط اتشال من الشاشة في نفس اليوم، بس القناة زعلت إنك عديت عليهم.",
+          "seconds": 7
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "The correction is up, but the channel is angry.",
+          "ar": "التصحيح اتنشر، بس القناة زعلانة.",
+          "mood": "concern",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "envVoice": "m",
+          "env": "4211599612224333169973000000003840241226767475434213554413421"
         }
       ]
     },

@@ -1,6 +1,6 @@
 {
   "videoId": "v-w8u6",
-  "contentVersion": 1,
+  "contentVersion": 2,
   "reviewStatus": "needs-human-review",
   "unitId": "w8u6",
   "level": "B1",
@@ -48,7 +48,7 @@
       "beats": [
         {
           "type": "text",
-          "ar": "هانا متطوعة في المستشفى كل جمعة، والامتحان بعد أسبوعين. عمر خايف إن التطوع ياكل وقت المذاكرة.",
+          "ar": "هانا متطوعة في المستشفى كل جمعة، والكوبري زوّد طريقها ساعة. الامتحان بعد أسبوعين.",
           "seconds": 4
         },
         {
@@ -79,6 +79,17 @@
           "listenGesture": "smile",
           "env": "0000005773399768981157665411413785110445543420056773542100000000000",
           "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "That is two hours now, not one.",
+          "ar": "ده ساعتين دلوقتي، مش ساعة.",
+          "mood": "concern",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "envVoice": "m",
+          "env": "697751101554998977521246765442100000026974355421"
         },
         {
           "type": "checkpoint",
@@ -181,6 +192,11 @@
               "label": "You should stop volunteering.",
               "goto": "s2a",
               "why": "طلبت منها تسيب التطوع، فسكتت. القرار مش قرارك، والامتحان جاي."
+            },
+            {
+              "label": "I will volunteer every Friday after the exam.",
+              "goto": "s2c",
+              "why": "أجّلت التطوع لبعد الامتحان. الاتنين حصلوا، بس المستشفى احتاج حد بدالك أسبوعين، ومشرفك اضطر يعيد الجدول."
             }
           ]
         }
@@ -228,6 +244,34 @@
           "type": "text",
           "ar": "خططتوا الأسبوع: تطوع الجمعة، ومذاكرة باقي الأيام. الاتنين حصلوا من غير ما حد يتنازل.",
           "seconds": 4
+        }
+      ]
+    },
+    {
+      "sceneId": "s2c",
+      "stage": 3,
+      "background": "home",
+      "alt": "هانا وعمر في البيت",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "أجّلت التطوع لبعد الامتحان. الاتنين حصلوا، بس المستشفى احتاج حد بدالها أسبوعين، والمشرف اضطر يعيد الجدول.",
+          "seconds": 7
+        },
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "The hospital found someone for two weeks.",
+          "ar": "المستشفى لاقى حد أسبوعين.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "envVoice": "f",
+          "env": "00000044962577310366510466688100786664025212387656410110000000000"
         }
       ]
     },

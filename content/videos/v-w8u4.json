@@ -1,6 +1,6 @@
 {
   "videoId": "v-w8u4",
-  "contentVersion": 1,
+  "contentVersion": 2,
   "reviewStatus": "needs-human-review",
   "unitId": "w8u4",
   "level": "B1",
@@ -48,7 +48,7 @@
       "beats": [
         {
           "type": "text",
-          "ar": "اجتماع العمارة: ناس عايزة منع الوقوف قدام الباب، وناس عايزة تسيبها. عمر مش عارف يتكلم ولا يسكت.",
+          "ar": "شغل الكوبري خلّى الوقوف قدام العمارة مشكلة، والتصويت النهاردة. عمر مش عارف يتكلم ولا يسكت.",
           "seconds": 4
         },
         {
@@ -125,6 +125,17 @@
         {
           "type": "line",
           "speaker": "nadia",
+          "en": "The works will last six months.",
+          "ar": "الشغل هيفضل ست شهور.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "envVoice": "f",
+          "env": "00000043994899411168656999982010006811019986520000000000000"
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
           "en": "No parking at all, even for an hour.",
           "ar": "مفيش وقوف خالص، ولا حتى ساعة",
           "mood": "neutral",
@@ -181,6 +192,11 @@
               "label": "It is not my problem.",
               "goto": "s2a",
               "why": "سكتت، والقاعدة عدّت باللي يضرّك: منع الوقوف كله، حتى لساعة."
+            },
+            {
+              "label": "Let us try it for three months, then vote again.",
+              "goto": "s2c",
+              "why": "اقترحت تجربة تلات شهور بدل قرار نهائي. عدّت، بس محدش خد اللي عايزه، والتجربة محتاجة حد يتابعها — وده انت."
             }
           ]
         }
@@ -228,6 +244,34 @@
           "type": "text",
           "ar": "اتكلمت مع الجيران قبل التصويت، فالقاعدة عدّت بصيغة ترضي الطرفين: منع جزئي بساعات.",
           "seconds": 4
+        }
+      ]
+    },
+    {
+      "sceneId": "s2c",
+      "stage": 3,
+      "background": "office",
+      "alt": "نادية وعمر في اجتماع العمارة",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "اقترحت تجربة تلات شهور بدل قرار نهائي. عدّت، بس محدش خد اللي عايزه، والتجربة محتاجة حد يتابعها.",
+          "seconds": 7
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "So you are the one watching the trial.",
+          "ar": "يبقى انت اللي هيتابع التجربة.",
+          "mood": "neutral",
+          "gesture": "point",
+          "listenGesture": "rest",
+          "envVoice": "f",
+          "env": "000000000887678836789998997027998611688668753100000"
         }
       ]
     },

@@ -1,6 +1,6 @@
 {
   "videoId": "v-w9u1",
-  "contentVersion": 1,
+  "contentVersion": 2,
   "reviewStatus": "needs-human-review",
   "unitId": "w9u1",
   "level": "B1",
@@ -48,7 +48,7 @@
       "beats": [
         {
           "type": "text",
-          "ar": "المدير قال إن التقرير لازم يخلص الجمعة مش الاتنين. نادية نقلت الكلام لعمر، وعمر لازم ينقله لهانا.",
+          "ar": "المدير قال إن التقرير لازم يخلص الجمعة مش الاتنين. نادية نقلت لعمر، وعمر لازم ينقله لهانا.",
           "seconds": 4
         },
         {
@@ -136,6 +136,17 @@
         {
           "type": "line",
           "speaker": "omar",
+          "en": "I have to tell Hana the same words.",
+          "ar": "لازم أقول لهانا نفس الكلام.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "envVoice": "m",
+          "env": "79769950141169962586541331086644699962110"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
           "en": "He said that he had finished the report.",
           "ar": "هو قال إنه خلّص التقرير",
           "mood": "neutral",
@@ -181,6 +192,11 @@
               "label": "I will soften it so she is not stressed.",
               "goto": "s2a",
               "why": "لطّفت الكلام، فحسبت إن الجمعة اقتراح. خلّصت الاتنين، والمدير رفض التقرير."
+            },
+            {
+              "label": "I will send her his exact words in a message.",
+              "goto": "s2c",
+              "why": "بعت الكلام زي ما هو في رسالة. الميعاد اتحفظ، بس هانا قريته لوحدها من غير سياق وحست إنها متلامة."
             }
           ]
         }
@@ -228,6 +244,34 @@
           "type": "text",
           "ar": "نقلت الكلام زي ما اتقال، فحسبت صح وخلّصت قبل الجمعة.",
           "seconds": 4
+        }
+      ]
+    },
+    {
+      "sceneId": "s2c",
+      "stage": 3,
+      "background": "office",
+      "alt": "نادية وعمر باصين على رسالة على التليفون",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "بعت الكلام زي ما هو في رسالة لهانا. الميعاد اتحفظ، بس هي قريته لوحدها من غير سياق وحست إنها متلامة.",
+          "seconds": 7
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "She read it alone and thought she was blamed.",
+          "ar": "هي قريته لوحدها وحست إنها اتلامت.",
+          "mood": "concern",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "envVoice": "f",
+          "env": "00000011118988997784755689876543456105995012687772102466654332100000000"
         }
       ]
     },
