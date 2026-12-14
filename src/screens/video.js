@@ -223,6 +223,7 @@ function build(host, ctx, lesson, videoId) {
   const captionBox = el('div', { class: 'vid-captions is-hidden' }, [voiceTag, captionEn, captionAr]);
   const overlay = el('div', { class: 'vid-overlay is-hidden' });
   const progressBar = el('div', { class: 'vid-progress-bar' });
+  const progressTrack = el('div', { class: 'vid-progress-track' }, [progressBar]);
   const counter = el('span', { class: 'vid-count' });
   const stageWrap = el('div', { class: 'vid-frame' }, [stage, overlay]);
 
@@ -246,7 +247,7 @@ function build(host, ctx, lesson, videoId) {
   ]));
   host.appendChild(stageWrap);
   host.appendChild(captionBox);
-  host.appendChild(el('div', { class: 'vid-progress' }, [progressBar, counter]));
+  host.appendChild(el('div', { class: 'vid-progress' }, [progressTrack, counter]));
   host.appendChild(controls);
   host.appendChild(el('div', { class: 'row vid-toggles' }, [capBtn, speedBtn]));
   host.appendChild(el('p', { class: 'card-sub vid-foot', text: 'الدرس جزء من الوحدة. مفيش هنا درجة ولا مستوى — اللي بيتسجل هو اللي جاوبته بنفسك.' }));
