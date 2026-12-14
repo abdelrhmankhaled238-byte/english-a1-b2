@@ -5,14 +5,14 @@
   "unitId": "w7u4",
   "level": "B1",
   "format": "conversation",
-  "formatLabel": "محادثة حل مشكلة",
-  "title": "العربية باظت قبل السفر",
-  "canDo": "تدي نصيحة بـ suggest، وتقول شرط ونتيجته، وتفرّق بين صفة + to والفعل المباشر",
+  "formatLabel": "محادثة قرار",
+  "title": "تصليح ولا قطر: الفلوس والوقت",
+  "canDo": "توزن خيارين بالفلوس والوقت، وتقترح بـ suggest، وتقول شرط ونتيجته",
   "objectives": [
     "obj.w7.g2",
     "obj.w7.g1"
   ],
-  "estimatedSeconds": 105,
+  "estimatedSeconds": 155,
   "captions": "en",
   "cast": [
     {
@@ -47,13 +47,13 @@
       "beats": [
         {
           "type": "text",
-          "ar": "عمر مسافر بكرة بالعربية، والعربية بقت مش ماشية. منى عندها بديل في دقيقة.",
-          "seconds": 6
+          "ar": "العربية عايزة تصليح بـ ٣٠٠٠، والقطر بـ ٤٠٠ بس بيوصل بعد الاجتماع. السفر بكرة.",
+          "seconds": 7
         },
         {
           "type": "text",
-          "ar": "بعد الدرس هتقدر تنصح بـ suggest، وتقول شرط ونتيجته: If we take the train, we will arrive early.",
-          "seconds": 6
+          "ar": "بعد الدرس هتوزن خيارين بالفلوس والوقت، وتقترح بـ suggest، وتقول شرط ونتيجته.",
+          "seconds": 7
         }
       ]
     },
@@ -61,7 +61,7 @@
       "sceneId": "s2",
       "stage": 3,
       "background": "street",
-      "alt": "عمر بيبص على العربية ومنى بتشاور على المحطة",
+      "alt": "عمر بيبص على العربية ومنى بتقرا في التليفون",
       "cast": [
         "mona",
         "omar"
@@ -72,38 +72,37 @@
           "speaker": "omar",
           "en": "We have a problem with the car.",
           "ar": "عندنا مشكلة في العربية.",
-          "mood": "concern",
+          "mood": "neutral",
           "gesture": "raise",
           "listenGesture": "rest",
           "env": "019986977811798149547605501599987421",
-          "envVoice": "m",
-          "blind": true
+          "envVoice": "m"
         },
         {
           "type": "checkpoint",
           "checkpointId": "v-w7u4.c1",
           "kicker": "توقّع",
-          "prompt": "العربية مش ماشية والسفر بكرة. منى هتقترح إيه؟",
+          "prompt": "قبل ما تسمع: التصليح ٣٠٠٠ والقطر ٤٠٠ بس بيوصل بعد الاجتماع. منى هتبدأ بإيه؟",
           "correctAnswers": [
-            "I suggest taking the early train."
+            "بمقارنة التكلفة بالوقت"
           ],
           "options": [
-            "I suggest taking the early train.",
-            "It is important to sleep well.",
-            "It is necessary to have a visa."
+            "بمقارنة التكلفة بالوقت",
+            "بقرار على طول: القطر",
+            "بقرار على طول: التصليح"
           ],
           "hints": [
-            "المشكلة في العربية — الحل لازم ينقله من غيرها."
+            "الخيارين فيهم خسارة — لازم توزن."
           ],
           "errorCategories": [
             "meaning"
           ],
           "feedback": {
-            "correct": "صح: I suggest taking the early train.. — الاقتراح لازم يحل المشكلة نفسها.",
+            "correct": "صح: بمقارنة التكلفة بالوقت. — لما كل خيار فيه خسارة، ابدأ بالمقارنة.",
             "wrongCategory": {
-              "meaning": "التانية عن النوم والتالتة عن التأشيرة — مش حل للمواصلة."
+              "meaning": "قرار على طول بيسيب نص الصورة. الوزن بيبدأ بالرقمين."
             },
-            "rule": "الاقتراح لازم يحل المشكلة نفسها."
+            "rule": "لما كل خيار فيه خسارة، ابدأ بالمقارنة."
           },
           "masteryTargets": [
             "obj.w7.g2"
@@ -113,29 +112,73 @@
         {
           "type": "line",
           "speaker": "mona",
+          "en": "The repair will cost three thousand.",
+          "ar": "التصليح هيكلف تلاتة آلاف.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "0000001799960157766457401499610001697069997125643100000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
           "en": "I suggest taking the early train.",
           "ar": "أقترح ناخد القطر البدري.",
           "mood": "think",
           "gesture": "open",
           "listenGesture": "rest",
-          "env": "000000008971184179610029921766543158878502169986665310000000",
+          "env": "019951152139971001883144333469986741136543211",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "mona",
+          "en": "The train leaves at six, and it is four hundred.",
+          "ar": "القطر بيقوم ستة، وتذكرته بأربعمية.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "0000002367111465444766731252000077620110000034655463000056873168963453110000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "Then we save money and time.",
+          "ar": "يبقى وفرنا فلوس ووقت.",
+          "mood": "neutral",
+          "gesture": "open",
+          "listenGesture": "rest",
+          "env": "48754586117987556899543221112210036753211",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "mona",
+          "en": "But we arrive after the meeting starts.",
+          "ar": "بس هنوصل بعد ما الاجتماع يبدأ.",
+          "mood": "concern",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "00000049735898579979751798115435457888641017887410000000000000",
           "envVoice": "f"
         },
         {
           "type": "branch",
           "branchId": "v-w7u4.b1",
           "kicker": "اختار",
-          "prompt": "منى اقترحت القطر. ترد بإيه؟",
+          "prompt": "الفلوس ضد الوقت. تختار إيه؟",
           "options": [
             {
-              "label": "Can you give me some advice?",
+              "label": "I suggest taking the early train.",
               "goto": "s2a",
-              "why": "طلبت تفاصيل، فخدت نصيحة عملية تقدر تنفذها."
+              "why": "وفروا ٢٦٠٠، بس وصلوا بعد ما الاجتماع بدأ بساعة."
             },
             {
-              "label": "It is dangerous to drive fast.",
+              "label": "Let's repair the car and leave tonight.",
               "goto": "s2b",
-              "why": "دي حقيقة عامة، مش حل. العربية لسه واقفة."
+              "why": "دفعوا ٣٠٠٠، بس وصلوا قبل الاجتماع بساعتين."
             }
           ]
         }
@@ -145,37 +188,26 @@
       "sceneId": "s2a",
       "stage": 3,
       "background": "street",
-      "alt": "منى وعمر بيمشوا ناحية المحطة",
+      "alt": "منى وعمر في القطر",
       "cast": [
         "mona",
         "omar"
       ],
       "beats": [
         {
-          "type": "line",
-          "speaker": "omar",
-          "en": "Can you give me some advice?",
-          "ar": "تقدر تديني نصيحة؟",
-          "mood": "neutral",
-          "gesture": "open",
-          "listenGesture": "rest",
-          "env": "0018789618933541594682179985200000",
-          "envVoice": "m"
-        },
-        {
           "type": "text",
-          "ar": "طلب تفاصيل، فخد خطوة عملية قبل ما الوقت يخلص.",
-          "seconds": 4
+          "ar": "وفرتوا الفلوس. الاجتماع بدأ وانتو لسه في القطر.",
+          "seconds": 6
         },
         {
           "type": "line",
           "speaker": "mona",
-          "en": "You should check your flight before you leave.",
-          "ar": "لازم تتأكد من رحلتك قبل ما تخرج.",
-          "mood": "neutral",
+          "en": "We missed the first hour.",
+          "ar": "فاتتنا أول ساعة.",
+          "mood": "concern",
           "gesture": "raise",
           "listenGesture": "rest",
-          "env": "000000004894247312584015620039961036200555443457753310000000000",
+          "env": "00000148999710063006861017777654310000000",
           "envVoice": "f"
         }
       ]
@@ -184,37 +216,26 @@
       "sceneId": "s2b",
       "stage": 3,
       "background": "street",
-      "alt": "عمر واقف جانب العربية",
+      "alt": "عمر بيسوق ومنى جانبها",
       "cast": [
         "mona",
         "omar"
       ],
       "beats": [
         {
-          "type": "line",
-          "speaker": "omar",
-          "en": "It is dangerous to drive fast.",
-          "ar": "خطر إنك تسوق بسرعة.",
-          "mood": "neutral",
-          "gesture": "raise",
-          "listenGesture": "rest",
-          "env": "01469731176553245620023128877310287641001000",
-          "envVoice": "m"
-        },
-        {
           "type": "text",
-          "ar": "قال حقيقة عامة. مفيش حل، والعربية لسه واقفة.",
-          "seconds": 4
+          "ar": "دفعتوا التصليح، بس وصلتوا قبل الاجتماع بساعتين ومرتاحين.",
+          "seconds": 6
         },
         {
           "type": "line",
           "speaker": "mona",
-          "en": "It is necessary to have a visa.",
-          "ar": "لازم يكون معاك تأشيرة.",
-          "mood": "neutral",
-          "gesture": "raise",
+          "en": "We arrived two hours early.",
+          "ar": "وصلنا بدري بساعتين.",
+          "mood": "smile",
+          "gesture": "open",
           "listenGesture": "rest",
-          "env": "000000006968732996117203555421343375553157930454310000000",
+          "env": "0000002699974999762110118879999865204667776544320000000",
           "envVoice": "f"
         }
       ]
@@ -223,47 +244,47 @@
       "sceneId": "s3",
       "stage": 4,
       "background": "street",
-      "alt": "منى بتشرح suggest",
+      "alt": "منى بتحسب مع عمر",
       "cast": [
         "mona",
         "omar"
       ],
       "beats": [
         {
+          "type": "line",
+          "speaker": "mona",
+          "en": "The repair will cost three thousand.",
+          "ar": "التصليح هيكلف تلاتة آلاف.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "0000001799960157766457401499610001697069997125643100000",
+          "envVoice": "f"
+        },
+        {
           "type": "text",
-          "ar": "suggest + الفعل + ing · و It is + صفة + to + فعل.",
-          "seconds": 6
+          "ar": "suggest + الفعل + ing: I suggest taking the train. والفلوس بتتقال: it will cost…",
+          "seconds": 7
         },
         {
           "type": "line",
           "speaker": "omar",
-          "en": "It is dangerous to drive fast.",
-          "ar": "خطر إنك تسوق بسرعة.",
-          "mood": "neutral",
-          "gesture": "raise",
+          "en": "I suggest taking the early train.",
+          "ar": "أقترح ناخد القطر البدري.",
+          "mood": "think",
+          "gesture": "open",
           "listenGesture": "rest",
-          "env": "01469731176553245620023128877310287641001000",
+          "env": "019951152139971001883144333469986741136543211",
           "envVoice": "m"
         },
         {
           "type": "text",
-          "ar": "الشرط الأول: If + مضارع + will + فعل. والوقت: before / as soon as + مضارع.",
-          "seconds": 6
-        },
-        {
-          "type": "line",
-          "speaker": "mona",
-          "en": "If it rains, we will stay at home.",
-          "ar": "لو مطرت، هنقعد في البيت.",
-          "mood": "neutral",
-          "gesture": "raise",
-          "listenGesture": "rest",
-          "env": "000000007803853689965553000002676720038885215998654310000000",
-          "envVoice": "f"
+          "ar": "الوزن: التكلفة، الوقت، ومين هيتأثر — وبعدها تختار.",
+          "seconds": 7
         },
         {
           "type": "slow",
-          "note": "ركّز على suggest taking — بعد suggest الفعل + ing."
+          "note": "اسمع suggest taking — بعد suggest الفعل + ing"
         }
       ]
     },
@@ -271,7 +292,7 @@
       "sceneId": "s4",
       "stage": 5,
       "background": "street",
-      "alt": "عمر بيكتب الاقتراح",
+      "alt": "عمر بيكتب القرار",
       "cast": [
         "mona",
         "omar"
@@ -281,29 +302,29 @@
           "type": "checkpoint",
           "checkpointId": "v-w7u4.c2",
           "kicker": "دورك",
-          "prompt": "اقترح عليه بالإنجليزي: «أقترح ناخد القطر البدري» (suggest).",
+          "prompt": "كمّل الشرط: If we take the train, we ____ (arrive) late.",
           "correctAnswers": [
-            "I suggest taking the early train"
+            "will arrive"
           ],
           "acceptedVariants": [
-            "i suggest taking the early train",
-            "I suggest we take the early train",
-            "I suggest taking the early train."
+            "we will arrive",
+            "will arrive late",
+            "we will arrive late"
           ],
           "hints": [
-            "بعد suggest الفعل + ing، مش to."
+            "النتيجة: will + المصدر."
           ],
           "errorCategories": [
             "verb-form",
-            "word-order"
+            "agreement"
           ],
           "feedback": {
-            "correct": "صح: I suggest taking the early train. — suggest + فعل + ing.",
+            "correct": "صح: will arrive. — If + مضارع، will + فعل.",
             "wrongCategory": {
-              "verb-form": "بعد suggest بنستخدم الفعل + ing: taking، مش to take.",
-              "word-order": "الترتيب: I suggest + taking + المفعول."
+              "verb-form": "بعد will المصدر: arrive.",
+              "agreement": "will مش بتتغير مع we."
             },
-            "rule": "suggest + فعل + ing."
+            "rule": "If + مضارع، will + فعل."
           },
           "masteryTargets": [
             "obj.w7.g2"
@@ -314,32 +335,32 @@
           "type": "checkpoint",
           "checkpointId": "v-w7u4.c3",
           "kicker": "دورك",
-          "prompt": "كمّل الشرط: If we take the train, we ____ (arrive) early.",
+          "prompt": "اكتب قرارك بعد الوزن: «أقترح نصلّح العربية» (suggest).",
           "correctAnswers": [
-            "will arrive"
+            "I suggest repairing the car"
           ],
           "acceptedVariants": [
-            "we will arrive",
-            "will arrive early",
-            "we will arrive early"
+            "i suggest repairing the car",
+            "I suggest we repair the car",
+            "I suggest repairing the car."
           ],
           "hints": [
-            "النتيجة: will + الفعل في المصدر."
+            "بعد suggest الفعل + ing."
           ],
           "errorCategories": [
             "verb-form",
-            "agreement"
+            "word-order"
           ],
           "feedback": {
-            "correct": "صح: will arrive. — If + مضارع، will + فعل في المصدر.",
+            "correct": "صح: I suggest repairing the car. — suggest + فعل + ing.",
             "wrongCategory": {
-              "verb-form": "بعد will الفعل في المصدر: arrive، مش arrives.",
-              "agreement": "will مش بتتغير مع we."
+              "verb-form": "بعد suggest بنستخدم الفعل + ing: repairing، مش to repair.",
+              "word-order": "suggest + repairing + المفعول."
             },
-            "rule": "If + مضارع، will + فعل في المصدر."
+            "rule": "suggest + فعل + ing."
           },
           "masteryTargets": [
-            "obj.w7.g2"
+            "obj.w7.g1"
           ],
           "evidence": "production"
         }
@@ -349,7 +370,7 @@
       "sceneId": "s5",
       "stage": 6,
       "background": "home",
-      "alt": "بيت، هانا وعمر قاعدين على الترابيزة",
+      "alt": "بيت، هانا قدام لابتوب وعمر جانبها",
       "cast": [
         "hana",
         "omar"
@@ -358,35 +379,24 @@
         {
           "type": "line",
           "speaker": "hana",
-          "en": "It is important to sleep well.",
-          "ar": "مهم تنام كويس.",
-          "mood": "neutral",
+          "en": "The cheap laptop arrives in three weeks.",
+          "ar": "اللابتوب الرخيص بيوصل بعد تلات أسابيع.",
+          "mood": "concern",
           "gesture": "raise",
           "listenGesture": "rest",
-          "env": "0000000276751775114994343124101465102798753210000000",
+          "env": "0000003489211697003899800168711658877852125541147885875300100000000000",
           "envVoice": "f"
         },
         {
           "type": "line",
           "speaker": "omar",
-          "en": "I listen to music while I study.",
-          "ar": "بسمع موسيقى وأنا بذاكر.",
+          "en": "Then you have to pay more or start late.",
+          "ar": "يبقى لازم تدفعي أكتر أو تبدأي متأخر.",
           "mood": "neutral",
           "gesture": "raise",
           "listenGesture": "rest",
-          "env": "0299967721352133455532520399987586411007983421",
+          "env": "29777687996112013665435698624773110899722677410",
           "envVoice": "m"
-        },
-        {
-          "type": "line",
-          "speaker": "hana",
-          "en": "Wash your hands before you eat.",
-          "ar": "اغسل إيديك قبل ما تاكل.",
-          "mood": "neutral",
-          "gesture": "raise",
-          "listenGesture": "rest",
-          "env": "0000000035976121653134543321034102543343344310000000000",
-          "envVoice": "f"
         }
       ]
     },
@@ -402,41 +412,40 @@
       "beats": [
         {
           "type": "text",
-          "ar": "موقف جديد: صاحبك مسافر في مطرة وسايق بسرعة. نفس المهارة، مكان تاني.",
-          "seconds": 5
+          "ar": "موقف جديد: هانا محتاجة لابتوب والكورس بيبدأ الاثنين، والرخيص بيوصل بعد تلات أسابيع.",
+          "seconds": 6
         },
         {
           "type": "checkpoint",
           "checkpointId": "v-w7u4.c4",
           "kicker": "موقف جديد",
-          "prompt": "صاحبك مسافر في مطرة وسايق بسرعة. انصحه بجملة فيها should وشرط.",
+          "prompt": "الكورس بيبدأ الاثنين. اكتب قرارها في جملة واحدة فيها have to.",
           "correctAnswers": [
-            "You should drive slowly if it rains"
+            "She has to pay more or start late"
           ],
           "acceptedVariants": [
-            "you should drive slowly if it rains",
-            "If it rains, you should drive slowly",
-            "You should drive slowly",
-            "You should drive slowly if it rains."
+            "she has to pay more or start late",
+            "She has to pay more for the laptop",
+            "You have to pay more or start late"
           ],
           "hints": [
-            "should + الفعل في المصدر، والشرط بـ If + مضارع."
+            "has to + المصدر، وor بين الخيارين."
           ],
           "errorCategories": [
             "verb-form",
-            "word-order"
+            "meaning"
           ],
           "feedback": {
-            "correct": "صح: You should drive slowly if it rains. — should + فعل في المصدر، وIf + مضارع للشرط.",
+            "correct": "صح: She has to pay more or start late. — has to + مصدر = لازم من ظرف.",
             "wrongCategory": {
-              "verb-form": "بعد should الفعل في المصدر: drive، وبعد If مضارع: it rains.",
-              "word-order": "الترتيب: should + الفعل + if + الشرط."
+              "verb-form": "مع she بنقول has to.",
+              "meaning": "القرار لازم يمسك الخيارين اللي قدامها."
             },
-            "rule": "should + فعل في المصدر، وIf + مضارع للشرط."
+            "rule": "has to + مصدر = لازم من ظرف."
           },
           "masteryTargets": [
-            "obj.w7.g2",
-            "obj.w7.g1"
+            "obj.w7.g1",
+            "obj.w7.g2"
           ],
           "evidence": "production",
           "transfer": true
@@ -444,5 +453,5 @@
       ]
     }
   ],
-  "measuredSpokenSeconds": 22.2
+  "measuredSpokenSeconds": 25.5
 }

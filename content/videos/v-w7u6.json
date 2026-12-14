@@ -5,14 +5,14 @@
   "unitId": "w7u6",
   "level": "B1",
   "format": "conversation",
-  "formatLabel": "محادثة ترتيب",
-  "title": "التكييف باظ والزيارة بكرة",
-  "canDo": "تحدد وقت حاجة بـ as soon as / before / after، وتقول شرط بـ unless",
+  "formatLabel": "محادثة قرار",
+  "title": "التكييف باظ وأم عمر في البيت",
+  "canDo": "تفكر في مين هيتأثر قبل ما تقرر، وتحدد الوقت بـ after / until / unless",
   "objectives": [
     "obj.w7.g2",
     "obj.w7.g1"
   ],
-  "estimatedSeconds": 105,
+  "estimatedSeconds": 158,
   "captions": "en",
   "cast": [
     {
@@ -39,7 +39,7 @@
       "sceneId": "s1",
       "stage": 1,
       "background": "home",
-      "alt": "بيت، منى بتتكلم في التليفون وعمر قاعد",
+      "alt": "بيت، عمر في التليفون ومنى بتتكلم من الشاشة",
       "cast": [
         "mona",
         "omar"
@@ -47,13 +47,13 @@
       "beats": [
         {
           "type": "text",
-          "ar": "منى جاية تزور عمر بكرة، والتكييف في البيت باظ. لازم يتفقوا على وقت ومكان من غير لبس.",
-          "seconds": 6
+          "ar": "التكييف في بيت عمر باظ، وأمه بتقعد في البيت في الحر. منى جاية تزور بكرة ١٠.",
+          "seconds": 7
         },
         {
           "type": "text",
-          "ar": "بعد الدرس هتقدر تحدد الوقت بدقة: as soon as / before / after، وتقول شرط بـ unless.",
-          "seconds": 6
+          "ar": "بعد الدرس هتفكر في مين هيتأثر قبل ما تقرر، وتحدد الوقت بـ after / until / unless.",
+          "seconds": 7
         }
       ]
     },
@@ -72,38 +72,37 @@
           "speaker": "mona",
           "en": "The air conditioner is broken.",
           "ar": "التكييف باظ.",
-          "mood": "concern",
+          "mood": "neutral",
           "gesture": "raise",
           "listenGesture": "rest",
           "env": "000000003498678731698464233444431035773025443200000000",
-          "envVoice": "f",
-          "blind": true
+          "envVoice": "f"
         },
         {
           "type": "checkpoint",
           "checkpointId": "v-w7u6.c1",
           "kicker": "توقّع",
-          "prompt": "منى جاية بكرة والتكييف باظ. عمر هيقول إيه؟",
+          "prompt": "قبل ما تسمع: أم عمر في البيت في الحر، والزيارة بكرة. منى هتسأل عن إيه؟",
           "correctAnswers": [
-            "Call me as soon as you arrive."
+            "أم عمر هتقعد فين في الحر"
           ],
           "options": [
-            "Call me as soon as you arrive.",
-            "Wash your hands before you eat.",
-            "I will call you after the meeting."
+            "أم عمر هتقعد فين في الحر",
+            "سعر التكييف الجديد",
+            "الزيارة تتأجل لكام"
           ],
           "hints": [
-            "هي جاية بكرة — إيه اللي محتاج يتقال دلوقتي؟"
+            "في البيت ناس تانية غير عمر — مين هيتأثر؟"
           ],
           "errorCategories": [
             "meaning"
           ],
           "feedback": {
-            "correct": "صح: Call me as soon as you arrive.. — الرد بيخص الترتيب اللي قدامهم.",
+            "correct": "صح: أم عمر هتقعد فين في الحر. — القرار بيبدأ بمين هيتأثر.",
             "wrongCategory": {
-              "meaning": "التانية عن الأكل والتالتة عن اجتماع شغل — مش ترتيب زيارة."
+              "meaning": "السعر مش المشكلة دلوقتي، والزيارة تقدر تتأجل — اللي في الحر هو المهم."
             },
-            "rule": "الرد بيخص الترتيب اللي قدامهم."
+            "rule": "القرار بيبدأ بمين هيتأثر."
           },
           "masteryTargets": [
             "obj.w7.g2"
@@ -113,29 +112,62 @@
         {
           "type": "line",
           "speaker": "omar",
-          "en": "Call me as soon as you arrive.",
-          "ar": "كلّمني أول ما توصل.",
+          "en": "My mother is at home, and she cannot sleep in this heat.",
+          "ar": "أمي في البيت ومش عارفة تنام من الحر.",
+          "mood": "concern",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "37875898377563134121376432110000001221135211455379861000465123334200114431000",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "mona",
+          "en": "Then the visit has to wait until it is fixed.",
+          "ar": "يبقى الزيارة لازم تستنى لحد ما يتصلح.",
           "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "0000002379999965926713678500363777455521445362010497401100010000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "The repairman can come at five or tomorrow at ten.",
+          "ar": "الفني يقدر يجي خمسة أو بكرة عشرة.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "458911898445412442128745621009999811159511545899888774111676321",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "mona",
+          "en": "If he comes tomorrow, I will come after he finishes.",
+          "ar": "لو جه بكرة، هاجي بعد ما يخلص.",
+          "mood": "think",
           "gesture": "open",
           "listenGesture": "rest",
-          "env": "001699964455656311676555531135877756786532100",
-          "envVoice": "m"
+          "env": "00000058301760277740146789977665410000699695149996410232330189722232210000000000",
+          "envVoice": "f"
         },
         {
           "type": "branch",
           "branchId": "v-w7u6.b1",
           "kicker": "اختار",
-          "prompt": "عمر طلب منها تكلمه أول ما توصل. ترد بإيه؟",
+          "prompt": "مين هيتأثر لو منى جت ١٠ زي ما اتفقوا؟ تختار إيه؟",
           "options": [
             {
-              "label": "I won't go unless you come with me.",
+              "label": "I will come at ten as we planned.",
               "goto": "s2a",
-              "why": "حددت شرطها بوضوح، فالاتفاق اتمشي."
+              "why": "جت ١٠ والتكييف لسه باظ. أم عمر قعدت في الحر الصبح كله."
             },
             {
-              "label": "Wash your hands before you eat.",
+              "label": "Let's meet at a cafe instead, and let your mother rest.",
               "goto": "s2b",
-              "why": "كلام مش في الموضوع. مفيش اتفاق على الزيارة."
+              "why": "قابلوا في قهوة، وأم عمر ارتاحت لحد ما التكييف اتصلح."
             }
           ]
         }
@@ -145,37 +177,26 @@
       "sceneId": "s2a",
       "stage": 3,
       "background": "home",
-      "alt": "منى وعمر بيتفقوا في التليفون",
+      "alt": "منى قاعدة في البيت والحر شديد",
       "cast": [
         "mona",
         "omar"
       ],
       "beats": [
         {
-          "type": "line",
-          "speaker": "mona",
-          "en": "I won't go unless you come with me.",
-          "ar": "مش هروح إلا لو جيت معايا.",
-          "mood": "neutral",
-          "gesture": "raise",
-          "listenGesture": "rest",
-          "env": "0000000167579842146543441024113688640135543200000000",
-          "envVoice": "f"
-        },
-        {
           "type": "text",
-          "ar": "حددت شرطها، والاتفاق اتمشي على ميعاد.",
-          "seconds": 4
+          "ar": "الزيارة حصلت زي ما اتفقوا. أم عمر قعدت في الحر الصبح كله.",
+          "seconds": 6
         },
         {
           "type": "line",
           "speaker": "omar",
-          "en": "I will call you after the meeting.",
-          "ar": "هكلّمك بعد الاجتماع.",
-          "mood": "neutral",
+          "en": "My mother waited in the heat all morning.",
+          "ar": "أمي استنت في الحر الصبح كله.",
+          "mood": "concern",
           "gesture": "raise",
           "listenGesture": "rest",
-          "env": "0169884119997557999710351655678744211",
+          "env": "3987667845652698759445443114525589854345433221",
           "envVoice": "m"
         }
       ]
@@ -184,37 +205,26 @@
       "sceneId": "s2b",
       "stage": 3,
       "background": "home",
-      "alt": "عمر بيبص على التليفون",
+      "alt": "منى وعمر في قهوة",
       "cast": [
         "mona",
         "omar"
       ],
       "beats": [
         {
-          "type": "line",
-          "speaker": "mona",
-          "en": "Wash your hands before you eat.",
-          "ar": "اغسل إيديك قبل ما تاكل.",
-          "mood": "neutral",
-          "gesture": "raise",
-          "listenGesture": "rest",
-          "env": "0000000035976121653134543321034102543343344310000000000",
-          "envVoice": "f"
-        },
-        {
           "type": "text",
-          "ar": "الكلام خرج بره الموضوع. مفيش اتفاق، والزيارة لسه معلقة.",
-          "seconds": 4
+          "ar": "قابلوا في قهوة. أم عمر ارتاحت، والتكييف اتصلح بعدها.",
+          "seconds": 6
         },
         {
           "type": "line",
           "speaker": "omar",
-          "en": "If it rains, we will stay at home.",
-          "ar": "لو مطرت، هنقعد في البيت.",
-          "mood": "neutral",
-          "gesture": "raise",
+          "en": "That was better for everyone.",
+          "ar": "ده كان أحسن للكل.",
+          "mood": "smile",
+          "gesture": "open",
           "listenGesture": "rest",
-          "env": "01516742897664321010147967411039866554311266321",
+          "env": "789694208988720455762345444321",
           "envVoice": "m"
         }
       ]
@@ -223,47 +233,47 @@
       "sceneId": "s3",
       "stage": 4,
       "background": "home",
-      "alt": "عمر بيشرح جمل الوقت",
+      "alt": "منى بتشرح after وuntil",
       "cast": [
         "mona",
         "omar"
       ],
       "beats": [
         {
-          "type": "text",
-          "ar": "after as soon as / before / until بنستخدم مضارع، مش will.",
-          "seconds": 6
-        },
-        {
           "type": "line",
           "speaker": "mona",
-          "en": "I will call you after the meeting.",
-          "ar": "هكلّمك بعد الاجتماع.",
-          "mood": "neutral",
-          "gesture": "raise",
+          "en": "If he comes tomorrow, I will come after he finishes.",
+          "ar": "لو جه بكرة، هاجي بعد ما يخلص.",
+          "mood": "think",
+          "gesture": "open",
           "listenGesture": "rest",
-          "env": "00000005988931278888688311342444673555410000000",
+          "env": "00000058301760277740146789977665410000699695149996410232330189722232210000000000",
           "envVoice": "f"
         },
         {
           "type": "text",
-          "ar": "unless = إلا لو، وبعدها مضارع. وwill في النتيجة بس.",
-          "seconds": 6
+          "ar": "الشرط الأول: If + مضارع، والنتيجة will + فعل. وبعد after / as soon as / until بنستخدم مضارع.",
+          "seconds": 7
         },
         {
           "type": "line",
           "speaker": "omar",
-          "en": "You should check your flight before you leave.",
-          "ar": "لازم تتأكد من رحلتك قبل ما تخرج.",
-          "mood": "neutral",
+          "en": "My mother is at home, and she cannot sleep in this heat.",
+          "ar": "أمي في البيت ومش عارفة تنام من الحر.",
+          "mood": "concern",
           "gesture": "raise",
           "listenGesture": "rest",
-          "env": "00466335313993049616985116213886465455452000",
+          "env": "37875898377563134121376432110000001221135211455379861000465123334200114431000",
           "envVoice": "m"
         },
         {
+          "type": "text",
+          "ar": "قبل القرار: مين هيتأثر؟ until = لحد ما · unless = إلا لو.",
+          "seconds": 7
+        },
+        {
           "type": "slow",
-          "note": "ركّز على before you leave — مضارع، مش will leave."
+          "note": "اسمع after he finishes — مضارع بعد after"
         }
       ]
     },
@@ -271,7 +281,7 @@
       "sceneId": "s4",
       "stage": 5,
       "background": "home",
-      "alt": "منى بتكتب الاتفاق",
+      "alt": "عمر بيكتب القرار",
       "cast": [
         "mona",
         "omar"
@@ -281,45 +291,12 @@
           "type": "checkpoint",
           "checkpointId": "v-w7u6.c2",
           "kicker": "دورك",
-          "prompt": "اكتب بالإنجليزي: «مش هروح إلا لو جيت معايا» (unless).",
-          "correctAnswers": [
-            "I won't go unless you come with me"
-          ],
-          "acceptedVariants": [
-            "i won't go unless you come with me",
-            "I will not go unless you come with me",
-            "I won't go unless you come with me."
-          ],
-          "hints": [
-            "unless + مضارع، ومفيش will بعدها."
-          ],
-          "errorCategories": [
-            "verb-form",
-            "word-order"
-          ],
-          "feedback": {
-            "correct": "صح: I won't go unless you come with me. — unless + مضارع = إلا لو.",
-            "wrongCategory": {
-              "verb-form": "بعد unless بنستخدم المضارع: you come، مش will come.",
-              "word-order": "الترتيب: I won't go + unless + الفاعل + الفعل."
-            },
-            "rule": "unless + مضارع = إلا لو."
-          },
-          "masteryTargets": [
-            "obj.w7.g2"
-          ],
-          "evidence": "production"
-        },
-        {
-          "type": "checkpoint",
-          "checkpointId": "v-w7u6.c3",
-          "kicker": "دورك",
-          "prompt": "كمّل: I will call you ____ the meeting. (بعد)",
+          "prompt": "كمّل: I will come ____ he finishes the repair. (بعد)",
           "correctAnswers": [
             "after"
           ],
           "acceptedVariants": [
-            "after the meeting",
+            "after he finishes the repair",
             "after"
           ],
           "hints": [
@@ -330,12 +307,45 @@
             "verb-form"
           ],
           "feedback": {
-            "correct": "صح: after. — after + اسم/مضارع = بعد.",
+            "correct": "صح: after. — after + مضارع = بعد.",
             "wrongCategory": {
-              "meaning": "بعد الاجتماع = after the meeting.",
-              "verb-form": "after بتاخد اسم أو مضارع، مش will."
+              "meaning": "بعد = after.",
+              "verb-form": "بعد after مضارع: he finishes."
             },
-            "rule": "after + اسم/مضارع = بعد."
+            "rule": "after + مضارع = بعد."
+          },
+          "masteryTargets": [
+            "obj.w7.g2"
+          ],
+          "evidence": "production"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w7u6.c3",
+          "kicker": "دورك",
+          "prompt": "اكتب قرارك: «مش هاجي إلا لو التكييف اتصلح» (unless).",
+          "correctAnswers": [
+            "I won't come unless the air conditioner is fixed"
+          ],
+          "acceptedVariants": [
+            "i won't come unless the air conditioner is fixed",
+            "I will not come unless the air conditioner is fixed",
+            "I won't come unless it is fixed"
+          ],
+          "hints": [
+            "unless + مضارع، من غير will."
+          ],
+          "errorCategories": [
+            "verb-form",
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: I won't come unless the air conditioner is fixed. — unless + مضارع = إلا لو.",
+            "wrongCategory": {
+              "verb-form": "بعد unless مضارع: is fixed.",
+              "meaning": "unless بتحط الشرط اللي لازم يحصل."
+            },
+            "rule": "unless + مضارع = إلا لو."
           },
           "masteryTargets": [
             "obj.w7.g2"
@@ -347,8 +357,8 @@
     {
       "sceneId": "s5",
       "stage": 6,
-      "background": "street",
-      "alt": "شارع، هانا وعمر واقفين تحت سحاب",
+      "background": "shop",
+      "alt": "محل، هانا واقفة عند الكاشير وعمر جانبها",
       "cast": [
         "hana",
         "omar"
@@ -357,43 +367,32 @@
         {
           "type": "line",
           "speaker": "hana",
-          "en": "It might rain this evening.",
-          "ar": "يمكن تمطر النهاردة بالليل.",
-          "mood": "think",
+          "en": "My roommate is studying for an exam.",
+          "ar": "رفيقي في الشقة بيذاكر لامتحان.",
+          "mood": "neutral",
           "gesture": "raise",
           "listenGesture": "rest",
-          "env": "00000000252089754211567894461015542444543100000000",
+          "env": "0000006999844763577611465200038835544431366553214665444331000000",
           "envVoice": "f"
         },
         {
           "type": "line",
           "speaker": "omar",
-          "en": "If it rains, we will stay at home.",
-          "ar": "لو مطرت، هنقعد في البيت.",
+          "en": "Then you have to move the party until she finishes.",
+          "ar": "يبقى لازم تأجل الحفلة لحد ما تخلص.",
           "mood": "neutral",
           "gesture": "raise",
           "listenGesture": "rest",
-          "env": "01516742897664321010147967411039866554311266321",
+          "env": "36446897775003434651141028862456521266312233104332211343100",
           "envVoice": "m"
-        },
-        {
-          "type": "line",
-          "speaker": "hana",
-          "en": "Wait here until I come back.",
-          "ar": "استنى هنا لحد ما أرجع.",
-          "mood": "neutral",
-          "gesture": "open",
-          "listenGesture": "rest",
-          "env": "000000003499941129887654115587413887399787300100000000",
-          "envVoice": "f"
         }
       ]
     },
     {
       "sceneId": "s6",
       "stage": 7,
-      "background": "street",
-      "alt": "هانا راجعة بالشمسية",
+      "background": "shop",
+      "alt": "هانا وعمر بره المحل",
       "cast": [
         "hana",
         "omar"
@@ -401,40 +400,40 @@
       "beats": [
         {
           "type": "text",
-          "ar": "موقف جديد: صاحبك مستني نتيجة مكالمة مهمة ومش عارف يقول إيه للباقي. نفس المهارة، مكان تاني.",
-          "seconds": 5
+          "ar": "موقف جديد: هانا عايزة تعزم ناس، ورفيقها في الشقة بيذاكر لامتحان.",
+          "seconds": 6
         },
         {
           "type": "checkpoint",
           "checkpointId": "v-w7u6.c4",
           "kicker": "موقف جديد",
-          "prompt": "صاحبك مستني نتيجة مكالمة. قول له هتعمل إيه بالوقت بجملة واحدة فيها as soon as.",
+          "prompt": "هانا عايزة تعزم ناس ورفيقها بيذاكر. اكتب قرارها بجملة فيها until أو have to.",
           "correctAnswers": [
-            "I will call you as soon as I arrive"
+            "She has to move the party until her roommate finishes"
           ],
           "acceptedVariants": [
-            "i will call you as soon as i arrive",
-            "I will call you as soon as the meeting ends",
-            "I will call you as soon as I know",
-            "I'll call you as soon as I arrive"
+            "she has to move the party until her roommate finishes",
+            "She has to wait until her roommate finishes",
+            "She has to move the party until she finishes"
           ],
           "hints": [
-            "as soon as + مضارع، وwill في النتيجة."
+            "has to + المصدر، وuntil + مضارع."
           ],
           "errorCategories": [
             "verb-form",
-            "word-order"
+            "meaning"
           ],
           "feedback": {
-            "correct": "صح: I will call you as soon as I arrive. — as soon as + مضارع = أول ما.",
+            "correct": "صح: She has to move the party until her roommate finishes. — until + مضارع = لحد ما.",
             "wrongCategory": {
-              "verb-form": "بعد as soon as مضارع: I arrive، مش will arrive.",
-              "word-order": "الترتيب: will call + as soon as + الفاعل + الفعل."
+              "verb-form": "has to + move، وuntil + finishes.",
+              "meaning": "القرار لازم يراعي اللي بيذاكر."
             },
-            "rule": "as soon as + مضارع = أول ما."
+            "rule": "until + مضارع = لحد ما."
           },
           "masteryTargets": [
-            "obj.w7.g2"
+            "obj.w7.g2",
+            "obj.w7.g1"
           ],
           "evidence": "production",
           "transfer": true
@@ -442,5 +441,5 @@
       ]
     }
   ],
-  "measuredSpokenSeconds": 21.5
+  "measuredSpokenSeconds": 28.1
 }

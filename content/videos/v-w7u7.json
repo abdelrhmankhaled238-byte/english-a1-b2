@@ -5,14 +5,14 @@
   "unitId": "w7u7",
   "level": "B1",
   "format": "conversation",
-  "formatLabel": "محادثة تخطيط",
-  "title": "الامتحان بكرة وهو لسه مش جاي",
-  "canDo": "تتكلم عن احتمال بـ might / probably، وتحدد وقت بـ while / until",
+  "formatLabel": "محادثة قرار",
+  "title": "نستناه ولا نبدأ؟",
+  "canDo": "تقرر بين الوفاء لصاحبك ووقتك، وتتكلم عن الاحتمال بـ might / probably",
   "objectives": [
     "obj.w7.g2",
     "obj.w7.g1"
   ],
-  "estimatedSeconds": 100,
+  "estimatedSeconds": 153,
   "captions": "en",
   "cast": [
     {
@@ -39,7 +39,7 @@
       "sceneId": "s1",
       "stage": 1,
       "background": "classroom",
-      "alt": "فصل، منى وعمر على مقعدين والامتحان بكرة",
+      "alt": "فصل، منى وعمر قاعدين والامتحان بكرة",
       "cast": [
         "mona",
         "omar"
@@ -47,13 +47,13 @@
       "beats": [
         {
           "type": "text",
-          "ar": "الامتحان بكرة، وصاحبهم لسه مش جاي. منى عايزة تخطط لليلة من غير ما تضيع وقت.",
-          "seconds": 6
+          "ar": "الامتحان بكرة، وصاحبهم غالبًا هيتأخر. عمر وعد إنهم يذاكروا مع بعض، ومنى عايزة تبدأ.",
+          "seconds": 7
         },
         {
           "type": "text",
-          "ar": "بعد الدرس هتقدر تقول احتمال بـ might / probably، وتحدد وقت بـ while / until.",
-          "seconds": 6
+          "ar": "بعد الدرس هتقرر بين الوفاء لصاحبك ووقتك، وتتكلم عن الاحتمال بـ might / probably.",
+          "seconds": 7
         }
       ]
     },
@@ -61,7 +61,7 @@
       "sceneId": "s2",
       "stage": 3,
       "background": "classroom",
-      "alt": "منى بتقرا في الكتاب وعمر بيبص على الباب",
+      "alt": "منى بتفتح الكتاب وعمر بيبص على الباب",
       "cast": [
         "mona",
         "omar"
@@ -72,38 +72,37 @@
           "speaker": "mona",
           "en": "He will probably be late.",
           "ar": "غالبًا هيتأخر.",
-          "mood": "concern",
+          "mood": "neutral",
           "gesture": "raise",
           "listenGesture": "rest",
           "env": "000000006989701597573466735674567753100000000000",
-          "envVoice": "f",
-          "blind": true
+          "envVoice": "f"
         },
         {
           "type": "checkpoint",
           "checkpointId": "v-w7u7.c1",
           "kicker": "توقّع",
-          "prompt": "صاحبهم هيتأخر والامتحان بكرة. منى هتقول إيه؟",
+          "prompt": "قبل ما تسمع: الامتحان بكرة، وهو غالبًا هيتأخر. منى عايزة إيه؟",
           "correctAnswers": [
-            "Wait here until I come back."
+            "تبدأ من غير ما تستناه"
           ],
           "options": [
-            "Wait here until I come back.",
-            "It might rain this evening.",
-            "I listen to music while I study."
+            "تبدأ من غير ما تستناه",
+            "تستنى لحد ما يجي",
+            "تلغي المذاكرة"
           ],
           "hints": [
-            "هي عايزة تبدأ من غير ما تستناه."
+            "الامتحان بكرة — الوقت هو الخطر."
           ],
           "errorCategories": [
             "meaning"
           ],
           "feedback": {
-            "correct": "صح: Wait here until I come back.. — الخطة بتحل الموقف اللي قدامها.",
+            "correct": "صح: تبدأ من غير ما تستناه. — القرار بيحمي الحاجة اللي مش هتتعوض.",
             "wrongCategory": {
-              "meaning": "التانية عن الجو والتالتة عن عادتها في المذاكرة — مش خطة استنى."
+              "meaning": "الاستناه بياكل من وقت الامتحان، والإلغاء خسارة كاملة."
             },
-            "rule": "الخطة بتحل الموقف اللي قدامها."
+            "rule": "القرار بيحمي الحاجة اللي مش هتتعوض."
           },
           "masteryTargets": [
             "obj.w7.g2"
@@ -113,29 +112,62 @@
         {
           "type": "line",
           "speaker": "omar",
-          "en": "Wait here until I come back.",
-          "ar": "استنى هنا لحد ما أرجع.",
+          "en": "We agreed to study together.",
+          "ar": "اتفقنا نذاكر مع بعض.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "2479987312575311210005973433200133157764321",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "mona",
+          "en": "If we wait, we will lose two hours.",
+          "ar": "لو استنينا، هنخسر ساعتين.",
+          "mood": "concern",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "00000058117976998511000059979655665300138798766543210000000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "He might come before eight.",
+          "ar": "يمكن يجي قبل تمانية.",
+          "mood": "think",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "454489741119834720399735752000",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "mona",
+          "en": "Then we start now, and he catches up when he arrives.",
+          "ar": "يبقى نبدأ دلوقتي، وهو يلحق بينا لما يوصل.",
           "mood": "neutral",
           "gesture": "open",
           "listenGesture": "rest",
-          "env": "01499951135998652159876526731287543875200",
-          "envVoice": "m"
+          "env": "0000004479999950069625676664200004684175127731373881136778465653667775431100000000000",
+          "envVoice": "f"
         },
         {
           "type": "branch",
           "branchId": "v-w7u7.b1",
           "kicker": "اختار",
-          "prompt": "عمر طلب منها تستنى. ترد بإيه؟",
+          "prompt": "الوفاء لصاحبك ضد وقتك. تختار إيه؟",
           "options": [
             {
-              "label": "If you study hard, you will pass.",
+              "label": "Let's wait until he comes.",
               "goto": "s2a",
-              "why": "بدأت تذاكر بدل الانتظار، فالليلة مش ضايعة."
+              "why": "استنيتوا لحد ١٠. ساعتين من ليلة الامتحان ضاعوا."
             },
             {
-              "label": "I listen to music while I study.",
+              "label": "Then we start now, and he catches up when he arrives.",
               "goto": "s2b",
-              "why": "كلام عن عادتها. الوقت بيمشي وهي لسه مستنية."
+              "why": "بدأتوا ٦، ولما وصل لحق بيكم. خلصتوا وحدتين."
             }
           ]
         }
@@ -145,37 +177,26 @@
       "sceneId": "s2a",
       "stage": 3,
       "background": "classroom",
-      "alt": "منى بتذاكر وعمر رجع",
+      "alt": "منى وعمر مستنيين على الباب",
       "cast": [
         "mona",
         "omar"
       ],
       "beats": [
         {
-          "type": "line",
-          "speaker": "omar",
-          "en": "If you study hard, you will pass.",
-          "ar": "لو ذاكرت كويس، هتنجح.",
-          "mood": "smile",
-          "gesture": "raise",
-          "listenGesture": "rest",
-          "env": "0152265101985444326998754110002688961013775310000",
-          "envVoice": "m"
-        },
-        {
           "type": "text",
-          "ar": "بدأت تذاكر بدل ما تستنى. الليلة اتظبطت.",
-          "seconds": 4
+          "ar": "استنيتوا لحد ١٠. ساعتين ضاعوا، والمذاكرة بدأت متأخر.",
+          "seconds": 6
         },
         {
           "type": "line",
           "speaker": "mona",
-          "en": "It might rain this evening.",
-          "ar": "يمكن تمطر النهاردة بالليل.",
-          "mood": "neutral",
+          "en": "He came at ten, and we lost two hours.",
+          "ar": "جه عشرة، وخسرنا ساعتين.",
+          "mood": "concern",
           "gesture": "raise",
           "listenGesture": "rest",
-          "env": "00000000252089754211567894461015542444543100000000",
+          "env": "000000991147546720137875554310047746668763001177797765443100000000000",
           "envVoice": "f"
         }
       ]
@@ -184,37 +205,26 @@
       "sceneId": "s2b",
       "stage": 3,
       "background": "classroom",
-      "alt": "منى قاعدة بتسمع موسيقى",
+      "alt": "منى وعمر بيذاكروا",
       "cast": [
         "mona",
         "omar"
       ],
       "beats": [
         {
-          "type": "line",
-          "speaker": "omar",
-          "en": "I listen to music while I study.",
-          "ar": "بسمع موسيقى وأنا بذاكر.",
-          "mood": "neutral",
-          "gesture": "raise",
-          "listenGesture": "rest",
-          "env": "0299967721352133455532520399987586411007983421",
-          "envVoice": "m"
-        },
-        {
           "type": "text",
-          "ar": "فضلت تتكلم عن عادتها، والوقت ضاع في الانتظار.",
-          "seconds": 4
+          "ar": "بدأتوا ٦. لما وصل لحق بيكم، وخلصتوا وحدتين قبل الامتحان.",
+          "seconds": 6
         },
         {
           "type": "line",
           "speaker": "mona",
-          "en": "It might rain this evening.",
-          "ar": "يمكن تمطر النهاردة بالليل.",
-          "mood": "neutral",
-          "gesture": "raise",
+          "en": "We finished two units before he came.",
+          "ar": "خلصنا وحدتين قبل ما يجي.",
+          "mood": "smile",
+          "gesture": "open",
           "listenGesture": "rest",
-          "env": "00000000252089754211567894461015542444543100000000",
+          "env": "00000035899106989321024665544431010352116776346211699654331000000",
           "envVoice": "f"
         }
       ]
@@ -223,47 +233,47 @@
       "sceneId": "s3",
       "stage": 4,
       "background": "classroom",
-      "alt": "منى بتشرح might وprobably",
+      "alt": "عمر بيشرح might وprobably",
       "cast": [
         "mona",
         "omar"
       ],
       "beats": [
         {
-          "type": "text",
-          "ar": "might = يمكن · probably = غالبًا · will + فعل = مؤكد تقريبًا.",
-          "seconds": 6
-        },
-        {
           "type": "line",
           "speaker": "omar",
-          "en": "It might rain this evening.",
-          "ar": "يمكن تمطر النهاردة بالليل.",
+          "en": "He might come before eight.",
+          "ar": "يمكن يجي قبل تمانية.",
           "mood": "think",
           "gesture": "raise",
           "listenGesture": "rest",
-          "env": "00424998329975449511456422321",
+          "env": "454489741119834720399735752000",
           "envVoice": "m"
         },
         {
           "type": "text",
-          "ar": "while = بينما · until = لحد ما، وبعدهم مضارع.",
-          "seconds": 6
+          "ar": "might = يمكن · probably = غالبًا · will = مؤكد تقريبًا. الاحتمال بيتقال قبل القرار.",
+          "seconds": 7
         },
         {
           "type": "line",
           "speaker": "mona",
-          "en": "I listen to music while I study.",
-          "ar": "بسمع موسيقى وأنا بذاكر.",
-          "mood": "neutral",
+          "en": "If we wait, we will lose two hours.",
+          "ar": "لو استنينا، هنخسر ساعتين.",
+          "mood": "concern",
           "gesture": "raise",
           "listenGesture": "rest",
-          "env": "000000019986665001694145566253115885453000275454310000000",
+          "env": "00000058117976998511000059979655665300138798766543210000000000",
           "envVoice": "f"
         },
         {
+          "type": "text",
+          "ar": "الشرط الأول: If + مضارع + will. والوقت: until / when + مضارع.",
+          "seconds": 7
+        },
+        {
           "type": "slow",
-          "note": "ركّز على while I study — مضارع بعد while."
+          "note": "اسمع might come — مش will come، لسه احتمال"
         }
       ]
     },
@@ -271,7 +281,7 @@
       "sceneId": "s4",
       "stage": 5,
       "background": "classroom",
-      "alt": "منى بتكتب الخطة",
+      "alt": "عمر بيكتب القرار",
       "cast": [
         "mona",
         "omar"
@@ -281,29 +291,29 @@
           "type": "checkpoint",
           "checkpointId": "v-w7u7.c2",
           "kicker": "دورك",
-          "prompt": "اكتب بالإنجليزي: «لو ذاكرت كويس، هتنجح» (If).",
+          "prompt": "كمّل الشرط: If we wait, we ____ (lose) two hours.",
           "correctAnswers": [
-            "If you study hard, you will pass"
+            "will lose"
           ],
           "acceptedVariants": [
-            "if you study hard, you will pass",
-            "If you study hard you will pass",
-            "If you study hard, you'll pass"
+            "we will lose",
+            "will lose two hours",
+            "we will lose two hours"
           ],
           "hints": [
-            "If + مضارع، والنتيجة will + الفعل."
+            "النتيجة: will + المصدر."
           ],
           "errorCategories": [
             "verb-form",
-            "word-order"
+            "agreement"
           ],
           "feedback": {
-            "correct": "صح: If you study hard, you will pass. — If + مضارع، will + فعل في المصدر.",
+            "correct": "صح: will lose. — If + مضارع، will + فعل.",
             "wrongCategory": {
-              "verb-form": "بعد If مضارع: you study، وبعد will المصدر: pass.",
-              "word-order": "الشرط الأول، وبعده النتيجة."
+              "verb-form": "بعد will المصدر: lose.",
+              "agreement": "will مش بتتغير مع we."
             },
-            "rule": "If + مضارع، will + فعل في المصدر."
+            "rule": "If + مضارع، will + فعل."
           },
           "masteryTargets": [
             "obj.w7.g2"
@@ -314,31 +324,32 @@
           "type": "checkpoint",
           "checkpointId": "v-w7u7.c3",
           "kicker": "دورك",
-          "prompt": "كمّل: Wait here ____ I come back. (لحد ما)",
+          "prompt": "اكتب قرارك: «نبدأ دلوقتي وهو يلحق بينا».",
           "correctAnswers": [
-            "until"
+            "We start now, and he catches up"
           ],
           "acceptedVariants": [
-            "until i come back",
-            "until"
+            "we start now, and he catches up",
+            "We start now and he catches up",
+            "We will start now and he will catch up"
           ],
           "hints": [
-            "الكلمة اللي معناها «لحد ما»."
+            "قرار + and + نتيجة."
           ],
           "errorCategories": [
-            "meaning",
-            "verb-form"
+            "verb-form",
+            "meaning"
           ],
           "feedback": {
-            "correct": "صح: until. — until + مضارع = لحد ما.",
+            "correct": "صح: We start now, and he catches up. — قرار واضح + نتيجته.",
             "wrongCategory": {
-              "meaning": "لحد ما = until.",
-              "verb-form": "بعد until بنستخدم المضارع: I come."
+              "verb-form": "start في المضارع للقرار الفوري.",
+              "meaning": "القرار لازم يحمي وقت الامتحان."
             },
-            "rule": "until + مضارع = لحد ما."
+            "rule": "قرار واضح + نتيجته."
           },
           "masteryTargets": [
-            "obj.w7.g2"
+            "obj.w7.g1"
           ],
           "evidence": "production"
         }
@@ -348,7 +359,7 @@
       "sceneId": "s5",
       "stage": 6,
       "background": "home",
-      "alt": "بيت، هانا قاعدة جانب النافذة وعمر داخل",
+      "alt": "بيت، هانا واقفة عند الباب وعمر قاعد",
       "cast": [
         "hana",
         "omar"
@@ -357,35 +368,24 @@
         {
           "type": "line",
           "speaker": "hana",
-          "en": "The air conditioner is broken.",
-          "ar": "التكييف باظ.",
+          "en": "She will probably be late again.",
+          "ar": "غالبًا هتتأخر تاني.",
           "mood": "concern",
           "gesture": "raise",
           "listenGesture": "rest",
-          "env": "000000003498678731698464233444431035773025443200000000",
+          "env": "000000011556501799353444234424443214433210000000",
           "envVoice": "f"
         },
         {
           "type": "line",
           "speaker": "omar",
-          "en": "It might rain this evening.",
-          "ar": "يمكن تمطر النهاردة بالليل.",
-          "mood": "think",
-          "gesture": "raise",
-          "listenGesture": "rest",
-          "env": "00424998329975449511456422321",
-          "envVoice": "m"
-        },
-        {
-          "type": "line",
-          "speaker": "hana",
-          "en": "If it rains, we will stay at home.",
-          "ar": "لو مطرت، هنقعد في البيت.",
+          "en": "Then you have to start without her.",
+          "ar": "يبقى لازم تبدأي من غيرها.",
           "mood": "neutral",
           "gesture": "raise",
           "listenGesture": "rest",
-          "env": "000000007803853689965553000002676720038885215998654310000000",
-          "envVoice": "f"
+          "env": "4645669998610321106987457368751234321",
+          "envVoice": "m"
         }
       ]
     },
@@ -393,7 +393,7 @@
       "sceneId": "s6",
       "stage": 7,
       "background": "home",
-      "alt": "هانا وعمر قاعدين على الباب",
+      "alt": "هانا وعمر في المطبخ",
       "cast": [
         "hana",
         "omar"
@@ -401,41 +401,40 @@
       "beats": [
         {
           "type": "text",
-          "ar": "موقف جديد: صاحبك مستني نتيجة امتحان ومتوتر. نفس المهارة، مكان تاني.",
-          "seconds": 5
+          "ar": "موقف جديد: هانا مستنية صاحبتها تروح الجيم، والصاحبة دي دايمًا بتتأخر.",
+          "seconds": 6
         },
         {
           "type": "checkpoint",
           "checkpointId": "v-w7u7.c4",
           "kicker": "موقف جديد",
-          "prompt": "صاحبك مستني نتيجة امتحان ومتوتر. طمّنه بجملة فيها probably أو might.",
+          "prompt": "هانا مستنية صاحبة دايمًا بتتأخر. اكتب قرارها بجملة فيها have to.",
           "correctAnswers": [
-            "You will probably pass the exam"
+            "She has to start without her"
           ],
           "acceptedVariants": [
-            "you will probably pass the exam",
-            "You might pass the exam",
-            "You will probably pass",
-            "you will probably pass"
+            "she has to start without her",
+            "You have to start without her",
+            "She has to go without her"
           ],
           "hints": [
-            "probably / might + الفعل في المصدر."
+            "has to + المصدر."
           ],
           "errorCategories": [
             "verb-form",
             "meaning"
           ],
           "feedback": {
-            "correct": "صح: You will probably pass the exam. — probably = غالبًا، might = يمكن.",
+            "correct": "صح: She has to start without her. — has to + مصدر = لازم من ظرف.",
             "wrongCategory": {
-              "verb-form": "بعد will الفعل في المصدر: pass.",
-              "meaning": "الاحتمال لازم يخص النتيجة، مش حاجة تانية."
+              "verb-form": "مع she بنقول has to.",
+              "meaning": "القرار لازم يمسك وقتها هي."
             },
-            "rule": "probably = غالبًا، might = يمكن."
+            "rule": "has to + مصدر = لازم من ظرف."
           },
           "masteryTargets": [
-            "obj.w7.g2",
-            "obj.w7.g1"
+            "obj.w7.g1",
+            "obj.w7.g2"
           ],
           "evidence": "production",
           "transfer": true
@@ -443,5 +442,5 @@
       ]
     }
   ],
-  "measuredSpokenSeconds": 20.7
+  "measuredSpokenSeconds": 23.4
 }

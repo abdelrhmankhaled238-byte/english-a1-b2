@@ -5,14 +5,14 @@
   "unitId": "w7u5",
   "level": "B1",
   "format": "conversation",
-  "formatLabel": "محادثة مطار",
-  "title": "الرحلة اتلغت والوقت بيمشي",
-  "canDo": "تتكلم عن مشكلة سفر، وتنصح بسرعة، وتقول شرط ووقت: unless / as soon as",
+  "formatLabel": "محادثة قرار",
+  "title": "الرحلة اتلغت: فلوس ولا اجتماع",
+  "canDo": "توزن خيارين بالفلوس والمخاطرة، وتقول شرط، وتختار بجملة فيها have to",
   "objectives": [
     "obj.w7.g2",
     "obj.w7.g1"
   ],
-  "estimatedSeconds": 105,
+  "estimatedSeconds": 159,
   "captions": "en",
   "cast": [
     {
@@ -39,7 +39,7 @@
       "sceneId": "s1",
       "stage": 1,
       "background": "street",
-      "alt": "مطار، منى وعمر واقفين قدام شاشة الرحلات",
+      "alt": "مطار، منى وعمر قدام شاشة الرحلات",
       "cast": [
         "mona",
         "omar"
@@ -47,13 +47,13 @@
       "beats": [
         {
           "type": "text",
-          "ar": "رحلة عمر اتلغت بسبب العاصفة، وعنده اجتماع بكرة الصبح في مدينة تانية.",
-          "seconds": 6
+          "ar": "رحلة عمر اتلغت، والاجتماع في المدينة التانية بكرة ٩. البديل: باص رخيص بيوصل ٨:٣٠، أو طيارة بـ ٢٠٠٠ زيادة.",
+          "seconds": 7
         },
         {
           "type": "text",
-          "ar": "بعد الدرس هتقدر تتعامل مع مشكلة سفر: unless / as soon as، وتنصح بسرعة قبل ما الوقت يخلص.",
-          "seconds": 6
+          "ar": "بعد الدرس هتوزن خيارين بالفلوس والمخاطرة، وتقول شرط، وتختار بجملة فيها have to.",
+          "seconds": 7
         }
       ]
     },
@@ -61,7 +61,7 @@
       "sceneId": "s2",
       "stage": 3,
       "background": "street",
-      "alt": "منى وعمر قدام شاشة الرحلات",
+      "alt": "منى بتقرا من التليفون وعمر جانبها",
       "cast": [
         "mona",
         "omar"
@@ -69,41 +69,40 @@
       "beats": [
         {
           "type": "line",
-          "speaker": "mona",
+          "speaker": "omar",
           "en": "They cancelled the flight because of the storm.",
           "ar": "لغوا الرحلة بسبب العاصفة.",
-          "mood": "concern",
+          "mood": "neutral",
           "gesture": "raise",
           "listenGesture": "rest",
-          "env": "000000004697015854201732631049999641110044015515311520016765544310000000",
-          "envVoice": "f",
-          "blind": true
+          "env": "01797114999731672153104986313213781341421127543221",
+          "envVoice": "m"
         },
         {
           "type": "checkpoint",
           "checkpointId": "v-w7u5.c1",
           "kicker": "توقّع",
-          "prompt": "الرحلة اتلغت والاجتماع بكرة. عمر هيعمل إيه؟",
+          "prompt": "قبل ما تسمع: الاجتماع بكرة ٩. منى هتبدأ بإيه؟",
           "correctAnswers": [
-            "We need to find a solution."
+            "تسأل عن البدائل وسعرها"
           ],
           "options": [
-            "We need to find a solution.",
-            "It is necessary to have a visa.",
-            "I lost my wallet on the bus."
+            "تسأل عن البدائل وسعرها",
+            "تقوله يرجع البيت",
+            "تقوله يلغي الاجتماع"
           ],
           "hints": [
-            "المشكلة محتاجة حل دلوقتي، مش كلام عن حاجة تانية."
+            "قبل الاختيار: إيه المتاح وإيه سعره؟"
           ],
           "errorCategories": [
             "meaning"
           ],
           "feedback": {
-            "correct": "صح: We need to find a solution.. — أول رد على أزمة: نلاقي حل.",
+            "correct": "صح: تسأل عن البدائل وسعرها. — القرار بيبدأ بالبدائل وسعرها.",
             "wrongCategory": {
-              "meaning": "التانية عن التأشيرة والتالتة عن محفظة ضايعة — مش حل للرحلة."
+              "meaning": "الرجوع واللغي مش قرارات — الأول تعرف البدائل."
             },
-            "rule": "أول رد على أزمة: نلاقي حل."
+            "rule": "القرار بيبدأ بالبدائل وسعرها."
           },
           "masteryTargets": [
             "obj.w7.g2"
@@ -112,30 +111,63 @@
         },
         {
           "type": "line",
-          "speaker": "omar",
-          "en": "We need to find a solution.",
-          "ar": "محتاجين نلاقي حل.",
-          "mood": "concern",
-          "gesture": "open",
+          "speaker": "mona",
+          "en": "There is a night bus. It arrives at half past eight.",
+          "ar": "فيه باص ليلي. بيوصل تمانية ونص.",
+          "mood": "neutral",
+          "gesture": "raise",
           "listenGesture": "rest",
-          "env": "017875685362059875353105658952132210",
+          "env": "0000002278786258889750008973100000000000000000397896599877424622578200257883001586530100000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "If the bus is late, I will miss the meeting.",
+          "ar": "لو الباص اتأخر، هتفوتني الاجتماع.",
+          "mood": "concern",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "42028319972004202359983000000199846755631038466744221",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "mona",
+          "en": "The next flight is at seven, and it costs two thousand more.",
+          "ar": "أقرب طيارة الساعة سبعة، وبزيادة ألفين.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "000000347985110100488741422400003773543321015774301145520000136505775214444553221000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "Then we have to choose: money or the meeting.",
+          "ar": "يبقى لازم نختار: الفلوس ولا الاجتماع.",
+          "mood": "neutral",
+          "gesture": "point",
+          "listenGesture": "rest",
+          "env": "3995679799997112512247674310000003697576898244557623221",
           "envVoice": "m"
         },
         {
           "type": "branch",
           "branchId": "v-w7u5.b1",
           "kicker": "اختار",
-          "prompt": "محتاجين حل بسرعة. ترد بإيه؟",
+          "prompt": "الفلوس ضد الاجتماع. تختار إيه؟",
           "options": [
             {
-              "label": "Hurry up or you will miss the train.",
+              "label": "I will take the night bus and leave at six.",
               "goto": "s2a",
-              "why": "اتحرك فورًا، فلحق القطر. الاجتماع هيمشي."
+              "why": "وفرت ٢٠٠٠، والباص اتأخر نص ساعة. الاجتماع بدأ من غيرك."
             },
             {
-              "label": "There is a delay of one hour.",
+              "label": "Book the morning flight, and I will pay the difference.",
               "goto": "s2b",
-              "why": "وصف للتأخير مش حل. القطر هيفوت."
+              "why": "دفعت ألفين زيادة، ووصلت ٨. الاجتماع بدأ بيك."
             }
           ]
         }
@@ -145,37 +177,26 @@
       "sceneId": "s2a",
       "stage": 3,
       "background": "street",
-      "alt": "منى وعمر بيجروا ناحية القطر",
+      "alt": "عمر واقف في محطة الباص",
       "cast": [
         "mona",
         "omar"
       ],
       "beats": [
         {
-          "type": "line",
-          "speaker": "omar",
-          "en": "Hurry up or you will miss the train.",
-          "ar": "استعجل وإلا هتفوتك القطر.",
-          "mood": "concern",
-          "gesture": "point",
-          "listenGesture": "rest",
-          "env": "0039855453873000000699851268669743561015211586422110",
-          "envVoice": "m"
-        },
-        {
           "type": "text",
-          "ar": "اتحرك على طول ولحق القطر. الاجتماع بكرة هيمشي.",
-          "seconds": 4
+          "ar": "الباص اتأخر نص ساعة. الاجتماع بدأ من غير عمر، والعميل سأل عليه.",
+          "seconds": 6
         },
         {
           "type": "line",
           "speaker": "mona",
-          "en": "Call me as soon as you arrive.",
-          "ar": "كلّمني أول ما توصل.",
-          "mood": "neutral",
+          "en": "The bus was late, and the meeting started without you.",
+          "ar": "الباص اتأخر، والاجتماع بدأ من غيرك.",
+          "mood": "concern",
           "gesture": "raise",
           "listenGesture": "rest",
-          "env": "00000011799569755100599997247798567766555420000000000",
+          "env": "0000002852998100365214467764001000035655568957741017855236305896213554421000000",
           "envVoice": "f"
         }
       ]
@@ -184,37 +205,26 @@
       "sceneId": "s2b",
       "stage": 3,
       "background": "street",
-      "alt": "عمر واقف قدام الشاشة",
+      "alt": "عمر في المطار بياخد الطيارة",
       "cast": [
         "mona",
         "omar"
       ],
       "beats": [
         {
-          "type": "line",
-          "speaker": "omar",
-          "en": "There is a delay of one hour.",
-          "ar": "في تأخير ساعة.",
-          "mood": "neutral",
-          "gesture": "raise",
-          "listenGesture": "rest",
-          "env": "0128998376148537886678215985576553421",
-          "envVoice": "m"
-        },
-        {
           "type": "text",
-          "ar": "فضل يوصف التأخير. القطر فات، ومفيش حل.",
-          "seconds": 4
+          "ar": "دفع الفرق ووصل ٨. الاجتماع بدأ بيه، والعميل كان مستني.",
+          "seconds": 6
         },
         {
           "type": "line",
           "speaker": "mona",
-          "en": "I lost my wallet on the bus.",
-          "ar": "ضيّعت محفظتي في الأتوبيس.",
-          "mood": "concern",
-          "gesture": "raise",
+          "en": "You arrived at eight, and they waited for you.",
+          "ar": "وصلت تمانية، واستنوك.",
+          "mood": "smile",
+          "gesture": "open",
           "listenGesture": "rest",
-          "env": "000000017764566520011654434899766412444522896410000000000000",
+          "env": "0000004999649998841183247876201100003696885578672105545554310000000",
           "envVoice": "f"
         }
       ]
@@ -223,47 +233,47 @@
       "sceneId": "s3",
       "stage": 4,
       "background": "street",
-      "alt": "منى بتشرح unless",
+      "alt": "منى بتشرح unless والشرط",
       "cast": [
         "mona",
         "omar"
       ],
       "beats": [
         {
+          "type": "line",
+          "speaker": "omar",
+          "en": "If the bus is late, I will miss the meeting.",
+          "ar": "لو الباص اتأخر، هتفوتني الاجتماع.",
+          "mood": "concern",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "42028319972004202359983000000199846755631038466744221",
+          "envVoice": "m"
+        },
+        {
           "type": "text",
-          "ar": "unless = إلا لو · as soon as = أول ما · before / until + مضارع.",
-          "seconds": 6
+          "ar": "الشرط الأول: If + مضارع، والنتيجة will + فعل. وunless = إلا لو.",
+          "seconds": 7
         },
         {
           "type": "line",
           "speaker": "mona",
-          "en": "I won't go unless you come with me.",
-          "ar": "مش هروح إلا لو جيت معايا.",
+          "en": "Then we have to choose: money or the meeting.",
+          "ar": "يبقى لازم نختار: الفلوس ولا الاجتماع.",
           "mood": "neutral",
-          "gesture": "raise",
+          "gesture": "point",
           "listenGesture": "rest",
-          "env": "0000000167579842146543441024113688640135543200000000",
+          "env": "000000449977896474105301217855431000000167999985642566764544310000000",
           "envVoice": "f"
         },
         {
           "type": "text",
-          "ar": "والأمر: Hurry up or you will miss it. — or هنا معناها «وإلا».",
-          "seconds": 6
-        },
-        {
-          "type": "line",
-          "speaker": "omar",
-          "en": "If it rains, we will stay at home.",
-          "ar": "لو مطرت، هنقعد في البيت.",
-          "mood": "neutral",
-          "gesture": "raise",
-          "listenGesture": "rest",
-          "env": "01516742897664321010147967411039866554311266321",
-          "envVoice": "m"
+          "ar": "لما الخيارين فيهم خسارة، الاختيار بيتقال بـ have to: I have to choose…",
+          "seconds": 7
         },
         {
           "type": "slow",
-          "note": "ركّز على unless you come — مضارع بعد unless، مش will come."
+          "note": "اسمع have to choose — القرار مش اختياري، الظرف فرضه"
         }
       ]
     },
@@ -271,7 +281,7 @@
       "sceneId": "s4",
       "stage": 5,
       "background": "street",
-      "alt": "عمر بيكتب الخطة",
+      "alt": "عمر بيكتب قراره",
       "cast": [
         "mona",
         "omar"
@@ -281,45 +291,12 @@
           "type": "checkpoint",
           "checkpointId": "v-w7u5.c2",
           "kicker": "دورك",
-          "prompt": "انصحه بالإنجليزي: «استعجل وإلا هتفوتك القطر» (or).",
-          "correctAnswers": [
-            "Hurry up or you will miss the train"
-          ],
-          "acceptedVariants": [
-            "hurry up or you will miss the train",
-            "Hurry up or you will miss the train.",
-            "Hurry up, or you will miss the train"
-          ],
-          "hints": [
-            "or + will + الفعل في المصدر."
-          ],
-          "errorCategories": [
-            "verb-form",
-            "word-order"
-          ],
-          "feedback": {
-            "correct": "صح: Hurry up or you will miss the train. — Hurry up or you will… = استعجل وإلا هـ…",
-            "wrongCategory": {
-              "verb-form": "بعد will الفعل في المصدر: miss.",
-              "word-order": "الترتيب: الأمر + or + will + الفعل."
-            },
-            "rule": "Hurry up or you will… = استعجل وإلا هـ…"
-          },
-          "masteryTargets": [
-            "obj.w7.g2"
-          ],
-          "evidence": "production"
-        },
-        {
-          "type": "checkpoint",
-          "checkpointId": "v-w7u5.c3",
-          "kicker": "دورك",
-          "prompt": "كمّل: I won't go ____ you come with me. (إلا لو)",
+          "prompt": "كمّل: I won't take the bus ____ it leaves before six.",
           "correctAnswers": [
             "unless"
           ],
           "acceptedVariants": [
-            "unless you come with me",
+            "unless it leaves before six",
             "unless"
           ],
           "hints": [
@@ -332,13 +309,46 @@
           "feedback": {
             "correct": "صح: unless. — unless + مضارع = إلا لو.",
             "wrongCategory": {
-              "meaning": "unless = إلا لو، وهي اللي تناسب النفي هنا.",
-              "verb-form": "بعد unless بنستخدم المضارع: you come."
+              "meaning": "unless = إلا لو، وهي اللي تناسب النفي.",
+              "verb-form": "بعد unless مضارع: it leaves."
             },
             "rule": "unless + مضارع = إلا لو."
           },
           "masteryTargets": [
             "obj.w7.g2"
+          ],
+          "evidence": "production"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w7u5.c3",
+          "kicker": "دورك",
+          "prompt": "اكتب قرارك: «لازم أختار: الفلوس ولا الاجتماع».",
+          "correctAnswers": [
+            "I have to choose: the money or the meeting"
+          ],
+          "acceptedVariants": [
+            "i have to choose: the money or the meeting",
+            "I have to choose between the money and the meeting",
+            "I have to choose the money or the meeting"
+          ],
+          "hints": [
+            "have to + choose، وبعدها الخيارين."
+          ],
+          "errorCategories": [
+            "verb-form",
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: I have to choose: the money or the meeting. — have to choose = لازم تختار.",
+            "wrongCategory": {
+              "verb-form": "بعد have to المصدر: choose.",
+              "meaning": "الجملة لازم تسمّي الخيارين."
+            },
+            "rule": "have to choose = لازم تختار."
+          },
+          "masteryTargets": [
+            "obj.w7.g1"
           ],
           "evidence": "production"
         }
@@ -348,7 +358,7 @@
       "sceneId": "s5",
       "stage": 6,
       "background": "home",
-      "alt": "بيت، هانا بتذاكر وعمر جانبها",
+      "alt": "بيت، هانا وعمر على الترابيزة",
       "cast": [
         "hana",
         "omar"
@@ -357,35 +367,24 @@
         {
           "type": "line",
           "speaker": "hana",
-          "en": "If you study hard, you will pass.",
-          "ar": "لو ذاكرت كويس، هتنجح.",
-          "mood": "neutral",
+          "en": "The train arrives at midnight.",
+          "ar": "القطر بيوصل نص الليل.",
+          "mood": "concern",
           "gesture": "raise",
           "listenGesture": "rest",
-          "env": "000000005400452004746752138997654210004666213444331000000000000",
+          "env": "0000002256111686599489996217512569567554420100000000",
           "envVoice": "f"
         },
         {
           "type": "line",
           "speaker": "omar",
-          "en": "I listen to music while I study.",
-          "ar": "بسمع موسيقى وأنا بذاكر.",
+          "en": "Then you have to choose: the wedding or the exam.",
+          "ar": "يبقى لازم تختاري: الفرح ولا الامتحان.",
           "mood": "neutral",
           "gesture": "raise",
           "listenGesture": "rest",
-          "env": "0299967721352133455532520399987586411007983421",
+          "env": "4987888789811251222789743100000004644996985321288515699731137764321",
           "envVoice": "m"
-        },
-        {
-          "type": "line",
-          "speaker": "hana",
-          "en": "Wash your hands before you eat.",
-          "ar": "اغسل إيديك قبل ما تاكل.",
-          "mood": "smile",
-          "gesture": "open",
-          "listenGesture": "rest",
-          "env": "0000000035976121653134543321034102543343344310000000000",
-          "envVoice": "f"
         }
       ]
     },
@@ -401,41 +400,40 @@
       "beats": [
         {
           "type": "text",
-          "ar": "موقف جديد: صاحبك نسي جواز سفره في البيت والقطر بعد نص ساعة. نفس المهارة، مكان تاني.",
-          "seconds": 5
+          "ar": "موقف جديد: فرح أخت هانا السبت، وامتحانها الاتنين، والقطر بيوصل نص الليل.",
+          "seconds": 6
         },
         {
           "type": "checkpoint",
           "checkpointId": "v-w7u5.c4",
           "kicker": "موقف جديد",
-          "prompt": "صاحبك نسي جواز سفره والقطر بعد نص ساعة. انصحه بجملة فيها should أو شرط.",
+          "prompt": "الفرح السبت والامتحان الاتنين. اكتب قرارها بجملة فيها have to.",
           "correctAnswers": [
-            "You should check your bag before you leave"
+            "She has to choose: the wedding or the exam"
           ],
           "acceptedVariants": [
-            "you should check your bag before you leave",
-            "If you hurry, you will catch the train",
-            "You should go back before the train leaves",
-            "You should check your bag"
+            "she has to choose: the wedding or the exam",
+            "She has to choose between the wedding and the exam",
+            "She has to come back before the exam"
           ],
           "hints": [
-            "should + الفعل في المصدر، والوقت بـ before + مضارع."
+            "has to + choose، وبعدها الخيارين."
           ],
           "errorCategories": [
             "verb-form",
             "meaning"
           ],
           "feedback": {
-            "correct": "صح: You should check your bag before you leave. — should + فعل في المصدر، وbefore + مضارع.",
+            "correct": "صح: She has to choose: the wedding or the exam. — has to + مصدر = لازم من ظرف.",
             "wrongCategory": {
-              "verb-form": "بعد should الفعل في المصدر: check.",
-              "meaning": "النصيحة لازم تخص الجواز والوقت."
+              "verb-form": "مع she بنقول has to.",
+              "meaning": "القرار لازم يسمّي اللي بينهم."
             },
-            "rule": "should + فعل في المصدر، وbefore + مضارع."
+            "rule": "has to + مصدر = لازم من ظرف."
           },
           "masteryTargets": [
-            "obj.w7.g2",
-            "obj.w7.g1"
+            "obj.w7.g1",
+            "obj.w7.g2"
           ],
           "evidence": "production",
           "transfer": true
@@ -443,5 +441,5 @@
       ]
     }
   ],
-  "measuredSpokenSeconds": 23.1
+  "measuredSpokenSeconds": 29.3
 }

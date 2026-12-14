@@ -5,14 +5,14 @@
   "unitId": "w7u3",
   "level": "B1",
   "format": "conversation",
-  "formatLabel": "محادثة حل مشكلة",
-  "title": "ملف اتمسح قبل ما يتبعت",
-  "canDo": "تطلب حاجة ضايعة، وتنصح بـ should، وتقول شرط: If you delete it, you will…",
+  "formatLabel": "محادثة قرار",
+  "title": "ملف اتمسح قبل الاجتماع",
+  "canDo": "تقرر بين الصدق والوقت، وتقول نتيجة شرطية، وتطلب حل قبل ما تستسلم",
   "objectives": [
     "obj.w7.g1",
     "obj.w7.g2"
   ],
-  "estimatedSeconds": 105,
+  "estimatedSeconds": 159,
   "captions": "en",
   "cast": [
     {
@@ -39,7 +39,7 @@
       "sceneId": "s1",
       "stage": 1,
       "background": "office",
-      "alt": "مكتب، منى بتدور في اللابتوب وعمر جانبها",
+      "alt": "مكتب، منى بتدور في اللابتوب وعمر واقف",
       "cast": [
         "mona",
         "omar"
@@ -47,13 +47,13 @@
       "beats": [
         {
           "type": "text",
-          "ar": "منى مسحت ملف مهم قبل ما تبعته، والاجتماع بعد ساعة. عمر عنده فكرة تانية غير اللي هي بتعمله.",
-          "seconds": 6
+          "ar": "منى مسحت الملف المشترك بالغلط، والاجتماع مع العميل بعد نص ساعة. النسخة القديمة فيها سعر غلط.",
+          "seconds": 7
         },
         {
           "type": "text",
-          "ar": "بعد الدرس هتقدر تنصح بـ should، وتقول نتيجة شرطية: If you delete it, you will lose it.",
-          "seconds": 6
+          "ar": "بعد الدرس هتقرر بين الصدق والوقت، وتقول نتيجة شرطية، وتطلب حل قبل ما تستسلم.",
+          "seconds": 7
         }
       ]
     },
@@ -61,7 +61,7 @@
       "sceneId": "s2",
       "stage": 3,
       "background": "office",
-      "alt": "منى بتدور على الملف وعمر بيقرب",
+      "alt": "منى بتتكلم بسرعة وعمر بيسمع",
       "cast": [
         "mona",
         "omar"
@@ -70,40 +70,39 @@
         {
           "type": "line",
           "speaker": "mona",
-          "en": "I sent him a message an hour ago.",
-          "ar": "بعتله رسالة من ساعة.",
-          "mood": "concern",
+          "en": "I deleted the shared file by mistake.",
+          "ar": "مسحت الملف المشترك بالغلط.",
+          "mood": "neutral",
           "gesture": "raise",
           "listenGesture": "rest",
-          "env": "000000039971037431179966675117523666789765215665310000000",
-          "envVoice": "f",
-          "blind": true
+          "env": "000001999737757967523322144444110476762575343000255420110000000",
+          "envVoice": "f"
         },
         {
           "type": "checkpoint",
           "checkpointId": "v-w7u3.c1",
           "kicker": "توقّع",
-          "prompt": "منى بعتت رسالة ومستنية رد، والملف مش معاها. عمر هينصحها بإيه؟",
+          "prompt": "قبل ما تسمع: الاجتماع بعد نص ساعة، والنسخة القديمة فيها سعر غلط. أول حاجة يعملها عمر إيه؟",
           "correctAnswers": [
-            "Search for the answer on the internet."
+            "يسأل لو فيه نسخة تانية قبل ما يقرر"
           ],
           "options": [
-            "Search for the answer on the internet.",
-            "It is dangerous to drive fast.",
-            "Can you share the photos with me?"
+            "يسأل لو فيه نسخة تانية قبل ما يقرر",
+            "يبعت النسخة القديمة على طول",
+            "يلغي الاجتماع من غير كلام"
           ],
           "hints": [
-            "الملف مش موجود — إيه أول خطوة عملية؟"
+            "قبل أي قرار، لازم تعرف إيه المتاح فعلاً."
           ],
           "errorCategories": [
             "meaning"
           ],
           "feedback": {
-            "correct": "صح: Search for the answer on the internet.. — النصيحة بتمسك المشكلة اللي قدامك: دوّر على الحل الأول.",
+            "correct": "صح: يسأل لو فيه نسخة تانية قبل ما يقرر. — قبل القرار: اعرف المتاح.",
             "wrongCategory": {
-              "meaning": "التانية عن السواقة والتالتة طلب صور — مش حل للملف الضايع."
+              "meaning": "البعت واللغي قرارات متسرعة — الأول تسأل عن نسخة تانية."
             },
-            "rule": "النصيحة بتمسك المشكلة اللي قدامك: دوّر على الحل الأول."
+            "rule": "قبل القرار: اعرف المتاح."
           },
           "masteryTargets": [
             "obj.w7.g1"
@@ -113,29 +112,73 @@
         {
           "type": "line",
           "speaker": "omar",
-          "en": "Search for the answer on the internet.",
-          "ar": "دوّر على الحل على النت.",
+          "en": "Is there another copy on your laptop?",
+          "ar": "فيه نسخة تانية على اللابتوب بتاعك؟",
+          "mood": "think",
+          "gesture": "open",
+          "listenGesture": "rest",
+          "env": "46216999558839511599503444148744443778710167610",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "mona",
+          "en": "Only the old version from last week.",
+          "ar": "بس النسخة القديمة من الأسبوع اللي فات.",
+          "mood": "concern",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "000000599777866879996426888334431574447675011465410100000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "If we send the old numbers, the client will see the wrong price.",
+          "ar": "لو بعتنا الأرقام القديمة، العميل هيشوف سعر غلط.",
+          "mood": "concern",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "43167731079654465898524797414531110000311199964226721027754354999864310277631000000",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "mona",
+          "en": "Then we have to tell him before the meeting.",
+          "ar": "يبقى لازم نقوله قبل الاجتماع.",
           "mood": "neutral",
           "gesture": "raise",
           "listenGesture": "rest",
-          "env": "00129993111678898621667778533677444323210",
+          "env": "0000003399999974584115311599875535311785356795654431000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "I can send it from home if we move the meeting.",
+          "ar": "أقدر أبعته من البيت لو حرّكنا الاجتماع.",
+          "mood": "neutral",
+          "gesture": "open",
+          "listenGesture": "rest",
+          "env": "59413411499558410143323443233210144333567413445624221",
           "envVoice": "m"
         },
         {
           "type": "branch",
           "branchId": "v-w7u3.b1",
           "kicker": "اختار",
-          "prompt": "عمر نصحك تدوّر. ترد بإيه؟",
+          "prompt": "القرار قدامك. تختار إيه؟",
           "options": [
             {
-              "label": "Can you share the photos with me?",
+              "label": "Send the old version and fix it later.",
               "goto": "s2a",
-              "why": "طلبت اللي محتاجه فعلاً، فالمحادثة رجّعت الملف."
+              "why": "العميل شاف سعر غلط وردّ بيه في إيميل. الثقة اتكسرت."
             },
             {
-              "label": "Do not delete the file.",
+              "label": "We have to tell him before the meeting.",
               "goto": "s2b",
-              "why": "ده تحذير متأخر — الملف اتمسح خلاص، والوقت بيمشي."
+              "why": "قولتوا الحقيقة قبل الاجتماع، والعميل حرّك الميعاد ساعة."
             }
           ]
         }
@@ -145,38 +188,27 @@
       "sceneId": "s2a",
       "stage": 3,
       "background": "office",
-      "alt": "عمر بيبعت الملف لمنى",
+      "alt": "منى بتقرا إيميل العميل",
       "cast": [
         "mona",
         "omar"
       ],
       "beats": [
         {
+          "type": "text",
+          "ar": "العميل شاف السعر الغلط وردّ بيه. الاجتماع بقى عن الغلطة مش عن الشغل.",
+          "seconds": 6
+        },
+        {
           "type": "line",
           "speaker": "mona",
-          "en": "Can you share the photos with me?",
-          "ar": "تقدر تشاركني الصور؟",
-          "mood": "neutral",
-          "gesture": "open",
-          "listenGesture": "rest",
-          "env": "000000014689874326772430057736651054017998100000000",
-          "envVoice": "f"
-        },
-        {
-          "type": "text",
-          "ar": "طلبت الملف اللي محتاجه، ووصلها. المشكلة اتحلت في دقيقة.",
-          "seconds": 4
-        },
-        {
-          "type": "line",
-          "speaker": "omar",
-          "en": "Save your work every few minutes.",
-          "ar": "احفظ شغلك كل كام دقيقة.",
-          "mood": "neutral",
+          "en": "He quoted the old price in his email.",
+          "ar": "هو كتب السعر القديم في إيميله.",
+          "mood": "concern",
           "gesture": "raise",
           "listenGesture": "rest",
-          "env": "00012986525997799820005982465312676555321000000",
-          "envVoice": "m"
+          "env": "00000039911089978537655563111688640044546520148875443321000000",
+          "envVoice": "f"
         }
       ]
     },
@@ -184,38 +216,27 @@
       "sceneId": "s2b",
       "stage": 3,
       "background": "office",
-      "alt": "منى وعمر بيبصوا على شاشة فاضية",
+      "alt": "عمر بيرد على العميل",
       "cast": [
         "mona",
         "omar"
       ],
       "beats": [
         {
+          "type": "text",
+          "ar": "قولتوا الحقيقة قبل الاجتماع. العميل حرّك الميعاد ساعة، والملف الصح وصل.",
+          "seconds": 6
+        },
+        {
           "type": "line",
           "speaker": "mona",
-          "en": "Do not delete the file.",
-          "ar": "متمسحش الملف.",
-          "mood": "concern",
-          "gesture": "raise",
-          "listenGesture": "rest",
-          "env": "000000005899751025435760034103675544321000000",
-          "envVoice": "f"
-        },
-        {
-          "type": "text",
-          "ar": "حذّرتها بعد ما اتمسح. مفيش ملف، والاجتماع قرّب.",
-          "seconds": 4
-        },
-        {
-          "type": "line",
-          "speaker": "omar",
-          "en": "Is it safe to use this website?",
-          "ar": "الموقع ده آمن؟",
-          "mood": "concern",
+          "en": "He moved the meeting to four.",
+          "ar": "حرّك الاجتماع لأربعة.",
+          "mood": "smile",
           "gesture": "open",
           "listenGesture": "rest",
-          "env": "0153485111199931002322488311263114992111985100",
-          "envVoice": "m"
+          "env": "00000068999810467783996134102789985310000000",
+          "envVoice": "f"
         }
       ]
     },
@@ -223,47 +244,47 @@
       "sceneId": "s3",
       "stage": 4,
       "background": "office",
-      "alt": "عمر بيشرح قاعدة should",
+      "alt": "عمر بيشرح الشرط",
       "cast": [
         "mona",
         "omar"
       ],
       "beats": [
         {
+          "type": "line",
+          "speaker": "omar",
+          "en": "If we send the old numbers, the client will see the wrong price.",
+          "ar": "لو بعتنا الأرقام القديمة، العميل هيشوف سعر غلط.",
+          "mood": "concern",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "43167731079654465898524797414531110000311199964226721027754354999864310277631000000",
+          "envVoice": "m"
+        },
+        {
           "type": "text",
-          "ar": "بعد should / must / might الفعل في المصدر، من غير to.",
-          "seconds": 6
+          "ar": "الشرط الأول بيربط فعل بنتيجته: If + مضارع، والنتيجة will + فعل.",
+          "seconds": 7
         },
         {
           "type": "line",
           "speaker": "mona",
-          "en": "You should check your flight before you leave.",
-          "ar": "لازم تتأكد من رحلتك قبل ما تخرج.",
+          "en": "Then we have to tell him before the meeting.",
+          "ar": "يبقى لازم نقوله قبل الاجتماع.",
           "mood": "neutral",
           "gesture": "raise",
           "listenGesture": "rest",
-          "env": "000000004894247312584015620039961036200555443457753310000000000",
+          "env": "0000003399999974584115311599875535311785356795654431000000",
           "envVoice": "f"
         },
         {
           "type": "text",
-          "ar": "الشرط الأول: If + مضارع، والنتيجة will + فعل. وجمل الوقت بـ before / as soon as.",
-          "seconds": 6
-        },
-        {
-          "type": "line",
-          "speaker": "omar",
-          "en": "Call me as soon as you arrive.",
-          "ar": "كلّمني أول ما توصل.",
-          "mood": "neutral",
-          "gesture": "raise",
-          "listenGesture": "rest",
-          "env": "001699964455656311676555531135877756786532100",
-          "envVoice": "m"
+          "ar": "have to = لازم من ظرف (الاجتماع، العميل) · should = نصيحة · might = يمكن يحصل.",
+          "seconds": 7
         },
         {
           "type": "slow",
-          "note": "ركّز على should check — من غير to."
+          "note": "اسمع have to tell — الظرف هو اللي فرضها"
         }
       ]
     },
@@ -271,7 +292,7 @@
       "sceneId": "s4",
       "stage": 5,
       "background": "office",
-      "alt": "منى بتكتب نصيحة",
+      "alt": "عمر بيكتب القرار",
       "cast": [
         "mona",
         "omar"
@@ -281,32 +302,32 @@
           "type": "checkpoint",
           "checkpointId": "v-w7u3.c2",
           "kicker": "دورك",
-          "prompt": "انصحها بالإنجليزي: «احفظي شغلك قبل ما تقفلي» (should).",
+          "prompt": "كمّل الشرط: If we send the old file, he ____ (see) the wrong price.",
           "correctAnswers": [
-            "You should save your work before you close"
+            "will see"
           ],
           "acceptedVariants": [
-            "you should save your work before you close",
-            "You should save your work every few minutes",
-            "You should save your work"
+            "he will see",
+            "will see the wrong price",
+            "he will see the wrong price"
           ],
           "hints": [
-            "should + الفعل في المصدر، وبعدها before + الحدث."
+            "النتيجة: will + الفعل في المصدر."
           ],
           "errorCategories": [
             "verb-form",
-            "word-order"
+            "agreement"
           ],
           "feedback": {
-            "correct": "صح: You should save your work before you close. — should + فعل في المصدر = نصيحة.",
+            "correct": "صح: will see. — If + مضارع، will + فعل.",
             "wrongCategory": {
-              "verb-form": "بعد should الفعل في المصدر: save، مش saves ولا saving.",
-              "word-order": "should بتجي بعد الفاعل: You should save…"
+              "verb-form": "بعد will المصدر: see.",
+              "agreement": "will مش بتتغير مع he."
             },
-            "rule": "should + فعل في المصدر = نصيحة."
+            "rule": "If + مضارع، will + فعل."
           },
           "masteryTargets": [
-            "obj.w7.g1"
+            "obj.w7.g2"
           ],
           "evidence": "production"
         },
@@ -314,32 +335,32 @@
           "type": "checkpoint",
           "checkpointId": "v-w7u3.c3",
           "kicker": "دورك",
-          "prompt": "كمّل الشرط: If you delete the file, you ____ (lose) it.",
+          "prompt": "اكتب قرارك: «لازم نقوله قبل الاجتماع» (have to).",
           "correctAnswers": [
-            "will lose"
+            "We have to tell him before the meeting"
           ],
           "acceptedVariants": [
-            "you will lose",
-            "will lose it",
-            "you will lose it"
+            "we have to tell him before the meeting",
+            "We have to tell him before the meeting.",
+            "We must tell him before the meeting"
           ],
           "hints": [
-            "النتيجة في الشرط الأول: will + الفعل."
+            "have to + المصدر، وbefore + الحدث."
           ],
           "errorCategories": [
             "verb-form",
-            "agreement"
+            "meaning"
           ],
           "feedback": {
-            "correct": "صح: will lose. — If + مضارع، will + فعل في المصدر.",
+            "correct": "صح: We have to tell him before the meeting. — have to + مصدر = لازم من ظرف.",
             "wrongCategory": {
-              "verb-form": "بعد will الفعل في المصدر: will lose.",
-              "agreement": "will مش بتتغير مع you."
+              "verb-form": "بعد have to المصدر: tell.",
+              "meaning": "الظرف (الاجتماع) هو اللي فرض القرار، فـ have to أنسب."
             },
-            "rule": "If + مضارع، will + فعل في المصدر."
+            "rule": "have to + مصدر = لازم من ظرف."
           },
           "masteryTargets": [
-            "obj.w7.g2"
+            "obj.w7.g1"
           ],
           "evidence": "production"
         }
@@ -348,8 +369,8 @@
     {
       "sceneId": "s5",
       "stage": 6,
-      "background": "street",
-      "alt": "محطة، هانا وعمر واقفين جانب بعض",
+      "background": "shop",
+      "alt": "محل، هانا واقفة عند الكاشير وعمر جانبها",
       "cast": [
         "hana",
         "omar"
@@ -358,43 +379,32 @@
         {
           "type": "line",
           "speaker": "hana",
-          "en": "I lost my wallet on the bus.",
-          "ar": "ضيّعت محفظتي في الأتوبيس.",
+          "en": "I am not sure about this number.",
+          "ar": "مش متأكدة من الرقم ده.",
           "mood": "concern",
           "gesture": "raise",
           "listenGesture": "rest",
-          "env": "000000017764566520011654434899766412444522896410000000000000",
+          "env": "00000167555555698401233327999993797202740056785554310000000",
           "envVoice": "f"
         },
         {
           "type": "line",
           "speaker": "omar",
-          "en": "We need to find a solution.",
-          "ar": "محتاجين نلاقي حل.",
-          "mood": "think",
+          "en": "Then you have to check it before you send it.",
+          "ar": "يبقى لازم تتأكدي منه قبل ما تبعتي.",
+          "mood": "neutral",
           "gesture": "raise",
           "listenGesture": "rest",
-          "env": "017875685362059875353105658952132210",
+          "env": "297878789861121128513311310698434411795342100",
           "envVoice": "m"
-        },
-        {
-          "type": "line",
-          "speaker": "hana",
-          "en": "Wait here until I come back.",
-          "ar": "استنى هنا لحد ما أرجع.",
-          "mood": "neutral",
-          "gesture": "open",
-          "listenGesture": "rest",
-          "env": "000000003499941129887654115587413887399787300100000000",
-          "envVoice": "f"
         }
       ]
     },
     {
       "sceneId": "s6",
       "stage": 7,
-      "background": "street",
-      "alt": "هانا راجعة من مكتب المحطة",
+      "background": "shop",
+      "alt": "هانا وعمر بره المحل",
       "cast": [
         "hana",
         "omar"
@@ -402,37 +412,36 @@
       "beats": [
         {
           "type": "text",
-          "ar": "موقف جديد: صاحبك مسح ملف بالغلط على جهازه. نفس المهارة، مكان تاني.",
-          "seconds": 5
+          "ar": "موقف جديد: هانا هتبعت تقرير فيه رقم مش متأكدة منه، والتسليم بعد ساعة.",
+          "seconds": 6
         },
         {
           "type": "checkpoint",
           "checkpointId": "v-w7u3.c4",
           "kicker": "موقف جديد",
-          "prompt": "صاحبك مسح ملف بالغلط. انصحه بجملة واحدة فيها should.",
+          "prompt": "التسليم بعد ساعة والرقم مش متأكد منه. اكتب قرارها في جملة واحدة فيها have to.",
           "correctAnswers": [
-            "You should check the recycle bin"
+            "She has to check it before she sends it"
           ],
           "acceptedVariants": [
-            "you should check the recycle bin",
-            "You should look in the recycle bin",
-            "You should search for the file",
-            "You should check the recycle bin."
+            "she has to check it before she sends it",
+            "She has to check the number before she sends it",
+            "You have to check it before you send it"
           ],
           "hints": [
-            "should + الفعل في المصدر، والحل بيخص الملف الممسوح."
+            "has to + المصدر، وbefore + مضارع."
           ],
           "errorCategories": [
             "verb-form",
             "meaning"
           ],
           "feedback": {
-            "correct": "صح: You should check the recycle bin. — should + فعل في المصدر = نصيحة.",
+            "correct": "صح: She has to check it before she sends it. — has to + مصدر = لازم من ظرف.",
             "wrongCategory": {
-              "verb-form": "بعد should الفعل في المصدر: check.",
-              "meaning": "النصيحة لازم تخص الملف اللي اتمسح."
+              "verb-form": "مع she بنقول has to.",
+              "meaning": "القرار لازم يخص الرقم قبل الإرسال."
             },
-            "rule": "should + فعل في المصدر = نصيحة."
+            "rule": "has to + مصدر = لازم من ظرف."
           },
           "masteryTargets": [
             "obj.w7.g1",
@@ -444,5 +453,5 @@
       ]
     }
   ],
-  "measuredSpokenSeconds": 22
+  "measuredSpokenSeconds": 28.8
 }

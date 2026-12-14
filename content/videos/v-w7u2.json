@@ -5,14 +5,14 @@
   "unitId": "w7u2",
   "level": "B1",
   "format": "conversation",
-  "formatLabel": "محادثة تحقق",
-  "title": "حساب جديد ومش عارف الموقع آمن ولا لأ",
-  "canDo": "تسأل لو حاجة آمنة، وتحذّر حد بـ mustn't، وتقول جملة وقت بـ before / after",
+  "formatLabel": "محادثة قرار",
+  "title": "باسوردي ولا التقرير",
+  "canDo": "ترفض طلب برفق مع بديل، وتحمي حسابك من غير ما تضيّع شغل حد تاني",
   "objectives": [
     "obj.w7.g1",
     "obj.w7.g2"
   ],
-  "estimatedSeconds": 105,
+  "estimatedSeconds": 158,
   "captions": "en",
   "cast": [
     {
@@ -39,7 +39,7 @@
       "sceneId": "s1",
       "stage": 1,
       "background": "office",
-      "alt": "مكتب، منى قدامها لابتوب وعمر واقف",
+      "alt": "مكتب، منى واقفة جانب مكتب عمر",
       "cast": [
         "mona",
         "omar"
@@ -47,13 +47,13 @@
       "beats": [
         {
           "type": "text",
-          "ar": "منى عملت حساب على موقع جديد عشان تشتري حاجة، وعمر شايف إنها بتكتب بياناتها بسرعة.",
-          "seconds": 6
+          "ar": "منى لازم تبعت تقرير من حساب عمر قبل ٦، ولو ما بعتوش هتتحاسب. الحساب مش بتاعها.",
+          "seconds": 7
         },
         {
           "type": "text",
-          "ar": "بعد الدرس هتقدر تسأل لو الموقع آمن، وتحذّر حد بـ mustn't، وتحدد وقت الحاجة بـ before / after.",
-          "seconds": 6
+          "ar": "بعد الدرس هترفض طلب برفق مع بديل، وتحمي حسابك من غير ما تضيّع شغل حد تاني.",
+          "seconds": 7
         }
       ]
     },
@@ -61,7 +61,7 @@
       "sceneId": "s2",
       "stage": 3,
       "background": "office",
-      "alt": "منى بتكتب على اللابتوب وعمر بيبص",
+      "alt": "منى بتتكلم وعمر قاعد على اللابتوب",
       "cast": [
         "mona",
         "omar"
@@ -70,40 +70,39 @@
         {
           "type": "line",
           "speaker": "mona",
-          "en": "I created a new account yesterday.",
-          "ar": "عملت حساب جديد امبارح.",
-          "mood": "concern",
+          "en": "Can I use your account until six?",
+          "ar": "أقدر أستخدم حسابك لحد ستة؟",
+          "mood": "neutral",
           "gesture": "raise",
           "listenGesture": "rest",
-          "env": "00000001985015998473455569971389822463102524543210000000",
-          "envVoice": "f",
-          "blind": true
+          "env": "0000011777899999941897315667961555114520057500100000000000",
+          "envVoice": "f"
         },
         {
           "type": "checkpoint",
           "checkpointId": "v-w7u2.c1",
           "kicker": "توقّع",
-          "prompt": "منى عملت حساب على موقع مش معروف. عمر هيسألها إيه؟",
+          "prompt": "قبل ما تسمع: منى طلبت الحساب لحد ستة. إيه اللي بيقلق عمر فعلاً؟",
           "correctAnswers": [
-            "Is it safe to use this website?"
+            "إن اسمه هو اللي هيبقى على التقرير لو حصلت مشكلة"
           ],
           "options": [
-            "Is it safe to use this website?",
-            "I study English online.",
-            "Please update the app before you start."
+            "إن اسمه هو اللي هيبقى على التقرير لو حصلت مشكلة",
+            "إن التقرير يتأخر عليها",
+            "إنها تنسى الباسورد"
           ],
           "hints": [
-            "عمر قلقان من إيه في حساب جديد على موقع مش معروف؟"
+            "مين اللي بيتحاسب لو الحساب عمل حاجة غلط؟"
           ],
           "errorCategories": [
             "meaning"
           ],
           "feedback": {
-            "correct": "صح: Is it safe to use this website?. — السؤال المناسب بيمسك القلق الحقيقي: الموقع ده آمن؟",
+            "correct": "صح: إن اسمه هو اللي هيبقى على التقرير لو حصلت مشكلة. — القلق الحقيقي هو اللي بيقع على صاحبه.",
             "wrongCategory": {
-              "meaning": "التانية كلام عن الدراسة والتالتة عن التحديث — مش سؤال أمان."
+              "meaning": "التأخير مشكلتها، لكن الحساب اسمه هو — ده اللي بيقلقه."
             },
-            "rule": "السؤال المناسب بيمسك القلق الحقيقي: الموقع ده آمن؟"
+            "rule": "القلق الحقيقي هو اللي بيقع على صاحبه."
           },
           "masteryTargets": [
             "obj.w7.g1"
@@ -113,29 +112,73 @@
         {
           "type": "line",
           "speaker": "omar",
-          "en": "Is it safe to use this website?",
-          "ar": "الموقع ده آمن للاستخدام؟",
+          "en": "Never share your password with anyone.",
+          "ar": "متشاركش الباسورد مع حد أبدًا.",
           "mood": "concern",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "0147994873399766883015897211488861235110455544443210",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "mona",
+          "en": "It is only for two hours.",
+          "ar": "ساعتين وبس.",
+          "mood": "neutral",
           "gesture": "open",
           "listenGesture": "rest",
-          "env": "0153485111199931002322488311263114992111985100",
+          "env": "00000187883599999412750114878766553321000000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "If the audit sees my name, I will answer for it.",
+          "ar": "لو المراجعة شافت اسمي، أنا اللي هجاوب.",
+          "mood": "concern",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "13112999994620001556323675444443321110168956657975214311443200",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "mona",
+          "en": "Then the report will be late.",
+          "ar": "يبقى التقرير هيتأخر.",
+          "mood": "concern",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "0000001549999657201775134255334664200100000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "I can export the file and send it to you.",
+          "ar": "أقدر أطلّع الملف وأبعتهولك.",
+          "mood": "neutral",
+          "gesture": "open",
+          "listenGesture": "rest",
+          "env": "5841476111079730441089997654311001343005963441013223331",
           "envVoice": "m"
         },
         {
           "type": "branch",
           "branchId": "v-w7u2.b1",
           "kicker": "اختار",
-          "prompt": "عمر سأل عن الأمان. منى ترد بإيه؟",
+          "prompt": "منى مستنية قرار. ترد بإيه؟",
           "options": [
             {
               "label": "Never share your password with anyone.",
               "goto": "s2a",
-              "why": "رد بيحميها: قاعدة أمان واضحة، والتحقق بيكمل."
+              "why": "رفض من غير بديل. التقرير اتأخر، ومديرها سأل عليها."
             },
             {
-              "label": "I study English online.",
+              "label": "I can export the file and send it to you.",
               "goto": "s2b",
-              "why": "رد مش في الموضوع. سؤال الأمان ضاع، والموقع لسه مجهول."
+              "why": "رفضت الباسورد وقدّمت حل. التقرير مشي، والحساب فضل سليم."
             }
           ]
         }
@@ -145,38 +188,27 @@
       "sceneId": "s2a",
       "stage": 3,
       "background": "office",
-      "alt": "منى وعمر بيقروا صفحة الموقع",
+      "alt": "منى بتتكلم في التليفون بقلق",
       "cast": [
         "mona",
         "omar"
       ],
       "beats": [
         {
+          "type": "text",
+          "ar": "رفضت الباسورد من غير بديل. الشغل وقف عليها، ومديرها سأل.",
+          "seconds": 6
+        },
+        {
           "type": "line",
           "speaker": "mona",
-          "en": "Never share your password with anyone.",
-          "ar": "متشاركيش الباسورد مع حد.",
-          "mood": "neutral",
+          "en": "My manager is asking for the report.",
+          "ar": "مديري بيسأل على التقرير.",
+          "mood": "concern",
           "gesture": "raise",
           "listenGesture": "rest",
-          "env": "00000000579637741225577655401135763002665325620137999955434210000000",
+          "env": "0000004899998543465144443111456300144313424343011688520100000000",
           "envVoice": "f"
-        },
-        {
-          "type": "text",
-          "ar": "خدت قاعدة الأمان، والتحقق كمّل قبل ما تدخل بياناتها.",
-          "seconds": 4
-        },
-        {
-          "type": "line",
-          "speaker": "omar",
-          "en": "The internet connection is very slow.",
-          "ar": "النت بطيء جدًا.",
-          "mood": "neutral",
-          "gesture": "raise",
-          "listenGesture": "rest",
-          "env": "01478654584475101555773122433242111999763102475311",
-          "envVoice": "m"
         }
       ]
     },
@@ -184,38 +216,27 @@
       "sceneId": "s2b",
       "stage": 3,
       "background": "office",
-      "alt": "منى بتكتب وعمر ساكت",
+      "alt": "منى بتبعت الملف",
       "cast": [
         "mona",
         "omar"
       ],
       "beats": [
         {
+          "type": "text",
+          "ar": "الحساب فضل سليم، والتقرير مشي باسمها هي.",
+          "seconds": 6
+        },
+        {
           "type": "line",
           "speaker": "mona",
-          "en": "I study English online.",
-          "ar": "بذاكر إنجليزي أونلاين.",
+          "en": "Good. That works, and my name is on it.",
+          "ar": "تمام. ده ينفع، واسمي أنا عليه.",
           "mood": "smile",
           "gesture": "open",
           "listenGesture": "rest",
-          "env": "000000007996101897695457737642256655678876554200000000",
+          "env": "0000014878741100000000000000449752248874011000478877887899842666655410100000000",
           "envVoice": "f"
-        },
-        {
-          "type": "text",
-          "ar": "ردّت بموضوع تاني. عمر لسه مش عارف الموقع آمن ولا لأ، وهي دخلت بياناتها.",
-          "seconds": 4
-        },
-        {
-          "type": "line",
-          "speaker": "omar",
-          "en": "The website is not working.",
-          "ar": "الموقع مش شغال.",
-          "mood": "concern",
-          "gesture": "raise",
-          "listenGesture": "rest",
-          "env": "014649985210169764101531247986369940342211",
-          "envVoice": "m"
         }
       ]
     },
@@ -223,47 +244,47 @@
       "sceneId": "s3",
       "stage": 4,
       "background": "office",
-      "alt": "عمر بيشرح قاعدة الوقت",
+      "alt": "عمر بيفرق بين mustn't وdon't have to",
       "cast": [
         "mona",
         "omar"
       ],
       "beats": [
         {
+          "type": "line",
+          "speaker": "omar",
+          "en": "If the audit sees my name, I will answer for it.",
+          "ar": "لو المراجعة شافت اسمي، أنا اللي هجاوب.",
+          "mood": "concern",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "13112999994620001556323675444443321110168956657975214311443200",
+          "envVoice": "m"
+        },
+        {
           "type": "text",
-          "ar": "mustn't = ممنوع · don't have to = مش ضروري · should = نصيحة",
-          "seconds": 6
+          "ar": "الشرط الأول بيربط خطر بنتيجته: If + مضارع، والنتيجة will + فعل.",
+          "seconds": 7
         },
         {
           "type": "line",
           "speaker": "mona",
-          "en": "Please update the app before you start.",
-          "ar": "حدّث التطبيق قبل ما تبدأ.",
+          "en": "It is only for two hours.",
+          "ar": "ساعتين وبس.",
           "mood": "neutral",
-          "gesture": "raise",
+          "gesture": "open",
           "listenGesture": "rest",
-          "env": "000000115892693004761045689950016511179766400179973101000000000",
+          "env": "00000187883599999412750114878766553321000000000",
           "envVoice": "f"
         },
         {
           "type": "text",
-          "ar": "جمل الوقت: before / after / as soon as / until + مضارع، من غير will.",
-          "seconds": 6
-        },
-        {
-          "type": "line",
-          "speaker": "omar",
-          "en": "I will call you after the meeting.",
-          "ar": "هكلّمك بعد الاجتماع.",
-          "mood": "neutral",
-          "gesture": "raise",
-          "listenGesture": "rest",
-          "env": "0169884119997557999710351655678744211",
-          "envVoice": "m"
+          "ar": "mustn't = ممنوع · don't have to = مش ضروري. الرفض المؤدب بيجيب بديل، مش بيقفل الباب.",
+          "seconds": 7
         },
         {
           "type": "slow",
-          "note": "ركّز على before you start — مضارع بعد before، مش will start."
+          "note": "اسمع mustn't share — ممنوع، مش مش ضروري"
         }
       ]
     },
@@ -271,7 +292,7 @@
       "sceneId": "s4",
       "stage": 5,
       "background": "office",
-      "alt": "منى بتكتب تحذير",
+      "alt": "منى بتراجع مع عمر",
       "cast": [
         "mona",
         "omar"
@@ -281,33 +302,32 @@
           "type": "checkpoint",
           "checkpointId": "v-w7u2.c2",
           "kicker": "دورك",
-          "prompt": "اكتب تحذير بالإنجليزي: «متشاركش الباسورد مع حد» (mustn't).",
+          "prompt": "كمّل: If she uses my account, I ____ (answer) for it.",
           "correctAnswers": [
-            "You mustn't share your password with anyone"
+            "will answer"
           ],
           "acceptedVariants": [
-            "you mustn't share your password with anyone",
-            "You must not share your password with anyone",
-            "Never share your password with anyone",
-            "You mustn't share your password"
+            "i will answer",
+            "will answer for it",
+            "i will answer for it"
           ],
           "hints": [
-            "mustn't + الفعل في المصدر، ومعناها ممنوع."
+            "النتيجة: will + الفعل في المصدر."
           ],
           "errorCategories": [
             "verb-form",
-            "word-order"
+            "agreement"
           ],
           "feedback": {
-            "correct": "صح: You mustn't share your password with anyone. — mustn't + فعل في المصدر = ممنوع.",
+            "correct": "صح: will answer. — If + مضارع، will + فعل.",
             "wrongCategory": {
-              "verb-form": "بعد mustn't الفعل في المصدر: share، مش shares ولا shared.",
-              "word-order": "mustn't بتجي بعد الفاعل: You mustn't share…"
+              "verb-form": "بعد will المصدر: answer.",
+              "agreement": "will مش بتتغير مع I."
             },
-            "rule": "mustn't + فعل في المصدر = ممنوع."
+            "rule": "If + مضارع، will + فعل."
           },
           "masteryTargets": [
-            "obj.w7.g1"
+            "obj.w7.g2"
           ],
           "evidence": "production"
         },
@@ -315,33 +335,32 @@
           "type": "checkpoint",
           "checkpointId": "v-w7u2.c3",
           "kicker": "دورك",
-          "prompt": "كمّل بجملة وقت: «هكلّمك أول ما توصل» (as soon as).",
+          "prompt": "اكتب الرفض مع بديل: «مش هشارك الباسورد، لكن هبعتلك الملف».",
           "correctAnswers": [
-            "I will call you as soon as you arrive"
+            "I won't share my password, but I will send you the file"
           ],
           "acceptedVariants": [
-            "i will call you as soon as you arrive",
-            "I'll call you as soon as you arrive",
-            "I will call you as soon as you arrive.",
-            "Call me as soon as you arrive"
+            "i won't share my password, but i will send you the file",
+            "I will not share my password but I will send you the file",
+            "I won't share my password, but I can send you the file"
           ],
           "hints": [
-            "as soon as + مضارع، والنتيجة will + فعل."
+            "الرفض + but + البديل."
           ],
           "errorCategories": [
             "verb-form",
-            "word-order"
+            "meaning"
           ],
           "feedback": {
-            "correct": "صح: I will call you as soon as you arrive. — as soon as + مضارع = أول ما.",
+            "correct": "صح: I won't share my password, but I will send you the file. — رفض مؤدب = لا + but + بديل.",
             "wrongCategory": {
-              "verb-form": "بعد as soon as بنستخدم المضارع: you arrive، مش will arrive.",
-              "word-order": "الترتيب: will call + as soon as + الفاعل + الفعل."
+              "verb-form": "بعد won't المصدر: share.",
+              "meaning": "الرفض من غير بديل بيوقف شغل التاني."
             },
-            "rule": "as soon as + مضارع = أول ما."
+            "rule": "رفض مؤدب = لا + but + بديل."
           },
           "masteryTargets": [
-            "obj.w7.g2"
+            "obj.w7.g1"
           ],
           "evidence": "production"
         }
@@ -350,8 +369,8 @@
     {
       "sceneId": "s5",
       "stage": 6,
-      "background": "shop",
-      "alt": "محل موبايلات، هانا واقفة عند الكاشير وعمر جنبها",
+      "background": "home",
+      "alt": "بيت، هانا وعمر على الكنبة",
       "cast": [
         "hana",
         "omar"
@@ -360,43 +379,32 @@
         {
           "type": "line",
           "speaker": "hana",
-          "en": "The screen of my phone is broken.",
-          "ar": "شاشة تليفوني باظت.",
+          "en": "My brother wants my bank password.",
+          "ar": "أخويا عايز باسورد حسابي البنكي.",
           "mood": "concern",
           "gesture": "raise",
           "listenGesture": "rest",
-          "env": "000000003374011798995156551038776631015676114543210000000",
+          "env": "0000005798425992798799630146652166794102358840104543210000000",
           "envVoice": "f"
         },
         {
           "type": "line",
           "speaker": "omar",
-          "en": "Can you repair my laptop?",
-          "ar": "تقدر تصلّح اللابتوب؟",
-          "mood": "neutral",
-          "gesture": "open",
-          "listenGesture": "rest",
-          "env": "00578985992148875468853871019997100",
-          "envVoice": "m"
-        },
-        {
-          "type": "line",
-          "speaker": "hana",
-          "en": "It is necessary to have a visa.",
-          "ar": "لازم يكون معاك تأشيرة.",
+          "en": "You mustn't give it to anyone, but you can pay it for him.",
+          "ar": "ممنوع تديه لحد، بس تقدر تدفعله بنفسك.",
           "mood": "neutral",
           "gesture": "raise",
           "listenGesture": "rest",
-          "env": "000000006968732996117203555421343375553157930454310000000",
-          "envVoice": "f"
+          "env": "367951243204968513527966658963211004523671454215989311542222211",
+          "envVoice": "m"
         }
       ]
     },
     {
       "sceneId": "s6",
       "stage": 7,
-      "background": "shop",
-      "alt": "هانا وعمر بره المحل",
+      "background": "home",
+      "alt": "هانا وعمر في المطبخ",
       "cast": [
         "hana",
         "omar"
@@ -404,37 +412,36 @@
       "beats": [
         {
           "type": "text",
-          "ar": "موقف جديد: صاحبك بيدخل بياناته على موقع في مقهى والواي فاي مفتوح. نفس المهارة، مكان تاني.",
-          "seconds": 5
+          "ar": "موقف جديد: صاحبك طلب باسوردك عشان يخلّص حاجة بسرعة.",
+          "seconds": 6
         },
         {
           "type": "checkpoint",
           "checkpointId": "v-w7u2.c4",
           "kicker": "موقف جديد",
-          "prompt": "صاحبك بيدخل باسورده على واي فاي مفتوح. حذّره بجملة واحدة فيها mustn't.",
+          "prompt": "صاحبك طلب باسوردك. اكتب ردك بجملة فيها mustn't وبديل.",
           "correctAnswers": [
-            "You mustn't share your password on public wifi"
+            "I mustn't give you my password, but I can do it for you"
           ],
           "acceptedVariants": [
-            "you mustn't share your password on public wifi",
-            "You mustn't use your password on public wifi",
-            "You mustn't share your password here",
-            "You mustn't share your password"
+            "i mustn't give you my password, but i can do it for you",
+            "I mustn't share my password, but I can do it now",
+            "I mustn't give you my password but I can do it for you"
           ],
           "hints": [
-            "mustn't + الفعل في المصدر، والحذر لازم يخص المكان."
+            "mustn't + المصدر، وبعدها but + البديل."
           ],
           "errorCategories": [
             "verb-form",
             "meaning"
           ],
           "feedback": {
-            "correct": "صح: You mustn't share your password on public wifi. — mustn't + فعل في المصدر = ممنوع.",
+            "correct": "صح: I mustn't give you my password, but I can do it for you. — mustn't + مصدر = ممنوع.",
             "wrongCategory": {
-              "verb-form": "بعد mustn't الفعل في المصدر: share.",
-              "meaning": "التحذير لازم يخص الواي فاي المفتوح، مش موضوع تاني."
+              "verb-form": "بعد mustn't المصدر: give.",
+              "meaning": "البديل هو اللي بيخلي الرفض مقبول."
             },
-            "rule": "mustn't + فعل في المصدر = ممنوع."
+            "rule": "mustn't + مصدر = ممنوع."
           },
           "masteryTargets": [
             "obj.w7.g1",
@@ -446,5 +453,5 @@
       ]
     }
   ],
-  "measuredSpokenSeconds": 22.8
+  "measuredSpokenSeconds": 28
 }
