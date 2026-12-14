@@ -503,7 +503,8 @@ function build(host, ctx, lesson, videoId) {
     const item = beats[index];
     const my = token;
     drawScene(item);
-    counter.textContent = `${fmt.n(index + 1)} / ${fmt.n(beats.length)}`;
+    /* "1 / 24" reorders inside an RTL paragraph and reads as the last beat; the Arabic form cannot misorder. */
+    counter.textContent = `${fmt.n(index + 1)} من ${fmt.n(beats.length)}`;
     progressBar.style.width = `${Math.round(((index + 1) / beats.length) * 100)}%`;
     clear(overlay);
     overlay.classList.add('is-hidden');
