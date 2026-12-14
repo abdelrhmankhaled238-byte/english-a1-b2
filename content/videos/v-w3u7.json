@@ -1,0 +1,364 @@
+{
+  "videoId": "v-w3u7",
+  "unitId": "w3u7",
+  "level": "A1",
+  "title": "مراجعة الأسبوع: المدينة اللي ساكن فيها",
+  "format": "conversation",
+  "formatLabel": "محادثة مراجعة",
+  "captions": "both",
+  "contentVersion": 1,
+  "estimatedSeconds": 90,
+  "objectives": [
+    "obj.w3.g1",
+    "obj.w3.g2",
+    "obj.w3.words7"
+  ],
+  "canDo": "تسأل عن أقرب حاجة محتاجها، وتوصف المكان وتقول ينفع تمشي ولا لأ",
+  "reviewStatus": "needs-human-review",
+  "cast": [
+    {
+      "id": "hana",
+      "name": "Hana",
+      "side": "left",
+      "voice": "f"
+    },
+    {
+      "id": "omar",
+      "name": "Omar",
+      "side": "right",
+      "voice": "m"
+    }
+  ],
+  "scenes": [
+    {
+      "sceneId": "s1",
+      "stage": 1,
+      "background": "street",
+      "alt": "شارع فيه بنك وبوسطة ومحلات",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "آخر درس في الأسبوع: عمر محتاج يصطرف فلوس، وهانا بتوصفله الشارع.",
+          "seconds": 4
+        },
+        {
+          "type": "text",
+          "ar": "بعد الدرس ده هتسأل عن أقرب حاجة، وتوصفها، وتعرف ينفع تمشي ولا لأ.",
+          "seconds": 5
+        }
+      ]
+    },
+    {
+      "sceneId": "s2",
+      "stage": 3,
+      "background": "street",
+      "alt": "عمر بيسأل وهانا بتشاور على البوسطة",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "Where is the nearest bank?",
+          "ar": "أقرب بنك فين؟",
+          "blind": true,
+          "mood": "think",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "8999412754577896101005887521000",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "It is next to the post office.",
+          "ar": "جنب مكتب البوسطة.",
+          "mood": "smile",
+          "gesture": "point",
+          "listenGesture": "smile",
+          "env": "0000006967436783110142531389610147740453100000000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s3",
+      "stage": 4,
+      "background": "street",
+      "alt": "بنك جانب مكتب بوسطة",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w3u7.c1",
+          "kicker": "وقفة",
+          "prompt": "اسأل عن أقرب بنك.",
+          "correctAnswers": [
+            "Where is the nearest bank"
+          ],
+          "acceptedVariants": [
+            "where is the nearest bank",
+            "Where is the nearest bank?",
+            "Where is the nearest bank"
+          ],
+          "hints": [
+            "nearest = أقرب، وبتيجي قبل الاسم."
+          ],
+          "errorCategories": [
+            "word-order",
+            "question-form"
+          ],
+          "feedback": {
+            "correct": "صح: Where is the nearest bank? — سؤال عن المكان.",
+            "wrongCategory": {
+              "word-order": "الصفة قبل الاسم: the nearest bank.",
+              "question-form": "السؤال بيبدأ بـ Where is."
+            },
+            "rule": "Where is + the nearest + الاسم؟"
+          },
+          "masteryTargets": [
+            "obj.w3.g2"
+          ],
+          "evidence": "production"
+        }
+      ]
+    },
+    {
+      "sceneId": "s4",
+      "stage": 5,
+      "background": "street",
+      "alt": "بنك جانب مكتب بوسطة واضح",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "There are two banks in this street.",
+          "ar": "فيه بنكين في الشارع ده.",
+          "mood": "smile",
+          "gesture": "point",
+          "listenGesture": "smile",
+          "env": "000000239998201169961986553104665630001367541110000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "branch",
+          "branchId": "v-w3u7.b1",
+          "kicker": "اختار",
+          "prompt": "هي وصفتلك البنك جنب البوسطة، وإنت مش عارف البوسطة فين. تعمل إيه؟",
+          "options": [
+            {
+              "label": "Can you walk there?",
+              "goto": "s4a",
+              "why": "ده سؤال عن المسافة، وهو مش هيعرفك البوسطة فين."
+            },
+            {
+              "label": "I can't see the number.",
+              "goto": "s4b",
+              "why": "بتقولها مش شايف الرقم، فبتخليها تلفّ معاك على المكان الصح بدل التخمين."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "s4a",
+      "stage": 5,
+      "background": "street",
+      "alt": "هانا بتبصله مستنية سؤال أوضح",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "سألت عن المسافة: عرفت إنه قريب، بس لسه مش عارف هو فين بالظبط.",
+          "seconds": 4
+        },
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "I can't see the number.",
+          "ar": "أنا مش شايفة الرقم.",
+          "mood": "think",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "00000057510177530001992565554355421000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s4b",
+      "stage": 5,
+      "background": "street",
+      "alt": "هانا بتمشي معاه ناحية البنك",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "قلت مش شايف الرقم: هي مشيت معاك لحد المكان بدل ما توديك في اتجاه غلط.",
+          "seconds": 5
+        },
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "The door is on the left.",
+          "ar": "الباب على الشمال.",
+          "mood": "smile",
+          "gesture": "point",
+          "listenGesture": "smile",
+          "env": "0000004795999886169898668875101010000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s5",
+      "stage": 6,
+      "background": "home",
+      "alt": "خريطة الحي على الطربيزة",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "Can you walk there?",
+          "ar": "ينفع تمشي من هنا؟",
+          "mood": "think",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "176776427999200898521",
+          "envVoice": "m"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w3u7.c2",
+          "kicker": "موقف جديد",
+          "prompt": "واحد سألك فيه بنك قريب. قول إن فيه بنك جنب مكتب البوسطة.",
+          "correctAnswers": [
+            "There is a bank next to the post office"
+          ],
+          "acceptedVariants": [
+            "there is a bank next to the post office",
+            "There is a bank next to the post office.",
+            "There's a bank next to the post office"
+          ],
+          "hints": [
+            "there is + a bank + next to + المكان. مش جملة الدرس نفسها."
+          ],
+          "errorCategories": [
+            "word-order",
+            "preposition"
+          ],
+          "feedback": {
+            "correct": "صح: There is a bank next to the post office. — ركّبت الجملة بنفسك.",
+            "wrongCategory": {
+              "word-order": "الترتيب: There is + a bank + next to + the post office.",
+              "preposition": "next to = جانب."
+            },
+            "rule": "There is + a + المكان + next to + المكان التاني."
+          },
+          "masteryTargets": [
+            "obj.w3.g1"
+          ],
+          "evidence": "production"
+        }
+      ]
+    },
+    {
+      "sceneId": "s6",
+      "stage": 7,
+      "background": "street",
+      "alt": "مكتب بوسطة جانب بنك",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w3u7.c3",
+          "kicker": "توقّع",
+          "prompt": "إيه الجملة اللي بتسأل عن المسافة؟",
+          "options": [
+            "Can you walk there?",
+            "Where is the nearest bank?",
+            "The door is on the left."
+          ],
+          "correctAnswers": [
+            "Can you walk there?"
+          ],
+          "hints": [
+            "دور على السؤال عن المشي والمسافة."
+          ],
+          "errorCategories": [
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: Can you walk there? — دي السؤال عن المسافة.",
+            "wrongCategory": {
+              "meaning": "التانية سؤال مكان، والتالتة بتقول حاجة فين."
+            },
+            "rule": "Can you walk there? = ينفع تمشي؟"
+          },
+          "masteryTargets": [
+            "obj.w3.g2"
+          ],
+          "evidence": "recognition"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w3u7.c4",
+          "kicker": "موقف جديد",
+          "prompt": "صاحبك عايز يبعت ورقة ومحتاج مكتب بوسطة. اسأله عن أقرب مكتب بوسطة.",
+          "correctAnswers": [
+            "Where is the nearest post office"
+          ],
+          "acceptedVariants": [
+            "where is the nearest post office",
+            "Where is the nearest post office?",
+            "Where is the nearest post office"
+          ],
+          "hints": [
+            "نفس سؤال المكان، بس الحاجة اتغيرت."
+          ],
+          "errorCategories": [
+            "word-order"
+          ],
+          "feedback": {
+            "correct": "صح: Where is the nearest post office? — نفس المهارة في موقف جديد.",
+            "wrongCategory": {
+              "word-order": "الترتيب: Where is + the nearest + post office."
+            },
+            "rule": "Where is + the nearest + الاسم؟"
+          },
+          "masteryTargets": [
+            "obj.w3.g2"
+          ],
+          "evidence": "production",
+          "transfer": true
+        }
+      ]
+    }
+  ]
+}
