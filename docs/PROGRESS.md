@@ -46,14 +46,25 @@ runs.
 
 - **A real recording is still unverified anywhere.** `getUserMedia` → `MediaRecorder` → playback of
   the blob is code-complete and the sheet, the refusal and «كمّل» are verified, but the cloud browser
-  refuses mic capture, so only his phone can confirm it. The recorded-state frame height was set by
-  simulating that state's own DOM and measuring it, not by recording.
+  refuses mic capture, so only his phone can confirm it. The recorded-state frame was checked by
+  putting that state's own DOM and class into the deployed card at 390x844 and measuring: 526 px of
+  content in a 526 px box, «سجّل تاني» and «كمّل» both inside the 550 frame. That is the layout, not
+  the recording.
 - **A deploy reaches a browser that is not yet controlled by the worker with up to 10 minutes of
   stale modules**: GitHub Pages sets `max-age=600` on JS, and only `main.js` carries a `?v=` stamp.
   It bit this test (the new block ran from a cached `speech-practice.js` until the entry expired).
   Once the worker controls the page, `networkFirst` bypasses it. Not fixed; a module-wide stamp
   would need the import graph rewritten by a build step.
-- Per-unit environments: not started.
+- Per-unit environments: not started. The next run starts here, and the shape is already decided:
+  the stage owns five drawn backgrounds today (`classroom`, `shop`, `office`, `home`, `street`;
+  scene counts are home 240, office 167, street 113, shop 42, classroom 32) and `tools/check-videos.mjs`
+  pins that list, so `hospital`, `airport` and `restaurant` have to be added to `BACKGROUNDS` in
+  `src/screens/video.js` **and** to the checker's allowed list in the same commit. The per-unit place
+  belongs in one table in the shared stage keyed by `lesson.unitId` (falling back to the scene's own
+  `background`), with a per-unit accent colour so two units in the same template do not look like the
+  same room; the four looks in `LOOKS` (hana, omar, nadia, mona) stay untouched so the two leads read
+  across lessons. Nothing goes in a lesson file, and the size of the stage module and of a lesson
+  bundle is measured before and after.
 
 ---
 
