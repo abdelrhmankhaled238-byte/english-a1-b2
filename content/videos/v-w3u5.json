@@ -1,0 +1,364 @@
+{
+  "videoId": "v-w3u5",
+  "unitId": "w3u5",
+  "level": "A1",
+  "title": "البيت والمدينة: العمارة والدور",
+  "format": "conversation",
+  "formatLabel": "محادثة في العمارة",
+  "captions": "both",
+  "contentVersion": 1,
+  "estimatedSeconds": 90,
+  "objectives": [
+    "obj.w3.g1",
+    "obj.w3.g2",
+    "obj.w3.words5"
+  ],
+  "canDo": "تسأل عن الدور والطابق، وتقول ساكن فين وفيه كام أوضة",
+  "reviewStatus": "needs-human-review",
+  "cast": [
+    {
+      "id": "hana",
+      "name": "Hana",
+      "side": "left",
+      "voice": "f"
+    },
+    {
+      "id": "omar",
+      "name": "Omar",
+      "side": "right",
+      "voice": "m"
+    }
+  ],
+  "scenes": [
+    {
+      "sceneId": "s1",
+      "stage": 1,
+      "background": "home",
+      "alt": "مدخل عمارة فيه سلالم وأسانسير مقفول",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "عمر جاي يوصّل طرد لهانا، وواقف في مدخل العمارة والأسانسير بايظ.",
+          "seconds": 4
+        },
+        {
+          "type": "text",
+          "ar": "بعد الدرس ده هتسأل: Which floor do you live on? وهتجيب: I live on the third floor.",
+          "seconds": 5
+        }
+      ]
+    },
+    {
+      "sceneId": "s2",
+      "stage": 3,
+      "background": "home",
+      "alt": "سلالم عمارة ولوحة أرقام أدوار",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "I live on the third floor.",
+          "ar": "أنا ساكنة في الدور التالت.",
+          "blind": true,
+          "mood": "smile",
+          "gesture": "point",
+          "listenGesture": "smile",
+          "env": "00000099965689549776550039886200367775310000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "The lift is next to the stairs.",
+          "ar": "الأسانسير جانب السلالم.",
+          "mood": "think",
+          "gesture": "point",
+          "listenGesture": "think",
+          "env": "35569941000432498110152410006887532110",
+          "envVoice": "m"
+        }
+      ]
+    },
+    {
+      "sceneId": "s3",
+      "stage": 4,
+      "background": "home",
+      "alt": "لوحة أدوار وأسانسير مقفول",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w3u5.c1",
+          "kicker": "وقفة",
+          "prompt": "قول إنك ساكن في الدور التالت.",
+          "correctAnswers": [
+            "I live on the third floor"
+          ],
+          "acceptedVariants": [
+            "i live on the third floor",
+            "I live on the third floor.",
+            "I live on the 3rd floor"
+          ],
+          "hints": [
+            "الدور بياخد on: on the third floor."
+          ],
+          "errorCategories": [
+            "preposition",
+            "article"
+          ],
+          "feedback": {
+            "correct": "صح: I live on the third floor.",
+            "wrongCategory": {
+              "preposition": "الدور بياخد on مش in.",
+              "article": "on the third floor، والـ the موجودة."
+            },
+            "rule": "live on + the + رقم الدور + floor."
+          },
+          "masteryTargets": [
+            "obj.w3.words5"
+          ],
+          "evidence": "production"
+        }
+      ]
+    },
+    {
+      "sceneId": "s4",
+      "stage": 5,
+      "background": "home",
+      "alt": "عمر شايل طرد وواقف عند السلالم",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "Which floor do you live on?",
+          "ar": "إنت ساكن في أي دور؟",
+          "mood": "think",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "0000001586022106999833667579739988755310000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "branch",
+          "branchId": "v-w3u5.b1",
+          "kicker": "اختار",
+          "prompt": "إنت جاي توصّل طرد والأسانسير بايظ. إيه السؤال اللي محتاجه دلوقتي؟",
+          "options": [
+            {
+              "label": "How many rooms are there?",
+              "goto": "s4a",
+              "why": "ده بيسأل عن حجم الشقة، ومش هيعرفك توصل الطرد فين."
+            },
+            {
+              "label": "Which floor do you live on?",
+              "goto": "s4b",
+              "why": "ده اللي محتاجه: الدور، عشان تطلع السلالم على طول."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "s4a",
+      "stage": 5,
+      "background": "home",
+      "alt": "هانا بتبصله ومش فاهمة هو عايز إيه",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "سألت سؤال مش في وقته: عرفت عدد الأوض، بس لسه واقف في المدخل.",
+          "seconds": 4
+        },
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "Which floor do you live on?",
+          "ar": "إنت ساكن في أي دور؟",
+          "mood": "think",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "0000001586022106999833667579739988755310000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s4b",
+      "stage": 5,
+      "background": "home",
+      "alt": "هانا بتشاور على الدور التالت",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "سألت السؤال الصح: عرفت الدور وطلعت على طول.",
+          "seconds": 3
+        },
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "I live on the third floor.",
+          "ar": "أنا ساكنة في الدور التالت.",
+          "mood": "smile",
+          "gesture": "point",
+          "listenGesture": "smile",
+          "env": "00000099965689549776550039886200367775310000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s5",
+      "stage": 6,
+      "background": "home",
+      "alt": "شقة من جوه فيها بابين",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "How many rooms are there?",
+          "ar": "فيه كام أوضة؟",
+          "mood": "think",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "17966766637877664199615985431",
+          "envVoice": "m"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w3u5.c2",
+          "kicker": "وقفة",
+          "prompt": "اسأل فيه كام أوضة.",
+          "correctAnswers": [
+            "How many rooms are there"
+          ],
+          "acceptedVariants": [
+            "how many rooms are there",
+            "How many rooms are there?",
+            "How many rooms are there"
+          ],
+          "hints": [
+            "How many + جمع + are there؟"
+          ],
+          "errorCategories": [
+            "question-form",
+            "plural"
+          ],
+          "feedback": {
+            "correct": "صح: How many rooms are there? — سؤال عن العدد.",
+            "wrongCategory": {
+              "question-form": "السؤال: How many + الاسم + are there؟",
+              "plural": "rooms جمع، مش room."
+            },
+            "rule": "How many + جمع + are there?"
+          },
+          "masteryTargets": [
+            "obj.w3.g2"
+          ],
+          "evidence": "production"
+        }
+      ]
+    },
+    {
+      "sceneId": "s6",
+      "stage": 7,
+      "background": "home",
+      "alt": "شقة فيها تلات أبواب",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w3u5.c3",
+          "kicker": "توقّع",
+          "prompt": "إيه الجملة اللي بتسأل عن الدور؟",
+          "options": [
+            "Which floor do you live on?",
+            "How many rooms are there?",
+            "The lift is next to the stairs."
+          ],
+          "correctAnswers": [
+            "Which floor do you live on?"
+          ],
+          "hints": [
+            "دور على كلمة floor."
+          ],
+          "errorCategories": [
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: Which floor do you live on? — دي السؤال عن الدور.",
+            "wrongCategory": {
+              "meaning": "التانية عن عدد الأوض، والتالتة بتقول مكان الأسانسير."
+            },
+            "rule": "Which floor…? = أي دور؟"
+          },
+          "masteryTargets": [
+            "obj.w3.g2"
+          ],
+          "evidence": "recognition"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w3u5.c4",
+          "kicker": "موقف جديد",
+          "prompt": "صاحبك جاي يزورك وأسانسير العمارة بايظ. هو سألك إنت ساكن فين. جاوب بالدور.",
+          "correctAnswers": [
+            "I live on the third floor"
+          ],
+          "acceptedVariants": [
+            "i live on the third floor",
+            "I live on the third floor.",
+            "I live on the 3rd floor"
+          ],
+          "hints": [
+            "نفس الإجابة، بس السؤال جاي من صاحبك."
+          ],
+          "errorCategories": [
+            "preposition"
+          ],
+          "feedback": {
+            "correct": "صح: I live on the third floor. — نفس المهارة في موقف جديد.",
+            "wrongCategory": {
+              "preposition": "الدور بياخد on."
+            },
+            "rule": "live on + the + الدور."
+          },
+          "masteryTargets": [
+            "obj.w3.words5"
+          ],
+          "evidence": "production",
+          "transfer": true
+        }
+      ]
+    }
+  ]
+}
