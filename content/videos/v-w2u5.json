@@ -1,0 +1,365 @@
+{
+  "videoId": "v-w2u5",
+  "unitId": "w2u5",
+  "level": "A1",
+  "title": "الروتين اليومي: المواصلات والسؤال",
+  "format": "conversation",
+  "formatLabel": "محادثة في الشارع",
+  "captions": "both",
+  "contentVersion": 1,
+  "estimatedSeconds": 95,
+  "objectives": [
+    "obj.w2.g2",
+    "obj.w2.words5"
+  ],
+  "canDo": "تسأل حد بتروح الشغل إزاي، وتحكي إنت بتروح إزاي وبترجع إمتى",
+  "reviewStatus": "needs-human-review",
+  "cast": [
+    {
+      "id": "hana",
+      "name": "Hana",
+      "side": "left",
+      "voice": "f"
+    },
+    {
+      "id": "omar",
+      "name": "Omar",
+      "side": "right",
+      "voice": "m"
+    }
+  ],
+  "scenes": [
+    {
+      "sceneId": "s1",
+      "stage": 1,
+      "background": "street",
+      "alt": "محطة اتوبيس الصبح وناس مستنية",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "هانا وعمر مستنيين الاتوبيس الصبح، وبيتكلموا عن المواصلات.",
+          "seconds": 4
+        },
+        {
+          "type": "text",
+          "ar": "بعد الدرس ده هتسأل: How do you go to work? وهتجيب: I take the bus.",
+          "seconds": 5
+        }
+      ]
+    },
+    {
+      "sceneId": "s2",
+      "stage": 3,
+      "background": "street",
+      "alt": "اتوبيس واقف على المحطة",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "How do you go to work?",
+          "ar": "بتروح الشغل إزاي؟",
+          "blind": true,
+          "mood": "think",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "00000001279746882566115446664200000000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "I take the bus to the university.",
+          "ar": "بروح الجامعة بالاتوبيس.",
+          "mood": "smile",
+          "gesture": "point",
+          "listenGesture": "smile",
+          "env": "02897218941062179961013363476562899313224210",
+          "envVoice": "m"
+        }
+      ]
+    },
+    {
+      "sceneId": "s3",
+      "stage": 4,
+      "background": "street",
+      "alt": "هانا بتشاور على الاتوبيس",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w2u5.c1",
+          "kicker": "وقفة",
+          "prompt": "اسأل حد بتروح الشغل إزاي.",
+          "correctAnswers": [
+            "How do you go to work"
+          ],
+          "acceptedVariants": [
+            "how do you go to work",
+            "How do you go to work?",
+            "How do you go to work"
+          ],
+          "hints": [
+            "السؤال بـ How do you + الفعل."
+          ],
+          "errorCategories": [
+            "question-form",
+            "word-order"
+          ],
+          "feedback": {
+            "correct": "صح: How do you go to work? — سؤال بالمضارع البسيط.",
+            "wrongCategory": {
+              "question-form": "السؤال محتاج do: How do you go…",
+              "word-order": "الترتيب: How + do + you + go."
+            },
+            "rule": "How do you + الفعل + …؟ للسؤال عن الطريقة."
+          },
+          "masteryTargets": [
+            "obj.w2.g2"
+          ],
+          "evidence": "production"
+        }
+      ]
+    },
+    {
+      "sceneId": "s4",
+      "stage": 5,
+      "background": "street",
+      "alt": "بنت راكبة اتوبيس المدرسة",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "My sister goes to school by bus.",
+          "ar": "أختي بتروح المدرسة بالاتوبيس.",
+          "mood": "smile",
+          "gesture": "point",
+          "listenGesture": "smile",
+          "env": "00000000578840172015752666401320015663286510899520000000000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "branch",
+          "branchId": "v-w2u5.b1",
+          "kicker": "اختار",
+          "prompt": "عايز تقول إنك بترجع البيت الساعة ستة. تقول إيه؟",
+          "options": [
+            {
+              "label": "I come home at six.",
+              "goto": "s4a",
+              "why": "نفس شكل الجملة: I + الفعل + at + الساعة."
+            },
+            {
+              "label": "I wash my hands before eating.",
+              "goto": "s4b",
+              "why": "دي جملة عن حاجة تانية خالص، مش عن الرجوع."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "s4a",
+      "stage": 5,
+      "background": "street",
+      "alt": "عمر بيمشي ناحية البيت",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "رد مناسب: فعل + at + الساعة، والكلام عن رجوعك إنت.",
+          "seconds": 3
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "I come home at six.",
+          "ar": "برجع البيت الساعة ستة.",
+          "mood": "smile",
+          "gesture": "nod",
+          "listenGesture": "smile",
+          "env": "02996119976499956775100006820000000",
+          "envVoice": "m"
+        }
+      ]
+    },
+    {
+      "sceneId": "s4b",
+      "stage": 5,
+      "background": "street",
+      "alt": "هانا بتبصله ومش فاهمة",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "الرد بعيد: هي سألت عن الرجوع، وإنت اتكلمت عن غسل الإيد.",
+          "seconds": 4
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "I come home at six.",
+          "ar": "برجع البيت الساعة ستة.",
+          "mood": "think",
+          "gesture": "nod",
+          "listenGesture": "think",
+          "env": "02996119976499956775100006820000000",
+          "envVoice": "m"
+        }
+      ]
+    },
+    {
+      "sceneId": "s5",
+      "stage": 6,
+      "background": "home",
+      "alt": "حوض فيه ميّة وصابونة",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "I wash my hands before eating.",
+          "ar": "بغسل إيديا قبل الأكل.",
+          "mood": "smile",
+          "gesture": "open",
+          "listenGesture": "smile",
+          "env": "000000019999898422697644788776112521167643453444320000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w2u5.c2",
+          "kicker": "وقفة",
+          "prompt": "قول إنك بتغسل إيديك قبل الأكل.",
+          "correctAnswers": [
+            "I wash my hands before eating"
+          ],
+          "acceptedVariants": [
+            "i wash my hands before eating",
+            "I wash my hands before eating.",
+            "I wash my hands before I eat"
+          ],
+          "hints": [
+            "before + الفعل + ing: before eating."
+          ],
+          "errorCategories": [
+            "verb-form",
+            "word-order"
+          ],
+          "feedback": {
+            "correct": "صح: I wash my hands before eating.",
+            "wrongCategory": {
+              "verb-form": "بعد before بنستخدم الفعل + ing: before eating.",
+              "word-order": "الترتيب: I + wash + my hands + before eating."
+            },
+            "rule": "before + فعل + ing."
+          },
+          "masteryTargets": [
+            "obj.w2.words5"
+          ],
+          "evidence": "production"
+        }
+      ]
+    },
+    {
+      "sceneId": "s6",
+      "stage": 7,
+      "background": "home",
+      "alt": "كوباية ميّة على الطربيزة الصبح",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w2u5.c3",
+          "kicker": "توقّع",
+          "prompt": "إيه الجملة اللي بتسأل سؤال؟",
+          "options": [
+            "How do you go to work?",
+            "I go to work at eight.",
+            "My sister goes to school by bus."
+          ],
+          "correctAnswers": [
+            "How do you go to work?"
+          ],
+          "hints": [
+            "دور على علامة السؤال و do."
+          ],
+          "errorCategories": [
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: How do you go to work? — دي الوحيدة اللي سؤال.",
+            "wrongCategory": {
+              "meaning": "التانيتين إثبات، مفيش سؤال فيهم."
+            },
+            "rule": "السؤال: How + do + you + الفعل."
+          },
+          "masteryTargets": [
+            "obj.w2.g2"
+          ],
+          "evidence": "recognition"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w2u5.c4",
+          "kicker": "موقف جديد",
+          "prompt": "واحد في الشغل سألك بتروح إزاي. قول إنك بتاخد الاتوبيس للجامعة.",
+          "correctAnswers": [
+            "I take the bus to the university"
+          ],
+          "acceptedVariants": [
+            "i take the bus to the university",
+            "I take the bus to the university.",
+            "I take the bus to university"
+          ],
+          "hints": [
+            "take the bus = بتاخد الاتوبيس، و to + المكان."
+          ],
+          "errorCategories": [
+            "article",
+            "preposition"
+          ],
+          "feedback": {
+            "correct": "صح: I take the bus to the university. — نفس المهارة في سؤال جديد.",
+            "wrongCategory": {
+              "article": "take the bus، والـ the موجودة.",
+              "preposition": "to + المكان: to the university."
+            },
+            "rule": "take the bus to + المكان."
+          },
+          "masteryTargets": [
+            "obj.w2.g1"
+          ],
+          "evidence": "production",
+          "transfer": true
+        }
+      ]
+    }
+  ]
+}

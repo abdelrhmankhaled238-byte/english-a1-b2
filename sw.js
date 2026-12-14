@@ -1,6 +1,6 @@
 /* Offline support. The shell and the whole course are precached on install; audio is cached
    the first time it is played, so a lesson he has heard keeps working with no network. */
-const VERSION = 'b38-202612141159';
+const VERSION = 'b39-202612141159';
 const SHELL = 'shell-' + VERSION;
 const AUDIO = 'audio-v1';
 const ASSETS = [
@@ -46,6 +46,7 @@ const ASSETS = [
   'content/videos/v-w2u2.json',
   'content/videos/v-w2u3.json',
   'content/videos/v-w2u4.json',
+  'content/videos/v-w2u5.json',
   'content/videos/v-w4u1.json',
   'content/videos/v-w4u2.json',
   'content/videos/v-w4u3.json',
@@ -60,8 +61,37 @@ const ASSETS = [
   'content/videos/v-w5u5.json',
   'content/videos/v-w5u6.json',
   'content/videos/v-w5u7.json',
+  'content/videos/v-w6u1.json',
+  'content/videos/v-w6u2.json',
+  'content/videos/v-w6u3.json',
+  'content/videos/v-w6u4.json',
+  'content/videos/v-w6u5.json',
+  'content/videos/v-w6u6.json',
+  'content/videos/v-w6u7.json',
   'content/videos/v-w7u1.json',
+  'content/videos/v-w7u2.json',
+  'content/videos/v-w7u3.json',
+  'content/videos/v-w7u4.json',
+  'content/videos/v-w7u5.json',
+  'content/videos/v-w7u6.json',
+  'content/videos/v-w7u7.json',
+  'content/videos/v-w8u1.json',
+  'content/videos/v-w8u2.json',
+  'content/videos/v-w8u3.json',
+  'content/videos/v-w8u4.json',
+  'content/videos/v-w8u5.json',
+  'content/videos/v-w8u6.json',
+  'content/videos/v-w8u7.json',
+  'content/videos/v-w9u1.json',
+  'content/videos/v-w9u2.json',
+  'content/videos/v-w9u3.json',
+  'content/videos/v-w9u4.json',
+  'content/videos/v-w9u5.json',
+  'content/videos/v-w9u6.json',
+  'content/videos/v-w9u7.json',
   'content/videos/v-w10u1.json',
+  'content/videos/v-w11u1.json',
+  'content/videos/v-w12u1.json',
   'content/units/w1u1.json',
   'content/units/w9u7.json',
   'content/units/w9u6.json',
