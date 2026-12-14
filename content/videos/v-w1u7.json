@@ -7,7 +7,7 @@
   "formatLabel": "محادثة في البيت",
   "captions": "both",
   "contentVersion": 1,
-  "estimatedSeconds": 120,
+  "estimatedSeconds": 80,
   "objectives": [
     "obj.a1.feelings",
     "obj.a1.weather",

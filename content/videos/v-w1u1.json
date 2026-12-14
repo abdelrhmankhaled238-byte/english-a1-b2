@@ -7,7 +7,7 @@
   "formatLabel": "محادثة في الفصل",
   "captions": "both",
   "contentVersion": 1,
-  "estimatedSeconds": 105,
+  "estimatedSeconds": 85,
   "objectives": [
     "obj.a1.greet",
     "obj.a1.polite"

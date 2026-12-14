@@ -7,7 +7,7 @@
   "formatLabel": "محادثة في السوق",
   "captions": "both",
   "contentVersion": 1,
-  "estimatedSeconds": 135,
+  "estimatedSeconds": 80,
   "objectives": [
     "obj.w2.g1",
     "obj.w2.words3"
