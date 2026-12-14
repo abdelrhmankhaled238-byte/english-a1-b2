@@ -38,16 +38,16 @@ export function learnScreen(ctx, params) {
   /* Career English sits alongside the course, so its door is here, with the gate said in words
      instead of a dead button. */
   const careerLevel = levelOf(ctx.state);
-  const careerOpen = atLeast(careerLevel, 'B1');
+  const careerBelow = !atLeast(careerLevel, 'B1');
   host.appendChild(el('div', { class: 'card stack' }, [
     el('div', { class: 'row-between' }, [
       el('p', { class: 'card-title', text: 'إنجليزي الشغل' }),
-      el('span', { class: 'pill' + (careerOpen ? ' good' : ''), text: careerOpen ? 'مفتوح' : 'من B1' })
+      el('span', { class: 'pill', text: 'مفتوح' })
     ]),
-    el('p', { class: 'card-sub', text: careerOpen
-      ? 'مقابلات الشغل: 18 درس، 5 مشاهد شغل، ومقابلة تجريبية. مش درس إنجليزي في زي وظيفة: بتعمل الشغل نفسه.'
-      : `القسم ده بيتفتح عند B1، وانت ${careerLevel} دلوقتي. عند A2 بتشوف مشهد واحد مجاني وتعرف الشكل.` }),
-    el('button', { class: 'btn btn-block', onclick: () => ctx.go('#/career') }, [careerOpen ? 'افتح إنجليزي الشغل' : 'شوف المشهد المجاني'])
+    el('p', { class: 'card-sub', text: careerBelow
+      ? `مقابلات الشغل: 18 درس، 5 مشاهد شغل، ومقابلة تجريبية. الدروس مستوى B1، وانت ${careerLevel} دلوقتي، فممكن تحس إنها تقيلة — بس مفيش قفل، واختبار البداية جوه القسم يظبطلك مكانك.`
+      : 'مقابلات الشغل: 18 درس، 5 مشاهد شغل، ومقابلة تجريبية. مش درس إنجليزي في زي وظيفة: بتعمل الشغل نفسه.' }),
+    el('button', { class: 'btn btn-block', onclick: () => ctx.go('#/career') }, ['افتح إنجليزي الشغل'])
   ]));
 
   /* The shared service core doubles as an optional week here: it is real work practice, and it

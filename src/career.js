@@ -19,13 +19,13 @@ export function atLeast(level, need) {
   return LEVELS.indexOf(level) >= LEVELS.indexOf(need);
 }
 
-/* preview: the entry scene only. open: the whole track. locked: not even the preview. */
+/* No hard gate. A ready track is open to everyone: the entry level is a recommendation shown on
+   the card, and the track's own diagnostic is what sets the learner's real placement inside it.
+   locked is kept for one case only: a track that is not built yet, which has no button at all. */
 export function gateFor(track, level) {
   if (!track) return { mode: 'locked', need: 'A2' };
   if (track.ready === false) return { mode: 'locked', need: track.entry };
-  if (atLeast(level, track.entry)) return { mode: 'open', need: track.entry };
-  if (track.preview && atLeast(level, track.preview)) return { mode: 'preview', need: track.entry };
-  return { mode: 'locked', need: track.preview || track.entry };
+  return { mode: 'open', need: track.entry, below: !atLeast(level, track.entry) };
 }
 
 /* ---------------- content ---------------- */

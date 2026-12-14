@@ -78,7 +78,7 @@ export function careerHub(ctx) {
         el('p', { class: 'card-title', text: 'مستواك' }),
         el('span', { class: 'pill', text: shown })
       ]),
-      el('p', { class: 'card-sub', text: 'المسار بيتفتح كامل عند مستواه: المقابلات عند B1، الكول سنتر عند B2. تحت المستوى بتشوف مشهد واحد مجاني وتعرف شكل الشغل.' }),
+      el('p', { class: 'card-sub', text: 'كل المسارات مفتوحة لأي مستوى. المستوى على كل مسار اقتراح، مش قفل: الدروس مكتوبة لمستوى معين، واختبار البداية جوه المسار هو اللي يظبط مكانك.' }),
       el('button', { class: 'btn btn-block', onclick: () => ctx.go('#/level') }, ['اختبار المستوى (لو مستواك مش مسجل)'])
     ]));
 
@@ -88,7 +88,7 @@ export function careerHub(ctx) {
       const card = el('div', { class: 'card stack' }, [
         el('div', { class: 'row-between' }, [
           el('p', { class: 'card-title', text: track.ar }),
-          el('span', { class: 'pill' + (gate.mode === 'open' ? ' good' : ''), text: track.ready ? `من ${track.entry}` : 'بعد كده' })
+          el('span', { class: 'pill', text: track.ready ? `مستوى مقترح ${track.entry}` : 'بعد كده' })
         ]),
         el('p', { class: 'card-sub', text: track.target }),
         el('p', { class: 'card-sub', text: track.hint || track.why || '' })
@@ -102,17 +102,14 @@ export function careerHub(ctx) {
       }
       if (!track.ready) {
         card.appendChild(el('p', { class: 'card-sub', text: 'المسار ده لسه مش مبني. اللي جاهز دلوقتي: المقابلات. مش هنحط حاجة نصّ نصّ.' }));
-      } else if (gate.mode === 'locked') {
-        card.appendChild(el('p', { class: 'card-sub', text: `بيتفتح عند ${gate.need}. انت ${level} دلوقتي، والطريق هو المنهج العام.` }));
-        card.appendChild(el('button', { class: 'btn btn-block', onclick: () => ctx.go('#/learn') }, ['روح للمنهج العام']));
       } else {
+        if (gate.below) {
+          card.appendChild(el('p', { class: 'card-sub', text: `الدروس دي مستوى ${track.entry}، وانت ${level} دلوقتي، فممكن تحس إنها تقيلة. مفيش قفل: افتح، وخد اختبار البداية عشان يظبطلك البداية الصح.` }));
+        }
         card.appendChild(el('button', {
           class: 'btn btn-primary btn-block',
           onclick: () => ctx.go(`#/career/${track.id}`)
-        }, [gate.mode === 'preview' ? 'شوف المشهد المجاني' : 'افتح المسار']));
-        if (gate.mode === 'preview') {
-          card.appendChild(el('p', { class: 'card-sub', text: `كامل عند ${track.entry}. المشهد ده مجاني عشان تشوف الشغل على حقيقته قبل ما تبدأ.` }));
-        }
+        }, ['افتح المسار']));
       }
       body.appendChild(card);
     });
@@ -124,7 +121,7 @@ export function careerHub(ctx) {
       body.appendChild(el('div', { class: 'card stack' }, [
         el('div', { class: 'row-between' }, [
           el('p', { class: 'card-title', text: core.ar }),
-          el('span', { class: 'pill' + (coreGate.mode === 'open' ? ' good' : ''), text: `من ${core.entry}` })
+          el('span', { class: 'pill', text: `مستوى مقترح ${core.entry}` })
         ]),
         el('p', { class: 'card-sub', text: core.target }),
         el('p', { class: 'card-sub', text: core.hint || '' }),
@@ -135,8 +132,8 @@ export function careerHub(ctx) {
         meter(coreProg.readiness),
         el('button', {
           class: 'btn btn-block',
-          onclick: () => (coreGate.mode === 'locked' ? toast(`بيتفتح عند ${coreGate.need}`) : ctx.go('#/career/core'))
-        }, [coreGate.mode === 'open' ? 'افتح الأساس المشترك' : `بيتفتح عند ${coreGate.need}`])
+          onclick: () => ctx.go('#/career/core')
+        }, ['افتح الأساس المشترك'])
       ]));
     }
 
@@ -186,7 +183,9 @@ export function careerTrack(ctx, trackId) {
         prog.scenes.length ? `مشاهد ${fmt.n(prog.scenesDone)}/${fmt.n(prog.scenes.length)}` : '',
         track.exam ? `مقابلة تجريبية ${prog.exam && Number.isFinite(prog.exam.best) ? `${fmt.n(prog.exam.best)}٪` : 'لسه'}` : ''
       ].filter(Boolean).join(' · ') }),
-      el('p', { class: 'card-sub', text: 'الرقم ده عن شغل المسار نفسه: دروسك، مشاهدك، وآخر مقابلة تجريبية. مش تقييم من جهة توظيف.' })
+      el('p', { class: 'card-sub', text: track.exam
+        ? 'الرقم ده عن شغل المسار نفسه: دروسك، مشاهدك، وآخر مقابلة تجريبية. مش تقييم من جهة توظيف.'
+        : 'الرقم ده عن الدروس اللي خلّصتها في الأساس المشترك. مش تقييم من جهة توظيف.' })
     ]));
 
     /* diagnostic: only the tracks that have one */
@@ -210,10 +209,7 @@ export function careerTrack(ctx, trackId) {
         const done = lessonDone(ctx.state, unitId);
         rows.appendChild(el('button', {
           class: 'rowitem',
-          onclick: () => {
-            if (gate.mode !== 'open') { toast(`المسار كامل عند ${track.entry}`); return; }
-            ctx.go(`#/unit/${unitId}/career/${track.id}`);
-          }
+          onclick: () => ctx.go(`#/unit/${unitId}/career/${track.id}`)
         }, [
           el('span', { class: 'rowitem-n' + (done ? ' done' : ''), text: done ? '✓' : String(n + 1) }),
           el('span', { class: 'rowitem-main' }, [
@@ -237,13 +233,9 @@ export function careerTrack(ctx, trackId) {
       const scene = sceneById(career, sceneId);
       if (!scene) return;
       const done = !!(ctx.state.real && ctx.state.real[sceneId]);
-      const allowed = gate.mode === 'open' || (gate.mode === 'preview' && sceneId === (track.scenes || [])[0]);
       sceneRows.appendChild(el('button', {
         class: 'rowitem',
-        onclick: () => {
-          if (!allowed) { toast(`المشاهد كاملة عند ${track.entry}`); return; }
-          ctx.go(`#/career/scene/${sceneId}`);
-        }
+        onclick: () => ctx.go(`#/career/scene/${sceneId}`)
       }, [
         el('span', { class: 'rowitem-n' + (done ? ' done' : ''), text: done ? '✓' : '▶' }),
         el('span', { class: 'rowitem-main' }, [
