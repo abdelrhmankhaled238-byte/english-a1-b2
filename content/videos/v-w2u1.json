@@ -41,7 +41,7 @@
       "beats": [
         {
           "type": "text",
-          "ar": "عمر بيحكي لهانا عن يومه، من أول ما يصحى لحد العشا.",
+          "ar": "السبت الصبح. هانا عزمت عمر وعيلته على عشا، ولسه مفيش يوم اتفقوا عليه.",
           "seconds": 4
         },
         {
@@ -61,6 +61,11 @@
         "omar"
       ],
       "beats": [
+        {
+          "type": "text",
+          "ar": "قبل ما يتكلموا في اليوم، حكوا عن الصبح بتاعهم.",
+          "seconds": 3
+        },
         {
           "type": "line",
           "speaker": "omar",
@@ -139,6 +144,11 @@
             "obj.w2.g1"
           ],
           "evidence": "production"
+        },
+        {
+          "type": "text",
+          "ar": "وهي بتحكي عن مواعيد بيتها، طلع إن العشا هو اللي بيجمعهم.",
+          "seconds": 4
         }
       ]
     },
@@ -184,6 +194,11 @@
           "evidence": "recognition"
         },
         {
+          "type": "text",
+          "ar": "وهنا جت الفرصة: إزاي بيتك بيتعشى؟",
+          "seconds": 3
+        },
+        {
           "type": "line",
           "speaker": "omar",
           "en": "My family has dinner together.",
@@ -209,6 +224,11 @@
               "label": "I buy fresh bread every morning.",
               "goto": "s4b",
               "why": "الجملة عن العيش، مش عن العشا مع العيلة."
+            },
+            {
+              "label": "We eat dinner at eight.",
+              "goto": "s4c",
+              "why": "الميعاد نفع، بس لسه ما قلتش إنكم بتقعدوا مع بعض."
             }
           ]
         }
@@ -271,6 +291,38 @@
       ]
     },
     {
+      "sceneId": "s4c",
+      "stage": 5,
+      "background": "home",
+      "alt": "هانا بتبص للساعة على الحيطة وعمر بيشرب شاي",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "قلت الميعاد، فعرفت إمتى — بس لسه ما عرفتش مين هيقعد على السفرة.",
+          "seconds": 4
+        },
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "My family has dinner together.",
+          "ar": "عيلتي بتتعشى مع بعض.",
+          "mood": "smile",
+          "gesture": "open",
+          "env": "000000479950038853487535762115799821332897386541000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "text",
+          "ar": "الميعاد بيوصف الساعة، والعادة هي اللي بتوصف البيت.",
+          "seconds": 3
+        }
+      ]
+    },
+    {
       "sceneId": "s5",
       "stage": 6,
       "background": "shop",
@@ -280,6 +332,11 @@
         "omar"
       ],
       "beats": [
+        {
+          "type": "text",
+          "ar": "وعشان العشا يبقى عشا، لازم عيش طازة الصبح — وده اللي عمر بيعمله كل يوم.",
+          "seconds": 5
+        },
         {
           "type": "line",
           "speaker": "omar",
@@ -362,6 +419,11 @@
           ],
           "evidence": "production",
           "transfer": true
+        },
+        {
+          "type": "text",
+          "ar": "وبالليل، قبل ما ينام، لسه بيدوّر على يوم ينفع للاتنين.",
+          "seconds": 4
         }
       ]
     }

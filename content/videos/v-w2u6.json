@@ -41,7 +41,7 @@
       "beats": [
         {
           "type": "text",
-          "ar": "هانا بتسأل عمر عن أسبوعه، وهو بيرد بالنفي لما الحاجة مش بتحصل.",
+          "ar": "الخميس. آخر يوم قبل العشا، والسؤال بقى: مين فاضي امتى؟",
           "seconds": 4
         },
         {
@@ -61,6 +61,11 @@
         "omar"
       ],
       "beats": [
+        {
+          "type": "text",
+          "ar": "هانا فتحت التقويم وسألت السؤال اللي كان هيحدد اليوم كله.",
+          "seconds": 4
+        },
         {
           "type": "line",
           "speaker": "hana",
@@ -159,6 +164,11 @@
             "obj.w2.g2"
           ],
           "evidence": "production"
+        },
+        {
+          "type": "text",
+          "ar": "ولأول مرة، عمر ردّ بنفسه على السؤال — الجمعة فاضية.",
+          "seconds": 3
         }
       ]
     },
@@ -184,6 +194,11 @@
           "envVoice": "m"
         },
         {
+          "type": "text",
+          "ar": "بس لسه فيه حد تاني في الحكاية: أخته بتدرس بالليل، وأخوه مش بيشرب قهوة.",
+          "seconds": 5
+        },
+        {
           "type": "branch",
           "branchId": "v-w2u6.b1",
           "kicker": "اختار",
@@ -198,6 +213,11 @@
               "label": "Do you work on Friday?",
               "goto": "s4b",
               "why": "ده سؤال تاني، مش رد على سؤاله."
+            },
+            {
+              "label": "I do not drink coffee at night.",
+              "goto": "s4c",
+              "why": "جملة صح عنك إنت، بس السؤال كان عن حد تاني."
             }
           ]
         }
@@ -260,6 +280,38 @@
       ]
     },
     {
+      "sceneId": "s4c",
+      "stage": 5,
+      "background": "home",
+      "alt": "هانا بتشاور على كوباية الشاي وعمر بيبص",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "رديت عن نفسك، والسؤال كان عن حد تاني — نفس الجملة، فاعل غلط.",
+          "seconds": 4
+        },
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "He does not drink coffee.",
+          "ar": "هو مش بيشرب قهوة.",
+          "mood": "think",
+          "gesture": "point",
+          "env": "0000004844415974310134430125520143210000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "text",
+          "ar": "الأفعال في السؤال والجواب لازم يكونوا عن نفس الشخص.",
+          "seconds": 3
+        }
+      ]
+    },
+    {
       "sceneId": "s5",
       "stage": 6,
       "background": "home",
@@ -269,6 +321,11 @@
         "omar"
       ],
       "beats": [
+        {
+          "type": "text",
+          "ar": "وبعد ما اتأكدوا، بقت الخطة واضحة: عشا الجمعة، والعيلة كلها معزومة.",
+          "seconds": 4
+        },
         {
           "type": "line",
           "speaker": "hana",
@@ -353,6 +410,11 @@
           ],
           "evidence": "production",
           "transfer": true
+        },
+        {
+          "type": "text",
+          "ar": "وآخر سؤال قبل ما يقفلوا: Does he drink coffee? — والجواب بقى على طرف لسانه.",
+          "seconds": 5
         }
       ]
     }
