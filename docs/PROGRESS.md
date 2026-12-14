@@ -6,6 +6,60 @@ runs.
 
 ---
 
+## Story continuity, third branches and checkpoint cleanup, weeks 1-6 — A1/A2 content agent, 14 Dec 2026
+
+### Done, and tested where it runs
+
+Pushed directly to `main`, one commit per week: `57e1afc` (w1), `1ac4d7d` (w2), `ce359e0` (w3),
+`967670e` (w4), `21d854c` (w5), `5468e49` (w6), `b036515` (checkpoint cleanup). All 42 lessons of
+weeks 1-6 are mine; nothing outside `content/videos/v-w1u*.json` … `v-w6u*.json` was touched — no
+audio index, no clip, no `content/videos/index.json`, no `sw.js`, no player, no stage, no shared
+style.
+
+- **One thread per week, felt rather than announced.** Each day's opening narration points back at
+  the day before and day 7 lands the week:
+  - w1 «أسبوع عمر الأول»: he walks in late on Sunday and ends the week with a friend, a family he
+    can count, and «I am happy today» in the rain.
+  - w2 «أسبوع العشا المشترك»: a dinner invitation the whole week cannot schedule; Friday it happens,
+    Saturday morning they are still talking about it.
+  - w3 «أسبوع الحي»: from asking a stranger for the pharmacy to answering a lost neighbour himself.
+  - w4 «أسبوع فرح دبي»: buying, the train, the wedding, the day at the sea, and the telling of it.
+  - w5 «أسبوع المرض والنظام»: sick on Sunday, treated twice, eating changed, and by Friday he is the
+    one giving the advice.
+  - w6 «أسبوع القرار»: a job offer, the exam week, and the decision he writes down on Saturday.
+- **A third branch option in every one of the 42 lessons**, each with its own consequence scene
+  (`s2c`/`s4c`, 9 scenes per lesson). Options are positions, not padding: «Hello. Is this the English
+  class?» (right question, wrong moment), «Who is the fifth person?» (the specific question that
+  unlocks a count), «Is there a discount?» (120 minus ten percent is still more than the 100 in his
+  pocket), «Can I have some water, please?» (solves the moment without saying what is wrong).
+- **74 checkpoint items rebuilt** so a lesson no longer answers itself. Production items now ask for
+  a sentence the learner has to build (different subject or time from the line just heard); tap items
+  ask which sentence fits the situation instead of predicting the exact line that follows.
+- **Tested, not assumed:** `node tools/check-videos.mjs` exits 0 for the whole repo. The real player
+  was driven in headless Chrome at 390x844 for weeks 1-6: the branch card renders three options with
+  no overflow, picking the third lands on its own consequence scene with the other two skipped, a
+  rebuilt tap item accepts its new key, and a rebuilt typed item accepts «Welcome home» and prints
+  «صح: Welcome home.». Lessons are 12.4-17.0 KB against the 24 KB budget, spoken 10-25 s against
+  `estimatedSeconds`.
+
+### Not done, or limited
+
+- **No new audio was generated.** Every spoken line I added resolves to a shipped clip in both
+  voices, so no clip and no audio-index entry was created; the story is carried by those lines plus
+  the Arabic narration. The third option's label is display text, like the two existing labels in
+  every lesson (the repo already lists two label strings with no clip of their own). A label is never
+  spoken by the player, so nothing falls back to the device voice.
+- **Two «taught twice in one lesson» warnings remain in the repo, both outside this agent's files:**
+  `v-w1u4` (left deliberately alone, it is the speaking pilot's base) and `v-w11u1` (B1/B2 content).
+  Every other lesson in weeks 1-12 is clean of that warning.
+- The `content/videos/index.json` version stamps and the service-worker precache are rebuilt by
+  `tools/make-envelopes.mjs`, which the integrating agent owns. Until that runs, the six weeks serve
+  under the previous stamp.
+- `estimatedSeconds` was not raised for the extra narration; the lessons run longer than the number
+  in the list (spoken length is still well under it).
+
+---
+
 ## Story continuity and third branches, weeks 7-12 — B1/B2 content agent, landed 14 Dec 2026
 
 ### Done, and in the repo
