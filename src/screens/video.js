@@ -468,7 +468,12 @@ function build(host, ctx, lesson, videoId) {
       if (locked) return;
       attempts += 1;
       const answers = [].concat(cp.correctAnswers || [], cp.acceptedVariants || []);
-      const result = classify(value, answers, cp.errorCategories || []);
+      /* A tapped option is compared as a label. classify() normalises to latin letters, which is
+         right for typed English and wrong for an Arabic option, so it is never used for options. */
+      const isOption = Array.isArray(cp.options) && cp.options.length > 0;
+      const result = isOption
+        ? { ok: String(value).trim() === String((cp.correctAnswers || [])[0] || '').trim(), category: 'meaning' }
+        : classify(value, answers, cp.errorCategories || []);
       clear(feedback);
       if (result.ok) {
         locked = true;
