@@ -322,30 +322,30 @@
         {
           "type": "checkpoint",
           "checkpointId": "v-w7u5.c3",
-          "kicker": "دورك",
-          "prompt": "اكتب قرارك: «لازم أختار: الفلوس ولا الاجتماع».",
+          "kicker": "موقف تاني",
+          "prompt": "زميل عمر عنده عرضين شغل: واحد قريب بمرتب أقل، وواحد بعيد بمرتب أعلى. اكتب قراره.",
           "correctAnswers": [
-            "I have to choose: the money or the meeting"
+            "He has to choose between the salary and the time"
           ],
           "acceptedVariants": [
-            "i have to choose: the money or the meeting",
-            "I have to choose between the money and the meeting",
-            "I have to choose the money or the meeting"
+            "he has to choose between the salary and the time",
+            "He has to choose: the salary or the time",
+            "He has to choose between the money and the time"
           ],
           "hints": [
-            "have to + choose، وبعدها الخيارين."
+            "has to + choose، وبعدها between + الخيارين."
           ],
           "errorCategories": [
             "verb-form",
             "meaning"
           ],
           "feedback": {
-            "correct": "صح: I have to choose: the money or the meeting. — have to choose = لازم تختار.",
+            "correct": "صح: He has to choose between the salary and the time. — لازم يختار بين الاتنين.",
             "wrongCategory": {
-              "verb-form": "بعد have to المصدر: choose.",
-              "meaning": "الجملة لازم تسمّي الخيارين."
+              "verb-form": "مع he بنقول has to، وبعدها المصدر: choose.",
+              "meaning": "القرار لازم يسمّي الخيارين."
             },
-            "rule": "have to choose = لازم تختار."
+            "rule": "has to choose between A and B."
           },
           "masteryTargets": [
             "obj.w7.g1"

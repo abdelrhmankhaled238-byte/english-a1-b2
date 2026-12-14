@@ -322,30 +322,30 @@
         {
           "type": "checkpoint",
           "checkpointId": "v-w7u6.c3",
-          "kicker": "دورك",
-          "prompt": "اكتب قرارك: «مش هاجي إلا لو التكييف اتصلح» (unless).",
+          "kicker": "موقف تاني",
+          "prompt": "أخت هانا عندها امتحان وابنها عيان، والجيران جايين يزوروها. اكتب قرارها.",
           "correctAnswers": [
-            "I won't come unless the air conditioner is fixed"
+            "She has to stay at home until her son feels better"
           ],
           "acceptedVariants": [
-            "i won't come unless the air conditioner is fixed",
-            "I will not come unless the air conditioner is fixed",
-            "I won't come unless it is fixed"
+            "she has to stay at home until her son feels better",
+            "She has to stay home until her son feels better",
+            "She has to stay at home until he feels better"
           ],
           "hints": [
-            "unless + مضارع، من غير will."
+            "has to + المصدر، وuntil + مضارع."
           ],
           "errorCategories": [
             "verb-form",
             "meaning"
           ],
           "feedback": {
-            "correct": "صح: I won't come unless the air conditioner is fixed. — unless + مضارع = إلا لو.",
+            "correct": "صح: She has to stay at home until her son feels better. — has to + مصدر، وuntil + مضارع.",
             "wrongCategory": {
-              "verb-form": "بعد unless مضارع: is fixed.",
-              "meaning": "unless بتحط الشرط اللي لازم يحصل."
+              "verb-form": "until + مضارع: he feels، مش will feel.",
+              "meaning": "القرار بيراعي اللي في البيت."
             },
-            "rule": "unless + مضارع = إلا لو."
+            "rule": "until + مضارع = لحد ما."
           },
           "masteryTargets": [
             "obj.w7.g2"

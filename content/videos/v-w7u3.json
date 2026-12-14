@@ -334,30 +334,30 @@
         {
           "type": "checkpoint",
           "checkpointId": "v-w7u3.c3",
-          "kicker": "دورك",
-          "prompt": "اكتب قرارك: «لازم نقوله قبل الاجتماع» (have to).",
+          "kicker": "موقف تاني",
+          "prompt": "صاحبة منى في قسم تاني هتبعت عرض سعر فيه رقم قديم. قول لها تعمل إيه.",
           "correctAnswers": [
-            "We have to tell him before the meeting"
+            "She has to check the price before she sends it"
           ],
           "acceptedVariants": [
-            "we have to tell him before the meeting",
-            "We have to tell him before the meeting.",
-            "We must tell him before the meeting"
+            "she has to check the price before she sends it",
+            "She has to check the number before she sends it",
+            "She has to check it before she sends it"
           ],
           "hints": [
-            "have to + المصدر، وbefore + الحدث."
+            "has to + المصدر، وbefore + مضارع."
           ],
           "errorCategories": [
             "verb-form",
             "meaning"
           ],
           "feedback": {
-            "correct": "صح: We have to tell him before the meeting. — have to + مصدر = لازم من ظرف.",
+            "correct": "صح: She has to check the price before she sends it. — لازم قبل الإرسال.",
             "wrongCategory": {
-              "verb-form": "بعد have to المصدر: tell.",
-              "meaning": "الظرف (الاجتماع) هو اللي فرض القرار، فـ have to أنسب."
+              "verb-form": "مع she بنقول has to، وبعد before مضارع: she sends.",
+              "meaning": "التحقق لازم يحصل قبل الإرسال."
             },
-            "rule": "have to + مصدر = لازم من ظرف."
+            "rule": "has to + مصدر، وbefore + مضارع."
           },
           "masteryTargets": [
             "obj.w7.g1"

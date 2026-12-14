@@ -334,31 +334,31 @@
         {
           "type": "checkpoint",
           "checkpointId": "v-w7u1.c3",
-          "kicker": "دورك",
-          "prompt": "اكتب قرارك في جملة واحدة بـ have to: «لازم أرد على العميل».",
+          "kicker": "موقف تاني",
+          "prompt": "أخت عمر عندها اختبار سواقة بكرة، والعربية في الورشة. اكتب اللي لازم تعمله.",
           "correctAnswers": [
-            "I have to answer the client"
+            "She has to take the bus before eight"
           ],
           "acceptedVariants": [
-            "i have to answer the client",
-            "I have to take the client's call",
-            "I have to answer the client.",
-            "I must answer the client"
+            "she has to take the bus before eight",
+            "She has to take the bus",
+            "She has to take a taxi to the test",
+            "She has to take the bus before eight."
           ],
           "hints": [
-            "have to + الفعل في المصدر."
+            "has to + الفعل في المصدر، وبعدها الوقت بـ before."
           ],
           "errorCategories": [
             "verb-form",
             "meaning"
           ],
           "feedback": {
-            "correct": "صح: I have to answer the client. — have to + مصدر = لازم من ظرف.",
+            "correct": "صح: She has to take the bus before eight. — has to + مصدر، والوقت بـ before.",
             "wrongCategory": {
-              "verb-form": "بعد have to الفعل في المصدر: answer.",
-              "meaning": "العميل ظرف برّه، فـ have to أنسب من should."
+              "verb-form": "مع she بنقول has to، وبعدها المصدر: take.",
+              "meaning": "القرار لازم يخص مواصلة الاختبار."
             },
-            "rule": "have to + مصدر = لازم من ظرف."
+            "rule": "has to + مصدر = لازم من ظرف."
           },
           "masteryTargets": [
             "obj.w7.g1"

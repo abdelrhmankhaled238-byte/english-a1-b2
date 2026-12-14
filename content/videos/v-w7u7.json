@@ -323,30 +323,30 @@
         {
           "type": "checkpoint",
           "checkpointId": "v-w7u7.c3",
-          "kicker": "دورك",
-          "prompt": "اكتب قرارك: «نبدأ دلوقتي وهو يلحق بينا».",
+          "kicker": "موقف تاني",
+          "prompt": "صاحبك مش متأكد إن صاحبه هيجي يذاكر، والامتحان قريب. انصحه بجملة واحدة فيها might.",
           "correctAnswers": [
-            "We start now, and he catches up"
+            "He might not come, so you should start"
           ],
           "acceptedVariants": [
-            "we start now, and he catches up",
-            "We start now and he catches up",
-            "We will start now and he will catch up"
+            "he might not come, so you should start",
+            "He might be late, so you should start",
+            "You should start because he might be late"
           ],
           "hints": [
-            "قرار + and + نتيجة."
+            "might + المصدر للاحتمال، وبعدها should للنصيحة."
           ],
           "errorCategories": [
             "verb-form",
             "meaning"
           ],
           "feedback": {
-            "correct": "صح: We start now, and he catches up. — قرار واضح + نتيجته.",
+            "correct": "صح: He might not come, so you should start. — احتمال، وبعده قرار.",
             "wrongCategory": {
-              "verb-form": "start في المضارع للقرار الفوري.",
-              "meaning": "القرار لازم يحمي وقت الامتحان."
+              "verb-form": "بعد might المصدر: come، مش comes.",
+              "meaning": "النصيحة مبنية على احتمال، مش على يقين."
             },
-            "rule": "قرار واضح + نتيجته."
+            "rule": "might + مصدر = يمكن، وshould + مصدر = نصيحة."
           },
           "masteryTargets": [
             "obj.w7.g1"

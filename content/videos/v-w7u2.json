@@ -334,30 +334,30 @@
         {
           "type": "checkpoint",
           "checkpointId": "v-w7u2.c3",
-          "kicker": "دورك",
-          "prompt": "اكتب الرفض مع بديل: «مش هشارك الباسورد، لكن هبعتلك الملف».",
+          "kicker": "موقف تاني",
+          "prompt": "صاحبك في شركة تانية بيقولك إنه هيدّي زميله باسورد حسابه. انصحه بجملة واحدة فيها mustn't وبديل.",
           "correctAnswers": [
-            "I won't share my password, but I will send you the file"
+            "He mustn't share his password, but he can send the file"
           ],
           "acceptedVariants": [
-            "i won't share my password, but i will send you the file",
-            "I will not share my password but I will send you the file",
-            "I won't share my password, but I can send you the file"
+            "he mustn't share his password, but he can send the file",
+            "He mustn't give his password, but he can send the file",
+            "He must not share his password but he can send the file"
           ],
           "hints": [
-            "الرفض + but + البديل."
+            "mustn't + المصدر، وبعدها but + البديل."
           ],
           "errorCategories": [
             "verb-form",
             "meaning"
           ],
           "feedback": {
-            "correct": "صح: I won't share my password, but I will send you the file. — رفض مؤدب = لا + but + بديل.",
+            "correct": "صح: He mustn't share his password, but he can send the file. — منع + بديل.",
             "wrongCategory": {
-              "verb-form": "بعد won't المصدر: share.",
-              "meaning": "الرفض من غير بديل بيوقف شغل التاني."
+              "verb-form": "بعد mustn't المصدر: share.",
+              "meaning": "من غير بديل، الشغل هيتوقف."
             },
-            "rule": "رفض مؤدب = لا + but + بديل."
+            "rule": "mustn't + مصدر = ممنوع، والبديل بيكمّل الشغل."
           },
           "masteryTargets": [
             "obj.w7.g1"

@@ -334,15 +334,15 @@
         {
           "type": "checkpoint",
           "checkpointId": "v-w7u4.c3",
-          "kicker": "دورك",
-          "prompt": "اكتب قرارك بعد الوزن: «أقترح نصلّح العربية» (suggest).",
+          "kicker": "موقف تاني",
+          "prompt": "جارك محتاج يقرر بين تصليح عربيته وشراء واحدة مستعملة. اقترح عليه بجملة واحدة.",
           "correctAnswers": [
-            "I suggest repairing the car"
+            "I suggest buying a used car"
           ],
           "acceptedVariants": [
-            "i suggest repairing the car",
-            "I suggest we repair the car",
-            "I suggest repairing the car."
+            "i suggest buying a used car",
+            "I suggest he buys a used car",
+            "I suggest buying a second-hand car"
           ],
           "hints": [
             "بعد suggest الفعل + ing."
@@ -352,10 +352,10 @@
             "word-order"
           ],
           "feedback": {
-            "correct": "صح: I suggest repairing the car. — suggest + فعل + ing.",
+            "correct": "صح: I suggest buying a used car. — suggest + ing.",
             "wrongCategory": {
-              "verb-form": "بعد suggest بنستخدم الفعل + ing: repairing، مش to repair.",
-              "word-order": "suggest + repairing + المفعول."
+              "verb-form": "بعد suggest بنستخدم الفعل + ing: buying، مش to buy.",
+              "word-order": "suggest + buying + المفعول."
             },
             "rule": "suggest + فعل + ing."
           },
