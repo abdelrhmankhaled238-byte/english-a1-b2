@@ -16,6 +16,7 @@ export const VIDEOS = [
   { id: 'v-w2u5', unitId: 'w2u5', level: 'A1', format: 'conversation', title: "الروتين اليومي: المواصلات والسؤال", seconds: 80 },
   { id: 'v-w2u6', unitId: 'w2u6', level: 'A1', format: 'conversation', title: "الروتين اليومي: السؤال والنفي", seconds: 90 },
   { id: 'v-w2u7', unitId: 'w2u7', level: 'A1', format: 'conversation', title: "مراجعة الأسبوع: يوم كامل", seconds: 90 },
+  { id: 'v-w3u1', unitId: 'w3u1', level: 'A1', format: 'conversation', title: "البيت والمدينة: تايه وعايز أسأل", seconds: 95 },
   { id: 'v-w4u1', unitId: 'w4u1', level: 'A2', format: 'conversation', title: "في المحل: السعر والمقاس", seconds: 95 },
   { id: 'v-w4u2', unitId: 'w4u2', level: 'A2', format: 'conversation', title: "في المحطة: التذكرة والميعاد", seconds: 100 },
   { id: 'v-w4u3', unitId: 'w4u3', level: 'A2', format: 'conversation', title: "في المحل: المقاس والسعر", seconds: 95 },

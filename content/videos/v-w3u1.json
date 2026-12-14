@@ -1,0 +1,377 @@
+{
+  "videoId": "v-w3u1",
+  "unitId": "w3u1",
+  "level": "A1",
+  "title": "البيت والمدينة: تايه وعايز أسأل",
+  "format": "conversation",
+  "formatLabel": "محادثة في الشارع",
+  "captions": "both",
+  "contentVersion": 1,
+  "estimatedSeconds": 95,
+  "objectives": [
+    "obj.w3.g1",
+    "obj.w3.g2",
+    "obj.w3.words1"
+  ],
+  "canDo": "تسأل عن مكان وتفهم الوصف، وتقول فيه إيه حوالين بيتك",
+  "reviewStatus": "needs-human-review",
+  "cast": [
+    {
+      "id": "hana",
+      "name": "Hana",
+      "side": "left",
+      "voice": "f"
+    },
+    {
+      "id": "omar",
+      "name": "Omar",
+      "side": "right",
+      "voice": "m"
+    }
+  ],
+  "scenes": [
+    {
+      "sceneId": "s1",
+      "stage": 1,
+      "background": "street",
+      "alt": "شارع فيه محلات وبنك وصيدلية بعيدة",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "هانا تايهة في شارع جديد وبتحتاج صيدلية، وعمر واقف جانبها.",
+          "seconds": 4
+        },
+        {
+          "type": "text",
+          "ar": "بعد الدرس ده هتسأل عن مكان: Where is the pharmacy? وهتفهم الرد: next to the market.",
+          "seconds": 5
+        }
+      ]
+    },
+    {
+      "sceneId": "s2",
+      "stage": 3,
+      "background": "street",
+      "alt": "هانا بتبص حوالينها ومحتارة",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "Can you help me, please?",
+          "ar": "ممكن تساعدني، لو سمحت؟",
+          "blind": true,
+          "mood": "think",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "0000000047998558941654104555200000000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "There is a bank next to the market.",
+          "ar": "فيه بنك جانب السوق.",
+          "mood": "smile",
+          "gesture": "point",
+          "listenGesture": "smile",
+          "env": "009997661997531147621104536448874023100",
+          "envVoice": "m"
+        }
+      ]
+    },
+    {
+      "sceneId": "s3",
+      "stage": 4,
+      "background": "street",
+      "alt": "هانا بتشاور على ناحية السوق",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "Where is the pharmacy, please?",
+          "ar": "الصيدلية فين، لو سمحت؟",
+          "mood": "think",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "000000003478887741055102999991025511145542000000000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w3u1.c1",
+          "kicker": "وقفة",
+          "prompt": "اسأل حد عن مكان الصيدلية بأدب.",
+          "correctAnswers": [
+            "Where is the pharmacy"
+          ],
+          "acceptedVariants": [
+            "where is the pharmacy",
+            "Where is the pharmacy?",
+            "Where is the pharmacy, please?"
+          ],
+          "hints": [
+            "السؤال عن المكان: Where is + المكان."
+          ],
+          "errorCategories": [
+            "question-form",
+            "word-order"
+          ],
+          "feedback": {
+            "correct": "صح: Where is the pharmacy? — سؤال عن المكان.",
+            "wrongCategory": {
+              "question-form": "السؤال بـ Where is، مش The pharmacy is…",
+              "word-order": "الترتيب: Where + is + the pharmacy."
+            },
+            "rule": "Where is + المكان؟"
+          },
+          "masteryTargets": [
+            "obj.w3.g2"
+          ],
+          "evidence": "production"
+        }
+      ]
+    },
+    {
+      "sceneId": "s4",
+      "stage": 5,
+      "background": "street",
+      "alt": "راجل واقف على الرصيف بيقرا ورقة",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "branch",
+          "branchId": "v-w3u1.b1",
+          "kicker": "اختار",
+          "prompt": "إنت تايه وعايز تعرف الصيدلية فين، وفيه راجل واقف جانبك. تبدأ بإيه؟",
+          "options": [
+            {
+              "label": "Can you help me, please?",
+              "goto": "s4a",
+              "why": "تفتح الكلام بطلب مساعدة مؤدب، وبعدها السؤال بيبقى طبيعي — وده اللي بيخلي الناس توقف وتساعد."
+            },
+            {
+              "label": "Where is the pharmacy, please?",
+              "goto": "s4b",
+              "why": "السؤال صح، بس من غير مقدمة بيبان زي أمر على حد غريب، فالرد بيبقى قصير."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "s4a",
+      "stage": 5,
+      "background": "street",
+      "alt": "الراجل بيسيب الورقة وبيتكلّم معاها",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "بدأت بطلب مساعدة: الراجل ساب الورقة ورد عليك، وبقى عندك فرصة تسأل براحتك.",
+          "seconds": 5
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "There is a bank next to the market.",
+          "ar": "فيه بنك جانب السوق.",
+          "mood": "smile",
+          "gesture": "point",
+          "listenGesture": "smile",
+          "env": "009997661997531147621104536448874023100",
+          "envVoice": "m"
+        }
+      ]
+    },
+    {
+      "sceneId": "s4b",
+      "stage": 5,
+      "background": "street",
+      "alt": "الراجل بيرد بسرعة وبيرجع لورقته",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "سألت على طول: الرد وصل، بس قصير، لأنه حس إنك مستعجل مش بتكلّمه.",
+          "seconds": 5
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "There is a bank next to the market.",
+          "ar": "فيه بنك جانب السوق.",
+          "mood": "think",
+          "gesture": "point",
+          "listenGesture": "think",
+          "env": "009997661997531147621104536448874023100",
+          "envVoice": "m"
+        }
+      ]
+    },
+    {
+      "sceneId": "s5",
+      "stage": 6,
+      "background": "home",
+      "alt": "أوضة صغيرة فيها شباك وسرير",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "My room is small but nice.",
+          "ar": "أوضتي صغيرة بس حلوة.",
+          "mood": "smile",
+          "gesture": "open",
+          "listenGesture": "smile",
+          "env": "0159976569774453111689999510049413598752100000",
+          "envVoice": "m"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w3u1.c2",
+          "kicker": "وقفة",
+          "prompt": "قول إن أوضتك صغيرة بس حلوة.",
+          "correctAnswers": [
+            "My room is small but nice"
+          ],
+          "acceptedVariants": [
+            "my room is small but nice",
+            "My room is small but nice.",
+            "My room is small and nice"
+          ],
+          "hints": [
+            "but = بس، وبتربط الصفتين."
+          ],
+          "errorCategories": [
+            "connector",
+            "word-order"
+          ],
+          "feedback": {
+            "correct": "صح: My room is small but nice.",
+            "wrongCategory": {
+              "connector": "but للتناقض: صغيرة بس حلوة.",
+              "word-order": "الترتيب: My room + is + small + but + nice."
+            },
+            "rule": "الصفة + but + الصفة التانية."
+          },
+          "masteryTargets": [
+            "obj.w3.words1"
+          ],
+          "evidence": "production"
+        }
+      ]
+    },
+    {
+      "sceneId": "s6",
+      "stage": 7,
+      "background": "home",
+      "alt": "طربيزة عليها مفاتيح وباب مقفول",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "The keys are on the table.",
+          "ar": "المفاتيح على الطربيزة.",
+          "mood": "think",
+          "gesture": "point",
+          "listenGesture": "think",
+          "env": "0000000055960169931987667631167626642100000",
+          "envVoice": "f"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w3u1.c3",
+          "kicker": "توقّع",
+          "prompt": "إيه الجملة اللي بتقول فيه إيه جانب السوق؟",
+          "options": [
+            "There is a bank next to the market.",
+            "The keys are on the table.",
+            "My room is small but nice."
+          ],
+          "correctAnswers": [
+            "There is a bank next to the market."
+          ],
+          "hints": [
+            "دور على there is."
+          ],
+          "errorCategories": [
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: There is a bank next to the market. — فيه بنك جانب السوق.",
+            "wrongCategory": {
+              "meaning": "التانيتين عن حاجات في البيت، مش عن الشارع."
+            },
+            "rule": "There is + حاجة + next to + المكان."
+          },
+          "masteryTargets": [
+            "obj.w3.g1"
+          ],
+          "evidence": "recognition"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w3u1.c4",
+          "kicker": "موقف جديد",
+          "prompt": "واحد سألك: Can you help me? وإنت عايز تقول إن فيه بنك جانب السوق. قولها.",
+          "correctAnswers": [
+            "There is a bank next to the market"
+          ],
+          "acceptedVariants": [
+            "there is a bank next to the market",
+            "There is a bank next to the market.",
+            "There's a bank next to the market"
+          ],
+          "hints": [
+            "نفس جملة الوصف، بس إنت اللي بتساعد دلوقتي."
+          ],
+          "errorCategories": [
+            "word-order",
+            "preposition"
+          ],
+          "feedback": {
+            "correct": "صح: There is a bank next to the market. — نفس المهارة في موقف جديد.",
+            "wrongCategory": {
+              "word-order": "الترتيب: There is + a bank + next to + the market.",
+              "preposition": "next to = جانب، مش next in."
+            },
+            "rule": "There is + a + المكان + next to + المكان."
+          },
+          "masteryTargets": [
+            "obj.w3.g1"
+          ],
+          "evidence": "production",
+          "transfer": true
+        }
+      ]
+    }
+  ]
+}
