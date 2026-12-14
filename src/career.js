@@ -148,7 +148,7 @@ export function scoreExam(exam, answers) {
     { id: 'length', ar: 'الطول والوقت', score: Math.round((inRange / (blocks.length || 1)) * 100) },
     { id: 'range', ar: 'التراكيب', score: Math.min(100, Math.round((past ? 40 : 0) + (present ? 30 : 0) + Math.min(30, linkers * 6))) },
     { id: 'accuracy', ar: 'الدقة', score: accurate && capitalised ? (long > 1 ? 70 : 100) : (long > 1 ? 40 : 70) },
-    { id: 'questions', ar: 'الأسئلة اللي انت سألتها', score: /\?/.test(String((answers && answers.b6) || '')) ? 100 : 0 }
+    { id: 'questions', ar: 'الأسئلة اللي انت سألتها', score: /\?/.test(Object.values(answers || {}).join(' ')) ? 100 : 0 }
   ];
   const pct = Math.round(dims.reduce((s, d) => s + d.score, 0) / dims.length);
   return { pct, dims, blocks };

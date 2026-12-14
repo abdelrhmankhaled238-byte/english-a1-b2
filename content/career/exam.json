@@ -503,23 +503,23 @@
       "ar": "تيكت: طلبي موصلش، كان المفروض يوصل الاتنين."
      },
      "ask": "رد كامل: اعتراف، اللي لقته، فعل، وإقفال بوقت.",
-     "minWords": 25,
+     "minWords": 15,
      "maxWords": 70,
      "checks": [
       {
        "id": "ack",
        "ar": "اعتراف أو شكر",
-       "re": "\\b(thank you|thanks|i am sorry|i understand)\\b"
+       "re": "\\b(thank you|thanks|i am sorry|we are sorry|i understand|sorry)\\b"
       },
       {
        "id": "do",
        "ar": "فعل واضح",
-       "re": "\\b(i have|i refunded|i matched|i sent|i applied|i will)\\b"
+       "re": "\\b(i have|i can|i will|i checked|i sent|i refunded|i matched|i applied|i held|i confirmed|i opened|i escalated|i am refunding)\\b"
       },
       {
        "id": "close",
        "ar": "إقفال بوقت",
-       "re": "\\b(working days|by |tomorrow|today|you will see)\\b"
+       "re": "\\b(working days|by (six|five|tomorrow|today|monday|tuesday|wednesday|thursday|friday)|\\d+ (working )?days?|tomorrow|you will see|before (six|five))\\b"
       }
      ],
      "model": "Thank you for telling us. I checked the order and it is with the courier today. It will arrive tomorrow before six. I have sent you the tracking reference."
@@ -532,23 +532,23 @@
       "ar": "تيكت: عايز استرداد، اشتريت من 5 شهور."
      },
      "ask": "حد واضح، سبب، وبديل، ومن غير صيغة رسمية جافة.",
-     "minWords": 25,
+     "minWords": 15,
      "maxWords": 80,
      "checks": [
       {
        "id": "why",
        "ar": "شرح للسبب",
-       "re": "\\b(because|due to|system error|policy|the reason)\\b"
+       "re": "\\b(because|due to|system error|policy|the reason|the window|so i cannot|so i can not|that is after)\\b"
       },
       {
        "id": "do",
        "ar": "فعل واضح",
-       "re": "\\b(i have|i refunded|i matched|i sent|i applied|i will)\\b"
+       "re": "\\b(i have|i can|i will|i checked|i sent|i refunded|i matched|i applied|i held|i confirmed|i opened|i escalated|i am refunding)\\b"
       },
       {
        "id": "alt",
        "ar": "بديل",
-       "re": "\\b(i can|what i can do|instead|credit note|repair)\\b"
+       "re": "\\b(i can|instead|credit note|repair|hold it)\\b"
       }
      ],
      "model": "The refund window is thirty days, so I cannot refund this order now. I can repair it under warranty at no cost, or give you a credit note. Which is better for you?"
@@ -561,23 +561,23 @@
       "ar": "تيكت: تالت مرة أكتب. محدش بيرد."
      },
      "ask": "اعتراف بالغضب، فعل، وإقفال بوقت.",
-     "minWords": 25,
+     "minWords": 15,
      "maxWords": 70,
      "checks": [
       {
        "id": "ack",
        "ar": "اعتراف أو شكر",
-       "re": "\\b(thank you|thanks|i am sorry|i understand)\\b"
+       "re": "\\b(thank you|thanks|i am sorry|we are sorry|i understand|sorry)\\b"
       },
       {
        "id": "do",
        "ar": "فعل واضح",
-       "re": "\\b(i have|i refunded|i matched|i sent|i applied|i will)\\b"
+       "re": "\\b(i have|i can|i will|i checked|i sent|i refunded|i matched|i applied|i held|i confirmed|i opened|i escalated|i am refunding)\\b"
       },
       {
        "id": "close",
        "ar": "إقفال بوقت",
-       "re": "\\b(working days|by |tomorrow|today|you will see)\\b"
+       "re": "\\b(working days|by (six|five|tomorrow|today|monday|tuesday|wednesday|thursday|friday)|\\d+ (working )?days?|tomorrow|you will see|before (six|five))\\b"
       }
      ],
      "model": "I can see this is your third message, and I am sorry nobody answered. I have opened a priority case and I will reply today before six with an answer."
@@ -590,7 +590,7 @@
       "ar": "مقال: الاسترداد بيتم في تلات أيام عمل بعد الموافقة، والموافقة بتاخد يوم."
      },
      "ask": "جاوب: العميل هتشوف فلوسه إمتى في أحسن حالة؟ استخدم كلمات المقال.",
-     "minWords": 20,
+     "minWords": 15,
      "maxWords": 60,
      "checks": [
       {
@@ -601,7 +601,7 @@
       {
        "id": "close",
        "ar": "إقفال بوقت",
-       "re": "\\b(working days|by |tomorrow|today|you will see)\\b"
+       "re": "\\b(working days|by (six|five|tomorrow|today|monday|tuesday|wednesday|thursday|friday)|\\d+ (working )?days?|tomorrow|you will see|before (six|five))\\b"
       }
      ],
      "model": "In the best case the approval takes one day, and the refund then takes three working days. So the customer sees the money in about four working days."
@@ -663,23 +663,23 @@
       "ar": "تيكت: طلبي فين؟ كان المفروض يوصل امبارح."
      },
      "ask": "رد كامل بأربع حركات، تحت 80 كلمة.",
-     "minWords": 25,
+     "minWords": 15,
      "maxWords": 80,
      "checks": [
       {
        "id": "ack",
        "ar": "اعتراف أو شكر",
-       "re": "\\b(thank you|thanks|i am sorry|i understand)\\b"
+       "re": "\\b(thank you|thanks|i am sorry|we are sorry|i understand|sorry)\\b"
       },
       {
        "id": "do",
        "ar": "فعل واضح",
-       "re": "\\b(i have|i refunded|i matched|i sent|i applied|i will)\\b"
+       "re": "\\b(i have|i can|i will|i checked|i sent|i refunded|i matched|i applied|i held|i confirmed|i opened|i escalated|i am refunding)\\b"
       },
       {
        "id": "close",
        "ar": "إقفال بوقت",
-       "re": "\\b(working days|by |tomorrow|today|you will see)\\b"
+       "re": "\\b(working days|by (six|five|tomorrow|today|monday|tuesday|wednesday|thursday|friday)|\\d+ (working )?days?|tomorrow|you will see|before (six|five))\\b"
       }
      ],
      "model": "Thank you for asking. I checked the order and it is out for delivery today. You will have it before six, and I have sent the tracking reference."
@@ -692,18 +692,18 @@
       "ar": "تيكت: اتخصمت مرتين لنفس الطلب."
      },
      "ask": "رد كامل بأربع حركات، تحت 80 كلمة.",
-     "minWords": 25,
+     "minWords": 15,
      "maxWords": 80,
      "checks": [
       {
        "id": "why",
        "ar": "شرح للسبب",
-       "re": "\\b(because|due to|system error|policy|the reason)\\b"
+       "re": "\\b(because|due to|system error|policy|the reason|the window|so i cannot|so i can not|that is after)\\b"
       },
       {
        "id": "do",
        "ar": "فعل واضح",
-       "re": "\\b(i have|i refunded|i matched|i sent|i applied|i will)\\b"
+       "re": "\\b(i have|i can|i will|i checked|i sent|i refunded|i matched|i applied|i held|i confirmed|i opened|i escalated|i am refunding)\\b"
       },
       {
        "id": "ref",
@@ -721,18 +721,18 @@
       "ar": "تيكت: عايز استرداد بعد 5 شهور."
      },
      "ask": "رد كامل بأربع حركات، تحت 80 كلمة.",
-     "minWords": 25,
+     "minWords": 15,
      "maxWords": 80,
      "checks": [
       {
        "id": "why",
        "ar": "شرح للسبب",
-       "re": "\\b(because|due to|system error|policy|the reason)\\b"
+       "re": "\\b(because|due to|system error|policy|the reason|the window|so i cannot|so i can not|that is after)\\b"
       },
       {
        "id": "alt",
        "ar": "بديل",
-       "re": "\\b(i can|instead|credit note|repair)\\b"
+       "re": "\\b(i can|instead|credit note|repair|hold it)\\b"
       }
      ],
      "model": "The refund window is thirty days, so I cannot refund this order now. I can repair it under warranty, or offer a credit note for the same amount. Which works better for you?"
@@ -745,18 +745,18 @@
       "ar": "تيكت: استرداد لو سمحت، الطلب المعتاد."
      },
      "ask": "رد كامل بأربع حركات، تحت 80 كلمة.",
-     "minWords": 25,
+     "minWords": 15,
      "maxWords": 80,
      "checks": [
       {
        "id": "ask",
        "ar": "طلب محدد",
-       "re": "\\b(which order|is it|can you send|order number)\\b"
+       "re": "\\b(which order|which one|is it|can you send|order number|one number)\\b"
       },
       {
        "id": "do",
        "ar": "فعل واضح",
-       "re": "\\b(i have|i refunded|i matched|i sent|i applied|i will)\\b"
+       "re": "\\b(i have|i can|i will|i checked|i sent|i refunded|i matched|i applied|i held|i confirmed|i opened|i escalated|i am refunding)\\b"
       }
      ],
      "model": "I can start the refund today. There are two recent orders on the account, 402 and 719. Which one is it? One number is enough and I will confirm here."
@@ -769,23 +769,23 @@
       "ar": "تيكت: ده مش مقبول، هألغي كل حاجة."
      },
      "ask": "رد كامل بأربع حركات، تحت 80 كلمة.",
-     "minWords": 25,
+     "minWords": 15,
      "maxWords": 80,
      "checks": [
       {
        "id": "ack",
        "ar": "اعتراف أو شكر",
-       "re": "\\b(thank you|thanks|i am sorry|i understand)\\b"
+       "re": "\\b(thank you|thanks|i am sorry|we are sorry|i understand|sorry)\\b"
       },
       {
        "id": "keep",
        "ar": "محاولة إبقاء العميل",
-       "re": "\\b(i can|we can|hold|pause|before you)\\b"
+       "re": "\\b(i can|we can|hold|pause|before you|check the account)\\b"
       },
       {
        "id": "close",
        "ar": "إقفال بوقت",
-       "re": "\\b(working days|by |tomorrow|today|you will see)\\b"
+       "re": "\\b(working days|by (six|five|tomorrow|today|monday|tuesday|wednesday|thursday|friday)|\\d+ (working )?days?|tomorrow|you will see|before (six|five))\\b"
       }
      ],
      "model": "I understand, and I am sorry. Before you cancel, can I check the account and hold the next order? I will come back to you today before five with an answer."
@@ -798,18 +798,18 @@
       "ar": "تيكت: تقييم عام، نجمتين، تسليم متأخر."
      },
      "ask": "رد كامل بأربع حركات، تحت 80 كلمة.",
-     "minWords": 25,
+     "minWords": 15,
      "maxWords": 80,
      "checks": [
       {
        "id": "ack",
        "ar": "اعتراف أو شكر",
-       "re": "\\b(thank you|thanks|i am sorry|i understand)\\b"
+       "re": "\\b(thank you|thanks|i am sorry|we are sorry|i understand|sorry)\\b"
       },
       {
        "id": "private",
        "ar": "تحويل للخاص",
-       "re": "\\b(privately|message us|contact us)\\b"
+       "re": "\\b(privately|message us|contact us|direct message)\\b"
       }
      ],
      "model": "Thank you for telling us, and we are sorry about the delivery. Please message us privately with your order number so we can put it right today."
