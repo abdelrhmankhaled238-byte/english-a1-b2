@@ -1,0 +1,375 @@
+{
+  "videoId": "v-w1u3",
+  "unitId": "w1u3",
+  "level": "A1",
+  "title": "ناس وأرقام: كام واحد؟",
+  "format": "conversation",
+  "formatLabel": "محادثة في البيت",
+  "captions": "both",
+  "contentVersion": 1,
+  "estimatedSeconds": 95,
+  "objectives": [
+    "obj.a1.howmany",
+    "obj.a1.plural2",
+    "obj.a1.people"
+  ],
+  "canDo": "تسأل عن العدد وتقول عندك كام، وتفرّق بين المفرد والجمع في الكلام عن الناس",
+  "reviewStatus": "needs-human-review",
+  "cast": [
+    {
+      "id": "hana",
+      "name": "Hana",
+      "side": "left",
+      "voice": "f"
+    },
+    {
+      "id": "omar",
+      "name": "Omar",
+      "side": "right",
+      "voice": "m"
+    }
+  ],
+  "scenes": [
+    {
+      "sceneId": "s1",
+      "stage": 1,
+      "background": "home",
+      "alt": "طربيزة عليها صور عيلة وكتب",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "هانا بتسأل عمر عن عيلته، وعمر بيعدّ بنفسه.",
+          "seconds": 4
+        },
+        {
+          "type": "text",
+          "ar": "بعد الدرس ده هتسأل: How many…? وهتجيب: I have two sisters.",
+          "seconds": 5
+        }
+      ]
+    },
+    {
+      "sceneId": "s2",
+      "stage": 3,
+      "background": "home",
+      "alt": "هانا بتبص لعمر وهو بيعدّ على صوابعه",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "How many people are in your family?",
+          "ar": "عيلتك كام واحد؟",
+          "blind": true,
+          "mood": "think",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "000000278656895047503768876766402878799544310000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "There are four people in my family.",
+          "ar": "عيلتي أربع أفراد.",
+          "mood": "smile",
+          "gesture": "point",
+          "listenGesture": "smile",
+          "env": "6998310479613651245544466410453222221",
+          "envVoice": "m"
+        }
+      ]
+    },
+    {
+      "sceneId": "s3",
+      "stage": 4,
+      "background": "home",
+      "alt": "صورتين لبنات على الحيطة",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "I have two sisters.",
+          "ar": "عندي أختين.",
+          "mood": "happy",
+          "gesture": "point",
+          "listenGesture": "smile",
+          "env": "00000059983498310169700584001544310000000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w1u3.c1",
+          "kicker": "وقفة",
+          "prompt": "قول إن عندك أختين.",
+          "correctAnswers": [
+            "I have two sisters"
+          ],
+          "acceptedVariants": [
+            "i have two sisters",
+            "I have two sisters.",
+            "I have 2 sisters"
+          ],
+          "hints": [
+            "أكتر من واحد = جمع: sisters فيها s."
+          ],
+          "errorCategories": [
+            "plural"
+          ],
+          "feedback": {
+            "correct": "صح: I have two sisters. — الجمع بياخد s.",
+            "wrongCategory": {
+              "plural": "مع العدد أكتر من واحد بنجمع: two sisters."
+            },
+            "rule": "العدد + الاسم بالجمع."
+          },
+          "masteryTargets": [
+            "obj.a1.plural2"
+          ],
+          "evidence": "production"
+        }
+      ]
+    },
+    {
+      "sceneId": "s4",
+      "stage": 5,
+      "background": "home",
+      "alt": "عمر بيعدّ على صوابعه",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "We are five people.",
+          "ar": "إحنا خمس أفراد.",
+          "mood": "smile",
+          "gesture": "open",
+          "listenGesture": "smile",
+          "env": "7879983004999720046711431",
+          "envVoice": "m"
+        },
+        {
+          "type": "branch",
+          "branchId": "v-w1u3.b1",
+          "kicker": "اختار",
+          "prompt": "عايز تسأل صاحبك عن عدد إخواته. تقول إيه؟",
+          "options": [
+            {
+              "label": "How many brothers do you have?",
+              "goto": "s4a",
+              "why": "السؤال عن العدد بيبدأ بـ How many + الجمع."
+            },
+            {
+              "label": "I have two sisters.",
+              "goto": "s4b",
+              "why": "دي إجابة عن نفسك، مش سؤال لصاحبك."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "s4a",
+      "stage": 5,
+      "background": "home",
+      "alt": "هانا بترد على السؤال",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "رد مناسب: How many + الجمع + do you have؟",
+          "seconds": 3
+        },
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "How many brothers do you have?",
+          "ar": "عندك كام أخ؟",
+          "mood": "think",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "000000279997764137961765101445434455421000000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s4b",
+      "stage": 5,
+      "background": "home",
+      "alt": "هانا بتبصله ومش فاهمة",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "الرد مش سؤال: هي مستنية تسألها، وإنت ردّيت عن نفسك.",
+          "seconds": 4
+        },
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "How many brothers do you have?",
+          "ar": "عندك كام أخ؟",
+          "mood": "think",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "000000279997764137961765101445434455421000000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s5",
+      "stage": 6,
+      "background": "home",
+      "alt": "صورة عيلة كبيرة على الحيطة",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "My family has six people.",
+          "ar": "عيلتي ست أفراد.",
+          "mood": "smile",
+          "gesture": "point",
+          "listenGesture": "smile",
+          "env": "49862189885444436410001930100354103321",
+          "envVoice": "m"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w1u3.c2",
+          "kicker": "وقفة",
+          "prompt": "قول إن عيلتك ست أفراد.",
+          "correctAnswers": [
+            "My family has six people"
+          ],
+          "acceptedVariants": [
+            "my family has six people",
+            "My family has six people.",
+            "My family has 6 people"
+          ],
+          "hints": [
+            "family مفرد فبتاخد has، و people جمع."
+          ],
+          "errorCategories": [
+            "agreement",
+            "plural"
+          ],
+          "feedback": {
+            "correct": "صح: My family has six people. — has مع family.",
+            "wrongCategory": {
+              "agreement": "family مفرد: has مش have.",
+              "plural": "people جمع في حد ذاته، مش peoples."
+            },
+            "rule": "family + has، و people للجمع."
+          },
+          "masteryTargets": [
+            "obj.a1.people"
+          ],
+          "evidence": "production"
+        }
+      ]
+    },
+    {
+      "sceneId": "s6",
+      "stage": 7,
+      "background": "home",
+      "alt": "كتب مترتبة على الرف",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w1u3.c3",
+          "kicker": "توقّع",
+          "prompt": "إيه الجملة اللي بتسأل عن عدد؟",
+          "options": [
+            "How many brothers do you have?",
+            "I have two sisters.",
+            "There are four people in my family."
+          ],
+          "correctAnswers": [
+            "How many brothers do you have?"
+          ],
+          "hints": [
+            "دور على How many."
+          ],
+          "errorCategories": [
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: How many brothers do you have? — دي السؤال.",
+            "wrongCategory": {
+              "meaning": "التانيتين بيجاوبوا بعدد، مش بيسألوا."
+            },
+            "rule": "How many + جمع = سؤال عن العدد."
+          },
+          "masteryTargets": [
+            "obj.a1.howmany"
+          ],
+          "evidence": "recognition"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w1u3.c4",
+          "kicker": "موقف جديد",
+          "prompt": "واحد في الكورس سألك عن عيلتك. اسأله هو كمان عيلته كام واحد.",
+          "correctAnswers": [
+            "How many people are in your family"
+          ],
+          "acceptedVariants": [
+            "how many people are in your family",
+            "How many people are in your family?",
+            "How many people in your family"
+          ],
+          "hints": [
+            "نفس السؤال، بس إنت اللي بتسأل دلوقتي."
+          ],
+          "errorCategories": [
+            "question-form",
+            "plural"
+          ],
+          "feedback": {
+            "correct": "صح: How many people are in your family? — نفس المهارة في موقف جديد.",
+            "wrongCategory": {
+              "question-form": "السؤال بيبدأ بـ How many.",
+              "plural": "people جمع، مش person."
+            },
+            "rule": "How many + people + are in your family?"
+          },
+          "masteryTargets": [
+            "obj.a1.howmany"
+          ],
+          "evidence": "production",
+          "transfer": true
+        }
+      ]
+    }
+  ]
+}
