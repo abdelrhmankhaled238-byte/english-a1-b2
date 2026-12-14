@@ -253,28 +253,25 @@
         {
           "type": "checkpoint",
           "checkpointId": "v-w3u6.c2",
-          "kicker": "وقفة",
-          "prompt": "اسأل هو بعيد قد إيه.",
+          "kicker": "موقف تاني",
+          "prompt": "اسأل هو بعيد من المدرسة قد إيه.",
           "correctAnswers": [
-            "How far is it"
+            "How far is it from the school"
           ],
           "acceptedVariants": [
-            "how far is it",
-            "How far is it?",
-            "How far is it from here"
+            "how far is it from the school",
+            "How far is it from the school?",
+            "How far is it from school"
           ],
           "hints": [
-            "السؤال عن المسافة: How far is it؟"
+            "How far + is it + from + المكان."
           ],
           "errorCategories": [
             "question-form"
           ],
           "feedback": {
-            "correct": "صح: How far is it? — سؤال عن المسافة.",
-            "wrongCategory": {
-              "question-form": "المسافة بتتسأل بـ How far، مش How long للوقت."
-            },
-            "rule": "How far = المسافة، How long = المدة."
+            "correct": "صح: How far is it from the school? — نفس السؤال بمكان تاني.",
+            "rule": "نفس السؤال بمكان تاني."
           },
           "masteryTargets": [
             "obj.w3.g2"

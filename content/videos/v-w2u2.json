@@ -262,30 +262,25 @@
         {
           "type": "checkpoint",
           "checkpointId": "v-w2u2.c2",
-          "kicker": "وقفة",
-          "prompt": "قول إن أبوك بيشرب شاي بعد الغدا.",
+          "kicker": "موقف تاني",
+          "prompt": "قول إنه بيشرب لبن الصبح.",
           "correctAnswers": [
-            "My father drinks tea after lunch"
+            "He drinks milk in the morning"
           ],
           "acceptedVariants": [
-            "my father drinks tea after lunch",
-            "My father drinks tea after lunch.",
-            "My father drinks tea after the lunch"
+            "he drinks milk in the morning",
+            "He drinks milk in the morning.",
+            "He drinks milk every morning"
           ],
           "hints": [
-            "father مفرد، فالفعل بياخد s."
+            "he + الفعل + s، والمشروب اتغير."
           ],
           "errorCategories": [
-            "agreement",
-            "article"
+            "agreement"
           ],
           "feedback": {
-            "correct": "صح: My father drinks tea after lunch.",
-            "wrongCategory": {
-              "agreement": "father مفرد: drinks مش drink.",
-              "article": "after lunch من غير the."
-            },
-            "rule": "الفاعل المفرد + الفعل + s، وafter lunch من غير the."
+            "correct": "صح: He drinks milk in the morning. — نفس الشكل بشخص ومشروب تانيين.",
+            "rule": "نفس الشكل بشخص ومشروب تانيين."
           },
           "masteryTargets": [
             "obj.w2.words2"

@@ -253,28 +253,25 @@
         {
           "type": "checkpoint",
           "checkpointId": "v-w3u4.c2",
-          "kicker": "وقفة",
-          "prompt": "قول إن الفرن قريب من المحطة.",
+          "kicker": "موقف تاني",
+          "prompt": "قول إن البنك قريب من المستشفى.",
           "correctAnswers": [
-            "The bakery is near the station"
+            "The bank is near the hospital"
           ],
           "acceptedVariants": [
-            "the bakery is near the station",
-            "The bakery is near the station.",
-            "The bakery is next to the station"
+            "the bank is near the hospital",
+            "The bank is near the hospital.",
+            "The bank is next to the hospital"
           ],
           "hints": [
-            "near = قريب من، وبعدها المكان من غير to."
+            "near من غير to، والمكان اتغير."
           ],
           "errorCategories": [
             "preposition"
           ],
           "feedback": {
-            "correct": "صح: The bakery is near the station.",
-            "wrongCategory": {
-              "preposition": "near من غير to: near the station."
-            },
-            "rule": "near + المكان."
+            "correct": "صح: The bank is near the hospital. — نفس الشكل بمكان تاني.",
+            "rule": "نفس الشكل بمكان تاني."
           },
           "masteryTargets": [
             "obj.w3.words4"

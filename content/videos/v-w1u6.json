@@ -253,30 +253,25 @@
         {
           "type": "checkpoint",
           "checkpointId": "v-w1u6.c2",
-          "kicker": "وقفة",
-          "prompt": "الكتاب عاجبك. قول إنه كتاب كويس.",
+          "kicker": "موقف تاني",
+          "prompt": "إنت بتدرس عربي كل يوم. قول كده.",
           "correctAnswers": [
-            "This is a good book"
+            "I study Arabic every day"
           ],
           "acceptedVariants": [
-            "this is a good book",
-            "This is a good book.",
-            "It is a good book"
+            "i study arabic every day",
+            "I study Arabic every day.",
+            "I study Arabic everyday"
           ],
           "hints": [
-            "الإشارة = This is، وبعدها a + الصفة + الاسم."
+            "نفس الجملة، بس المادة اتغيرت: Arabic."
           ],
           "errorCategories": [
-            "article",
             "word-order"
           ],
           "feedback": {
-            "correct": "صح: This is a good book. — إشارة + وصف + اسم.",
-            "wrongCategory": {
-              "article": "قبل الاسم المفرد بنستخدم a: a good book.",
-              "word-order": "الصفة قبل الاسم: good book، مش book good."
-            },
-            "rule": "This is + a + صفة + اسم."
+            "correct": "صح: I study Arabic every day. — نفس الشكل بمادة تانية.",
+            "rule": "نفس الشكل بمادة تانية."
           },
           "masteryTargets": [
             "obj.a1.adjective"

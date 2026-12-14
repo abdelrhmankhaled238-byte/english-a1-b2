@@ -253,30 +253,25 @@
         {
           "type": "checkpoint",
           "checkpointId": "v-w3u1.c2",
-          "kicker": "وقفة",
-          "prompt": "قول إن أوضتك صغيرة بس حلوة.",
+          "kicker": "موقف تاني",
+          "prompt": "قول إن أوضتك كبيرة بس مش نضيفة.",
           "correctAnswers": [
-            "My room is small but nice"
+            "My room is big but not clean"
           ],
           "acceptedVariants": [
-            "my room is small but nice",
-            "My room is small but nice.",
-            "My room is small and nice"
+            "my room is big but not clean",
+            "My room is big but not clean.",
+            "My room is big but dirty"
           ],
           "hints": [
-            "but = بس، وبتربط الصفتين."
+            "but + not + الصفة التانية."
           ],
           "errorCategories": [
-            "connector",
-            "word-order"
+            "connector"
           ],
           "feedback": {
-            "correct": "صح: My room is small but nice.",
-            "wrongCategory": {
-              "connector": "but للتناقض: صغيرة بس حلوة.",
-              "word-order": "الترتيب: My room + is + small + but + nice."
-            },
-            "rule": "الصفة + but + الصفة التانية."
+            "correct": "صح: My room is big but not clean. — نفس الشكل بصفة تانية.",
+            "rule": "نفس الشكل بصفة تانية."
           },
           "masteryTargets": [
             "obj.w3.words1"

@@ -252,30 +252,25 @@
         {
           "type": "checkpoint",
           "checkpointId": "v-w2u6.c2",
-          "kicker": "وقفة",
-          "prompt": "اسأل إذا كانوا ساكنين قريب من المدرسة.",
+          "kicker": "موقف تاني",
+          "prompt": "اسأل إذا كانوا بيشتغلوا يوم السبت.",
           "correctAnswers": [
-            "Do they live near the school"
+            "Do they work on Saturday"
           ],
           "acceptedVariants": [
-            "do they live near the school",
-            "Do they live near the school?",
-            "Do they live near school"
+            "do they work on saturday",
+            "Do they work on Saturday?",
+            "Do they work on saturday"
           ],
           "hints": [
-            "Do they + الفعل، و near = قريب من."
+            "Do they + الفعل من غير s، واليوم بياخد on."
           ],
           "errorCategories": [
-            "question-form",
-            "article"
+            "question-form"
           ],
           "feedback": {
-            "correct": "صح: Do they live near the school? — Do they + الفعل.",
-            "wrongCategory": {
-              "question-form": "السؤال بـ Do they، مش They live…؟",
-              "article": "near the school، والـ the موجودة."
-            },
-            "rule": "Do + الفاعل + الفعل + near + المكان؟"
+            "correct": "صح: Do they work on Saturday? — نفس السؤال بفاعل ويوم تانيين.",
+            "rule": "نفس السؤال بفاعل ويوم تانيين."
           },
           "masteryTargets": [
             "obj.w2.g2"

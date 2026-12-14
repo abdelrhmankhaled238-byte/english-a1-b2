@@ -253,30 +253,25 @@
         {
           "type": "checkpoint",
           "checkpointId": "v-w3u3.c2",
-          "kicker": "وقفة",
-          "prompt": "قول إن البنك على اليمين.",
+          "kicker": "موقف تاني",
+          "prompt": "قول إن المحل على الشمال.",
           "correctAnswers": [
-            "The bank is on the right"
+            "The shop is on the left"
           ],
           "acceptedVariants": [
-            "the bank is on the right",
-            "The bank is on the right.",
-            "The bank is on right"
+            "the shop is on the left",
+            "The shop is on the left.",
+            "The shop is on left"
           ],
           "hints": [
-            "on the right = على اليمين، والـ the موجودة."
+            "on the left، والـ the موجودة."
           ],
           "errorCategories": [
-            "preposition",
-            "article"
+            "preposition"
           ],
           "feedback": {
-            "correct": "صح: The bank is on the right.",
-            "wrongCategory": {
-              "preposition": "on the right، مش in the right.",
-              "article": "on the right، والـ the ثابتة."
-            },
-            "rule": "on the right / on the left."
+            "correct": "صح: The shop is on the left. — نفس الشكل بمكان تاني.",
+            "rule": "نفس الشكل بمكان تاني."
           },
           "masteryTargets": [
             "obj.w3.g2"

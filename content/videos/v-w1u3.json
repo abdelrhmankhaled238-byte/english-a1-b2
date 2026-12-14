@@ -262,30 +262,25 @@
         {
           "type": "checkpoint",
           "checkpointId": "v-w1u3.c2",
-          "kicker": "وقفة",
-          "prompt": "قول إن عيلتك ست أفراد.",
+          "kicker": "موقف تاني",
+          "prompt": "عندك تلات إخوات ولاد. قول كده بجملة واحدة.",
           "correctAnswers": [
-            "My family has six people"
+            "I have three brothers"
           ],
           "acceptedVariants": [
-            "my family has six people",
-            "My family has six people.",
-            "My family has 6 people"
+            "i have three brothers",
+            "I have three brothers.",
+            "I have 3 brothers"
           ],
           "hints": [
-            "family مفرد فبتاخد has، و people جمع."
+            "أكتر من واحد = جمع: brothers."
           ],
           "errorCategories": [
-            "agreement",
             "plural"
           ],
           "feedback": {
-            "correct": "صح: My family has six people. — has مع family.",
-            "wrongCategory": {
-              "agreement": "family مفرد: has مش have.",
-              "plural": "people جمع في حد ذاته، مش peoples."
-            },
-            "rule": "family + has، و people للجمع."
+            "correct": "صح: I have three brothers. — عدد جديد وجمع صح.",
+            "rule": "عدد جديد وجمع صح."
           },
           "masteryTargets": [
             "obj.a1.people"

@@ -253,30 +253,25 @@
         {
           "type": "checkpoint",
           "checkpointId": "v-w1u7.c2",
-          "kicker": "وقفة",
-          "prompt": "قول إنه تعبان أوي دلوقتي.",
+          "kicker": "موقف تاني",
+          "prompt": "إنت تعبان النهارده مش مبسوط. قول كده.",
           "correctAnswers": [
-            "He is very tired now"
+            "I am tired today"
           ],
           "acceptedVariants": [
-            "he is very tired now",
-            "He is very tired now.",
-            "He's very tired now"
+            "i am tired today",
+            "I am tired today.",
+            "I'm tired today"
           ],
           "hints": [
-            "هو = he، والفعل اللي معاه is."
+            "نفس الشكل، بس الإحساس اتغير: tired."
           ],
           "errorCategories": [
-            "be",
-            "agreement"
+            "be"
           ],
           "feedback": {
-            "correct": "صح: He is very tired now. — he معاها is.",
-            "wrongCategory": {
-              "be": "مع he بنقول is: he is tired.",
-              "agreement": "he is، مش he are."
-            },
-            "rule": "he / she / it + is + إحساس."
+            "correct": "صح: I am tired today. — نفس الشكل بإحساس تاني.",
+            "rule": "نفس الشكل بإحساس تاني."
           },
           "masteryTargets": [
             "obj.a1.feelings"

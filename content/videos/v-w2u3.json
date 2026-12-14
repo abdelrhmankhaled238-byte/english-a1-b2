@@ -250,28 +250,25 @@
         {
           "type": "checkpoint",
           "checkpointId": "v-w2u3.c2",
-          "kicker": "وقفة",
-          "prompt": "قول إن البنك بيقفل الساعة تلاتة.",
+          "kicker": "موقف تاني",
+          "prompt": "قول إنك بتشتري فاكهة من السوق.",
           "correctAnswers": [
-            "The bank closes at three"
+            "I buy fruit from the market"
           ],
           "acceptedVariants": [
-            "the bank closes at three",
-            "The bank closes at three.",
-            "The bank closes at 3"
+            "i buy fruit from the market",
+            "I buy fruit from the market.",
+            "I buy fruit from market"
           ],
           "hints": [
-            "bank مفرد، فالفعل بياخد s."
+            "نفس الجملة، بس الحاجة اتغيرت: fruit."
           ],
           "errorCategories": [
-            "agreement"
+            "preposition"
           ],
           "feedback": {
-            "correct": "صح: The bank closes at three.",
-            "wrongCategory": {
-              "agreement": "bank مفرد: closes مش close."
-            },
-            "rule": "المحل أو البنك مفرد + الفعل + s."
+            "correct": "صح: I buy fruit from the market. — نفس الشكل بحاجة تانية.",
+            "rule": "نفس الشكل بحاجة تانية."
           },
           "masteryTargets": [
             "obj.w2.g1"

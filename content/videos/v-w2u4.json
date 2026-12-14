@@ -262,30 +262,25 @@
         {
           "type": "checkpoint",
           "checkpointId": "v-w2u4.c2",
-          "kicker": "وقفة",
-          "prompt": "قول إنها بتنضّف البيت يوم السبت.",
+          "kicker": "موقف تاني",
+          "prompt": "قول إنها بتقرا كتاب كل يوم.",
           "correctAnswers": [
-            "She cleans the house on Saturday"
+            "She reads a book every day"
           ],
           "acceptedVariants": [
-            "she cleans the house on saturday",
-            "She cleans the house on Saturday.",
-            "She cleans the house every Saturday"
+            "she reads a book every day",
+            "She reads a book every day.",
+            "She reads books every day"
           ],
           "hints": [
-            "she + الفعل + s، واليوم بياخد on."
+            "she + الفعل + s، و a book مفرد."
           ],
           "errorCategories": [
-            "agreement",
-            "preposition"
+            "agreement"
           ],
           "feedback": {
-            "correct": "صح: She cleans the house on Saturday.",
-            "wrongCategory": {
-              "agreement": "she + cleans، فيها s.",
-              "preposition": "أيام الأسبوع بتاخد on: on Saturday."
-            },
-            "rule": "on + يوم الأسبوع، و he / she + الفعل + s."
+            "correct": "صح: She reads a book every day. — نفس الشكل بفاعل تاني.",
+            "rule": "نفس الشكل بفاعل تاني."
           },
           "masteryTargets": [
             "obj.w2.words4"

@@ -253,28 +253,25 @@
         {
           "type": "checkpoint",
           "checkpointId": "v-w3u2.c2",
-          "kicker": "وقفة",
-          "prompt": "قول إن تليفونك في الشنطة.",
+          "kicker": "موقف تاني",
+          "prompt": "قول إن مفاتيحك على الطربيزة.",
           "correctAnswers": [
-            "My phone is in the bag"
+            "My keys are on the table"
           ],
           "acceptedVariants": [
-            "my phone is in the bag",
-            "My phone is in the bag.",
-            "My phone is inside the bag"
+            "my keys are on the table",
+            "My keys are on the table.",
+            "My keys are on table"
           ],
           "hints": [
-            "in = جوه، و on = على."
+            "keys جمع، فبتاخد are، والسطح بياخد on."
           ],
           "errorCategories": [
-            "preposition"
+            "agreement"
           ],
           "feedback": {
-            "correct": "صح: My phone is in the bag.",
-            "wrongCategory": {
-              "preposition": "الحاجة جوه الشنطة = in the bag."
-            },
-            "rule": "in + المكان المقفول، on + السطح."
+            "correct": "صح: My keys are on the table. — نفس الشكل بحاجة ومكان تانيين.",
+            "rule": "نفس الشكل بحاجة ومكان تانيين."
           },
           "masteryTargets": [
             "obj.w3.g2"

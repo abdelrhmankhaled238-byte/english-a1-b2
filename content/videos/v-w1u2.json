@@ -265,30 +265,25 @@
         {
           "type": "checkpoint",
           "checkpointId": "v-w1u2.c2",
-          "kicker": "وقفة",
-          "prompt": "اسأل صاحبك إذا كان متجوز.",
+          "kicker": "موقف تاني",
+          "prompt": "صاحبك داخل وعايز تعرّفه على أبوك. عرّفه بجملة واحدة.",
           "correctAnswers": [
-            "Are you married"
+            "This is my father"
           ],
           "acceptedVariants": [
-            "are you married",
-            "Are you married?",
-            "Are you married"
+            "this is my father",
+            "This is my father.",
+            "This is my dad"
           ],
           "hints": [
-            "السؤال بـ Are you + الصفة."
+            "نفس التعريف، بس الشخص اتغير: father."
           ],
           "errorCategories": [
-            "be",
-            "question-form"
+            "determiner"
           ],
           "feedback": {
-            "correct": "صح: Are you married? — سؤال بـ Are you.",
-            "wrongCategory": {
-              "be": "مع you بنستخدم are مش is.",
-              "question-form": "السؤال بيبدأ بالفعل: Are you married?"
-            },
-            "rule": "Are you + الصفة؟ للسؤال عنك."
+            "correct": "صح: This is my father. — عرّفت حد جديد بنفس الشكل.",
+            "rule": "عرّفت حد جديد بنفس الشكل."
           },
           "masteryTargets": [
             "obj.a1.isare"

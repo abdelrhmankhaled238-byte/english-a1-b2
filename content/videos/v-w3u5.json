@@ -253,30 +253,25 @@
         {
           "type": "checkpoint",
           "checkpointId": "v-w3u5.c2",
-          "kicker": "وقفة",
-          "prompt": "اسأل فيه كام أوضة.",
+          "kicker": "موقف تاني",
+          "prompt": "اسأل فيه كام طابق في العمارة.",
           "correctAnswers": [
-            "How many rooms are there"
+            "How many floors are there"
           ],
           "acceptedVariants": [
-            "how many rooms are there",
-            "How many rooms are there?",
-            "How many rooms are there"
+            "how many floors are there",
+            "How many floors are there?",
+            "How many floors are there"
           ],
           "hints": [
-            "How many + جمع + are there؟"
+            "How many + جمع + are there."
           ],
           "errorCategories": [
-            "question-form",
             "plural"
           ],
           "feedback": {
-            "correct": "صح: How many rooms are there? — سؤال عن العدد.",
-            "wrongCategory": {
-              "question-form": "السؤال: How many + الاسم + are there؟",
-              "plural": "rooms جمع، مش room."
-            },
-            "rule": "How many + جمع + are there?"
+            "correct": "صح: How many floors are there? — نفس السؤال بحاجة تانية.",
+            "rule": "نفس السؤال بحاجة تانية."
           },
           "masteryTargets": [
             "obj.w3.g2"

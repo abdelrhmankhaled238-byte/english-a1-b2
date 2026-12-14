@@ -263,28 +263,25 @@
         {
           "type": "checkpoint",
           "checkpointId": "v-w2u1.c2",
-          "kicker": "وقفة",
-          "prompt": "قول إنك بتشتري عيش طازة كل صباح.",
+          "kicker": "موقف تاني",
+          "prompt": "قول إنه بيفطر في البيت.",
           "correctAnswers": [
-            "I buy fresh bread every morning"
+            "He has breakfast at home"
           ],
           "acceptedVariants": [
-            "i buy fresh bread every morning",
-            "I buy fresh bread every morning.",
-            "I buy fresh bread every day"
+            "he has breakfast at home",
+            "He has breakfast at home.",
+            "He eats breakfast at home"
           ],
           "hints": [
-            "الصفة قبل الاسم: fresh bread."
+            "he بياخد has، والمكان at home."
           ],
           "errorCategories": [
-            "word-order"
+            "agreement"
           ],
           "feedback": {
-            "correct": "صح: I buy fresh bread every morning.",
-            "wrongCategory": {
-              "word-order": "الصفة قبل الاسم: fresh bread، مش bread fresh."
-            },
-            "rule": "الصفة قبل الاسم، والفعل مع I زي ما هو."
+            "correct": "صح: He has breakfast at home. — نفس الشكل بفاعل ومكان تانيين.",
+            "rule": "نفس الشكل بفاعل ومكان تانيين."
           },
           "masteryTargets": [
             "obj.w2.words1"

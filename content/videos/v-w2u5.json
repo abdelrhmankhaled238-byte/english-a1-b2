@@ -252,30 +252,25 @@
         {
           "type": "checkpoint",
           "checkpointId": "v-w2u5.c2",
-          "kicker": "وقفة",
-          "prompt": "قول إنك بتغسل إيديك قبل الأكل.",
+          "kicker": "موقف تاني",
+          "prompt": "قول إنه بيغسل إيديه قبل الأكل.",
           "correctAnswers": [
-            "I wash my hands before eating"
+            "He washes his hands before eating"
           ],
           "acceptedVariants": [
-            "i wash my hands before eating",
-            "I wash my hands before eating.",
-            "I wash my hands before I eat"
+            "he washes his hands before eating",
+            "He washes his hands before eating.",
+            "He washes his hands before he eats"
           ],
           "hints": [
-            "before + الفعل + ing: before eating."
+            "he + washes، و his مش my."
           ],
           "errorCategories": [
-            "verb-form",
-            "word-order"
+            "agreement"
           ],
           "feedback": {
-            "correct": "صح: I wash my hands before eating.",
-            "wrongCategory": {
-              "verb-form": "بعد before بنستخدم الفعل + ing: before eating.",
-              "word-order": "الترتيب: I + wash + my hands + before eating."
-            },
-            "rule": "before + فعل + ing."
+            "correct": "صح: He washes his hands before eating. — نفس الشكل بشخص تاني.",
+            "rule": "نفس الشكل بشخص تاني."
           },
           "masteryTargets": [
             "obj.w2.words5"

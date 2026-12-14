@@ -264,30 +264,25 @@
         {
           "type": "checkpoint",
           "checkpointId": "v-w1u5.c2",
-          "kicker": "وقفة",
-          "prompt": "قول إنك بتشرب مياه كل يوم.",
+          "kicker": "موقف تاني",
+          "prompt": "إنت بتشرب قهوة الصبح مش شاي. قول كده.",
           "correctAnswers": [
-            "I drink water every day"
+            "I drink coffee in the morning"
           ],
           "acceptedVariants": [
-            "i drink water every day",
-            "I drink water every day.",
-            "I drink water everyday"
+            "i drink coffee in the morning",
+            "I drink coffee in the morning.",
+            "I drink coffee in morning"
           ],
           "hints": [
-            "every day = كل يوم، وبعد الفعل."
+            "نفس الجملة، بس المشروب اتغير: coffee."
           ],
           "errorCategories": [
-            "word-order",
-            "tense"
+            "article"
           ],
           "feedback": {
-            "correct": "صح: I drink water every day.",
-            "wrongCategory": {
-              "word-order": "الترتيب: I + drink + water + every day.",
-              "tense": "مع I الفعل بييجي بسيط: drink."
-            },
-            "rule": "الفعل البسيط + التكرار في الآخر: every day."
+            "correct": "صح: I drink coffee in the morning. — نفس الشكل بمشروب تاني.",
+            "rule": "نفس الشكل بمشروب تاني."
           },
           "masteryTargets": [
             "obj.a1.dailyverbs"
