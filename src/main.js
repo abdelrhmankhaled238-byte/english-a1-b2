@@ -250,7 +250,7 @@ boot();
    2. skipWaiting + clients.claim in the worker, with one reload when the new worker takes over;
    3. a visible «تحديث» button whenever the running build differs from the deployed sw.js, so a shell
       the automatic path cannot reach is still one tap from fixed, with no settings navigation. */
-const BUILD = '202612141354';
+const BUILD = '202612141355';
 const MIDWORK = ['#/video', '#/session', '#/unit', '#/review', '#/chant', '#/weektest'];
 
 function updateButton() {
