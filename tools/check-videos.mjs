@@ -11,7 +11,7 @@ const units = Object.fromEntries(fs.readdirSync('content/units').map(f=>[f.repla
 let fail=0;
 for(const file of fs.readdirSync('content/videos').filter(f=>f.endsWith('.json') && f !== 'index.json')){
   const v=JSON.parse(fs.readFileSync('content/videos/'+file,'utf8'));
-  const probs=[]; let lines=0, clip=0, cps=0, texts=0; const scenes=v.scenes.length;
+  const probs=[]; let lines=0, clip=0, cps=0, texts=0, spoken=0; const scenes=v.scenes.length;
   const unit=units[v.unitId];
   if(!unit) probs.push('unit not found '+v.unitId);
   else {
@@ -28,6 +28,9 @@ for(const file of fs.readdirSync('content/videos').filter(f=>f.endsWith('.json')
       const at=`${s.sceneId}.${j}`;
       if(b.type==='line'){
         lines++;
+        /* spoken length comes from the shipped envelope (40 ms per digit), never from a manifest */
+        if(typeof b.env==='string' && b.env.length) spoken += b.env.length * 0.04;
+        else probs.push(`${at}: line without an envelope`);
         const ok=F.has(fnv(norm(b.en))) && M.has(fnv(norm(b.en)));
         if(ok) clip++; else probs.push(`${at}: line has NO clip -> ${b.en}`);
         if(!b.ar) probs.push(`${at}: line without Arabic gloss`);
@@ -56,10 +59,12 @@ for(const file of fs.readdirSync('content/videos').filter(f=>f.endsWith('.json')
   const prod = all.filter(b=>b.type==='checkpoint'&&b.evidence==='production').length;
   if(rec>1) probs.push(`too many recognition checkpoints: ${rec}`);
   if(prod<1) probs.push('no production checkpoint');
+  const spokenS = Math.round(spoken*10)/10;
+  if(Number(v.estimatedSeconds) && spokenS > Number(v.estimatedSeconds)) probs.push(`spoken ${spokenS}s exceeds estimatedSeconds ${v.estimatedSeconds}`);
   const size = fs.statSync('content/videos/'+file).size;
   if(size > 24576) probs.push(`file too big: ${size} bytes`);
   [1,3,4,5,6,7].forEach(n=>{ if(!stages.has(n)) probs.push('missing stage '+n); });
-  console.log(`${v.videoId} ${v.level} scenes=${scenes} lines=${lines} clips=${clip}/${lines} text=${texts} cps=${cps} (prod ${prod}, rec ${rec}) size=${size}B est=${v.estimatedSeconds}s`);
+  console.log(`${v.videoId} ${v.level} scenes=${scenes} lines=${lines} clips=${clip}/${lines} text=${texts} cps=${cps} (prod ${prod}, rec ${rec}) size=${size}B spoken=${spokenS}s est=${v.estimatedSeconds}s`);
   if(probs.length){ fail++; probs.forEach(p=>console.log('   ! '+p)); } else console.log('   ok');
 }
 process.exit(fail?1:0);

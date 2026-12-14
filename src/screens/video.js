@@ -311,6 +311,10 @@ function build(host, ctx, lesson, videoId) {
   let arUnlocked = !(lesson.level === 'B1' || lesson.level === 'B2');
   const path = [];
   const answered = {};
+  /* Scenes that are the road not taken: a branch has one consequence per option, and only the
+     chosen one should ever play. Without this the player walked out of the chosen scene and into
+     the other consequence, so a learner who chose correctly still saw the wrong-choice scene. */
+  const skipScenes = new Set();
 
   const stage = el('div', { class: 'vid-stage' });
   const captionEn = el('p', { class: 'vid-cap-en', dir: 'ltr', 'aria-live': 'polite' });
@@ -328,7 +332,7 @@ function build(host, ctx, lesson, videoId) {
     el('button', { class: 'btn btn-ghost vid-step', onclick: () => { halt(); if (index > 0) show(index - 1); } }, ['السابق']),
     playBtn,
     el('button', { class: 'btn btn-ghost vid-step', onclick: () => { halt(); show(index); } }, ['أعد']),
-    el('button', { class: 'btn btn-ghost vid-step', onclick: () => { halt(); if (index < beats.length - 1) show(index + 1); } }, ['التالي'])
+    el('button', { class: 'btn btn-ghost vid-step', onclick: () => { halt(); if (index < beats.length - 1) show(nextBeat(index)); } }, ['التالي'])
   ]);
 
   const capBtn = el('button', { class: 'btn btn-ghost vid-toggle', onclick: () => cycleCaptions() });
@@ -484,9 +488,16 @@ function build(host, ctx, lesson, videoId) {
     setPlayIcon();
   }
 
+  function nextBeat(i) {
+    let j = i + 1;
+    while (j < beats.length - 1 && skipScenes.has(beats[j].scene.sceneId)) j += 1;
+    return j;
+  }
+
   function show(i) {
     halt();
     index = Math.max(0, Math.min(beats.length - 1, i));
+    if (skipScenes.has(beats[index].scene.sceneId) && index < beats.length - 1) index = nextBeat(index);
     const item = beats[index];
     const my = token;
     drawScene(item);
@@ -520,7 +531,7 @@ function build(host, ctx, lesson, videoId) {
         if (kind === 'silent') { voiceTag.textContent = 'مفيش صوت على الجهاز — اقرأ الجملة'; voiceTag.classList.remove('is-hidden'); }
         highlightSpeaker(null);
         if (item.beat.blind) renderCaption(item.beat, kind);
-        if (playing) timer = setTimeout(() => { if (playing && my === token) show(index + 1); }, item.beat.blind ? 1100 : 520);
+        if (playing) timer = setTimeout(() => { if (playing && my === token) show(nextBeat(index)); }, item.beat.blind ? 1100 : 520);
       });
       setPlayIcon();
       return;
@@ -534,7 +545,7 @@ function build(host, ctx, lesson, videoId) {
         item.beat.en ? el('p', { class: 'vid-beat-en', dir: 'ltr', text: item.beat.en }) : null
       ]));
       const seconds = Number(item.beat.seconds) || 4;
-      if (playing) timer = setTimeout(() => { if (playing && my === token) show(index + 1); }, seconds * 1000);
+      if (playing) timer = setTimeout(() => { if (playing && my === token) show(nextBeat(index)); }, seconds * 1000);
       setPlayIcon();
       return;
     }
@@ -641,7 +652,7 @@ function build(host, ctx, lesson, videoId) {
 
     const advance = () => {
       overlay.classList.add('is-hidden');
-      if (index < beats.length - 1) { playing = true; show(index + 1); } else finishLesson();
+      if (index < beats.length - 1) { playing = true; show(nextBeat(index)); } else finishLesson();
     };
 
     const grade = (value) => {
@@ -713,6 +724,7 @@ function build(host, ctx, lesson, videoId) {
           prefs.branches = prefs.branches || {};
           prefs.branches[b.branchId] = opt.label;
           ctx.save();
+          (b.options || []).forEach((o) => { if (o.goto && o.goto !== opt.goto) skipScenes.add(o.goto); });
           const target = beats.findIndex((x) => x.scene.sceneId === opt.goto);
           if (opt.why) toast(opt.why);
           if (target >= 0) { playing = true; show(target); }
