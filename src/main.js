@@ -29,7 +29,6 @@ import { immersionScreen } from './screens/immersion.js';
 import { welcomeScreen, startRoute } from './screens/welcome.js';
 import { unitScreen } from './screens/unit.js';
 import { reviewScreen } from './screens/review.js';
-import { careerRoute } from './screens/career.js';
 
 const TABS = [
   { id: 'today', svg: "<svg viewBox='0 0 24 24' width='20' height='20' fill='none' stroke='currentColor' stroke-width='1.8' stroke-linecap='round'><circle cx='12' cy='12' r='4'/><path d='M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M19 5l-1.5 1.5M6.5 17.5L5 19'/></svg>", label: 'النهارده', icon: '☀️', route: '#/today' },
@@ -97,7 +96,6 @@ function screenFor({ head, rest }) {
     case 'unit': return unitScreen(ctx, rest);
     case 'video': return videoRoute(ctx, rest);
     case 'review': return reviewScreen(ctx);
-    case 'career': return careerRoute(ctx, rest);
     default: return todayScreen(ctx);
   }
 }
@@ -138,7 +136,6 @@ function tabFor(head) {
   if (head === 'immersion') return 'drill';
   if (head === 'welcome') return 'account';
   if (head === 'unit') return 'learn';
-  if (head === 'career') return 'learn';
   return TABS.some((t) => t.id === head) ? head : 'today';
 }
 
@@ -151,8 +148,7 @@ function header(activeTab) {
     drill: ['اتمرن', 'مراجعة وتمارين'],
     progress: ['تقدمي', 'اللي اتحسن'],
     report: ['تقرير الأسبوع', 'آخر 7 أيام'],
-    account: ['حسابي', 'الإعدادات'],
-    career: ['إنجليزي الشغل', 'الشغل بالإنجليزي']
+    account: ['حسابي', 'الإعدادات']
   };
   const [title, sub] = titles[activeTab] || titles.today;
   return el('header', { class: 'top' }, [
@@ -201,7 +197,7 @@ function render() {
     return;
   }
   root.classList.remove('app-welcome');
-  root.appendChild(header(route.head === 'report' ? 'report' : route.head === 'career' ? 'career' : active));
+  root.appendChild(header(route.head === 'report' ? 'report' : active));
   const main = el('main', { class: 'main' });
   try {
     [].concat(screenFor(route)).forEach((node) => node && main.appendChild(node));
@@ -254,7 +250,7 @@ boot();
    2. skipWaiting + clients.claim in the worker, with one reload when the new worker takes over;
    3. a visible «تحديث» button whenever the running build differs from the deployed sw.js, so a shell
       the automatic path cannot reach is still one tap from fixed, with no settings navigation. */
-const BUILD = '202612141445';
+const BUILD = '202612141425';
 const MIDWORK = ['#/video', '#/session', '#/unit', '#/review', '#/chant', '#/weektest'];
 
 function updateButton() {
