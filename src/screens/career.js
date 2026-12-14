@@ -181,13 +181,17 @@ export function careerTrack(ctx, trackId) {
         el('span', { class: 'pill' + (prog.readiness >= 70 ? ' good' : ''), text: `${fmt.n(prog.readiness)}٪` })
       ]),
       meter(prog.readiness),
-      el('p', { class: 'card-sub', text: `دروس ${fmt.n(prog.unitsDone)}/${fmt.n(prog.units.length)} · مشاهد ${fmt.n(prog.scenesDone)}/${fmt.n(prog.scenes.length)} · مقابلة تجريبية ${prog.exam && Number.isFinite(prog.exam.best) ? `${fmt.n(prog.exam.best)}٪` : 'لسه'}` }),
+      el('p', { class: 'card-sub', text: [
+        `دروس ${fmt.n(prog.unitsDone)}/${fmt.n(prog.units.length)}`,
+        prog.scenes.length ? `مشاهد ${fmt.n(prog.scenesDone)}/${fmt.n(prog.scenes.length)}` : '',
+        track.exam ? `مقابلة تجريبية ${prog.exam && Number.isFinite(prog.exam.best) ? `${fmt.n(prog.exam.best)}٪` : 'لسه'}` : ''
+      ].filter(Boolean).join(' · ') }),
       el('p', { class: 'card-sub', text: 'الرقم ده عن شغل المسار نفسه: دروسك، مشاهدك، وآخر مقابلة تجريبية. مش تقييم من جهة توظيف.' })
     ]));
 
-    /* diagnostic */
+    /* diagnostic: only the tracks that have one */
     const diag = (ctx.state.careerDiag && ctx.state.careerDiag[track.id]) || null;
-    body.appendChild(el('div', { class: 'card stack' }, [
+    if (examById(career, `diag-${track.id}`)) body.appendChild(el('div', { class: 'card stack' }, [
       el('div', { class: 'row-between' }, [
         el('p', { class: 'card-title', text: 'اختبار البداية' }),
         el('span', { class: 'pill' + (diag ? ' good' : ''), text: diag ? `قال ${diag.level}` : '20 دقيقة' })
