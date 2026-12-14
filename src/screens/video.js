@@ -294,6 +294,10 @@ function build(host, ctx, lesson, videoId) {
   let timer = null;
   let mouthRaf = null;
   let blinkTimer = null;
+  /* The Arabic gloss is earned at B1 and B2: it appears after the first missed item, or on request.
+     At A1 and A2 it is part of the lesson. */
+  let arUnlocked = !(lesson.level === 'B1' || lesson.level === 'B2');
+  const path = [];
   const answered = {};
 
   const stage = el('div', { class: 'vid-stage' });
@@ -362,6 +366,11 @@ function build(host, ctx, lesson, videoId) {
     paintToggles();
   }
 
+  function currentLine() {
+    const it = beats[index];
+    return it && it.beat.type === 'line' ? it.beat : null;
+  }
+
   function renderCaption(line, kind) {
     voiceTag.textContent = 'صوت الجهاز';
     voiceTag.classList.toggle('is-hidden', kind !== 'device');
@@ -373,8 +382,9 @@ function build(host, ctx, lesson, videoId) {
     }
     captionBox.classList.remove('is-hidden');
     captionEn.textContent = line.en || '';
-    captionAr.textContent = pref.captions === 'both' ? (line.ar || '') : '';
-    captionAr.classList.toggle('is-hidden', pref.captions !== 'both' || !line.ar);
+    const showAr = pref.captions === 'both' && arUnlocked;
+    captionAr.textContent = showAr ? (line.ar || '') : '';
+    captionAr.classList.toggle('is-hidden', !showAr || !line.ar);
   }
 
   function drawScene(item) {
@@ -480,6 +490,10 @@ function build(host, ctx, lesson, videoId) {
     if (item.beat.type === 'line') {
       const c = byId[item.beat.speaker] || {};
       renderCaption(item.beat, null);
+      if (item.beat.blind) {
+        captionEn.textContent = '…';
+        captionAr.classList.add('is-hidden');
+      }
       if (pref.captions === 'off') prefs.heardFirst = true;
       highlightSpeaker(item.beat.speaker);
       const voice = c.voice || (c.side === 'right' ? 'm' : 'f');
@@ -493,7 +507,8 @@ function build(host, ctx, lesson, videoId) {
         if (kind === 'device') { voiceTag.textContent = 'صوت الجهاز'; voiceTag.classList.remove('is-hidden'); }
         if (kind === 'silent') { voiceTag.textContent = 'مفيش صوت على الجهاز — اقرأ الجملة'; voiceTag.classList.remove('is-hidden'); }
         highlightSpeaker(null);
-        if (playing) timer = setTimeout(() => { if (playing && my === token) show(index + 1); }, 520);
+        if (item.beat.blind) renderCaption(item.beat, kind);
+        if (playing) timer = setTimeout(() => { if (playing && my === token) show(index + 1); }, item.beat.blind ? 1100 : 520);
       });
       setPlayIcon();
       return;
@@ -528,6 +543,14 @@ function build(host, ctx, lesson, videoId) {
         if (playing) timer = setTimeout(() => { if (playing && my === token) show(index + 1); }, 900);
       });
       setPlayIcon();
+      return;
+    }
+
+    if (item.beat.type === 'branch') {
+      renderCaption(null, null);
+      playing = false;
+      setPlayIcon();
+      openBranch(item.beat);
       return;
     }
 
@@ -616,6 +639,7 @@ function build(host, ctx, lesson, videoId) {
         return;
       }
       if (attempts === 1) {
+        if (!arUnlocked) { arUnlocked = true; renderCaption(currentLine(), null); }
         feedback.appendChild(el('p', { class: 'pill', text: (cp.hints && cp.hints[0]) || 'قربت. جرّب تاني قبل ما أوريك الحل.' }));
         return;
       }
@@ -644,6 +668,33 @@ function build(host, ctx, lesson, videoId) {
       card.appendChild(el('button', { class: 'btn btn-primary btn-block', onclick: () => grade(input.value) }, ['تأكيد']));
     }
     card.appendChild(feedback);
+    overlay.appendChild(card);
+  }
+
+  /* A branch is a choice the conversation reacts to: each option leads to a different scene and
+     comes back together afterwards. Authored, not generated. */
+  function openBranch(b) {
+    clear(overlay);
+    stageWrap.classList.add('is-checkpoint');
+    overlay.classList.remove('is-hidden');
+    const card = el('div', { class: 'vid-cp' });
+    card.appendChild(el('p', { class: 'vid-cp-kicker', text: b.kicker || 'اختار' }));
+    card.appendChild(el('p', { class: 'vid-cp-prompt', text: b.prompt }));
+    (b.options || []).forEach((opt) => {
+      card.appendChild(el('button', {
+        class: 'answer', dir: 'auto', text: opt.label,
+        onclick: () => {
+          path.push(opt.label);
+          prefs.path = path;
+          prefs.branches = prefs.branches || {};
+          prefs.branches[b.branchId] = opt.label;
+          ctx.save();
+          const target = beats.findIndex((x) => x.scene.sceneId === opt.goto);
+          if (opt.why) toast(opt.why);
+          if (target >= 0) { playing = true; show(target); }
+        }
+      }));
+    });
     overlay.appendChild(card);
   }
 

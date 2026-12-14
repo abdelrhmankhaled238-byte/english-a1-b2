@@ -1,7 +1,8 @@
 {
   "videoId": "v-w1u4",
-  "contentVersion": 1,
+  "contentVersion": 2,
   "reviewStatus": "needs-human-review",
+  "referenceModel": true,
   "unitId": "w1u4",
   "level": "A1",
   "format": "conversation",
@@ -12,7 +13,7 @@
     "obj.w1.be",
     "obj.w1.a-an"
   ],
-  "estimatedSeconds": 140,
+  "estimatedSeconds": 165,
   "captions": "both",
   "cast": [
     {
@@ -55,7 +56,7 @@
       "sceneId": "s2",
       "stage": 3,
       "background": "classroom",
-      "alt": "هانا بتسأل عمر عن اسمه",
+      "alt": "هانا بتسأل عمر عن اسمه، من غير نص",
       "cast": [
         "hana",
         "omar"
@@ -66,41 +67,110 @@
           "speaker": "hana",
           "en": "What is your name?",
           "ar": "اسمك إيه؟",
-          "env": "000000147856305899876443320000000",
-          "envVoice": "f",
+          "blind": true,
           "mood": "think",
           "gesture": "open",
-          "listenGesture": "think"
+          "listenGesture": "think",
+          "env": "000000147856305899876443320000000",
+          "envVoice": "f"
         },
+        {
+          "type": "branch",
+          "branchId": "v-w1u4.b1",
+          "kicker": "اختار",
+          "prompt": "هانا سألتك سؤال. ترد بإيه؟",
+          "options": [
+            {
+              "label": "Hello. My name is Omar.",
+              "goto": "s2a",
+              "why": "التعريف المباشر هو اللي بيخلّي المحادثة تكمل."
+            },
+            {
+              "label": "I am sorry I am late.",
+              "goto": "s2b",
+              "why": "الاعتذار مش إجابة على السؤال، فهانا هتسأل تاني."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "s2b",
+      "stage": 3,
+      "background": "classroom",
+      "alt": "عمر بيعتذر، وهانا بتعيد السؤال",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "I am sorry I am late.",
+          "ar": "أنا آسف إني اتأخرت.",
+          "mood": "smile",
+          "gesture": "open",
+          "env": "8985411199875999854337752000",
+          "envVoice": "m"
+        },
+        {
+          "type": "text",
+          "ar": "لسه ما عرّفتش نفسك. هانا هتسأل تاني — ده اللي بيحصل في الحياة الحقيقية.",
+          "seconds": 4
+        },
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "What is your name?",
+          "ar": "اسمك إيه؟",
+          "mood": "think",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "000000147856305899876443320000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s2a",
+      "stage": 3,
+      "background": "classroom",
+      "alt": "عمر بيعرّف نفسه وهانا بتقوله اقعد",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
         {
           "type": "line",
           "speaker": "omar",
           "en": "Hello. My name is Omar.",
           "ar": "أهلاً. اسمي عمر.",
-          "env": "38699997521002999577746628986568631",
-          "envVoice": "m",
           "mood": "smile",
-          "gesture": "open"
+          "gesture": "open",
+          "env": "38699997521002999577746628986568631",
+          "envVoice": "m"
         },
         {
           "type": "line",
           "speaker": "hana",
           "en": "Please sit down here.",
           "ar": "اتفضل اقعد هنا.",
-          "env": "000001699700393018989899466665531000000",
-          "envVoice": "f",
           "mood": "smile",
-          "gesture": "open"
+          "gesture": "open",
+          "env": "000001699700393018989899466665531000000",
+          "envVoice": "f"
         },
         {
           "type": "line",
           "speaker": "omar",
           "en": "Thanks for your help.",
           "ar": "شكرًا على مساعدتك.",
-          "env": "79865115979647997200",
-          "envVoice": "m",
           "mood": "smile",
-          "gesture": "open"
+          "gesture": "open",
+          "env": "79865115979647997200",
+          "envVoice": "m"
         }
       ]
     },
@@ -119,10 +189,10 @@
           "speaker": "omar",
           "en": "That man is a doctor.",
           "ar": "الراجل ده دكتور.",
-          "env": "01298722566776531032351588620024310",
-          "envVoice": "m",
           "mood": "neutral",
-          "gesture": "point"
+          "gesture": "point",
+          "env": "01298722566776531032351588620024310",
+          "envVoice": "m"
         },
         {
           "type": "text",
@@ -134,10 +204,10 @@
           "speaker": "hana",
           "en": "My sister is a student.",
           "ar": "أختي طالبة.",
-          "env": "00000049877104510276622410057634421100000000",
-          "envVoice": "f",
           "mood": "neutral",
-          "gesture": "raise"
+          "gesture": "raise",
+          "env": "00000049877104510276622410057634421100000000",
+          "envVoice": "f"
         },
         {
           "type": "text",
@@ -154,7 +224,7 @@
       "sceneId": "s4",
       "stage": 5,
       "background": "classroom",
-      "alt": "هانا بتعرّف عمر على صاحبتها",
+      "alt": "أسئلة على اللي حصل في المحادثة",
       "cast": [
         "hana",
         "omar"
@@ -163,6 +233,37 @@
         {
           "type": "checkpoint",
           "checkpointId": "v-w1u4.c1",
+          "kicker": "توقّع",
+          "prompt": "قبل ما تسمع: بعد ما عمر عرّف نفسه، هانا هتقول إيه؟",
+          "options": [
+            "Please sit down here.",
+            "One hundred people are here.",
+            "My sister is a student."
+          ],
+          "correctAnswers": [
+            "Please sit down here."
+          ],
+          "hints": [
+            "هي بتقابله أول مرة، فبتعمله إيه؟"
+          ],
+          "errorCategories": [
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: Please sit down here. — دعوة إنه يقعد، وده اللي بيجي بعد التعارف.",
+            "wrongCategory": {
+              "meaning": "الجملتين التانيين مش ردود على تعارف: واحدة عن عدد الناس، وواحدة عن أختها."
+            },
+            "rule": "بعد التعارف: دعوة أو سؤال. Please sit down here. = اتفضل اقعد."
+          },
+          "masteryTargets": [
+            "obj.w1.be"
+          ],
+          "evidence": "recognition"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w1u4.c2",
           "kicker": "دورك",
           "prompt": "هانا عرّفتك على صاحبتها هانا. اكتب اللي تقوله بالإنجليزي: «دي صاحبتي هانا».",
           "correctAnswers": [
@@ -198,7 +299,7 @@
         },
         {
           "type": "checkpoint",
-          "checkpointId": "v-w1u4.c2",
+          "checkpointId": "v-w1u4.c3",
           "kicker": "دورك",
           "prompt": "اكتب بالإنجليزي: «هي طالبة».",
           "correctAnswers": [
@@ -249,38 +350,38 @@
           "speaker": "omar",
           "en": "He is my best friend.",
           "ar": "هو أعز صاحب ليا.",
-          "env": "46898425774269961011058743210",
-          "envVoice": "m",
           "mood": "neutral",
-          "gesture": "raise"
+          "gesture": "raise",
+          "env": "46898425774269961011058743210",
+          "envVoice": "m"
         },
         {
           "type": "line",
           "speaker": "hana",
           "en": "Welcome to our home.",
           "ar": "أهلاً بيك في بيتنا.",
-          "env": "0000002696116441266742577763210000000",
-          "envVoice": "f",
           "mood": "smile",
-          "gesture": "open"
+          "gesture": "open",
+          "env": "0000002696116441266742577763210000000",
+          "envVoice": "f"
         },
         {
           "type": "line",
           "speaker": "omar",
           "en": "My mother is at home.",
           "ar": "أمي في البيت.",
-          "env": "79965995599993299432598742211",
-          "envVoice": "m",
           "mood": "neutral",
-          "gesture": "raise"
+          "gesture": "raise",
+          "env": "79965995599993299432598742211",
+          "envVoice": "m"
         }
       ]
     },
     {
       "sceneId": "s6",
       "stage": 7,
-      "background": "classroom",
-      "alt": "رجوع للفصل، أسئلة آخر الدرس",
+      "background": "home",
+      "alt": "نفس الموقف في مكان تاني، سؤال أخير",
       "cast": [
         "hana",
         "omar"
@@ -288,67 +389,34 @@
       "beats": [
         {
           "type": "checkpoint",
-          "checkpointId": "v-w1u4.c3",
-          "kicker": "اسمع",
-          "prompt": "اسمع الجملة. بتسأل عن إيه؟",
-          "audioPrompt": "What is your name?",
-          "audioSpeaker": "hana",
-          "options": [
-            "اسم الشخص",
-            "وقت الدرس",
-            "عدد الطلبة"
-          ],
-          "correctAnswers": [
-            "اسم الشخص"
-          ],
-          "hints": [
-            "name = اسم."
-          ],
-          "errorCategories": [
-            "meaning"
-          ],
-          "feedback": {
-            "correct": "صح: What is your name? بتسأل عن الاسم.",
-            "wrongCategory": {
-              "meaning": "name = اسم، مش وقت ولا عدد."
-            },
-            "rule": "What is your name? = اسمك إيه؟"
-          },
-          "masteryTargets": [
-            "obj.w1.be"
-          ],
-          "evidence": "recognition"
-        },
-        {
-          "type": "checkpoint",
           "checkpointId": "v-w1u4.c4",
-          "kicker": "دورك",
-          "prompt": "اكتب اللي عمر قاله لما سألوه عن اسمه: «اسمي عمر».",
+          "kicker": "موقف جديد",
+          "prompt": "إنت في البيت، وواقف جانبك صاحبك. عرّفه لأمك بجملة واحدة.",
           "correctAnswers": [
-            "My name is Omar"
+            "He is my friend"
           ],
           "acceptedVariants": [
-            "I am Omar",
-            "I'm Omar",
-            "my name is omar",
-            "My name's Omar"
+            "He's my friend",
+            "he is my friend.",
+            "He is my best friend",
+            "This is my friend"
           ],
           "hints": [
-            "My name + is + الاسم."
+            "هو = he، والفعل اللي معاه is."
           ],
           "errorCategories": [
             "agreement",
-            "word-order",
-            "spelling"
+            "article",
+            "word-order"
           ],
           "feedback": {
-            "correct": "صح. ده نفس اللي عمر قاله في أول المحادثة.",
+            "correct": "صح: He is my friend. — نفس المهارة في موقف جديد.",
             "wrongCategory": {
-              "agreement": "name مفرد، فمعاها is.",
-              "word-order": "الترتيب: My name is + الاسم.",
-              "spelling": "راجع spelling الاسم."
+              "agreement": "he معاها is.",
+              "word-order": "الترتيب: He is + my friend.",
+              "article": "لو استخدمت This is my friend، ده صح كمان."
             },
-            "rule": "My name is + الاسم."
+            "rule": "he / she + is، والتعريف بـ This is."
           },
           "masteryTargets": [
             "obj.w1.be"
@@ -357,6 +425,5 @@
         }
       ]
     }
-  ],
-  "measuredSpokenSeconds": 38.4
+  ]
 }
