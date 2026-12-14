@@ -82,10 +82,11 @@ all 9 are `home`, so A is a no-op there and nothing was forced.
 
 ### Not done, or limited
 
-- **The objects collide with the template's own plant on the left** (office, classroom, home): the
-  drip stand in the sick week is hidden behind it, which is exactly the object that should carry the
-  meaning. The fix is a per-template prop slot (8 slots, one per place) instead of one shared pair of
-  coordinates. Not done.
+- **Fixed: the objects no longer stand behind the furniture.** `PROP_SLOTS` gives every place its own
+  pair of coordinates, worked out from that template's own furniture (board, desks, counter, shelf,
+  curtain, bed, lamps, plant), and `drawScene` picks the pair for the scene's place. Verified at
+  390x844 on `v-w5u1` (office, sick week): the drip stand now reads on the wall between the two
+  leads instead of hiding behind the plant. `src/screens/video.js` 48,864 → 49,965 bytes.
 - **The three new templates have not been seen yet.** No lesson declares them, so nothing renders
   them; under B they only appear when a unit's arc puts a scene in one, which is a content decision
   (w5 clinic scenes, w4 airport, restaurant scenes). Their screenshots are still owed.
