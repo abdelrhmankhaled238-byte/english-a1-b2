@@ -722,6 +722,7 @@ function build(host, ctx, lesson, videoId) {
               toast('سمعتك. اسمعها جانب الجملة الأصلية.');
             }
           });
+          card.classList.add('has-speak');
           if (speakingBlock.node && speakingBlock.node.scrollIntoView) {
             speakingBlock.node.scrollIntoView({ block: 'nearest' });
           }

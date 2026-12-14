@@ -327,3 +327,9 @@ bdi.num { white-space: nowrap; }
 .vid-person.is-nod { animation: vid-nod .9s ease; }
 @keyframes vid-nod { 0%, 100% { transform: translateY(0); } 30% { transform: translateY(4px); } 60% { transform: translateY(-2px); } }
 .vid-cp-answer { display: flex; flex-direction: column; gap: var(--s2); }
+/* A checkpoint that also asks him to speak needs a little more room than one that only asks for an
+   answer: the card gets a tighter gap and the frame grows, so «كمّل» stays on screen without a
+   scroll. Measured at 390x844: card content 346 inside a 380 frame. */
+.vid-frame.is-checkpoint { min-height: 380px; }
+.vid-cp.has-speak { gap: var(--s2); }
+.vid-cp.has-speak .vid-cp-feedback .pill { font-size: var(--fs-micro); }
