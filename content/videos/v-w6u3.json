@@ -84,14 +84,14 @@
           "type": "checkpoint",
           "checkpointId": "v-w6u3.c1",
           "kicker": "توقّع",
-          "prompt": "قبل ما تسمع: هانا بتاخد كورس إنجليزي وامتحانها قرب. هتقول إيه عن الامتحان؟",
+          "prompt": "هانا بتاخد كورس فرنساوي. إيه الجملة؟",
           "options": [
-            "The exam starts at nine.",
+            "I am taking a French course.",
             "I paid by card.",
             "This shirt is cheap."
           ],
           "correctAnswers": [
-            "The exam starts at nine."
+            "I am taking a French course."
           ],
           "hints": [
             "أول حاجة بتتقال عن الامتحان هي الميعاد."
@@ -100,7 +100,7 @@
             "meaning"
           ],
           "feedback": {
-            "correct": "صح: The exam starts at nine. — الميعاد هو أهم معلومة.",
+            "correct": "صح: I am taking a French course.",
             "wrongCategory": {
               "meaning": "التاني عن دفع والتالت عن سعر. الاتنين مش كلام عن امتحان."
             },
@@ -307,13 +307,13 @@
           "type": "checkpoint",
           "checkpointId": "v-w6u3.c2",
           "kicker": "دورك",
-          "prompt": "اكتب بالإنجليزي: «إنجليزيتي اتحسنت كتير».",
+          "prompt": "اكتب بالإنجليزي: «إنجليزيتي اتحسنت من السنة اللي فاتت».",
           "correctAnswers": [
-            "My English has improved a lot"
+            "My English has improved since last year"
           ],
           "acceptedVariants": [
-            "my english has improved a lot.",
-            "My English has improved a lot."
+            "my english has improved since last year",
+            "My English has improved since last year."
           ],
           "hints": [
             "has + improved، والنتيجة باينة دلوقتي."
@@ -324,7 +324,7 @@
             "spelling"
           ],
           "feedback": {
-            "correct": "صح: My English has improved a lot. — has improved.",
+            "correct": "صح: My English has improved since last year.",
             "wrongCategory": {
               "agreement": "English مفرد، فبتاخد has مش have.",
               "meaning": "النتيجة ظهرت دلوقتي، فمضارع تام مش ماضي.",

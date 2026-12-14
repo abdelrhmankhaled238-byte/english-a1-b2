@@ -89,14 +89,14 @@
           "type": "checkpoint",
           "checkpointId": "v-w4u5.c1",
           "kicker": "توقّع",
-          "prompt": "قبل ما تسمع: عمر سأل عن سعر البالطو في محل عنده خصم الأسبوع ده. منى هتقول إيه؟",
+          "prompt": "منى عايزة تقول إن فيه خصم عشرين في المية. إيه الجملة؟",
           "options": [
-            "There is a ten percent discount.",
+            "There is a twenty percent discount.",
             "The train arrives at six.",
             "I have a terrible headache."
           ],
           "correctAnswers": [
-            "There is a ten percent discount."
+            "There is a twenty percent discount."
           ],
           "hints": [
             "لما تسأل عن السعر، البايع بيقولك الخصم لو موجود."
@@ -105,7 +105,7 @@
             "meaning"
           ],
           "feedback": {
-            "correct": "صح: There is a ten percent discount. — الخصم هو أول حاجة بيقولها البايع.",
+            "correct": "صح: There is a twenty percent discount.",
             "wrongCategory": {
               "meaning": "التاني عن القطر، والتالت عن تعب. الاتنين مش رد على سؤال سعر."
             },

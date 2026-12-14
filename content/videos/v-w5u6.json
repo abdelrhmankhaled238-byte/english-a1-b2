@@ -84,14 +84,14 @@
           "type": "checkpoint",
           "checkpointId": "v-w5u6.c1",
           "kicker": "توقّع",
-          "prompt": "قبل ما تسمع: هانا عندها كام سؤال عن الأكل. عمر بقى أنشط منها. أول نصيحة هيقولها؟",
+          "prompt": "هانا بتاكل سكر كتير. إيه النصيحة اللي تنفع؟",
           "options": [
-            "You should eat less sugar.",
+            "You should eat less salt.",
             "I paid by card.",
             "The train arrives at six."
           ],
           "correctAnswers": [
-            "You should eat less sugar."
+            "You should eat less salt."
           ],
           "hints": [
             "أسهل تغيير في الأكل هو السكر."
@@ -100,7 +100,7 @@
             "meaning"
           ],
           "feedback": {
-            "correct": "صح: You should eat less sugar. — أبسط نصيحة وأسرع نتيجة.",
+            "correct": "صح: You should eat less salt.",
             "wrongCategory": {
               "meaning": "التاني عن دفع والتالت عن قطر. الاتنين مش نصيحة أكل."
             },
@@ -340,13 +340,13 @@
           "type": "checkpoint",
           "checkpointId": "v-w5u6.c2",
           "kicker": "دورك",
-          "prompt": "اكتب بالإنجليزي: «عندي كام سؤال».",
+          "prompt": "اكتب بالإنجليزي: «عندي كام سؤال عن الأكل».",
           "correctAnswers": [
-            "I have a few questions"
+            "I have a few questions about food"
           ],
           "acceptedVariants": [
-            "i have a few questions.",
-            "I have a few questions."
+            "i have a few questions about food",
+            "I have a few questions about food."
           ],
           "hints": [
             "questions جمع معدود، فبتاخد a few."
@@ -357,7 +357,7 @@
             "meaning"
           ],
           "feedback": {
-            "correct": "صح: I have a few questions. — a few + جمع معدود.",
+            "correct": "صح: I have a few questions about food.",
             "wrongCategory": {
               "vocabulary": "a few للأسئلة المعدودة، و a little للسكر والميّة.",
               "plural": "questions بالجمع، مش question.",

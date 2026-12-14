@@ -116,14 +116,13 @@
           "type": "checkpoint",
           "checkpointId": "v-w2u1.c1",
           "kicker": "وقفة",
-          "prompt": "قول إنها بتتاكل في المدرسة.",
+          "prompt": "قول إن أخوك بيتاكل في المدرسة.",
           "correctAnswers": [
-            "She eats lunch at school"
+            "My brother eats lunch at school"
           ],
           "acceptedVariants": [
-            "she eats lunch at school",
-            "She eats lunch at school.",
-            "She has lunch at school"
+            "my brother eats lunch at school",
+            "My brother eats lunch at school."
           ],
           "hints": [
             "she بياخد الفعل + s: eats."
@@ -133,7 +132,7 @@
             "word-order"
           ],
           "feedback": {
-            "correct": "صح: She eats lunch at school. — she + الفعل بـ s.",
+            "correct": "صح: My brother eats lunch at school.",
             "wrongCategory": {
               "agreement": "مع she الفعل بياخد s: she eats.",
               "word-order": "الترتيب: She + eats + lunch + at school."
@@ -166,14 +165,14 @@
           "type": "checkpoint",
           "checkpointId": "v-w2u1.c3",
           "kicker": "توقّع",
-          "prompt": "قبل ما تسمع: هانا بتتكلم عن مواعيد الأكل في بيتها. عمر هيكمّل عن بيته. هيقول إيه؟",
+          "prompt": "عمر عايز يقول إن عيلته بتقعد تتعشى مع بعض. إيه الجملة؟",
           "options": [
-            "My family has dinner together.",
+            "We have dinner together.",
             "We have breakfast at eight.",
             "I study English in the evening."
           ],
           "correctAnswers": [
-            "My family has dinner together."
+            "We have dinner together."
           ],
           "hints": [
             "دور على الفاعل المفرد."
@@ -182,7 +181,7 @@
             "meaning"
           ],
           "feedback": {
-            "correct": "صح: My family has dinner together. — family مفرد فبتاخد has.",
+            "correct": "صح: We have dinner together.",
             "wrongCategory": {
               "meaning": "التانية فيها We والتالتة فيها I، والاتنين بياخدوا have."
             },

@@ -83,14 +83,14 @@
           "type": "checkpoint",
           "checkpointId": "v-w2u7.c3",
           "kicker": "توقّع",
-          "prompt": "قبل ما تسمع: هانا بتسأل عمر عن يومه. سألته بياخد فطاره الساعة كام. هو هيرد إزاي؟",
+          "prompt": "هانا عايزة تسأل عن أخوها بيفطر الساعة كام. إيه السؤال؟",
           "options": [
+            "What time does he have breakfast?",
             "I have breakfast at seven.",
-            "What time do you have breakfast?",
             "My family has dinner together."
           ],
           "correctAnswers": [
-            "I have breakfast at seven."
+            "What time does he have breakfast?"
           ],
           "hints": [
             "دور على السؤال اللي فيه Does."
@@ -99,7 +99,7 @@
             "meaning"
           ],
           "feedback": {
-            "correct": "صح: I have breakfast at seven. — ده رد عن ميعاد الفطار.",
+            "correct": "صح: What time does he have breakfast?.",
             "wrongCategory": {
               "meaning": "التانية سؤال، والتالتة عن العشا."
             },
@@ -137,14 +137,13 @@
           "type": "checkpoint",
           "checkpointId": "v-w2u7.c1",
           "kicker": "وقفة",
-          "prompt": "اسأل صاحبك بيفطر الساعة كام.",
+          "prompt": "اسأل عن أختك بتفطر الساعة كام.",
           "correctAnswers": [
-            "What time do you have breakfast"
+            "What time does your sister have breakfast?"
           ],
           "acceptedVariants": [
-            "what time do you have breakfast",
-            "What time do you have breakfast?",
-            "What time do you have breakfast"
+            "what time does your sister have breakfast?",
+            "What time does your sister have breakfast?."
           ],
           "hints": [
             "السؤال: What time + do you + الفعل."
@@ -154,7 +153,7 @@
             "word-order"
           ],
           "feedback": {
-            "correct": "صح: What time do you have breakfast? — سؤال عن الوقت.",
+            "correct": "صح: What time does your sister have breakfast?.",
             "wrongCategory": {
               "question-form": "السؤال محتاج do: What time do you have…",
               "word-order": "الترتيب: What time + do + you + have."

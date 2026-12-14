@@ -71,14 +71,14 @@
           "type": "checkpoint",
           "checkpointId": "v-w1u6.c3",
           "kicker": "توقّع",
-          "prompt": "قبل ما تسمع: هانا بتعرّف عمر على نفسها. هو سألها ساكنة فين. هتقول إيه؟",
+          "prompt": "هانا عايزة تقول إنها ساكنة في إسكندرية. إيه الجملة؟",
           "options": [
-            "We live in Alexandria.",
+            "I live in Alexandria.",
             "This is a big house.",
             "I study English every day."
           ],
           "correctAnswers": [
-            "We live in Alexandria."
+            "I live in Alexandria."
           ],
           "hints": [
             "دور على فعل السكن."
@@ -87,7 +87,7 @@
             "meaning"
           ],
           "feedback": {
-            "correct": "صح: We live in Alexandria. — live = يسكن.",
+            "correct": "صح: I live in Alexandria.",
             "wrongCategory": {
               "meaning": "التانية عن بيت كبير، والتالتة عن الدراسة. السكن = live."
             },
@@ -142,14 +142,13 @@
           "type": "checkpoint",
           "checkpointId": "v-w1u6.c1",
           "kicker": "وقفة",
-          "prompt": "قول إنك بتدرس إنجليزي كل يوم.",
+          "prompt": "قول إن أخوك بيدرس إنجليزي كل يوم.",
           "correctAnswers": [
-            "I study English every day"
+            "My brother studies English every day"
           ],
           "acceptedVariants": [
-            "i study english every day",
-            "I study English every day.",
-            "I study English everyday"
+            "my brother studies english every day",
+            "My brother studies English every day."
           ],
           "hints": [
             "أنا = I، والفعل زي ما هو: study."
@@ -159,7 +158,7 @@
             "word-order"
           ],
           "feedback": {
-            "correct": "صح: I study English every day. — فعل بسيط + كل يوم.",
+            "correct": "صح: My brother studies English every day.",
             "wrongCategory": {
               "tense": "مع I الفعل بييجي بسيط: I study، مش I studying.",
               "word-order": "الترتيب: I + study + English + every day."

@@ -89,14 +89,14 @@
           "type": "checkpoint",
           "checkpointId": "v-w4u6.c1",
           "kicker": "توقّع",
-          "prompt": "قبل ما تسمع: نادية بصّت من الشباك الصبح في يوم أجازة. هتقول إيه؟",
+          "prompt": "نادية بصّت من الشباك في يوم مطر. إيه الجملة؟",
           "options": [
-            "It is sunny today.",
+            "It is rainy today.",
             "The price is too high.",
             "Have you eaten yet?"
           ],
           "correctAnswers": [
-            "It is sunny today."
+            "It is rainy today."
           ],
           "hints": [
             "في يوم أجازة، أول حاجة بتبص عليها هي الشمس."
@@ -105,7 +105,7 @@
             "meaning"
           ],
           "feedback": {
-            "correct": "صح: It is sunny today. — الجو أول حاجة بتتقال في يوم أجازة.",
+            "correct": "صح: It is rainy today.",
             "wrongCategory": {
               "meaning": "التاني عن سعر، والتالت عن أكل. الاتنين مش كلام عن الجو."
             },

@@ -84,14 +84,14 @@
           "type": "checkpoint",
           "checkpointId": "v-w5u1.c1",
           "kicker": "توقّع",
-          "prompt": "قبل ما تسمع: عمر قال إن عنده صداع رهيب. الدكتورة هتبدأ بإيه؟",
+          "prompt": "عمر عنده صداع ومش نايم. إيه النصيحة اللي تنفع؟",
           "options": [
-            "You should drink more water.",
+            "You should go to bed early.",
             "Do you have change for fifty pounds?",
             "I paid by card."
           ],
           "correctAnswers": [
-            "You should drink more water."
+            "You should go to bed early."
           ],
           "hints": [
             "الدكتورة بتبدأ بأسهل نصيحة قبل الدوا."
@@ -100,7 +100,7 @@
             "meaning"
           ],
           "feedback": {
-            "correct": "صح: You should drink more water. — أول نصيحة في الصداع هي الميّة.",
+            "correct": "صح: You should go to bed early.",
             "wrongCategory": {
               "meaning": "التاني عن فكة والتالت عن دفع. الاتنين مش كلام دكتور."
             },
@@ -340,13 +340,13 @@
           "type": "checkpoint",
           "checkpointId": "v-w5u1.c2",
           "kicker": "دورك",
-          "prompt": "اكتب بالإنجليزي: «السمك أرخص من اللحمة».",
+          "prompt": "اكتب بالإنجليزي: «الفراخ أرخص من اللحمة».",
           "correctAnswers": [
-            "Fish is cheaper than meat"
+            "Chicken is cheaper than meat"
           ],
           "acceptedVariants": [
-            "fish is cheaper than meat.",
-            "Fish is cheaper than meat."
+            "chicken is cheaper than meat",
+            "Chicken is cheaper than meat."
           ],
           "hints": [
             "cheap + er + than."
@@ -357,7 +357,7 @@
             "word-order"
           ],
           "feedback": {
-            "correct": "صح: Fish is cheaper than meat. — cheaper than = أرخص من.",
+            "correct": "صح: Chicken is cheaper than meat.",
             "wrongCategory": {
               "meaning": "المقارنة بين السمك واللحمة، والطرفين لازم يكونوا موجودين.",
               "spelling": "cheap → cheaper، والـ p مش بتتكرر.",

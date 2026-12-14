@@ -89,14 +89,14 @@
           "type": "checkpoint",
           "checkpointId": "v-w4u2.c1",
           "kicker": "توقّع",
-          "prompt": "قبل ما تسمع: عمر قال إن شنطته تقيلة وهو واقف في المحطة. نادية بتبص على اللوحة. هتقول إيه؟",
+          "prompt": "نادية بتبص على لوحة المواعيد. إيه الجملة اللي تقولها عن القطر؟",
           "options": [
-            "The train arrives at six.",
+            "The train leaves at six.",
             "The price is too high.",
             "I have a terrible headache."
           ],
           "correctAnswers": [
-            "The train arrives at six."
+            "The train leaves at six."
           ],
           "hints": [
             "في المحطة، أول حاجة بتتقال هي الميعاد."
@@ -105,7 +105,7 @@
             "meaning"
           ],
           "feedback": {
-            "correct": "صح: The train arrives at six. — الميعاد هو أول معلومة في المحطة.",
+            "correct": "صح: The train leaves at six.",
             "wrongCategory": {
               "meaning": "التاني عن سعر في محل، والتالت عن تعب. الاتنين مش كلام في محطة."
             },
@@ -340,13 +340,13 @@
           "type": "checkpoint",
           "checkpointId": "v-w4u2.c2",
           "kicker": "دورك",
-          "prompt": "حوّل للماضي البسيط: We stay in a small hotel.",
+          "prompt": "حوّل للماضي البسيط: We stay in a big hotel.",
           "correctAnswers": [
-            "We stayed in a small hotel"
+            "We stayed in a big hotel"
           ],
           "acceptedVariants": [
-            "we stayed in a small hotel.",
-            "We stayed in a small hotel."
+            "we stayed in a big hotel",
+            "We stayed in a big hotel."
           ],
           "hints": [
             "stay فعل منتظم: زوّد ed وباقي الجملة زي ما هو."
@@ -357,7 +357,7 @@
             "word-order"
           ],
           "feedback": {
-            "correct": "صح: We stayed in a small hotel. — stayed = ماضي stay.",
+            "correct": "صح: We stayed in a big hotel.",
             "wrongCategory": {
               "spelling": "stay + ed = stayed، والـ y بتفضل زي ما هي.",
               "meaning": "الجملة لازم تفضل عن الفندق، والفعل بس هو اللي يتغير.",

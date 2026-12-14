@@ -292,14 +292,14 @@
           "type": "checkpoint",
           "checkpointId": "v-w4u1.c1",
           "kicker": "توقّع",
-          "prompt": "قبل ما تسمع: بعد ما تسأل عن السعر، إيه السؤال اللي متوقّع تسمعه في محل هدوم؟",
+          "prompt": "عمر سأل عن السعر في محل هدوم. إيه السؤال اللي متوقّع يسمعه بعد كده؟",
           "options": [
-            "What size do you wear?",
+            "What size is this shirt?",
             "Do not forget your passport.",
             "We had a nice trip to Luxor."
           ],
           "correctAnswers": [
-            "What size do you wear?"
+            "What size is this shirt?"
           ],
           "hints": [
             "في محل هدوم بيسألوك عن إيه؟"
@@ -308,7 +308,7 @@
             "meaning"
           ],
           "feedback": {
-            "correct": "صح: What size do you wear? — المقاس هو السؤال اللي بعد السعر في محل هدوم.",
+            "correct": "صح: What size is this shirt?.",
             "wrongCategory": {
               "meaning": "الجملتين التانيين عن السفر، مش عن المحل."
             },

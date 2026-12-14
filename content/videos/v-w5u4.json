@@ -78,14 +78,14 @@
           "type": "checkpoint",
           "checkpointId": "v-w5u4.c1",
           "kicker": "توقّع",
-          "prompt": "قبل ما تسمع: عمر قال إنه عايز عشا خفيف. هانا هي اللي طبخت. هتقول إيه؟",
+          "prompt": "هانا عايزة تعرف رأي عمر في الأكل. إيه السؤال؟",
           "options": [
-            "The soup is very tasty.",
+            "Is the soup very tasty?",
             "I paid by card.",
             "The train arrives at six."
           ],
           "correctAnswers": [
-            "The soup is very tasty."
+            "Is the soup very tasty?"
           ],
           "hints": [
             "اللي طبخ بيعرّفك على الأكل قبل أي حاجة."
@@ -94,7 +94,7 @@
             "meaning"
           ],
           "feedback": {
-            "correct": "صح: The soup is very tasty. — بتقدمله الشوربة وهي فخورة بيها.",
+            "correct": "صح: Is the soup very tasty?.",
             "wrongCategory": {
               "meaning": "التاني عن دفع والتالت عن قطر. الاتنين مش كلام على السفرة."
             },

@@ -82,14 +82,14 @@
           "type": "checkpoint",
           "checkpointId": "v-w1u1.c1",
           "kicker": "توقّع",
-          "prompt": "قبل ما تسمع: بعد ما عمر عرّف نفسه، هانا هتقول إيه؟",
+          "prompt": "هانا عايزة تعرف اسمك قبل ما تقعد. ترد بإيه؟",
           "options": [
+            "My name is Omar.",
             "Please sit down here.",
-            "Thanks for your help.",
-            "Goodbye. See you tomorrow."
+            "You are late."
           ],
           "correctAnswers": [
-            "Please sit down here."
+            "My name is Omar."
           ],
           "hints": [
             "هي بتقابله أول مرة، فبتعمله إيه؟"
@@ -98,7 +98,7 @@
             "meaning"
           ],
           "feedback": {
-            "correct": "صح: Please sit down here. — دعوة إنه يقعد، وده اللي بيجي بعد التعارف.",
+            "correct": "صح: My name is Omar.",
             "wrongCategory": {
               "meaning": "التاني شكر، والتالت وداع. الاتنين مش رد على تعارف."
             },
@@ -329,15 +329,13 @@
           "type": "checkpoint",
           "checkpointId": "v-w1u1.c2",
           "kicker": "وقفة",
-          "prompt": "واحد داخل بيتك أول مرة. رحّب بيه بجملة واحدة.",
+          "prompt": "صاحبك رجع من السفر ووقف على بابك بالشنطة. رحّب بيه بجملة واحدة.",
           "correctAnswers": [
-            "Welcome to our home"
+            "Welcome home"
           ],
           "acceptedVariants": [
-            "welcome to our home",
-            "Welcome to our home.",
-            "Welcome to my home",
-            "Welcome home"
+            "welcome home",
+            "Welcome home."
           ],
           "hints": [
             "الترحيب = Welcome، وبعدها to + المكان."
@@ -347,7 +345,7 @@
             "article"
           ],
           "feedback": {
-            "correct": "صح: Welcome to our home. — ترحيب للي داخل عندك.",
+            "correct": "صح: Welcome home.",
             "wrongCategory": {
               "preposition": "بعد welcome بنستخدم to مش in.",
               "article": "our home = بيتنا، my home = بيتي، والاتنين صح حسب مين بيدخل."

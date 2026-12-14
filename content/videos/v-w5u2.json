@@ -84,14 +84,14 @@
           "type": "checkpoint",
           "checkpointId": "v-w5u2.c1",
           "kicker": "توقّع",
-          "prompt": "قبل ما تسمع: عمر شكا من ضهره. الدكتورة هتقول إيه في الآخر؟",
+          "prompt": "عمر عنده وجع في ضهره. إيه النصيحة اللي تنفع؟",
           "options": [
-            "You need to rest for two days.",
+            "You need to rest for three days.",
             "Do you have change for fifty pounds?",
             "This shirt is cheap."
           ],
           "correctAnswers": [
-            "You need to rest for two days."
+            "You need to rest for three days."
           ],
           "hints": [
             "وجع الضهر بيتعالج بالراحة الأول."
@@ -100,7 +100,7 @@
             "meaning"
           ],
           "feedback": {
-            "correct": "صح: You need to rest for two days. — الراحة هي أول علاج لوجع الضهر.",
+            "correct": "صح: You need to rest for three days.",
             "wrongCategory": {
               "meaning": "التاني عن فكة والتالت عن سعر. الاتنين مش كلام دكتور."
             },

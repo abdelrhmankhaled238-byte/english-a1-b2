@@ -148,14 +148,13 @@
           "type": "checkpoint",
           "checkpointId": "v-w1u3.c1",
           "kicker": "وقفة",
-          "prompt": "قول إن عندك أختين.",
+          "prompt": "عندك أخت واحدة. قول كده بجملة واحدة.",
           "correctAnswers": [
-            "I have two sisters"
+            "I have one sister"
           ],
           "acceptedVariants": [
-            "i have two sisters",
-            "I have two sisters.",
-            "I have 2 sisters"
+            "i have one sister",
+            "I have one sister."
           ],
           "hints": [
             "أكتر من واحد = جمع: sisters فيها s."
@@ -164,7 +163,7 @@
             "plural"
           ],
           "feedback": {
-            "correct": "صح: I have two sisters. — الجمع بياخد s.",
+            "correct": "صح: I have one sister.",
             "wrongCategory": {
               "plural": "مع العدد أكتر من واحد بنجمع: two sisters."
             },

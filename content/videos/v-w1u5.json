@@ -122,14 +122,13 @@
           "type": "checkpoint",
           "checkpointId": "v-w1u5.c1",
           "kicker": "وقفة",
-          "prompt": "قول إنك بتشرب شاي الصبح.",
+          "prompt": "قول إن أخوك بيشرب شاي الصبح.",
           "correctAnswers": [
-            "I drink tea in the morning"
+            "My brother drinks tea in the morning"
           ],
           "acceptedVariants": [
-            "i drink tea in the morning",
-            "I drink tea in the morning.",
-            "I drink tea in morning"
+            "my brother drinks tea in the morning",
+            "My brother drinks tea in the morning."
           ],
           "hints": [
             "أنا = I، وبعدها الفعل drink زي ما هو."
@@ -139,7 +138,7 @@
             "article"
           ],
           "feedback": {
-            "correct": "صح: I drink tea in the morning. — فعل بسيط ووقت محدّد.",
+            "correct": "صح: My brother drinks tea in the morning.",
             "wrongCategory": {
               "tense": "مع I الفعل بييجي زي ما هو: I drink، مش I drinking.",
               "article": "in the morning فيها the، وهي ثابتة كده."
@@ -167,14 +166,14 @@
           "type": "checkpoint",
           "checkpointId": "v-w1u5.c3",
           "kicker": "توقّع",
-          "prompt": "قبل ما تسمع: هانا حكت عن شاي الصبح. عمر هيكمّل يومه. هو هيقول إيه عن العشا؟",
+          "prompt": "عمر عايز يعرف هانا بتشرب إيه الصبح. إيه السؤال اللي ينفع؟",
           "options": [
-            "We eat dinner at eight.",
+            "What do you drink in the morning?",
             "I drink tea in the morning.",
             "I go to work by bus."
           ],
           "correctAnswers": [
-            "We eat dinner at eight."
+            "What do you drink in the morning?"
           ],
           "hints": [
             "دور على فعل النوم."
@@ -183,7 +182,7 @@
             "meaning"
           ],
           "feedback": {
-            "correct": "صح: We eat dinner at eight. — ده اللي بيوصف ميعاد العشا.",
+            "correct": "صح: What do you drink in the morning?.",
             "wrongCategory": {
               "meaning": "التانية كلام هانا عن الصبح، والتالتة عن المواصلات."
             },

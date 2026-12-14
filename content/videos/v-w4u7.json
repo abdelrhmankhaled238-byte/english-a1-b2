@@ -89,14 +89,14 @@
           "type": "checkpoint",
           "checkpointId": "v-w4u7.c1",
           "kicker": "توقّع",
-          "prompt": "قبل ما تسمع: عمر سافر بالطيارة. إيه اللي متوقّع يقوله بعد كده عن المطار؟",
+          "prompt": "عمر بيحكي عن المطار. إيه الجملة؟",
           "options": [
-            "We arrived at the airport early.",
+            "We arrived at the airport late.",
             "She bought a new bag.",
             "The price is too high."
           ],
           "correctAnswers": [
-            "We arrived at the airport early."
+            "We arrived at the airport late."
           ],
           "hints": [
             "حكاية السفر بتبدأ بالمطار."
@@ -105,7 +105,7 @@
             "meaning"
           ],
           "feedback": {
-            "correct": "صح: We arrived at the airport early. — المطار هو أول مشهد في حكاية الطيارة.",
+            "correct": "صح: We arrived at the airport late.",
             "wrongCategory": {
               "meaning": "التاني عن شنطة، والتالت عن سعر. الاتنين مش تكمّلة لحكاية سفر."
             },
@@ -340,13 +340,13 @@
           "type": "checkpoint",
           "checkpointId": "v-w4u7.c2",
           "kicker": "دورك",
-          "prompt": "حوّل للماضي البسيط: We fly to Dubai.",
+          "prompt": "حوّل للماضي البسيط: We fly to Cairo.",
           "correctAnswers": [
-            "We flew to Dubai"
+            "We flew to Cairo"
           ],
           "acceptedVariants": [
-            "we flew to dubai.",
-            "We flew to Dubai."
+            "we flew to cairo",
+            "We flew to Cairo."
           ],
           "hints": [
             "fly ماضيها شاذ: flew."
@@ -357,7 +357,7 @@
             "word-order"
           ],
           "feedback": {
-            "correct": "صح: We flew to Dubai. — flew = ماضي fly.",
+            "correct": "صح: We flew to Cairo.",
             "wrongCategory": {
               "meaning": "الجملة عن السفر بالطيارة، والفعل بس هو اللي يتغير.",
               "spelling": "fly → flew، مش flied.",

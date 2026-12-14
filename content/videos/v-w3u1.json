@@ -83,14 +83,14 @@
           "type": "checkpoint",
           "checkpointId": "v-w3u1.c3",
           "kicker": "توقّع",
-          "prompt": "قبل ما تسمع: هانا طلبت مساعدة من عمر ووقفت مش عارفة حاجة. هو هيدلها على البنك. هيقول إيه؟",
+          "prompt": "عمر عايز يدل هانا على الصيدلية اللي جانب السوق. إيه الجملة؟",
           "options": [
-            "There is a bank next to the market.",
+            "There is a pharmacy next to the market.",
             "The keys are on the table.",
             "My room is small but nice."
           ],
           "correctAnswers": [
-            "There is a bank next to the market."
+            "There is a pharmacy next to the market."
           ],
           "hints": [
             "دور على there is."
@@ -99,7 +99,7 @@
             "meaning"
           ],
           "feedback": {
-            "correct": "صح: There is a bank next to the market. — فيه بنك جانب السوق.",
+            "correct": "صح: There is a pharmacy next to the market.",
             "wrongCategory": {
               "meaning": "التانيتين عن حاجات في البيت، مش عن الشارع."
             },
@@ -153,14 +153,13 @@
           "type": "checkpoint",
           "checkpointId": "v-w3u1.c1",
           "kicker": "وقفة",
-          "prompt": "اسأل حد عن مكان الصيدلية بأدب.",
+          "prompt": "اسأل عن مكان البنك بأدب.",
           "correctAnswers": [
-            "Where is the pharmacy"
+            "Where is the bank, please?"
           ],
           "acceptedVariants": [
-            "where is the pharmacy",
-            "Where is the pharmacy?",
-            "Where is the pharmacy, please?"
+            "where is the bank, please?",
+            "Where is the bank, please?."
           ],
           "hints": [
             "السؤال عن المكان: Where is + المكان."
@@ -170,7 +169,7 @@
             "word-order"
           ],
           "feedback": {
-            "correct": "صح: Where is the pharmacy? — سؤال عن المكان.",
+            "correct": "صح: Where is the bank, please?.",
             "wrongCategory": {
               "question-form": "السؤال بـ Where is، مش The pharmacy is…",
               "word-order": "الترتيب: Where + is + the pharmacy."

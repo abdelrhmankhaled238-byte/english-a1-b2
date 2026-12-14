@@ -84,14 +84,14 @@
           "type": "checkpoint",
           "checkpointId": "v-w5u3.c1",
           "kicker": "توقّع",
-          "prompt": "قبل ما تسمع: عمر قال إن الشوربة مالح. نادية هي اللي طبختها. هتقول إيه؟",
+          "prompt": "الشوربة مالح. إيه الجملة اللي تقول كده؟",
           "options": [
-            "The soup is very tasty.",
+            "There is too much salt in this food.",
             "Do not put sugar in my tea.",
             "We eat meat on Fridays."
           ],
           "correctAnswers": [
-            "The soup is very tasty."
+            "There is too much salt in this food."
           ],
           "hints": [
             "اللي طبخ بيدافع عن طبخه قبل ما يقتنع."
@@ -100,7 +100,7 @@
             "meaning"
           ],
           "feedback": {
-            "correct": "صح: The soup is very tasty. — دي دفاعها عن طبخها.",
+            "correct": "صح: There is too much salt in this food.",
             "wrongCategory": {
               "meaning": "التاني عن الشاي والتالت عن اللحمة. الاتنين مش رد على كلام عن الشوربة."
             },
@@ -329,13 +329,13 @@
           "type": "checkpoint",
           "checkpointId": "v-w5u3.c2",
           "kicker": "دورك",
-          "prompt": "اكتب بالإنجليزي: «السمك هنا أرخص من اللحمة».",
+          "prompt": "اكتب بالإنجليزي: «الفراخ هنا أرخص من اللحمة».",
           "correctAnswers": [
-            "Fish is cheaper here than meat"
+            "Chicken is cheaper here than meat"
           ],
           "acceptedVariants": [
-            "fish is cheaper here than meat.",
-            "Fish is cheaper here than meat."
+            "chicken is cheaper here than meat",
+            "Chicken is cheaper here than meat."
           ],
           "hints": [
             "cheaper than، و here مكانها قبل than."
@@ -346,7 +346,7 @@
             "word-order"
           ],
           "feedback": {
-            "correct": "صح: Fish is cheaper here than meat. — cheaper here than.",
+            "correct": "صح: Chicken is cheaper here than meat.",
             "wrongCategory": {
               "meaning": "المقارنة بين السمك واللحمة، والطرفين مطلوبين.",
               "spelling": "cheap → cheaper، والـ p مش بتتكرر.",

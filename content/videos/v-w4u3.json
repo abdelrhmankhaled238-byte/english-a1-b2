@@ -89,14 +89,14 @@
           "type": "checkpoint",
           "checkpointId": "v-w4u3.c1",
           "kicker": "توقّع",
-          "prompt": "قبل ما تسمع: عمر قال إنه محتاج جزمة. منى واقفة ورا الكاشير. إيه أول سؤال هتسأله؟",
+          "prompt": "عمر محتاج جزمة. إيه أول سؤال هتسأله منى؟",
           "options": [
-            "What size do you wear?",
+            "What size are these shoes?",
             "There is a ten percent discount.",
             "I have an appointment with the doctor."
           ],
           "correctAnswers": [
-            "What size do you wear?"
+            "What size are these shoes?"
           ],
           "hints": [
             "قبل السعر، البايع بيسأل عن المقاس."
@@ -105,7 +105,7 @@
             "meaning"
           ],
           "feedback": {
-            "correct": "صح: What size do you wear? — المقاس هو أول سؤال في محل جزمة.",
+            "correct": "صح: What size are these shoes?.",
             "wrongCategory": {
               "meaning": "التاني عن خصم، والتالت عن دكتور. الاتنين مش أول سؤال للزبون."
             },

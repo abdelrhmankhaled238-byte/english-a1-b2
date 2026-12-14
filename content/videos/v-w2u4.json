@@ -117,14 +117,13 @@
           "type": "checkpoint",
           "checkpointId": "v-w2u4.c1",
           "kicker": "وقفة",
-          "prompt": "قول إنك بتكتب في نوت بوك كل يوم.",
+          "prompt": "قول إنه بيكتب في نوت بوك كل يوم.",
           "correctAnswers": [
-            "I write in my notebook daily"
+            "He writes in his notebook daily"
           ],
           "acceptedVariants": [
-            "i write in my notebook daily",
-            "I write in my notebook daily.",
-            "I write in my notebook every day"
+            "he writes in his notebook daily",
+            "He writes in his notebook daily."
           ],
           "hints": [
             "daily = كل يوم، وبتيجي في الآخر."
@@ -133,7 +132,7 @@
             "word-order"
           ],
           "feedback": {
-            "correct": "صح: I write in my notebook daily.",
+            "correct": "صح: He writes in his notebook daily.",
             "wrongCategory": {
               "word-order": "الترتيب: I + write + in my notebook + daily."
             },
@@ -221,14 +220,14 @@
           "type": "checkpoint",
           "checkpointId": "v-w2u4.c3",
           "kicker": "توقّع",
-          "prompt": "قبل ما تسمع: عمر قال إنه بيقرا كتاب كل ليلة. هانا هتحكي عن يوم الجمعة. هتقول إيه؟",
+          "prompt": "هانا عايزة تقول إن الأولاد بيلعبوا كورة يوم السبت. إيه الجملة؟",
           "options": [
-            "The boys play football on Friday.",
+            "The boys play football on Saturday.",
             "She cleans the house on Saturday.",
             "He reads a book every night."
           ],
           "correctAnswers": [
-            "The boys play football on Friday."
+            "The boys play football on Saturday."
           ],
           "hints": [
             "دور على فاعل بأكتر من واحد."
@@ -237,7 +236,7 @@
             "meaning"
           ],
           "feedback": {
-            "correct": "صح: The boys play football on Friday. — boys جمع، والفعل من غير s.",
+            "correct": "صح: The boys play football on Saturday.",
             "wrongCategory": {
               "meaning": "التانيتين فاعلهم مفرد: she و he."
             },

@@ -83,14 +83,14 @@
           "type": "checkpoint",
           "checkpointId": "v-w1u7.c3",
           "kicker": "توقّع",
-          "prompt": "قبل ما تسمع: هانا قالت إنها مبسوطة النهاردة. عمر هيتكلم عن الجو. هيقول إيه؟",
+          "prompt": "عمر عايز يقول إنه مش مبسوط من الجو النهارده. إيه الجملة؟",
           "options": [
-            "The weather is bad today.",
+            "I am not happy today.",
             "I am happy today.",
             "The tea is too hot."
           ],
           "correctAnswers": [
-            "The weather is bad today."
+            "I am not happy today."
           ],
           "hints": [
             "دور على كلمة الجو."
@@ -99,7 +99,7 @@
             "meaning"
           ],
           "feedback": {
-            "correct": "صح: The weather is bad today. — weather = الجو.",
+            "correct": "صح: I am not happy today.",
             "wrongCategory": {
               "meaning": "التانية عن إحساسك، والتالتة عن الشاي. الجو = weather."
             },
@@ -142,14 +142,13 @@
           "type": "checkpoint",
           "checkpointId": "v-w1u7.c1",
           "kicker": "وقفة",
-          "prompt": "قول إنك مبسوط النهارده.",
+          "prompt": "قول إن صاحبك مبسوط النهارده.",
           "correctAnswers": [
-            "I am happy today"
+            "My friend is happy today"
           ],
           "acceptedVariants": [
-            "i am happy today",
-            "I am happy today.",
-            "I'm happy today"
+            "my friend is happy today",
+            "My friend is happy today."
           ],
           "hints": [
             "أنا = I، وبعدها am + الصفة."
@@ -159,7 +158,7 @@
             "word-order"
           ],
           "feedback": {
-            "correct": "صح: I am happy today. — I معاها am دايمًا.",
+            "correct": "صح: My friend is happy today.",
             "wrongCategory": {
               "be": "مع I بنقول am: I am happy.",
               "word-order": "الترتيب: I + am + الصفة + today."

@@ -84,14 +84,14 @@
           "type": "checkpoint",
           "checkpointId": "v-w6u5.c1",
           "kicker": "توقّع",
-          "prompt": "قبل ما تسمع: نادية سألت عمر عن خطط الصيف، وهو كان بيحكي عن الدراسة. هيرد بإيه؟",
+          "prompt": "نادية بتسأل عن خطط السنة الجاية. إيه السؤال؟",
           "options": [
-            "I have decided to study abroad.",
+            "What are your plans for next year?",
             "I paid by card.",
             "This shirt is cheap."
           ],
           "correctAnswers": [
-            "I have decided to study abroad."
+            "What are your plans for next year?"
           ],
           "hints": [
             "الخطة اللي اتقررت بتتقال بـ I have decided."
@@ -100,7 +100,7 @@
             "meaning"
           ],
           "feedback": {
-            "correct": "صح: I have decided to study abroad. — قرار اتاخد خلاص.",
+            "correct": "صح: What are your plans for next year?.",
             "wrongCategory": {
               "meaning": "التاني عن دفع والتالت عن سعر. الاتنين مش رد على سؤال خطط."
             },
@@ -307,13 +307,13 @@
           "type": "checkpoint",
           "checkpointId": "v-w6u5.c2",
           "kicker": "دورك",
-          "prompt": "اكتب بالإنجليزي: «قررت أدرس برة».",
+          "prompt": "اكتب بالإنجليزي: «قررت أدرس إنجليزي كل يوم».",
           "correctAnswers": [
-            "I have decided to study abroad"
+            "I have decided to study English every day"
           ],
           "acceptedVariants": [
-            "i have decided to study abroad.",
-            "I have decided to study abroad."
+            "i have decided to study english every day",
+            "I have decided to study English every day."
           ],
           "hints": [
             "have + decided، وبعدها to + الفعل."
@@ -324,7 +324,7 @@
             "word-order"
           ],
           "feedback": {
-            "correct": "صح: I have decided to study abroad. — have decided to.",
+            "correct": "صح: I have decided to study English every day.",
             "wrongCategory": {
               "meaning": "قرار اتاخد خلاص، فمضارع تام.",
               "spelling": "decide → decided (الـ e بتتشال).",

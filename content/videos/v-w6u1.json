@@ -106,14 +106,14 @@
           "type": "checkpoint",
           "checkpointId": "v-w6u1.c1",
           "kicker": "توقّع",
-          "prompt": "قبل ما تسمع: هانا قالت إن الاجتماع الساعة عشرة، وعمر بيسأل عن المدير. هتقول إيه؟",
+          "prompt": "المدير مش موجود النهارده. إيه الجملة اللي تقول كده؟",
           "options": [
-            "The manager is in a meeting.",
+            "The manager is not here today.",
             "I paid by card.",
             "This shirt is cheap."
           ],
           "correctAnswers": [
-            "The manager is in a meeting."
+            "The manager is not here today."
           ],
           "hints": [
             "الاجتماع عشرة يعني المدير مشغول دلوقتي."
@@ -122,7 +122,7 @@
             "meaning"
           ],
           "feedback": {
-            "correct": "صح: The manager is in a meeting. — سبب إنه مش موجود دلوقتي.",
+            "correct": "صح: The manager is not here today.",
             "wrongCategory": {
               "meaning": "التاني عن دفع والتالت عن سعر. الاتنين مش كلام في مكتب."
             },
@@ -318,13 +318,13 @@
           "type": "checkpoint",
           "checkpointId": "v-w6u1.c2",
           "kicker": "دورك",
-          "prompt": "اكتب بالإنجليزي: «أنا ساكن هنا من عشر سنين».",
+          "prompt": "اكتب بالإنجليزي: «أنا شغال هنا من عشر سنين».",
           "correctAnswers": [
-            "I have lived here for ten years"
+            "I have worked here for ten years"
           ],
           "acceptedVariants": [
-            "i have lived here for ten years.",
-            "I have lived here for ten years."
+            "i have worked here for ten years",
+            "I have worked here for ten years."
           ],
           "hints": [
             "have + lived، و for + المدة."
@@ -335,7 +335,7 @@
             "word-order"
           ],
           "feedback": {
-            "correct": "صح: I have lived here for ten years. — have lived = بدأت ولسه.",
+            "correct": "صح: I have worked here for ten years.",
             "wrongCategory": {
               "meaning": "الحاجة لسه مستمرة، فمحتاج المضارع التام مش الماضي.",
               "spelling": "live → lived، والـ e بتتشال قبل ed.",

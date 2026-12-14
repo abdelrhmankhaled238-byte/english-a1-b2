@@ -117,14 +117,13 @@
           "type": "checkpoint",
           "checkpointId": "v-w2u2.c1",
           "kicker": "وقفة",
-          "prompt": "قول إنها بتاكل فاكهة كل يوم.",
+          "prompt": "قول إن أمك بتاكل فاكهة كل يوم.",
           "correctAnswers": [
-            "She eats fruit every day"
+            "My mother eats fruit every day"
           ],
           "acceptedVariants": [
-            "she eats fruit every day",
-            "She eats fruit every day.",
-            "She eats fruits every day"
+            "my mother eats fruit every day",
+            "My mother eats fruit every day."
           ],
           "hints": [
             "she + الفعل + s."
@@ -133,7 +132,7 @@
             "agreement"
           ],
           "feedback": {
-            "correct": "صح: She eats fruit every day. — she + eats.",
+            "correct": "صح: My mother eats fruit every day.",
             "wrongCategory": {
               "agreement": "مع she الفعل بياخد s: eats."
             },
@@ -221,14 +220,14 @@
           "type": "checkpoint",
           "checkpointId": "v-w2u2.c3",
           "kicker": "توقّع",
-          "prompt": "قبل ما تسمع: عمر حكى إن أمه بتطبخ فراخ يوم الجمعة. هانا هتقول حاجة هي مش بتعملها بالليل. هتقول إيه؟",
+          "prompt": "هانا عايزة تقول إن أختها مش بتشرب قهوة بالليل. إيه الجملة؟",
           "options": [
-            "I do not drink coffee at night.",
+            "She does not drink coffee at night.",
             "She eats fruit every day.",
             "The children drink milk in the morning."
           ],
           "correctAnswers": [
-            "I do not drink coffee at night."
+            "She does not drink coffee at night."
           ],
           "hints": [
             "دور على do not."
@@ -237,7 +236,7 @@
             "meaning"
           ],
           "feedback": {
-            "correct": "صح: I do not drink coffee at night. — دي الجملة المنفية.",
+            "correct": "صح: She does not drink coffee at night.",
             "wrongCategory": {
               "meaning": "التانيتين إثبات، مفيش فيهم نفي."
             },

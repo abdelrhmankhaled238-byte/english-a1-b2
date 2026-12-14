@@ -84,14 +84,14 @@
           "type": "checkpoint",
           "checkpointId": "v-w6u6.c1",
           "kicker": "توقّع",
-          "prompt": "قبل ما تسمع: هانا سألت عمر إذا كان أكل. عمر لسه واصل من السفر. هيرد بإيه؟",
+          "prompt": "هانا بتسأل عمر إذا كان خلّص شغله. إيه السؤال؟",
           "options": [
-            "I have just arrived.",
+            "Have you finished yet?",
             "I paid by card.",
             "This shirt is cheap."
           ],
           "correctAnswers": [
-            "I have just arrived."
+            "Have you finished yet?"
           ],
           "hints": [
             "لسه واصل معناها لسه مأكلش."
@@ -100,7 +100,7 @@
             "meaning"
           ],
           "feedback": {
-            "correct": "صح: I have just arrived. — لسه واصل، فأكل لأ.",
+            "correct": "صح: Have you finished yet?.",
             "wrongCategory": {
               "meaning": "التاني عن دفع والتالت عن سعر. الاتنين مش رد على سؤال أكل."
             },
@@ -318,14 +318,13 @@
           "type": "checkpoint",
           "checkpointId": "v-w6u6.c2",
           "kicker": "دورك",
-          "prompt": "اكتب بالإنجليزي: «أنا لسه واصل».",
+          "prompt": "اكتب بالإنجليزي: «أنا لسه واصل من المطار».",
           "correctAnswers": [
-            "I have just arrived"
+            "I have just arrived from the airport"
           ],
           "acceptedVariants": [
-            "i have just arrived.",
-            "I have just arrived.",
-            "I've just arrived"
+            "i have just arrived from the airport",
+            "I have just arrived from the airport."
           ],
           "hints": [
             "have + just + التصريف التالت: arrived."
@@ -336,7 +335,7 @@
             "word-order"
           ],
           "feedback": {
-            "correct": "صح: I have just arrived. — just بين have والفعل.",
+            "correct": "صح: I have just arrived from the airport.",
             "wrongCategory": {
               "meaning": "لسه حالاً، فمضارع تام مع just.",
               "spelling": "arrive → arrived (الـ e بتتشال).",

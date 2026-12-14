@@ -82,14 +82,14 @@
           "type": "checkpoint",
           "checkpointId": "v-w2u6.c3",
           "kicker": "توقّع",
-          "prompt": "قبل ما تسمع: هانا سألت عمر إذا كان بيشتغل يوم الجمعة. هو مش بيشتغل. هيرد إزاي؟",
+          "prompt": "عمر عايز يقول إن أخوه مش بيشتغل يوم الجمعة. إيه الجملة؟",
           "options": [
-            "I do not work on Friday.",
+            "He does not work on Friday.",
             "Do you work on Friday?",
             "Does she study at night?"
           ],
           "correctAnswers": [
-            "I do not work on Friday."
+            "He does not work on Friday."
           ],
           "hints": [
             "دور على do not."
@@ -98,7 +98,7 @@
             "meaning"
           ],
           "feedback": {
-            "correct": "صح: I do not work on Friday. — دي الجملة المنفية.",
+            "correct": "صح: He does not work on Friday.",
             "wrongCategory": {
               "meaning": "التانيتين سؤال، مفيش نفي فيهم."
             },
@@ -136,14 +136,13 @@
           "type": "checkpoint",
           "checkpointId": "v-w2u6.c1",
           "kicker": "وقفة",
-          "prompt": "اسأل صاحبك إذا كان بيشتغل يوم الجمعة.",
+          "prompt": "اسأل عن أخوك إذا كان بيشتغل يوم الجمعة.",
           "correctAnswers": [
-            "Do you work on Friday"
+            "Does your brother work on Friday?"
           ],
           "acceptedVariants": [
-            "do you work on friday",
-            "Do you work on Friday?",
-            "Do you work on friday"
+            "does your brother work on friday?",
+            "Does your brother work on Friday?."
           ],
           "hints": [
             "السؤال بـ Do you + الفعل من غير s."
@@ -153,7 +152,7 @@
             "agreement"
           ],
           "feedback": {
-            "correct": "صح: Do you work on Friday? — Do you + الفعل.",
+            "correct": "صح: Does your brother work on Friday?.",
             "wrongCategory": {
               "question-form": "السؤال بيبدأ بـ Do: Do you work…",
               "agreement": "بعد do الفعل بيرجع لأصله: work مش works."

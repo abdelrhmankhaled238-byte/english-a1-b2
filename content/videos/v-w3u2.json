@@ -71,14 +71,14 @@
           "type": "checkpoint",
           "checkpointId": "v-w3u2.c3",
           "kicker": "توقّع",
-          "prompt": "قبل ما تسمع: هانا بتوصف شقتها. عمر هيسألها عن الأوض. هتقول إيه؟",
+          "prompt": "عمر عايز يقول إن شقته فيها تلات أوض. إيه الجملة؟",
           "options": [
-            "There are two rooms in my flat.",
+            "There are three rooms in my flat.",
             "I can see the school from here.",
             "My phone is in the bag."
           ],
           "correctAnswers": [
-            "There are two rooms in my flat."
+            "There are three rooms in my flat."
           ],
           "hints": [
             "دور على there are."
@@ -87,7 +87,7 @@
             "meaning"
           ],
           "feedback": {
-            "correct": "صح: There are two rooms in my flat. — فيها أوضتين.",
+            "correct": "صح: There are three rooms in my flat.",
             "wrongCategory": {
               "meaning": "التانية عن الشوف والتالتة عن التليفون."
             },
@@ -137,14 +137,13 @@
           "type": "checkpoint",
           "checkpointId": "v-w3u2.c1",
           "kicker": "وقفة",
-          "prompt": "قول إنك شايف المدرسة من هنا.",
+          "prompt": "قول إنك شايف البحر من هنا.",
           "correctAnswers": [
-            "I can see the school from here"
+            "I can see the sea from here"
           ],
           "acceptedVariants": [
-            "i can see the school from here",
-            "I can see the school from here.",
-            "I can see school from here"
+            "i can see the sea from here",
+            "I can see the sea from here."
           ],
           "hints": [
             "I can + الفعل الأصلي، و from here = من هنا."
@@ -154,7 +153,7 @@
             "preposition"
           ],
           "feedback": {
-            "correct": "صح: I can see the school from here.",
+            "correct": "صح: I can see the sea from here.",
             "wrongCategory": {
               "modal": "بعد can الفعل بييجي أصلي: can see.",
               "preposition": "from here = من هنا."

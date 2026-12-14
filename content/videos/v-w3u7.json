@@ -106,14 +106,13 @@
           "type": "checkpoint",
           "checkpointId": "v-w3u7.c1",
           "kicker": "وقفة",
-          "prompt": "اسأل عن أقرب بنك.",
+          "prompt": "اسأل عن أقرب صيدلية.",
           "correctAnswers": [
-            "Where is the nearest bank"
+            "Where is the nearest pharmacy?"
           ],
           "acceptedVariants": [
-            "where is the nearest bank",
-            "Where is the nearest bank?",
-            "Where is the nearest bank"
+            "where is the nearest pharmacy?",
+            "Where is the nearest pharmacy?."
           ],
           "hints": [
             "nearest = أقرب، وبتيجي قبل الاسم."
@@ -123,7 +122,7 @@
             "question-form"
           ],
           "feedback": {
-            "correct": "صح: Where is the nearest bank? — سؤال عن المكان.",
+            "correct": "صح: Where is the nearest pharmacy?.",
             "wrongCategory": {
               "word-order": "الصفة قبل الاسم: the nearest bank.",
               "question-form": "السؤال بيبدأ بـ Where is."
@@ -300,14 +299,14 @@
           "type": "checkpoint",
           "checkpointId": "v-w3u7.c3",
           "kicker": "توقّع",
-          "prompt": "قبل ما تسمع: هانا وصفت المكان والباب على الشمال. عمر هيقول إنه هيمشي. هيقول إيه؟",
+          "prompt": "عمر عايز يسأل لو ينفع هو يمشي للمكان. إيه السؤال؟",
           "options": [
-            "Can you walk there?",
+            "Can I walk there?",
             "Where is the nearest bank?",
             "The door is on the left."
           ],
           "correctAnswers": [
-            "Can you walk there?"
+            "Can I walk there?"
           ],
           "hints": [
             "دور على السؤال عن المشي والمسافة."
@@ -316,7 +315,7 @@
             "meaning"
           ],
           "feedback": {
-            "correct": "صح: Can you walk there? — دي السؤال عن المسافة.",
+            "correct": "صح: Can I walk there?.",
             "wrongCategory": {
               "meaning": "التانية سؤال مكان، والتالتة بتقول حاجة فين."
             },

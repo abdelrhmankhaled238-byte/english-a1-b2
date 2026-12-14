@@ -84,14 +84,14 @@
           "type": "checkpoint",
           "checkpointId": "v-w5u7.c1",
           "kicker": "توقّع",
-          "prompt": "قبل ما تسمع: عمر رجع من الماتش وقال إنه جعان. نادية هتقول إيه الأول؟",
+          "prompt": "عمر رجع من الماتش وكان عطشان. إيه الجملة؟",
           "options": [
-            "You should drink more water.",
+            "I was thirsty after the match.",
             "I paid by card.",
             "The train arrives at six."
           ],
           "correctAnswers": [
-            "You should drink more water."
+            "I was thirsty after the match."
           ],
           "hints": [
             "بعد المجهود، الميّة قبل الأكل."
@@ -100,7 +100,7 @@
             "meaning"
           ],
           "feedback": {
-            "correct": "صح: You should drink more water. — الميّة الأول بعد المجهود.",
+            "correct": "صح: I was thirsty after the match.",
             "wrongCategory": {
               "meaning": "التاني عن دفع والتالت عن قطر. الاتنين مش كلام في البيت بعد ماتش."
             },

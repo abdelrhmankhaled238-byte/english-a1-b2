@@ -83,14 +83,14 @@
           "type": "checkpoint",
           "checkpointId": "v-w3u5.c3",
           "kicker": "توقّع",
-          "prompt": "قبل ما تسمع: هانا قالت إنها ساكنة في الدور التالت. عمر هيوصف لها حاجة جوه العمارة. هيقول إيه؟",
+          "prompt": "هانا عايزة تقول إن الأسانسير ورا السلالم. إيه الجملة؟",
           "options": [
-            "The lift is next to the stairs.",
+            "The lift is behind the stairs.",
             "Which floor do you live on?",
             "How many rooms are there?"
           ],
           "correctAnswers": [
-            "The lift is next to the stairs."
+            "The lift is behind the stairs."
           ],
           "hints": [
             "دور على كلمة floor."
@@ -99,7 +99,7 @@
             "meaning"
           ],
           "feedback": {
-            "correct": "صح: The lift is next to the stairs. — ده وصف مكان جوه العمارة.",
+            "correct": "صح: The lift is behind the stairs.",
             "wrongCategory": {
               "meaning": "التانيتين أسئلة مش وصف."
             },
@@ -137,14 +137,13 @@
           "type": "checkpoint",
           "checkpointId": "v-w3u5.c1",
           "kicker": "وقفة",
-          "prompt": "قول إنك ساكن في الدور التالت.",
+          "prompt": "قول إنك ساكن في الدور التاني.",
           "correctAnswers": [
-            "I live on the third floor"
+            "I live on the second floor"
           ],
           "acceptedVariants": [
-            "i live on the third floor",
-            "I live on the third floor.",
-            "I live on the 3rd floor"
+            "i live on the second floor",
+            "I live on the second floor."
           ],
           "hints": [
             "الدور بياخد on: on the third floor."
@@ -154,7 +153,7 @@
             "article"
           ],
           "feedback": {
-            "correct": "صح: I live on the third floor.",
+            "correct": "صح: I live on the second floor.",
             "wrongCategory": {
               "preposition": "الدور بياخد on مش in.",
               "article": "on the third floor، والـ the موجودة."

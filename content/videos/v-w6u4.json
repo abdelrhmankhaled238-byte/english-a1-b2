@@ -84,14 +84,14 @@
           "type": "checkpoint",
           "checkpointId": "v-w6u4.c1",
           "kicker": "توقّع",
-          "prompt": "قبل ما تسمع: عمر قال إنه عمل كام غلطة في التمرين. منى المدرّسة هتقول إيه؟",
+          "prompt": "عمر عنده وقت قليل قبل الامتحان. إيه النصيحة اللي تنفع؟",
           "options": [
-            "You need more practice.",
+            "You need more time.",
             "I paid by card.",
             "The train arrives at six."
           ],
           "correctAnswers": [
-            "You need more practice."
+            "You need more time."
           ],
           "hints": [
             "الغلطات معناها تدريب أكتر، مش فشل."
@@ -100,7 +100,7 @@
             "meaning"
           ],
           "feedback": {
-            "correct": "صح: You need more practice. — الغلطة بتتعالج بالتدريب.",
+            "correct": "صح: You need more time.",
             "wrongCategory": {
               "meaning": "التاني عن دفع والتالت عن قطر. الاتنين مش رد مدرّسة."
             },
@@ -307,13 +307,13 @@
           "type": "checkpoint",
           "checkpointId": "v-w6u4.c2",
           "kicker": "دورك",
-          "prompt": "اكتب بالإنجليزي: «إنجليزيتي اتحسنت كتير».",
+          "prompt": "اكتب بالإنجليزي: «إنجليزيتي اتحسنت شوية».",
           "correctAnswers": [
-            "My English has improved a lot"
+            "My English has improved a little"
           ],
           "acceptedVariants": [
-            "my english has improved a lot.",
-            "My English has improved a lot."
+            "my english has improved a little",
+            "My English has improved a little."
           ],
           "hints": [
             "English مفرد → has + improved."
@@ -324,7 +324,7 @@
             "spelling"
           ],
           "feedback": {
-            "correct": "صح: My English has improved a lot. — has improved.",
+            "correct": "صح: My English has improved a little.",
             "wrongCategory": {
               "agreement": "English مفرد، فبتاخد has مش have.",
               "meaning": "النتيجة ظاهرة دلوقتي، فمضارع تام.",

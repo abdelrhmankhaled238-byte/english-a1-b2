@@ -83,14 +83,14 @@
           "type": "checkpoint",
           "checkpointId": "v-w3u3.c3",
           "kicker": "توقّع",
-          "prompt": "قبل ما تسمع: عمر سأل هانا إذا كان يقدر يركن هنا. هي هترد. هتقول إيه؟",
+          "prompt": "هانا عايزة تقول إن ممنوع الوقوف في الشارع ده. إيه الجملة؟",
           "options": [
-            "You can't park here.",
+            "You can't park in this street.",
             "Can I park here?",
             "There is a car park behind the bank."
           ],
           "correctAnswers": [
-            "You can't park here."
+            "You can't park in this street."
           ],
           "hints": [
             "دور على can't."
@@ -99,7 +99,7 @@
             "meaning"
           ],
           "feedback": {
-            "correct": "صح: You can't park here. — دي المنع.",
+            "correct": "صح: You can't park in this street.",
             "wrongCategory": {
               "meaning": "التانية سؤال، والتالتة بتقول مكان."
             },
@@ -137,14 +137,13 @@
           "type": "checkpoint",
           "checkpointId": "v-w3u3.c1",
           "kicker": "وقفة",
-          "prompt": "اسأل إذا كان ينفع تركن هنا.",
+          "prompt": "اسأل إذا كان ينفع تركن جانب البنك.",
           "correctAnswers": [
-            "Can I park here"
+            "Can I park next to the bank?"
           ],
           "acceptedVariants": [
-            "can i park here",
-            "Can I park here?",
-            "Can I park here"
+            "can i park next to the bank?",
+            "Can I park next to the bank?."
           ],
           "hints": [
             "السؤال بالسماح: Can I + الفعل."
@@ -154,7 +153,7 @@
             "word-order"
           ],
           "feedback": {
-            "correct": "صح: Can I park here? — سؤال بالسماح.",
+            "correct": "صح: Can I park next to the bank?.",
             "wrongCategory": {
               "question-form": "السؤال بيبدأ بـ Can I، مش I can.",
               "word-order": "الترتيب: Can + I + park + here?"

@@ -122,15 +122,13 @@
           "type": "checkpoint",
           "checkpointId": "v-w1u2.c1",
           "kicker": "وقفة",
-          "prompt": "عرّف أمك بجملة واحدة.",
+          "prompt": "عرّف أبوك بجملة واحدة.",
           "correctAnswers": [
-            "This is my mother"
+            "This is my father"
           ],
           "acceptedVariants": [
-            "this is my mother",
-            "This is my mother.",
-            "This is my mum",
-            "She is my mother"
+            "this is my father",
+            "This is my father."
           ],
           "hints": [
             "للتعريف: This is + my + الشخص."
@@ -140,7 +138,7 @@
             "word-order"
           ],
           "feedback": {
-            "correct": "صح: This is my mother. — تعريف مباشر.",
+            "correct": "صح: This is my father.",
             "wrongCategory": {
               "determiner": "بنقول my مش me: my mother.",
               "word-order": "الترتيب: This is + my mother."
@@ -312,14 +310,14 @@
           "type": "checkpoint",
           "checkpointId": "v-w1u2.c3",
           "kicker": "توقّع",
-          "prompt": "قبل ما تسمع: هانا بتتعرف على عمر وعيلته. عايزة تعرف عنه حاجة شخصية. هتسأله إيه؟",
+          "prompt": "هانا عايزة تسأل عمر سؤال عام عن عيلته، مش شخصي. إيه السؤال اللي ينفع؟",
           "options": [
-            "Are you married?",
+            "How many people are in your family?",
             "My sister is at home.",
             "Your family is big."
           ],
           "correctAnswers": [
-            "Are you married?"
+            "How many people are in your family?"
           ],
           "hints": [
             "دور على الجملة اللي بتبدأ بفعل."
@@ -328,7 +326,7 @@
             "meaning"
           ],
           "feedback": {
-            "correct": "صح: Are you married? — دي الوحيدة اللي سؤال.",
+            "correct": "صح: How many people are in your family?.",
             "wrongCategory": {
               "meaning": "التانيتين خبر، مفيش سؤال فيهم."
             },

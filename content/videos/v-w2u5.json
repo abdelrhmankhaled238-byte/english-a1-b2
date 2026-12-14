@@ -70,14 +70,14 @@
           "type": "checkpoint",
           "checkpointId": "v-w2u5.c3",
           "kicker": "توقّع",
-          "prompt": "قبل ما تسمع: هانا عايزة تعرف مواصلات عمر. هتسأله إزاي بيروح الشغل. هتقول إيه؟",
+          "prompt": "هانا عايزة تسأل عمر بيروح الجامعة إزاي. إيه السؤال؟",
           "options": [
-            "How do you go to work?",
+            "How do you go to the university?",
             "I go to work at eight.",
             "My sister goes to school by bus."
           ],
           "correctAnswers": [
-            "How do you go to work?"
+            "How do you go to the university?"
           ],
           "hints": [
             "دور على علامة السؤال و do."
@@ -86,7 +86,7 @@
             "meaning"
           ],
           "feedback": {
-            "correct": "صح: How do you go to work? — دي الوحيدة اللي سؤال.",
+            "correct": "صح: How do you go to the university?.",
             "wrongCategory": {
               "meaning": "التانيتين إثبات، مفيش سؤال فيهم."
             },
@@ -136,14 +136,13 @@
           "type": "checkpoint",
           "checkpointId": "v-w2u5.c1",
           "kicker": "وقفة",
-          "prompt": "اسأل حد بتروح الشغل إزاي.",
+          "prompt": "اسأل حد أبوه بيروح الشغل إزاي.",
           "correctAnswers": [
-            "How do you go to work"
+            "How does your father go to work?"
           ],
           "acceptedVariants": [
-            "how do you go to work",
-            "How do you go to work?",
-            "How do you go to work"
+            "how does your father go to work?",
+            "How does your father go to work?."
           ],
           "hints": [
             "السؤال بـ How do you + الفعل."
@@ -153,7 +152,7 @@
             "word-order"
           ],
           "feedback": {
-            "correct": "صح: How do you go to work? — سؤال بالمضارع البسيط.",
+            "correct": "صح: How does your father go to work?.",
             "wrongCategory": {
               "question-form": "السؤال محتاج do: How do you go…",
               "word-order": "الترتيب: How + do + you + go."

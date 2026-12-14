@@ -84,14 +84,14 @@
           "type": "checkpoint",
           "checkpointId": "v-w6u7.c1",
           "kicker": "توقّع",
-          "prompt": "قبل ما تسمع: عمر قال إنه بيشتغل هنا بقاله تلات سنين. نادية هتقول إيه عن نفسها؟",
+          "prompt": "نادية بتشتغل هنا من 2020. إيه الجملة؟",
           "options": [
-            "I have lived here since 2020.",
+            "I have worked here since 2020.",
             "I paid by card.",
             "This shirt is cheap."
           ],
           "correctAnswers": [
-            "I have lived here since 2020."
+            "I have worked here since 2020."
           ],
           "hints": [
             "هي هتقول مدة إقامتها بالمضارع التام كمان."
@@ -100,7 +100,7 @@
             "meaning"
           ],
           "feedback": {
-            "correct": "صح: I have lived here since 2020. — نفس الزمن، since + نقطة بداية.",
+            "correct": "صح: I have worked here since 2020.",
             "wrongCategory": {
               "meaning": "التاني عن دفع والتالت عن سعر. الاتنين مش كلام في مكتب."
             },
@@ -307,13 +307,13 @@
           "type": "checkpoint",
           "checkpointId": "v-w6u7.c2",
           "kicker": "دورك",
-          "prompt": "اكتب بالإنجليزي: «بشتغل هنا بقالي تلات سنين».",
+          "prompt": "اكتب بالإنجليزي: «بشتغل هنا بقالي خمس سنين».",
           "correctAnswers": [
-            "I have worked here for three years"
+            "I have worked here for five years"
           ],
           "acceptedVariants": [
-            "i have worked here for three years.",
-            "I have worked here for three years."
+            "i have worked here for five years",
+            "I have worked here for five years."
           ],
           "hints": [
             "have + worked، و for + المدة."
@@ -324,7 +324,7 @@
             "word-order"
           ],
           "feedback": {
-            "correct": "صح: I have worked here for three years. — have worked for.",
+            "correct": "صح: I have worked here for five years.",
             "wrongCategory": {
               "meaning": "لسه شغال، فمضارع تام مش ماضي.",
               "spelling": "work → worked (بس زوّد ed).",

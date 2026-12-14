@@ -84,14 +84,14 @@
           "type": "checkpoint",
           "checkpointId": "v-w5u5.c1",
           "kicker": "توقّع",
-          "prompt": "قبل ما تسمع: عمر قال إنه بقى أحسن. الدكتورة هتقول إيه بعد كده؟",
+          "prompt": "عمر بقى أحسن من الأسبوع اللي فات. إيه الجملة؟",
           "options": [
-            "Eat more vegetables.",
+            "I feel much better today.",
             "Do you have change for fifty pounds?",
             "The train arrives at six."
           ],
           "correctAnswers": [
-            "Eat more vegetables."
+            "I feel much better today."
           ],
           "hints": [
             "بعد التحسن، النصيحة بتزيد الحاجة المفيدة."
@@ -100,7 +100,7 @@
             "meaning"
           ],
           "feedback": {
-            "correct": "صح: Eat more vegetables. — النصيحة اللي بتكمّل التحسن.",
+            "correct": "صح: I feel much better today.",
             "wrongCategory": {
               "meaning": "التاني عن فكة والتالت عن قطر. الاتنين مش كلام دكتور."
             },
@@ -329,13 +329,13 @@
           "type": "checkpoint",
           "checkpointId": "v-w5u5.c2",
           "kicker": "دورك",
-          "prompt": "اكتب بالإنجليزي: «ده أحسن مطعم في البلد».",
+          "prompt": "اكتب بالإنجليزي: «ده أحسن فندق في البلد».",
           "correctAnswers": [
-            "This is the best restaurant in town"
+            "This is the best hotel in town"
           ],
           "acceptedVariants": [
-            "this is the best restaurant in town.",
-            "This is the best restaurant in town."
+            "this is the best hotel in town",
+            "This is the best hotel in town."
           ],
           "hints": [
             "good → the best، والتفضيل بياخد the."
@@ -346,7 +346,7 @@
             "word-order"
           ],
           "feedback": {
-            "correct": "صح: This is the best restaurant in town. — the best.",
+            "correct": "صح: This is the best hotel in town.",
             "wrongCategory": {
               "meaning": "تفضيل بين كل المطاعم، مش مقارنة بين اتنين.",
               "spelling": "good → best، مش goodest ولا bestest.",

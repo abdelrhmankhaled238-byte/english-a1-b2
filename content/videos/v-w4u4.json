@@ -89,14 +89,14 @@
           "type": "checkpoint",
           "checkpointId": "v-w4u4.c1",
           "kicker": "توقّع",
-          "prompt": "قبل ما تسمع: عمر عايز يجرّب الجاكيت. نادية ورا الكاشير. هتسأله إيه؟",
+          "prompt": "عمر عايز يجرّب جزمة. إيه الطلب؟",
           "options": [
-            "What size do you wear?",
+            "Can I try these shoes?",
             "I paid by card.",
             "The train arrives at six."
           ],
           "correctAnswers": [
-            "What size do you wear?"
+            "Can I try these shoes?"
           ],
           "hints": [
             "قبل التجربة، لازم تعرف المقاس."
@@ -105,7 +105,7 @@
             "meaning"
           ],
           "feedback": {
-            "correct": "صح: What size do you wear? — من غير المقاس مفيش تجربة.",
+            "correct": "صح: Can I try these shoes?.",
             "wrongCategory": {
               "meaning": "التاني عن الدفع، والتالت عن القطر. الاتنين مش سؤال قبل التجربة."
             },
@@ -340,13 +340,13 @@
           "type": "checkpoint",
           "checkpointId": "v-w4u4.c2",
           "kicker": "دورك",
-          "prompt": "حوّل للماضي البسيط: I pay by card.",
+          "prompt": "حوّل للماضي البسيط: I pay in cash.",
           "correctAnswers": [
-            "I paid by card"
+            "I paid in cash"
           ],
           "acceptedVariants": [
-            "i paid by card.",
-            "I paid by card."
+            "i paid in cash",
+            "I paid in cash."
           ],
           "hints": [
             "pay ماضيها شاذ: paid."
@@ -357,7 +357,7 @@
             "word-order"
           ],
           "feedback": {
-            "correct": "صح: I paid by card. — paid = ماضي pay.",
+            "correct": "صح: I paid in cash.",
             "wrongCategory": {
               "meaning": "الجملة عن الدفع، والفعل بس هو اللي يتغير.",
               "spelling": "pay → paid، مش payed.",

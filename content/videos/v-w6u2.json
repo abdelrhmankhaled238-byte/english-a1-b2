@@ -84,14 +84,14 @@
           "type": "checkpoint",
           "checkpointId": "v-w6u2.c1",
           "kicker": "توقّع",
-          "prompt": "قبل ما تسمع: عمر لازم يخلص التقرير النهارده، ونادية بعتتله حاجة. هتقول إيه؟",
+          "prompt": "نادية بعتت تقرير امبارح. إيه الجملة؟",
           "options": [
-            "I sent you an email yesterday.",
+            "I sent you the report yesterday.",
             "I paid by card.",
             "The train arrives at six."
           ],
           "correctAnswers": [
-            "I sent you an email yesterday."
+            "I sent you the report yesterday."
           ],
           "hints": [
             "في الشغل، الزميل بيقولك إنه بعتلك حاجة."
@@ -100,7 +100,7 @@
             "meaning"
           ],
           "feedback": {
-            "correct": "صح: I sent you an email yesterday. — الإيميل هو اللي فيه التفاصيل.",
+            "correct": "صح: I sent you the report yesterday.",
             "wrongCategory": {
               "meaning": "التاني عن دفع والتالت عن قطر. الاتنين مش كلام في مكتب."
             },
@@ -318,13 +318,13 @@
           "type": "checkpoint",
           "checkpointId": "v-w6u2.c2",
           "kicker": "دورك",
-          "prompt": "اكتب بالإنجليزي: «أنا ساكن هنا من عشر سنين».",
+          "prompt": "اكتب بالإنجليزي: «أنا ساكن هنا من خمس سنين».",
           "correctAnswers": [
-            "I have lived here for ten years"
+            "I have lived here for five years"
           ],
           "acceptedVariants": [
-            "i have lived here for ten years.",
-            "I have lived here for ten years."
+            "i have lived here for five years",
+            "I have lived here for five years."
           ],
           "hints": [
             "have + lived، و for + المدة."
@@ -335,7 +335,7 @@
             "word-order"
           ],
           "feedback": {
-            "correct": "صح: I have lived here for ten years. — have lived.",
+            "correct": "صح: I have lived here for five years.",
             "wrongCategory": {
               "meaning": "لسه مستمرة، فمحتاج المضارع التام.",
               "spelling": "live → lived (الـ e بتتشال).",

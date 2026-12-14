@@ -105,14 +105,13 @@
           "type": "checkpoint",
           "checkpointId": "v-w2u3.c1",
           "kicker": "وقفة",
-          "prompt": "قول إنك بتشتري خضار من السوق.",
+          "prompt": "قول إن أمك بتشتري خضار من السوق.",
           "correctAnswers": [
-            "I buy vegetables from the market"
+            "My mother buys vegetables from the market"
           ],
           "acceptedVariants": [
-            "i buy vegetables from the market",
-            "I buy vegetables from the market.",
-            "I buy vegetables from market"
+            "my mother buys vegetables from the market",
+            "My mother buys vegetables from the market."
           ],
           "hints": [
             "from = من، وبعدها المكان."
@@ -121,7 +120,7 @@
             "preposition"
           ],
           "feedback": {
-            "correct": "صح: I buy vegetables from the market. — from + المكان.",
+            "correct": "صح: My mother buys vegetables from the market.",
             "wrongCategory": {
               "preposition": "بنشتري from السوق، مش in السوق."
             },
@@ -209,14 +208,14 @@
           "type": "checkpoint",
           "checkpointId": "v-w2u3.c3",
           "kicker": "توقّع",
-          "prompt": "قبل ما تسمع: عمر قال إن المحل بيفتح الساعة تسعة. هانا هتكمّل بمواعيد مكان تاني. هتقول إيه؟",
+          "prompt": "عمر عايز يقول إن المحل بيقفل الساعة تلاتة. إيه الجملة؟",
           "options": [
-            "The bank closes at three.",
+            "The shop closes at three.",
             "Vegetables are good for you.",
             "My mother cooks very well."
           ],
           "correctAnswers": [
-            "The bank closes at three."
+            "The shop closes at three."
           ],
           "hints": [
             "دور على الساعة."
@@ -225,7 +224,7 @@
             "meaning"
           ],
           "feedback": {
-            "correct": "صح: The bank closes at three. — ده ميعاد قفل البنك.",
+            "correct": "صح: The shop closes at three.",
             "wrongCategory": {
               "meaning": "التانيتين مش عن مواعيد خالص."
             },
