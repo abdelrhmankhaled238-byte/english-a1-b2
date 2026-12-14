@@ -188,75 +188,82 @@ function weekMetaRow(head, here) {
   ]);
 }
 
-/* The week's tasks, beside its title: how many of the week's seven days' tasks are done, and the
-   way into that week's screen (#/learn/N), which is where the week card led before the days got
-   their own rows. A week that is still locked answers with its reason, exactly as the old card
-   did, instead of opening. */
-function weekTasksChip(ctx, week, lock) {
+/* A week's tasks: every one of its seven days' tasks, done and total. */
+function weekTasks(ctx, week) {
   const done = week.days.reduce((sum, day) => sum + dayDone(ctx.state, day, ctx.course).done, 0);
   const total = week.days.reduce((sum, day) => sum + tasksFor(day, ctx.course, ctx.state.onb, ctx.state).length, 0);
-  return el('button', {
-    class: 'plan-week-tasks' + (total > 0 && done === total ? ' is-done' : ''),
-    'aria-label': `مهام الأسبوع ${fmt.n(week.n)}: ${fmt.n(done)} من ${fmt.n(total)}`,
-    onclick: () => {
-      if (!lock.open) { toast(lock.reason, 6000); return; }
-      ctx.go(`#/learn/${week.n}`);
-    }
-  }, [
-    el('span', { text: 'مهام' }),
-    el('b', { text: `${fmt.n(done)}/${fmt.n(total)}` })
-  ]);
+  return { done, total };
 }
 
-/* One week in the list, its days showing. A folded week hides seven «مهام» buttons, which is what
-   he went looking for, so every week renders open; the week he is on is pinned and cannot be
-   folded at all, and the others can be folded by hand and are open again on the next visit. The
-   week's own مهام sits beside its title, in the same row, as it did on the week card. */
+/* The first day of a week he has not finished: where «ابدأ الأسبوع» goes. */
+function firstOpenDay(ctx, week) {
+  return week.days.find((day) => {
+    const d = dayDone(ctx.state, day, ctx.course);
+    return d.total === 0 || d.done < d.total;
+  }) || week.days[0];
+}
+
+/* A week as the same card as «إنت هنا», element for element: the kicker and its pill on the top
+   row, the week's name as the heading, one meta line, the task meter with its count under it, and
+   the same two buttons — the small bordered «المهام» into the week screen (#/learn/N) on the left
+   and the wide green one into the work. The day rows stay under all of it, one row per day, each
+   with its own «مهام done/total», and every week renders open: nothing is behind a tap. */
 function weekSection(ctx, week, opts) {
-  const open = !!opts.open;
   const pinned = !!opts.pinned;
-  const head = weekHead(ctx, week);
-  const section = el('section', {
-    class: 'card plan-week' + (open || pinned ? ' is-open' : '') + (pinned ? ' is-here' : '')
+  const lock = weekState(ctx.state, ctx.course, week.n);
+  const units = unitsForWeek(week.n);
+  const { done, total } = weekTasks(ctx, week);
+  const allDaysDone = week.days.every((day) => {
+    const d = dayDone(ctx.state, day, ctx.course);
+    return d.total > 0 && d.done === d.total;
   });
-  const body = weekBody(ctx, week, !head.lock.open);
-  if (!open && !pinned) body.classList.add('is-hidden');
+  const pill = !lock.open ? { text: 'مقفول', cls: '' }
+    : pinned ? { text: 'النهارده', cls: ' now' }
+      : allDaysDone ? { text: 'خلصت', cls: ' good' }
+        : null;
+  const here = currentDay(ctx.state, ctx.course);
+  const kicker = pinned
+    ? `إنت هنا · الأسبوع ${fmt.n(week.n)} · اليوم ${fmt.n(here.global)} من ${fmt.n(ctx.course.days.length)}`
+    : `الأسبوع ${fmt.n(week.n)} · ${week.level || ''} · ${fmt.n(week.days.length)} أيام`.replace(/ · $/, '');
+  const meta = `${fmt.n(units.length)} وحدة · ${fmt.n((week.words || []).length)} كلمة · فيديو وشرح`;
 
-  const chip = weekTasksChip(ctx, week, head.lock);
-  const row = el('div', { class: 'plan-week-row' });
-
-  if (pinned) {
-    row.appendChild(el('div', { class: 'plan-week-head plan-week-head-static' }, [head.node]));
-    row.appendChild(chip);
-    section.appendChild(row);
-    section.appendChild(weekMetaRow(head, true));
-    section.appendChild(body);
-    return section;
+  /* the wide green button: into today's unit, into the week's first unfinished day, or the reason */
+  let main;
+  if (!lock.open) {
+    main = el('button', { class: 'btn btn-primary btn-block', onclick: () => toast(lock.reason, 6000) }, ['مقفول']);
+  } else if (pinned) {
+    const unit = unitForDay(here.week, here.n);
+    main = el('button', {
+      class: 'btn btn-primary btn-block',
+      onclick: () => ctx.go(unit ? `#/unit/${unit.id}` : `#/day/w${here.week}d${here.n}`)
+    }, ['كمّل الوحدة']);
+  } else {
+    const day = firstOpenDay(ctx, week);
+    main = el('button', {
+      class: 'btn btn-primary btn-block',
+      onclick: () => ctx.go(`#/day/w${day.week}d${day.n}`)
+    }, ['ابدأ الأسبوع']);
   }
 
-  const chev = el('span', {
-    class: 'plan-chev',
-    'aria-hidden': 'true',
-    html: "<svg viewBox='0 0 24 24' width='16' height='16' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M6 9l6 6 6-6'/></svg>"
-  });
-
-  const toggle = el('button', {
-    class: 'plan-week-head',
-    'aria-expanded': open ? 'true' : 'false',
-    onclick: () => {
-      const showing = !body.classList.contains('is-hidden');
-      body.classList.toggle('is-hidden', showing);
-      section.classList.toggle('is-open', !showing);
-      toggle.setAttribute('aria-expanded', String(!showing));
-    }
-  }, [head.node, chev]);
-
-  row.appendChild(toggle);
-  row.appendChild(chip);
-  section.appendChild(row);
-  section.appendChild(weekMetaRow(head));
-  section.appendChild(body);
-  return section;
+  return el('section', {
+    class: 'card plan-week-card' + (pinned ? ' is-here' : '') + (lock.open ? '' : ' is-locked-week')
+  }, [
+    el('div', { class: 'stack plan-week-top' }, [
+      el('div', { class: 'row-between' }, [
+        el('p', { class: 'plan-hero-k', text: kicker }),
+        pill ? el('span', { class: 'pill' + pill.cls, text: pill.text }) : null
+      ]),
+      el('p', { class: 'card-title', text: week.title }),
+      el('p', { class: 'card-sub', text: meta }),
+      el('div', { class: 'meter', style: 'margin-top: var(--s2)' }, [el('i', { style: `width: ${fmt.pct(done, total)}%` })]),
+      el('p', { class: 'card-sub', text: `مهام الأسبوع: ${fmt.n(done)} من ${fmt.n(total)}` }),
+      el('div', { class: 'row', style: 'gap: var(--s2); margin-top: var(--s2)' }, [
+        main,
+        el('button', { class: 'btn', onclick: () => ctx.go(`#/learn/${week.n}`) }, ['المهام'])
+      ])
+    ]),
+    weekBody(ctx, week, !lock.open)
+  ]);
 }
 
 /* Where he is now: the day, its unit, and one button into it. */

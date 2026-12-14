@@ -381,20 +381,12 @@ bdi.num { white-space: nowrap; }
   background: none; border: 0;
 }
 .plan-week-head-static { cursor: default; }
-/* the week's own مهام sits in the header row, beside the title, as it did on the week card:
-   the count of the week's tasks, and the way into that week's screen */
-.plan-week-row { display: flex; align-items: flex-start; gap: var(--s2); padding-inline-end: var(--s4); }
-.plan-week-row > .plan-week-head { flex: 1; min-width: 0; width: auto; padding-inline-end: 0; }
-.plan-week-tasks {
-  flex: 0 0 auto; align-self: center; display: grid; place-items: center; gap: 1px;
-  min-height: 44px; padding: 4px 8px; line-height: 1.15;
-  border: 1px solid var(--line); border-radius: var(--r-md);
-  background: var(--surface); color: var(--ink-2);
-  font-size: 10.5px; font-weight: 700;
-}
-.plan-week-tasks b { font-size: var(--fs-micro); color: var(--ink); }
-.plan-week-tasks.is-done { border-color: var(--good); color: var(--good); }
-.plan-week-tasks.is-done b { color: var(--good); }
+/* a week is the «إنت هنا» card: the top block carries the same type scale and spacing as the
+   hero, and the day rows sit under it inside the same card, so the card has no padding of its
+   own and the two blocks bring theirs */
+.plan-week-card { padding: 0; overflow: hidden; }
+.plan-week-top { padding: var(--s4) var(--s4) var(--s2); }
+.plan-week-card.is-here { border-color: var(--accent); }
 .plan-week-title { flex: 1; min-width: 0; display: grid; gap: 2px; }
 .plan-week-k { font-size: var(--fs-micro); font-weight: 700; color: var(--accent); }
 .plan-week-side { flex: 0 0 auto; display: flex; align-items: center; gap: var(--s2); padding-top: 2px; }
