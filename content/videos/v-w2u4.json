@@ -1,0 +1,375 @@
+{
+  "videoId": "v-w2u4",
+  "unitId": "w2u4",
+  "level": "A1",
+  "title": "الروتين اليومي: بعد الشغل",
+  "format": "conversation",
+  "formatLabel": "محادثة في البيت",
+  "captions": "both",
+  "contentVersion": 1,
+  "estimatedSeconds": 135,
+  "objectives": [
+    "obj.w2.g1",
+    "obj.w2.g2",
+    "obj.w2.words4"
+  ],
+  "canDo": "تحكي بتعمل إيه بعد الشغل، وتقول حد تاني بيعمل إيه في يومه",
+  "reviewStatus": "needs-human-review",
+  "cast": [
+    {
+      "id": "hana",
+      "name": "Hana",
+      "side": "left",
+      "voice": "f"
+    },
+    {
+      "id": "omar",
+      "name": "Omar",
+      "side": "right",
+      "voice": "m"
+    }
+  ],
+  "scenes": [
+    {
+      "sceneId": "s1",
+      "stage": 1,
+      "background": "home",
+      "alt": "كنبة وتليفزيون في الصالة بعد المغرب",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "عمر رجع من الشغل، وهانا بتسأله بيعمل إيه في المسا.",
+          "seconds": 4
+        },
+        {
+          "type": "text",
+          "ar": "بعد الدرس ده هتحكي عن وقتك بعد الشغل: I finish work / We watch TV.",
+          "seconds": 5
+        }
+      ]
+    },
+    {
+      "sceneId": "s2",
+      "stage": 3,
+      "background": "home",
+      "alt": "عمر بيمسك كوباية شاي بعد الشغل",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "I finish work at five.",
+          "ar": "بخلص شغل الساعة خمسة.",
+          "blind": true,
+          "mood": "tired",
+          "gesture": "rest",
+          "listenGesture": "think",
+          "env": "01997313957632128993151107865433100",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "We watch TV in the evening.",
+          "ar": "بنتفرج على التليفزيون بالمسا.",
+          "mood": "smile",
+          "gesture": "point",
+          "listenGesture": "smile",
+          "env": "000000015998997114216994499999635793355655200000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s3",
+      "stage": 4,
+      "background": "home",
+      "alt": "هانا بتكتب في نوت بوك",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "I write in my notebook daily.",
+          "ar": "بكتب في نوت بوك كل يوم.",
+          "mood": "smile",
+          "gesture": "open",
+          "listenGesture": "smile",
+          "env": "000000006997389966765555568820372111456654443210000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w2u4.c1",
+          "kicker": "وقفة",
+          "prompt": "قول إنك بتكتب في نوت بوك كل يوم.",
+          "correctAnswers": [
+            "I write in my notebook daily"
+          ],
+          "acceptedVariants": [
+            "i write in my notebook daily",
+            "I write in my notebook daily.",
+            "I write in my notebook every day"
+          ],
+          "hints": [
+            "daily = كل يوم، وبتيجي في الآخر."
+          ],
+          "errorCategories": [
+            "word-order"
+          ],
+          "feedback": {
+            "correct": "صح: I write in my notebook daily.",
+            "wrongCategory": {
+              "word-order": "الترتيب: I + write + in my notebook + daily."
+            },
+            "rule": "الفعل + المكان + التكرار."
+          },
+          "masteryTargets": [
+            "obj.w2.g1"
+          ],
+          "evidence": "production"
+        }
+      ]
+    },
+    {
+      "sceneId": "s4",
+      "stage": 5,
+      "background": "home",
+      "alt": "تليفزيون شغال والدنيا ليل",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "He reads a book every night.",
+          "ar": "هو بيقرا كتاب كل ليلة.",
+          "mood": "smile",
+          "gesture": "open",
+          "listenGesture": "smile",
+          "env": "002745664255119951115963765335541000",
+          "envVoice": "m"
+        },
+        {
+          "type": "branch",
+          "branchId": "v-w2u4.b1",
+          "kicker": "اختار",
+          "prompt": "عايز تقول إن الأولاد بيلعبوا كورة يوم الجمعة. تقول إيه؟",
+          "options": [
+            {
+              "label": "The boys play football on Friday.",
+              "goto": "s4a",
+              "why": "الجمع boys بياخد الفعل من غير s."
+            },
+            {
+              "label": "She cleans the house on Saturday.",
+              "goto": "s4b",
+              "why": "دي جملة عن حد تاني ويوم تاني، مش عن الأولاد."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "s4a",
+      "stage": 5,
+      "background": "home",
+      "alt": "هانا بتوافق على الكلام",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "رد مناسب: الفاعل الجمع بياخد الفعل من غير s.",
+          "seconds": 3
+        },
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "The boys play football on Friday.",
+          "ar": "الأولاد بيلعبوا كورة يوم الجمعة.",
+          "mood": "happy",
+          "gesture": "nod",
+          "listenGesture": "smile",
+          "env": "00000001487468987300166541005950079965544205778848643200000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s4b",
+      "stage": 5,
+      "background": "home",
+      "alt": "هانا بتبصله بتركيز",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "الرد مش على السؤال: إنت سألت عن الأولاد ويوم الجمعة.",
+          "seconds": 4
+        },
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "The boys play football on Friday.",
+          "ar": "الأولاد بيلعبوا كورة يوم الجمعة.",
+          "mood": "think",
+          "gesture": "nod",
+          "listenGesture": "think",
+          "env": "00000001487468987300166541005950079965544205778848643200000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s5",
+      "stage": 6,
+      "background": "home",
+      "alt": "بيت مرتّب ومكنسة في الركن",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "She cleans the house on Saturday.",
+          "ar": "هي بتنضّف البيت يوم السبت.",
+          "mood": "smile",
+          "gesture": "point",
+          "listenGesture": "smile",
+          "env": "001356212777640076379941159842104997542554210",
+          "envVoice": "m"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w2u4.c2",
+          "kicker": "وقفة",
+          "prompt": "قول إنها بتنضّف البيت يوم السبت.",
+          "correctAnswers": [
+            "She cleans the house on Saturday"
+          ],
+          "acceptedVariants": [
+            "she cleans the house on saturday",
+            "She cleans the house on Saturday.",
+            "She cleans the house every Saturday"
+          ],
+          "hints": [
+            "she + الفعل + s، واليوم بياخد on."
+          ],
+          "errorCategories": [
+            "agreement",
+            "preposition"
+          ],
+          "feedback": {
+            "correct": "صح: She cleans the house on Saturday.",
+            "wrongCategory": {
+              "agreement": "she + cleans، فيها s.",
+              "preposition": "أيام الأسبوع بتاخد on: on Saturday."
+            },
+            "rule": "on + يوم الأسبوع، و he / she + الفعل + s."
+          },
+          "masteryTargets": [
+            "obj.w2.words4"
+          ],
+          "evidence": "production"
+        }
+      ]
+    },
+    {
+      "sceneId": "s6",
+      "stage": 7,
+      "background": "home",
+      "alt": "نوت بوك مفتوح والقلم جانبه",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w2u4.c3",
+          "kicker": "توقّع",
+          "prompt": "إيه الجملة اللي الفاعل فيها جمع؟",
+          "options": [
+            "The boys play football on Friday.",
+            "She cleans the house on Saturday.",
+            "He reads a book every night."
+          ],
+          "correctAnswers": [
+            "The boys play football on Friday."
+          ],
+          "hints": [
+            "دور على فاعل بأكتر من واحد."
+          ],
+          "errorCategories": [
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: The boys play football on Friday. — boys جمع، والفعل من غير s.",
+            "wrongCategory": {
+              "meaning": "التانيتين فاعلهم مفرد: she و he."
+            },
+            "rule": "الجمع + الفعل من غير s، والمفرد + الفعل + s."
+          },
+          "masteryTargets": [
+            "obj.w2.g1"
+          ],
+          "evidence": "recognition"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w2u4.c4",
+          "kicker": "موقف جديد",
+          "prompt": "صاحبك سألك بتعمل إيه بالمسا. قول إنك بتتفرج على التليفزيون بالمسا.",
+          "correctAnswers": [
+            "We watch TV in the evening"
+          ],
+          "acceptedVariants": [
+            "we watch tv in the evening",
+            "We watch TV in the evening.",
+            "I watch TV in the evening"
+          ],
+          "hints": [
+            "we + الفعل من غير s، و in the evening = بالمسا."
+          ],
+          "errorCategories": [
+            "agreement",
+            "preposition"
+          ],
+          "feedback": {
+            "correct": "صح: We watch TV in the evening. — نفس المهارة في موقف جديد.",
+            "wrongCategory": {
+              "agreement": "we بياخد الفعل من غير s.",
+              "preposition": "in the evening، والـ the موجودة."
+            },
+            "rule": "we + الفعل الأساسي + in the evening."
+          },
+          "masteryTargets": [
+            "obj.w2.g2"
+          ],
+          "evidence": "production",
+          "transfer": true
+        }
+      ]
+    }
+  ]
+}
