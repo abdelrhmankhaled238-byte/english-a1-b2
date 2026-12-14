@@ -212,9 +212,9 @@ const PROPS = {
   /* a drip stand with wheels, 122 px: the one object taller than the person standing next to it */
   drip: (g) => {
     floorShadow(g, 15);
-    g.appendChild(svg('circle', { cx: -11, cy: -3, r: 3.4, fill: '#7d8b8f' }));
-    g.appendChild(svg('circle', { cx: 11, cy: -3, r: 3.4, fill: '#7d8b8f' }));
-    g.appendChild(svg('path', { d: 'M-13 -7h26', stroke: '#9aa9ad', 'stroke-width': 3, 'stroke-linecap': 'round' }));
+    g.appendChild(svg('circle', { cx: -9, cy: -3, r: 3.2, fill: '#7d8b8f' }));
+    g.appendChild(svg('circle', { cx: 9, cy: -3, r: 3.2, fill: '#7d8b8f' }));
+    g.appendChild(svg('path', { d: 'M-11 -7h22', stroke: '#9aa9ad', 'stroke-width': 3, 'stroke-linecap': 'round' }));
     g.appendChild(svg('path', { d: 'M0 -7V-108', stroke: '#9aa9ad', 'stroke-width': 3, 'stroke-linecap': 'round' }));
     g.appendChild(svg('path', { d: 'M0 -108q0-6-6-6h-5', stroke: '#9aa9ad', 'stroke-width': 3, fill: 'none', 'stroke-linecap': 'round' }));
     g.appendChild(svg('rect', { x: -25, y: -114, width: 14, height: 22, rx: 6, fill: '#e9f2f4', stroke: '#9aa9ad', 'stroke-width': 1.4 }));
@@ -234,26 +234,21 @@ const TONE_FALLBACK = '#0c6b60';
 
 /* Where an object can stand in each place, worked out from that template's own furniture so nothing
    is ever drawn behind a plant, a desk or a counter. Two slots per place, wall line first. */
-/* Where the unit's two objects stand, per place: one point on the floor line, between the two
-   figures. Their silhouettes take x 60-148 and x 242-330, so the pair sits inside x 148-242 and is
-   never drawn behind a person; the camera's 1.12 zoom on either speaker crops the far corner, never
-   the middle, so nothing that carries the week's meaning is ever cut off. The point moves by a few
-   pixels per place where that template's own furniture sits under it. */
-const FLOOR = 232;                    /* the figures' feet are at y 246; an object stands 14 px
-                                         behind that line, because the camera crops the frame at the
-                                         waist on a line beat and a base at 246 loses its shadow off
-                                         the bottom edge */
+/* Where the unit's two objects stand, per place: one to the left of the left figure and one to the
+   right of the right one, so each has clear space round it and neither covers a body. The figures
+   take x 60-148 and x 242-330, so the two outer bands (x 0-60 and 330-390) are free. Each point is
+   on that template's own ground line, which puts the objects in the middle of the room with the
+   floor band in front of them and the figures nearer the camera. */
 const PROP_SLOTS = {
-  classroom: 196,   /* the desks end at y193, so the floor in front of them is clear */
-  shop: 194,        /* the counter is the whole floor from y150; the objects stand in front of it */
-  office: 198,      /* desk 30-180, plant 26-54, the window is above */
-  home: 194,        /* the table is centred from y150; the pair stands in front of its leg */
-  street: 196,      /* the pavement: a bag set down here rests on the ground beside the figure */
-  hospital: 198,    /* bed 22-172, the ward's own drip stand at 178-196, curtain from 226 */
-  airport: 196,     /* the gate desk is 0-140 from y146, the window above */
-  restaurant: 194   /* the table is centred from y166 */
+  classroom: [[40, 182], [350, 182]],   /* the desks' legs end at y193: the pair stands in front of them */
+  shop: [[40, 184], [350, 184]],        /* in front of the counter face, which is the whole lower half */
+  office: [[40, 184], [350, 184]],      /* desk 30-180, the window above the right corner */
+  home: [[40, 184], [350, 184]],        /* off the rug, which runs 75-315 */
+  street: [[40, 184], [350, 184]],      /* on the pavement, level with the houses' ground line */
+  hospital: [[40, 184], [350, 184]],    /* left of the bed, right of the curtain */
+  airport: [[40, 180], [350, 180]],     /* in front of the gate desk and the window */
+  restaurant: [[40, 186], [350, 186]]   /* outside the table's foot */
 };
-
 /* The unit's stage dressing: accent + objects, derived from the unit id alone so it is the same on
    every load and needs no lesson file to change. */
 export function unitStage(unitId) {
@@ -266,13 +261,15 @@ export function unitStage(unitId) {
   return { tone, props };
 }
 
+/* The floor corners belong to the unit's two objects now, so the decorative plants are gone from
+   the templates that had one: an object and a plant in the same 60 px corner read as clutter. */
 const BACKGROUNDS = {
-  classroom: (g) => { board(g); windowPane(g); desk(g, 24, 150); desk(g, 252, 150); plant(g, 356, 210); },
-  hospital: (g) => { ward(g); plant(g, 60, 226); },
-  airport: (g) => { gate(g); plant(g, 356, 226); },
-  restaurant: (g) => { dining(g); plant(g, 60, 226); },
+  classroom: (g) => { board(g); windowPane(g); desk(g, 24, 150); desk(g, 252, 150); },
+  hospital: (g) => { ward(g); },
+  airport: (g) => { gate(g); },
+  restaurant: (g) => { dining(g); },
   shop: (g) => { counter(g); shelf(g); },
-  office: (g) => { deskOffice(g); windowPane(g, 246); plant(g, 40, 200); },
+  office: (g) => { deskOffice(g); windowPane(g, 246); },
   home: (g) => { cafe(g); },
   street: (g) => { houses(g); }
 };
@@ -601,18 +598,16 @@ function build(host, ctx, lesson, videoId) {
        people, so nothing the learner reads ever changes */
     bg.appendChild(svg('rect', { x: 0, y: 0, width: 390, height: 260, fill: stageUnit.tone, opacity: '0.05' }));
     bg.appendChild(svg('rect', { x: 0, y: 0, width: 390, height: 9, fill: stageUnit.tone, opacity: '0.9' }));
-    const floorX = PROP_SLOTS[scene.background] || PROP_SLOTS.home;
-    const pair = svg('g', { transform: `translate(${floorX} ${FLOOR})` });
+    const slots = PROP_SLOTS[scene.background] || PROP_SLOTS.home;
     stageUnit.props.forEach((name, i) => {
       const draw = PROPS[name];
       if (!draw) return;
-      /* the two objects stand side by side on the same floor point: the first to its left, the
-         second to its right, so a pair reads as one arrangement and neither lands on a figure */
-      const g2 = svg('g', { transform: `translate(${i === 0 ? -30 : 27} 0)` });
+      /* one object either side of the two figures, each on its own ground point */
+      const slot = slots[i] || slots[0];
+      const g2 = svg('g', { transform: `translate(${slot[0]} ${slot[1]})` });
       draw(g2);
-      pair.appendChild(g2);
+      bg.appendChild(g2);
     });
-    bg.appendChild(pair);
     cam.appendChild(bg);
     const speaking = beat.type === 'line' ? beat.speaker : null;
     (scene.cast || []).forEach((id, i) => {
@@ -630,15 +625,16 @@ function build(host, ctx, lesson, videoId) {
     applyCamera(item);
   }
 
-  function applyCamera(item) {
+  /* One framing for the whole lesson. The old camera pushed in 1.12 on whoever was speaking, which
+     filled 90% of the frame with two heads and cropped the floor, the objects and the room out of it.
+     At 1.02 about the middle the figures are 63% of the frame height and the floor band in front of
+     them is a quarter of it, with nothing outside the frame. The speaker is still marked by the
+     shadow, the mouth and the head turn. */
+  function applyCamera() {
     const cam = stage.querySelector('.vid-cam');
     if (!cam) return;
-    const beat = item.beat;
-    const who = beat.type === 'line' ? (byId[beat.speaker] || {}) : null;
-    const x = who ? (who.side === 'left' ? 104 : 286) : 195;
-    const zoom = who ? 1.12 : 1.02;
-    cam.style.transformOrigin = `${x}px 152px`;
-    cam.style.transform = `scale(${zoom}) translate(${(195 - x) * 0.32}px, ${who ? 2 : 0}px)`;
+    cam.style.transformOrigin = '195px 130px';
+    cam.style.transform = 'scale(1.02)';
   }
 
   /* The mouth follows the recording: the build step stored one digit per 40 ms of audio, and
@@ -719,6 +715,7 @@ function build(host, ctx, lesson, videoId) {
     progressBar.style.width = `${Math.round(((index + 1) / beats.length) * 100)}%`;
     clear(overlay);
     overlay.classList.add('is-hidden');
+    overlay.classList.remove('is-narration');
     stageWrap.classList.remove('is-checkpoint');
     prefs.lastBeat = index;
     prefs.lastAt = Date.now();
@@ -754,6 +751,7 @@ function build(host, ctx, lesson, videoId) {
     if (item.beat.type === 'text') {
       renderCaption(null, null);
       overlay.classList.remove('is-hidden');
+      overlay.classList.add('is-narration');
       overlay.appendChild(el('div', { class: 'vid-text-beat' }, [
         el('p', { class: 'vid-beat-ar', text: item.beat.ar }),
         item.beat.en ? el('p', { class: 'vid-beat-en', dir: 'ltr', text: item.beat.en }) : null

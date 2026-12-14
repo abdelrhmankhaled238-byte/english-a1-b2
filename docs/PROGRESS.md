@@ -6,49 +6,56 @@ runs.
 
 ---
 
-## Stage: the objects stand on the floor, and the bag comes down from the rooftops — integrating agent, 14 Dec 2026
+## Stage: the objects stand on the floor, and the camera pulls back — integrating agent, 14 Dec 2026
 
 ### Done
 
 - **What was wrong, one cause for both defects.** The unit's two objects were drawn from the top-left
-  corner of a wall slot: `PROP_SLOTS` held x/y points around y 52-120, so an object hung at wall
+  corner of a wall slot (`PROP_SLOTS` held x/y points around y 52-120), so an object hung at wall
   height with no base under it and no shadow. In `street` the only free "wall" was the sky above the
   rooftops, which is why the week's bag floated over the houses.
-- **What changed** (`src/screens/video.js` only, plus this file): every object is drawn upward from
-  its own base at (0,0), so the point it is placed at is the point where it touches the ground; each
-  carries a two-layer shadow ellipse under that base; and each height is chosen against the figures,
-  who are 162 px from head (y 84) to feet (y 246): bag 46, folders on a low stool 52, A-frame price
-  sign 74, side table with the phone on it 76, menu stand 92, grandfather clock 118, drip stand with
-  wheels 122. `PROP_SLOTS` is now one floor point per place, inside the band between the two figures
-  (their silhouettes take x 60-148 and x 242-330), so an object is never behind a person and never in
-  the corner the camera crops.
-- **Why the floor point is 232 and not the figures' own 246.** On a line beat the camera scales 1.12
-  about the speaker, which puts y 246 exactly on the frame's bottom edge and cuts a base and its
-  shadow off. An object 14 px behind that line keeps both inside the frame and reads as standing
-  slightly further back, which is what furniture behind two people does anyway.
-- **The ward's own drip stand came out** (`ward()`): all 18 hospital scenes are in week 5, whose
-  stage object is a drip stand, so the template's decorative pole stood beside it as a second one.
-  The bed, the rail and the curtain are untouched.
+- **The objects.** Each is drawn upward from its own base at (0,0), so the point it is placed at is
+  the point where it touches the ground, and each carries a two-layer shadow under that base. Heights
+  are sized against the 162 px figure: bag 46, folders on a low stool 52, A-frame price sign 74, side
+  table with the phone on it 76, menu stand 92, grandfather clock 118, drip stand with wheels 122.
+- **The framing was the other half of it.** The camera pushed in 1.12 on whoever was speaking, which
+  put two heads over 90% of the frame and cropped the floor, the room and both objects out of it.
+  `applyCamera()` now holds one framing for the whole lesson: `scale(1.02)` about the middle, so the
+  figures are 63% of the frame height, the floor band in front of them is a quarter of it, and
+  nothing is cropped. The speaker is still marked by the shadow, the mouth and the head turn.
+- **Placement.** One object to the left of the left figure and one to the right of the right one
+  (x 40 and x 350; the figures take x 60-148 and 242-330), each on its own ground point at y 180-186,
+  so each has clear space round it, neither overlaps a body, and both sit above the narration card.
+  The decorative plants came out of the five templates that had one: an object and a plant in the
+  same 60 px corner read as clutter.
+- **The narration card was covering a third of the scene.** `.vid-overlay.is-narration` now draws a
+  bottom gradient instead of a 45% scrim over the whole frame, and the card itself is compact
+  (`--fs-small`, `--s2` padding, about 72 px in a 238 px frame), so the objects stay in view while
+  the narration is on screen.
+- **Fixed in passing: the overlay dimmed every line beat.** `.vid-overlay{display:flex}` is declared
+  after `.is-hidden` with the same weight, so an empty overlay stayed on screen and darkened the whole
+  stage by 45% on every line. `.vid-overlay.is-hidden{display:none}` puts the hiding back in charge,
+  the same class-order trap the speak rules hit earlier.
 - **The runtime error behind the reverted attempt, named.** `e3642f2` deleted `WEEK_PROPS`,
   `UNIT_TONES` and `TONE_FALLBACK` while `unitStage()` still read them, so the first `drawScene` threw
   `ReferenceError: Can't find variable: WEEK_PROPS`. It was thrown inside `build()`, which runs in the
   lesson-fetch `.then()`, so the `.catch` under it showed «الدرس مش عارف يفتح» and the network looked
-  innocent. That commit's slots also put every base at y 296 in a 260-tall frame, off-screen. All
-  three constants are still in the file now, and `unitStage()` reads them unchanged.
+  innocent. Its slots also put every base at y 296 in a 260-tall frame, off-screen. All three
+  constants are still in the file and `unitStage()` is untouched.
 - **Tested** at 390x844 in headless Chrome on the local build, one lesson per place, each opened on a
-  line beat with an empty console and every object standing on its shadow: `v-w1u1` classroom,
+  narration beat with an empty console and both objects clear of the card: `v-w1u1` classroom,
   `v-w1u2` home, `v-w3u1` street, `v-w4u1` shop, `v-w4u7` restaurant, `v-w5u1` hospital, `v-w6u1`
-  office, `v-w7u5` airport. `node tools/check-videos.mjs` exits 0 for all 66. Build `b91-202612141437`.
+  office, `v-w7u5` airport. `node tools/check-videos.mjs` exits 0 for all 66.
 
 ### Not done, or limited
 
-- **Two objects on one floor point is a compromise.** They stand 57 px apart, so a pair reads as one
-  arrangement rather than two pieces of furniture with room between them. One object per scene would
-  compose better, but it would drop one of the two the week is about.
-- **The shop has no floor to stand on.** The counter is the whole lower half of that template, so the
-  sign and the bag stand in front of its front panel and the shadow is the only thing saying "floor".
-- **A text beat covers the bottom 40% of the frame** with its card, so the objects are hidden while
-  narration is on screen. That is the card, not the objects; on a line beat the whole set is visible.
+- **The shop has no floor plane.** The counter is the whole lower half of that template, so the sign
+  and the bag stand in front of its face and the shadow is the only thing saying "floor".
+- **The hospital bed sits behind the left object**, so the ward's bed reads as a pale block rather
+  than a bed in that week.
+- **Two objects per scene still reads as a pair of markers**, not as two pieces of furniture with a
+  room around them: at 390 px wide there is no space for more.
+- **Photographed one lesson per place, not all 66.**
 
 ---
 

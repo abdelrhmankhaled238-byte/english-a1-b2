@@ -287,6 +287,18 @@ bdi.num { white-space: nowrap; }
 .vid-person.is-speaking { filter: drop-shadow(0 2px 6px rgba(24, 20, 16, .18)); }
 .vid-overlay { position: absolute; inset: 0; display: flex; align-items: flex-end; justify-content: center; padding: var(--s2); background: rgba(20, 18, 15, .45); }
 .vid-text-beat { background: var(--surface); border-radius: var(--r-md); padding: var(--s4); text-align: center; box-shadow: var(--shadow-2); }
+/* A narration beat is not a checkpoint: the scene stays readable behind it, so the scrim only
+   darkens the bottom of the frame and the card is a compact band there. The card ends up ~72 px in
+   a 238 px frame, which leaves the objects standing at the back of the room in view while the
+   narration is on screen. */
+.vid-overlay.is-narration { align-items: flex-end; padding: var(--s2);
+  background: linear-gradient(to top, rgba(20, 18, 15, .45) 0%, rgba(20, 18, 15, .18) 44%, rgba(20, 18, 15, 0) 74%); }
+.vid-overlay.is-narration .vid-text-beat { padding: var(--s2) var(--s3); max-width: 100%; }
+.vid-overlay.is-narration .vid-beat-ar { font-size: var(--fs-small); line-height: 1.45; }
+/* Same class-order trap the speak rules hit: .vid-overlay{display:flex} is declared after .is-hidden
+   and carries the same weight, so an empty overlay stayed on screen and dimmed every line beat by
+   45%. This puts the hiding back in charge, which is what show() already meant by adding the class. */
+.vid-overlay.is-hidden { display: none; }
 .vid-beat-ar { font-size: var(--fs-body); color: var(--ink); line-height: var(--lh-body); }
 .vid-beat-en { font-size: var(--fs-small); color: var(--ink-2); margin-top: var(--s2); }
 .vid-captions { min-height: 62px; padding: var(--s2) var(--s3); background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-md); }
