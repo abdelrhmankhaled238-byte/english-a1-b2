@@ -1,0 +1,362 @@
+{
+  "videoId": "v-w3u2",
+  "unitId": "w3u2",
+  "level": "A1",
+  "title": "البيت والمدينة: بشوف إيه من هنا",
+  "format": "conversation",
+  "formatLabel": "محادثة في الشارع",
+  "captions": "both",
+  "contentVersion": 1,
+  "estimatedSeconds": 90,
+  "objectives": [
+    "obj.w3.g1",
+    "obj.w3.g2",
+    "obj.w3.words2"
+  ],
+  "canDo": "تقول تقدر تعمل إيه وتشوف إيه، وتوصف حاجة فين بالنسبة للمكان",
+  "reviewStatus": "needs-human-review",
+  "cast": [
+    {
+      "id": "hana",
+      "name": "Hana",
+      "side": "left",
+      "voice": "f"
+    },
+    {
+      "id": "omar",
+      "name": "Omar",
+      "side": "right",
+      "voice": "m"
+    }
+  ],
+  "scenes": [
+    {
+      "sceneId": "s1",
+      "stage": 1,
+      "background": "street",
+      "alt": "شارع فيه عمارات ومدرسة بعيدة",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "هانا وعمر واقفين في الشارع، وبيشوفوا حاجات من بعيد.",
+          "seconds": 4
+        },
+        {
+          "type": "text",
+          "ar": "بعد الدرس ده هتقول بتشوف إيه وتقدر تعمل إيه: I can see / I can't find.",
+          "seconds": 5
+        }
+      ]
+    },
+    {
+      "sceneId": "s2",
+      "stage": 3,
+      "background": "street",
+      "alt": "عمارة سكنية ومدرسة في آخر الشارع",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "There are two rooms in my flat.",
+          "ar": "فيه أوضتين في شقتي.",
+          "blind": true,
+          "mood": "smile",
+          "gesture": "open",
+          "listenGesture": "smile",
+          "env": "000000239999830119998589899447665521036776540100000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "I can see the school from here.",
+          "ar": "أنا شايف المدرسة من هنا.",
+          "mood": "smile",
+          "gesture": "point",
+          "listenGesture": "smile",
+          "env": "782145211342252111058984103532233221",
+          "envVoice": "m"
+        }
+      ]
+    },
+    {
+      "sceneId": "s3",
+      "stage": 4,
+      "background": "street",
+      "alt": "مدرسة بعيدة في نهاية الشارع",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w3u2.c1",
+          "kicker": "وقفة",
+          "prompt": "قول إنك شايف المدرسة من هنا.",
+          "correctAnswers": [
+            "I can see the school from here"
+          ],
+          "acceptedVariants": [
+            "i can see the school from here",
+            "I can see the school from here.",
+            "I can see school from here"
+          ],
+          "hints": [
+            "I can + الفعل الأصلي، و from here = من هنا."
+          ],
+          "errorCategories": [
+            "modal",
+            "preposition"
+          ],
+          "feedback": {
+            "correct": "صح: I can see the school from here.",
+            "wrongCategory": {
+              "modal": "بعد can الفعل بييجي أصلي: can see.",
+              "preposition": "from here = من هنا."
+            },
+            "rule": "can + الفعل الأساسي، و from + المكان."
+          },
+          "masteryTargets": [
+            "obj.w3.g1"
+          ],
+          "evidence": "production"
+        }
+      ]
+    },
+    {
+      "sceneId": "s4",
+      "stage": 5,
+      "background": "street",
+      "alt": "محل جانب بنك وهانا بتبص",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "The shop is on the left.",
+          "ar": "المحل على الشمال.",
+          "mood": "think",
+          "gesture": "point",
+          "listenGesture": "think",
+          "env": "00000055932488601872678997579997201010000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "branch",
+          "branchId": "v-w3u2.b1",
+          "kicker": "اختار",
+          "prompt": "صاحبك قال المحل جانب البنك، وإنت مش شايفه خالص. ترد بإيه؟",
+          "options": [
+            {
+              "label": "I can't find my keys.",
+              "goto": "s4a",
+              "why": "المفاتيح مش المحل. الرد ده مش بيوصّلك لحاجة."
+            },
+            {
+              "label": "I can't find it.",
+              "goto": "s4b",
+              "why": "بتقول الحقيقة: مش شايفه، فيشرحلك تاني بدل ما تمشي وتدور لوحدك."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "s4a",
+      "stage": 5,
+      "background": "street",
+      "alt": "هانا بتبصله ومش فاهمة",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "الرد بعيد عن الموقف: هو بيتكلم عن المحل، وإنت جبت سيرة المفاتيح.",
+          "seconds": 4
+        },
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "I can't find it.",
+          "ar": "أنا مش لاقيه.",
+          "mood": "think",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "000000563015853008987986630100000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s4b",
+      "stage": 5,
+      "background": "street",
+      "alt": "عمر بيشرح ويشاور على الناحية التانية",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "رد مناسب: قلت مش شايفه، فهو شرحلك تاني — وده اللي بيحل الموقف.",
+          "seconds": 4
+        },
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "I can't find it.",
+          "ar": "أنا مش لاقيه.",
+          "mood": "smile",
+          "gesture": "open",
+          "listenGesture": "smile",
+          "env": "000000563015853008987986630100000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s5",
+      "stage": 6,
+      "background": "home",
+      "alt": "شنطة على الكرسي وتليفون جانبها",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "My phone is in the bag.",
+          "ar": "تليفوني في الشنطة.",
+          "mood": "smile",
+          "gesture": "point",
+          "listenGesture": "smile",
+          "env": "4997212998774325524657318977531",
+          "envVoice": "m"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w3u2.c2",
+          "kicker": "وقفة",
+          "prompt": "قول إن تليفونك في الشنطة.",
+          "correctAnswers": [
+            "My phone is in the bag"
+          ],
+          "acceptedVariants": [
+            "my phone is in the bag",
+            "My phone is in the bag.",
+            "My phone is inside the bag"
+          ],
+          "hints": [
+            "in = جوه، و on = على."
+          ],
+          "errorCategories": [
+            "preposition"
+          ],
+          "feedback": {
+            "correct": "صح: My phone is in the bag.",
+            "wrongCategory": {
+              "preposition": "الحاجة جوه الشنطة = in the bag."
+            },
+            "rule": "in + المكان المقفول، on + السطح."
+          },
+          "masteryTargets": [
+            "obj.w3.g2"
+          ],
+          "evidence": "production"
+        }
+      ]
+    },
+    {
+      "sceneId": "s6",
+      "stage": 7,
+      "background": "home",
+      "alt": "أوضة فيها سرير وشباك",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w3u2.c3",
+          "kicker": "توقّع",
+          "prompt": "إيه الجملة اللي بتقول فيه إيه في الشقة؟",
+          "options": [
+            "There are two rooms in my flat.",
+            "I can see the school from here.",
+            "My phone is in the bag."
+          ],
+          "correctAnswers": [
+            "There are two rooms in my flat."
+          ],
+          "hints": [
+            "دور على there are."
+          ],
+          "errorCategories": [
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: There are two rooms in my flat. — فيها أوضتين.",
+            "wrongCategory": {
+              "meaning": "التانية عن الشوف والتالتة عن التليفون."
+            },
+            "rule": "There are + جمع + في المكان."
+          },
+          "masteryTargets": [
+            "obj.w3.g1"
+          ],
+          "evidence": "recognition"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w3u2.c4",
+          "kicker": "موقف جديد",
+          "prompt": "واحد سألك عن البيت الجديد. قول إن فيه أوضتين في شقتك.",
+          "correctAnswers": [
+            "There are two rooms in my flat"
+          ],
+          "acceptedVariants": [
+            "there are two rooms in my flat",
+            "There are two rooms in my flat.",
+            "There are 2 rooms in my flat"
+          ],
+          "hints": [
+            "أكتر من واحد = there are، مش there is."
+          ],
+          "errorCategories": [
+            "agreement"
+          ],
+          "feedback": {
+            "correct": "صح: There are two rooms in my flat. — نفس المهارة في موقف جديد.",
+            "wrongCategory": {
+              "agreement": "rooms جمع، فبنقول there are."
+            },
+            "rule": "There are + جمع، there is + مفرد."
+          },
+          "masteryTargets": [
+            "obj.w3.g1"
+          ],
+          "evidence": "production",
+          "transfer": true
+        }
+      ]
+    }
+  ]
+}
