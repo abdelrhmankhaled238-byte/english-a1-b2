@@ -1,0 +1,447 @@
+{
+  "videoId": "v-w8u5",
+  "contentVersion": 2,
+  "reviewStatus": "needs-human-review",
+  "unitId": "w8u5",
+  "level": "B1",
+  "format": "conversation",
+  "formatLabel": "محادثة مدينة",
+  "title": "الشارع بقى زحمة",
+  "canDo": "تتكلم عن مشاكل المدينة، وتدي نصيحة بالشرط الثاني",
+  "objectives": [
+    "obj.w8.g2",
+    "obj.w8.g1"
+  ],
+  "estimatedSeconds": 170,
+  "captions": "en",
+  "cast": [
+    {
+      "id": "nadia",
+      "name": "Nadia",
+      "side": "left",
+      "voice": "f"
+    },
+    {
+      "id": "omar",
+      "name": "Omar",
+      "side": "right",
+      "voice": "m"
+    },
+    {
+      "id": "hana",
+      "name": "Hana",
+      "side": "left",
+      "voice": "f"
+    }
+  ],
+  "scenes": [
+    {
+      "sceneId": "s1",
+      "stage": 1,
+      "background": "street",
+      "alt": "شارع زحمة، نادية وعمر واقفين على الرصيف",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "نادية وعمر واقفين في الزحمة، وكل واحد شايف إن المدينة بقت أسوأ. واحد منهم بيقف عند الشكوى.",
+          "seconds": 6
+        },
+        {
+          "type": "text",
+          "ar": "بعد الدرس هتقدر تتكلم عن مشاكل المدينة، وتدي نصيحة بالشرط الثاني.",
+          "seconds": 6
+        }
+      ]
+    },
+    {
+      "sceneId": "s2",
+      "stage": 3,
+      "background": "street",
+      "alt": "نادية وعمر على الرصيف وعربيات بتعدي",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "The traffic is terrible in the morning.",
+          "ar": "المرور بشع الصبح.",
+          "mood": "concern",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "016312299984015101541011499875278666765546798542211",
+          "envVoice": "m",
+          "blind": true
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w8u5.c1",
+          "kicker": "توقّع",
+          "prompt": "عمر بيشتكي من الزحمة. نادية هتكمل بإيه؟",
+          "correctAnswers": [
+            "Pollution is a serious problem in big cities."
+          ],
+          "options": [
+            "Pollution is a serious problem in big cities.",
+            "He became rich after ten years of work.",
+            "Crime has decreased in our area."
+          ],
+          "hints": [
+            "الزحمة بتجيب مشكلة تانية معاها."
+          ],
+          "errorCategories": [
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: Pollution is a serious problem in big cities.. — الرد بيكمل نفس المشكلة: الزحمة ← التلوث.",
+            "wrongCategory": {
+              "meaning": "التانية حكاية عن حد والتالتة خبر حلو — مش نتيجة الزحمة."
+            },
+            "rule": "الرد بيكمل نفس المشكلة: الزحمة ← التلوث."
+          },
+          "masteryTargets": [
+            "obj.w8.g2"
+          ],
+          "evidence": "recognition"
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "Pollution is a serious problem in big cities.",
+          "ar": "التلوث مشكلة كبيرة في المدن الكبيرة.",
+          "mood": "concern",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "000000016557722266543232252000356665410147993454434326642100553322100000000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "branch",
+          "branchId": "v-w8u5.b1",
+          "kicker": "اختار",
+          "prompt": "الكلام بقى عن المدينة. عمر يكمل بإيه؟",
+          "options": [
+            {
+              "label": "Crime has decreased in our area.",
+              "goto": "s2a",
+              "why": "دخل الناحية التانية من الصورة، فالكلام بقى متوازن."
+            },
+            {
+              "label": "He became rich after ten years of work.",
+              "goto": "s2b",
+              "why": "حكاية عن واحد مش في الموضوع. المشكلة لسه زي ما هي."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "s2a",
+      "stage": 3,
+      "background": "street",
+      "alt": "نادية وعمر بيمشوا والكلام هادي",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "Crime has decreased in our area.",
+          "ar": "الجريمة قلت في منطقتنا.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "0012999765686100385105772100144579875899754431",
+          "envVoice": "m"
+        },
+        {
+          "type": "text",
+          "ar": "الصورة بقت كاملة: مشكلة وحاجة اتحسنت.",
+          "seconds": 4
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "Many young people are unemployed.",
+          "ar": "شباب كتير مش لاقيين شغل.",
+          "mood": "concern",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "0000000046785459945689816511546764456674105776543100000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s2b",
+      "stage": 3,
+      "background": "street",
+      "alt": "عمر بيبص على الطريق",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "He became rich after ten years of work.",
+          "ar": "بقى غني بعد عشر سنين شغل.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "0056327314876569602478862038411598565566762243112553100",
+          "envVoice": "m"
+        },
+        {
+          "type": "text",
+          "ar": "حكى حكاية عن حد. مفيش حل ولا خطة، والزحمة زي ما هي.",
+          "seconds": 4
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "They help poor families in the village.",
+          "ar": "بيساعدوا الأسر الفقيرة في القرية.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "000000003698436981013875104665665422555315543432122100000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s3",
+      "stage": 4,
+      "background": "street",
+      "alt": "نادية بتشرح الشرط الثاني",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "الشرط الثاني: If + ماضي بسيط، والنتيجة would + المصدر.",
+          "seconds": 6
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "What would you do if you won the lottery?",
+          "ar": "هتعمل إيه لو كسبت اللوتري؟",
+          "mood": "think",
+          "gesture": "open",
+          "listenGesture": "rest",
+          "env": "000000014993435844877721556999648998565432100000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "text",
+          "ar": "وللنصيحة: If I were you, I would… — بنقول were مع I.",
+          "seconds": 6
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "If I were you, I would study more.",
+          "ar": "لو أنا مكانك، كنت ذاكرت أكتر.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "0151099866874234433110002887672111039745546999964210",
+          "envVoice": "m"
+        },
+        {
+          "type": "slow",
+          "note": "ركّز على would study — would + المصدر."
+        }
+      ]
+    },
+    {
+      "sceneId": "s4",
+      "stage": 5,
+      "background": "street",
+      "alt": "عمر بيكتب النصيحة",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w8u5.c2",
+          "kicker": "دورك",
+          "prompt": "انصحه بالشرط الثاني: «لو أنا مكانك، كنت استخدمت الأتوبيس».",
+          "correctAnswers": [
+            "If I were you, I would use the bus"
+          ],
+          "acceptedVariants": [
+            "if i were you, i would use the bus",
+            "If I were you I would use the bus",
+            "if i were you, i would use the bus."
+          ],
+          "hints": [
+            "If I were you + would + المصدر."
+          ],
+          "errorCategories": [
+            "verb-form",
+            "word-order"
+          ],
+          "feedback": {
+            "correct": "صح: If I were you, I would use the bus. — If I were you, I would + مصدر.",
+            "wrongCategory": {
+              "verb-form": "بعد would المصدر: use، مش used.",
+              "word-order": "If I were you بتجي الأول."
+            },
+            "rule": "If I were you, I would + مصدر."
+          },
+          "masteryTargets": [
+            "obj.w8.g2"
+          ],
+          "evidence": "production"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w8u5.c3",
+          "kicker": "دورك",
+          "prompt": "كمّل: If I had more time, I ____ (help) in the community.",
+          "correctAnswers": [
+            "would help"
+          ],
+          "acceptedVariants": [
+            "i would help",
+            "would help in the community",
+            "i would help in the community"
+          ],
+          "hints": [
+            "النتيجة: would + المصدر."
+          ],
+          "errorCategories": [
+            "verb-form",
+            "agreement"
+          ],
+          "feedback": {
+            "correct": "صح: would help. — If + ماضي، would + مصدر.",
+            "wrongCategory": {
+              "verb-form": "بعد would المصدر: help، مش helped.",
+              "agreement": "would مش بتتغير مع I."
+            },
+            "rule": "If + ماضي، would + مصدر."
+          },
+          "masteryTargets": [
+            "obj.w8.g2"
+          ],
+          "evidence": "production"
+        }
+      ]
+    },
+    {
+      "sceneId": "s5",
+      "stage": 6,
+      "background": "home",
+      "alt": "بيت، هانا وعمر قاعدين على البلكونة",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "Pollution is a serious problem in big cities.",
+          "ar": "التلوث مشكلة كبيرة في المدن الكبيرة.",
+          "mood": "concern",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "000000016557722266543232252000356665410147993454434326642100553322100000000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "We must protect the environment.",
+          "ar": "لازم نحمي البيئة.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "0147769931004412681000346543279877543221100",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "Our community helps poor families.",
+          "ar": "مجتمعنا بيساعد الأسر الفقيرة.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "000000019994028999853542478410101776004666543332000000000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s6",
+      "stage": 7,
+      "background": "home",
+      "alt": "هانا وعمر في الشارع تحت البيت",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "موقف جديد: صاحبك عايز يشتري عربية في مدينة زحمة. نفس المهارة، مكان تاني.",
+          "seconds": 5
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w8u5.c4",
+          "kicker": "موقف جديد",
+          "prompt": "صاحبك عايز يشتري عربية في مدينة زحمة. انصحه بالشرط الثاني.",
+          "correctAnswers": [
+            "If I were you, I would use the bus"
+          ],
+          "acceptedVariants": [
+            "if i were you, i would use the bus",
+            "If I were you, I would take the bus",
+            "If I were you, I would use the metro",
+            "if i were you, i would use the bus."
+          ],
+          "hints": [
+            "If I were you + would + المصدر، والنصيحة تخص الزحمة."
+          ],
+          "errorCategories": [
+            "verb-form",
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: If I were you, I would use the bus. — If I were you, I would + مصدر.",
+            "wrongCategory": {
+              "verb-form": "بعد would المصدر: use.",
+              "meaning": "النصيحة لازم تحل الزحمة."
+            },
+            "rule": "If I were you, I would + مصدر."
+          },
+          "masteryTargets": [
+            "obj.w8.g2"
+          ],
+          "evidence": "production",
+          "transfer": true
+        }
+      ]
+    }
+  ],
+  "measuredSpokenSeconds": 25.5
+}

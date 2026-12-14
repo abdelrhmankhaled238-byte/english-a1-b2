@@ -1,0 +1,447 @@
+{
+  "videoId": "v-w8u1",
+  "contentVersion": 2,
+  "reviewStatus": "needs-human-review",
+  "unitId": "w8u1",
+  "level": "B1",
+  "format": "conversation",
+  "formatLabel": "محادثة خبر",
+  "title": "الخبر اللي شدّه والكوبري",
+  "canDo": "تتكلم عن خبر بالمبني للمجهول، وتفرّق بين الخبر اللي اتأكد واللي لأ",
+  "objectives": [
+    "obj.w8.g1",
+    "obj.w8.g2"
+  ],
+  "estimatedSeconds": 169,
+  "captions": "en",
+  "cast": [
+    {
+      "id": "nadia",
+      "name": "Nadia",
+      "side": "left",
+      "voice": "f"
+    },
+    {
+      "id": "omar",
+      "name": "Omar",
+      "side": "right",
+      "voice": "m"
+    },
+    {
+      "id": "hana",
+      "name": "Hana",
+      "side": "left",
+      "voice": "f"
+    }
+  ],
+  "scenes": [
+    {
+      "sceneId": "s1",
+      "stage": 1,
+      "background": "office",
+      "alt": "مكتب، نادية قدامها لابتوب وعمر واقف بيقرا",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "عمر قرا عنوان خبر عن كوبري جديد وصدّقه على طول. نادية بتسأله سؤال واحد قبل ما ينشره.",
+          "seconds": 6
+        },
+        {
+          "type": "text",
+          "ar": "بعد الدرس هتقدر تحكي الخبر بالمبني للمجهول، وتفرّق بين خبر اتأكد وخبر لسه.",
+          "seconds": 6
+        }
+      ]
+    },
+    {
+      "sceneId": "s2",
+      "stage": 3,
+      "background": "office",
+      "alt": "عمر بيقرا من التليفون ونادية بتبص",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "The headline caught my attention.",
+          "ar": "العنوان شدّني.",
+          "mood": "concern",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "0026338962289786541199952786564114642112211",
+          "envVoice": "m",
+          "blind": true
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w8u1.c1",
+          "kicker": "توقّع",
+          "prompt": "عمر بيقرا خبر عن كوبري. نادية هتقول إيه؟",
+          "correctAnswers": [
+            "The bridge was built in 2010."
+          ],
+          "options": [
+            "The bridge was built in 2010.",
+            "My father reads a newspaper daily.",
+            "I read the news every morning."
+          ],
+          "hints": [
+            "هي بتديه معلومة عن نفس الخبر اللي بيقراه."
+          ],
+          "errorCategories": [
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: The bridge was built in 2010.. — الرد بيكمل موضوع الخبر: الكوبري اتبنى إمتى.",
+            "wrongCategory": {
+              "meaning": "التانية والتالتة عن عادة القراءة — مش عن الخبر نفسه."
+            },
+            "rule": "الرد بيكمل موضوع الخبر: الكوبري اتبنى إمتى."
+          },
+          "masteryTargets": [
+            "obj.w8.g1"
+          ],
+          "evidence": "recognition"
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "The bridge was built in 2010.",
+          "ar": "الكوبري اتبنى سنة ٢٠١٠.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "0000000026636997237862117973015551178359983467311565554420000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "branch",
+          "branchId": "v-w8u1.b1",
+          "kicker": "اختار",
+          "prompt": "عمر لسه مش متأكد من الخبر. يرد بإيه؟",
+          "options": [
+            {
+              "label": "Is this story true?",
+              "goto": "s2a",
+              "why": "سأل قبل ما يصدّق، فالخبر اتراجع."
+            },
+            {
+              "label": "This channel shows many documentaries.",
+              "goto": "s2b",
+              "why": "كلام عن القناة مش عن الخبر. الخبر لسه زي ما هو."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "s2a",
+      "stage": 3,
+      "background": "office",
+      "alt": "نادية وعمر بيقروا نفس الخبر",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "Is this story true?",
+          "ar": "الخبر ده حقيقي؟",
+          "mood": "concern",
+          "gesture": "open",
+          "listenGesture": "rest",
+          "env": "00342146301007997751111997521",
+          "envVoice": "m"
+        },
+        {
+          "type": "text",
+          "ar": "سأل قبل ما يشارك، والخبر اتراجع مع مصدر تاني.",
+          "seconds": 4
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "The news was false.",
+          "ar": "الخبر كان غلط.",
+          "mood": "concern",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "000000001257779762124200069996631000000000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s2b",
+      "stage": 3,
+      "background": "office",
+      "alt": "عمر بيبعت الخبر من التليفون",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "This channel shows many documentaries.",
+          "ar": "القناة دي بتعرض وثائقيات كتير.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "018931113698666422389851256876528996115447521345422100",
+          "envVoice": "m"
+        },
+        {
+          "type": "text",
+          "ar": "اتكلم عن القناة وبس. الخبر اتشارك من غير ما يتأكد.",
+          "seconds": 4
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "I read an interesting article yesterday.",
+          "ar": "قريت مقالة شيقة امبارح.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "0000000187754785669889145201333477431244452001424543210000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s3",
+      "stage": 4,
+      "background": "office",
+      "alt": "نادية بتشرح المبني للمجهول",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "المجهول: was / were + التصريف التالت، لما الفاعل مش مهم.",
+          "seconds": 6
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "The bridge was built in 2010.",
+          "ar": "الكوبري اتبنى سنة ٢٠١٠.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "0042118996311132100676410001231115420488751234211443111",
+          "envVoice": "m"
+        },
+        {
+          "type": "text",
+          "ar": "والشرط الثاني: If + ماضي بسيط، would + الفعل في المصدر — لموقف خيالي.",
+          "seconds": 6
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "If I were you, I would study more.",
+          "ar": "لو أنا مكانك، كنت ذاكرت أكتر.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "0000000067105999667656655421001786551000179486555654200000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "slow",
+          "note": "ركّز على was built — was + built، مش built لوحدها."
+        }
+      ]
+    },
+    {
+      "sceneId": "s4",
+      "stage": 5,
+      "background": "office",
+      "alt": "عمر بيكتب الخبر",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w8u1.c2",
+          "kicker": "دورك",
+          "prompt": "اكتب بالمبني للمجهول: «الخبر اتنشر امبارح» (publish).",
+          "correctAnswers": [
+            "The news was published yesterday"
+          ],
+          "acceptedVariants": [
+            "the news was published yesterday",
+            "The news was published yesterday.",
+            "The article was published yesterday"
+          ],
+          "hints": [
+            "was + التصريف التالت: published."
+          ],
+          "errorCategories": [
+            "verb-form",
+            "word-order"
+          ],
+          "feedback": {
+            "correct": "صح: The news was published yesterday. — was/were + التصريف التالت = المبني للمجهول.",
+            "wrongCategory": {
+              "verb-form": "المجهول = was + published، مش was publish.",
+              "word-order": "was بتجي قبل الفعل: was published."
+            },
+            "rule": "was/were + التصريف التالت = المبني للمجهول."
+          },
+          "masteryTargets": [
+            "obj.w8.g1"
+          ],
+          "evidence": "production"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w8u1.c3",
+          "kicker": "دورك",
+          "prompt": "كمّل: If I ____ you, I would study more.",
+          "correctAnswers": [
+            "were"
+          ],
+          "acceptedVariants": [
+            "if i were you",
+            "were"
+          ],
+          "hints": [
+            "الشرط الثاني بيفضّل were مع I."
+          ],
+          "errorCategories": [
+            "verb-form",
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: were. — If I were you, I would…",
+            "wrongCategory": {
+              "verb-form": "If I were you — دي الصيغة الثابتة في الشرط الثاني.",
+              "meaning": "الموقف خيالي، فمش بنستخدم am."
+            },
+            "rule": "If I were you, I would…"
+          },
+          "masteryTargets": [
+            "obj.w8.g2"
+          ],
+          "evidence": "production"
+        }
+      ]
+    },
+    {
+      "sceneId": "s5",
+      "stage": 6,
+      "background": "street",
+      "alt": "شارع مزدحم، هانا وعمر واقفين جانب بعض",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "The traffic is terrible in the morning.",
+          "ar": "المرور بشع الصبح.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "0000000013721179940471155300115899735443455557765544310000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "The government is building new roads.",
+          "ar": "الحكومة بتبني طرق جديدة.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "017514983654542110363107998486556788548764311000",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "Every citizen has the right to vote.",
+          "ar": "كل مواطن عنده حق التصويت.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "0000000299517930174741466535786204549950135269974101000000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s6",
+      "stage": 7,
+      "background": "street",
+      "alt": "هانا وعمر في الشارع",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "موقف جديد: صاحبك قرا خبر على السوشيال ميديا وصدّقه على طول. نفس المهارة، مكان تاني.",
+          "seconds": 5
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w8u1.c4",
+          "kicker": "موقف جديد",
+          "prompt": "صاحبك مصدّق خبر مش متأكد منه. قول له تعمل إيه لو كنت مكانه (If I were you…).",
+          "correctAnswers": [
+            "If I were you, I would check the news"
+          ],
+          "acceptedVariants": [
+            "if i were you, i would check the news",
+            "If I were you I would read the article",
+            "If I were you, I would check the story",
+            "if i were you, i would check the news"
+          ],
+          "hints": [
+            "If I were you + would + الفعل في المصدر."
+          ],
+          "errorCategories": [
+            "verb-form",
+            "word-order"
+          ],
+          "feedback": {
+            "correct": "صح: If I were you, I would check the news. — If I were you, I would + فعل = لو أنا مكانك.",
+            "wrongCategory": {
+              "verb-form": "بعد would الفعل في المصدر: check.",
+              "word-order": "الترتيب: If I were you + I would + الفعل."
+            },
+            "rule": "If I were you, I would + فعل = لو أنا مكانك."
+          },
+          "masteryTargets": [
+            "obj.w8.g2",
+            "obj.w8.g1"
+          ],
+          "evidence": "production",
+          "transfer": true
+        }
+      ]
+    }
+  ],
+  "measuredSpokenSeconds": 23.5
+}

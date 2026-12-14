@@ -1,0 +1,447 @@
+{
+  "videoId": "v-w8u4",
+  "contentVersion": 2,
+  "reviewStatus": "needs-human-review",
+  "unitId": "w8u4",
+  "level": "B1",
+  "format": "conversation",
+  "formatLabel": "محادثة مجتمع",
+  "title": "العمارة بتتغير ومين يقرر",
+  "canDo": "تتكلم عن قرار في المجتمع، وتدي نصيحة بالشرط الثاني: If I were you…",
+  "objectives": [
+    "obj.w8.g2",
+    "obj.w8.g1"
+  ],
+  "estimatedSeconds": 170,
+  "captions": "en",
+  "cast": [
+    {
+      "id": "nadia",
+      "name": "Nadia",
+      "side": "left",
+      "voice": "f"
+    },
+    {
+      "id": "omar",
+      "name": "Omar",
+      "side": "right",
+      "voice": "m"
+    },
+    {
+      "id": "hana",
+      "name": "Hana",
+      "side": "left",
+      "voice": "f"
+    }
+  ],
+  "scenes": [
+    {
+      "sceneId": "s1",
+      "stage": 1,
+      "background": "street",
+      "alt": "شارع فيه عربيات واقفة وناس واقفين",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "اجتماع العمارة بكرة، ونادية عايزة تعرف إيه أهم حاجة تتقال. عمر بيرد بأرقام مش بمشاعر.",
+          "seconds": 6
+        },
+        {
+          "type": "text",
+          "ar": "بعد الدرس هتقدر تتكلم عن قرار في المجتمع، وتدي نصيحة: If I were you, I would…",
+          "seconds": 6
+        }
+      ]
+    },
+    {
+      "sceneId": "s2",
+      "stage": 3,
+      "background": "street",
+      "alt": "نادية وعمر واقفين قدام العمارة",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "The population of Egypt is growing.",
+          "ar": "عدد سكان مصر بيزيد.",
+          "mood": "concern",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "00000002450169811776665234655311359638500342001468987543320000000",
+          "envVoice": "f",
+          "blind": true
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w8u4.c1",
+          "kicker": "توقّع",
+          "prompt": "عدد السكان بيزيد، واجتماع العمارة بكرة. عمر هيقول إيه؟",
+          "correctAnswers": [
+            "Our community helps poor families."
+          ],
+          "options": [
+            "Our community helps poor families.",
+            "It is against the law to park here.",
+            "The bridge was built in 2010."
+          ],
+          "hints": [
+            "الموضوع عن المجتمع اللي حواليهم، مش عن قانون مرور."
+          ],
+          "errorCategories": [
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: Our community helps poor families.. — الرد لازم يخص المجتمع اللي بيتكلموا عنه.",
+            "wrongCategory": {
+              "meaning": "التانية عن الركنة والتالتة عن كوبري — مش عن المجتمع."
+            },
+            "rule": "الرد لازم يخص المجتمع اللي بيتكلموا عنه."
+          },
+          "masteryTargets": [
+            "obj.w8.g2"
+          ],
+          "evidence": "recognition"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "Our community helps poor families.",
+          "ar": "مجتمعنا بيساعد الأسر الفقيرة.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "019996114776777333214971111019981069987443221100",
+          "envVoice": "m"
+        },
+        {
+          "type": "branch",
+          "branchId": "v-w8u4.b1",
+          "kicker": "اختار",
+          "prompt": "دخلوا في موضوع المجتمع. نادية تكمل بإيه؟",
+          "options": [
+            {
+              "label": "Education is important for society.",
+              "goto": "s2a",
+              "why": "رفعت الكلام لمبدأ، فالاجتماع بقى له قرار."
+            },
+            {
+              "label": "It is against the law to park here.",
+              "goto": "s2b",
+              "why": "نزلت لقانون ركنة. الموضوع الأساسي اتوه."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "s2a",
+      "stage": 3,
+      "background": "street",
+      "alt": "نادية وعمر بيكتبوا في نوتة",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "Education is important for society.",
+          "ar": "التعليم مهم للمجتمع.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "0000000079717115674325444157411985652014203300799963444310000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "text",
+          "ar": "الكلام بقى عن التعليم، وده اللي يتحط في جدول الاجتماع.",
+          "seconds": 4
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "Every citizen has the right to vote.",
+          "ar": "كل مواطن عنده حق التصويت.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "018936851027646323334662037399741013146631000",
+          "envVoice": "m"
+        }
+      ]
+    },
+    {
+      "sceneId": "s2b",
+      "stage": 3,
+      "background": "street",
+      "alt": "عمر بيشاور على عربية",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "It is against the law to park here.",
+          "ar": "الركنة هنا ضد القانون.",
+          "mood": "concern",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "000000026544142479810045469984013014861010333210000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "text",
+          "ar": "الاجتماع بقى عن الركنة. مفيش قرار ولا خطة.",
+          "seconds": 4
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "The government is building new roads.",
+          "ar": "الحكومة بتبني طرق جديدة.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "017514983654542110363107998486556788548764311000",
+          "envVoice": "m"
+        }
+      ]
+    },
+    {
+      "sceneId": "s3",
+      "stage": 4,
+      "background": "street",
+      "alt": "نادية بتشرح الشرط الثاني",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "الشرط الثاني: If + ماضي بسيط، والنتيجة would + المصدر — خيال أو نصيحة.",
+          "seconds": 6
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "If I were you, I would study more.",
+          "ar": "لو أنا مكانك، كنت ذاكرت أكتر.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "0151099866874234433110002887672111039745546999964210",
+          "envVoice": "m"
+        },
+        {
+          "type": "text",
+          "ar": "ومع I في الشرط الثاني بنقول were: If I were you.",
+          "seconds": 6
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "The bridge was built in 2010.",
+          "ar": "الكوبري اتبنى سنة ٢٠١٠.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "0000000026636997237862117973015551178359983467311565554420000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "slow",
+          "note": "ركّز على If I were — were مع I في الشرط الثاني."
+        }
+      ]
+    },
+    {
+      "sceneId": "s4",
+      "stage": 5,
+      "background": "street",
+      "alt": "نادية بتراجع النصيحة",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w8u4.c2",
+          "kicker": "دورك",
+          "prompt": "انصحه بالشرط الثاني: «لو أنا مكانك، كنت اتكلمت مع الحكومة».",
+          "correctAnswers": [
+            "If I were you, I would talk to the government"
+          ],
+          "acceptedVariants": [
+            "if i were you, i would talk to the government",
+            "If I were you I would talk to the government",
+            "if i were you, i would talk to the government."
+          ],
+          "hints": [
+            "If I were you + would + المصدر."
+          ],
+          "errorCategories": [
+            "verb-form",
+            "word-order"
+          ],
+          "feedback": {
+            "correct": "صح: If I were you, I would talk to the government. — If I were you, I would + مصدر.",
+            "wrongCategory": {
+              "verb-form": "بعد would المصدر: talk، مش talked.",
+              "word-order": "الترتيب: If I were you + I would + الفعل."
+            },
+            "rule": "If I were you, I would + مصدر."
+          },
+          "masteryTargets": [
+            "obj.w8.g2"
+          ],
+          "evidence": "production"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w8u4.c3",
+          "kicker": "دورك",
+          "prompt": "كمّل: If we had more money, we ____ (build) a new school.",
+          "correctAnswers": [
+            "would build"
+          ],
+          "acceptedVariants": [
+            "we would build",
+            "would build a new school",
+            "we would build a new school"
+          ],
+          "hints": [
+            "النتيجة: would + المصدر."
+          ],
+          "errorCategories": [
+            "verb-form",
+            "agreement"
+          ],
+          "feedback": {
+            "correct": "صح: would build. — If + ماضي، would + مصدر.",
+            "wrongCategory": {
+              "verb-form": "بعد would المصدر: build، مش built.",
+              "agreement": "would مش بتتغير مع we."
+            },
+            "rule": "If + ماضي، would + مصدر."
+          },
+          "masteryTargets": [
+            "obj.w8.g2"
+          ],
+          "evidence": "production"
+        }
+      ]
+    },
+    {
+      "sceneId": "s5",
+      "stage": 6,
+      "background": "classroom",
+      "alt": "فصل، هانا وعمر على مقعد واحد",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "Every citizen has the right to vote.",
+          "ar": "كل مواطن عنده حق التصويت.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "0000000299517930174741466535786204549950135269974101000000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "The government announced a new law.",
+          "ar": "الحكومة أعلنت قانون جديد.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "0056179837565313457898520175445543688886310",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "Education is important for society.",
+          "ar": "التعليم مهم للمجتمع.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "0000000079717115674325444157411985652014203300799963444310000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s6",
+      "stage": 7,
+      "background": "classroom",
+      "alt": "هانا وعمر قدام باب الفصل",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "موقف جديد: جارك عايز يفتح مشروع في العمارة والكل معترض. نفس المهارة، مكان تاني.",
+          "seconds": 5
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w8u4.c4",
+          "kicker": "موقف جديد",
+          "prompt": "جارك عايز يفتح مشروع والكل معترض. انصحه بالشرط الثاني.",
+          "correctAnswers": [
+            "If I were you, I would talk to the neighbours"
+          ],
+          "acceptedVariants": [
+            "if i were you, i would talk to the neighbours",
+            "If I were you, I would talk to the neighbors",
+            "If I were you, I would talk to them first",
+            "if i were you, i would talk to the neighbours"
+          ],
+          "hints": [
+            "If I were you + would + المصدر."
+          ],
+          "errorCategories": [
+            "verb-form",
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: If I were you, I would talk to the neighbours. — If I were you, I would + مصدر.",
+            "wrongCategory": {
+              "verb-form": "بعد would المصدر: talk.",
+              "meaning": "النصيحة لازم تخص الاعتراض، مش حاجة تانية."
+            },
+            "rule": "If I were you, I would + مصدر."
+          },
+          "masteryTargets": [
+            "obj.w8.g2"
+          ],
+          "evidence": "production",
+          "transfer": true
+        }
+      ]
+    }
+  ],
+  "measuredSpokenSeconds": 24.6
+}

@@ -1,0 +1,446 @@
+{
+  "videoId": "v-w9u1",
+  "contentVersion": 2,
+  "reviewStatus": "needs-human-review",
+  "unitId": "w9u1",
+  "level": "B1",
+  "format": "conversation",
+  "formatLabel": "محادثة اجتماع",
+  "title": "كلام المدير وصل إزاي",
+  "canDo": "تنقل كلام حد تاني (reported speech)، وتتكلم عن قرار بيئة",
+  "objectives": [
+    "obj.w9.g1",
+    "obj.w9.g2"
+  ],
+  "estimatedSeconds": 169,
+  "captions": "en",
+  "cast": [
+    {
+      "id": "nadia",
+      "name": "Nadia",
+      "side": "left",
+      "voice": "f"
+    },
+    {
+      "id": "omar",
+      "name": "Omar",
+      "side": "right",
+      "voice": "m"
+    },
+    {
+      "id": "hana",
+      "name": "Hana",
+      "side": "left",
+      "voice": "f"
+    }
+  ],
+  "scenes": [
+    {
+      "sceneId": "s1",
+      "stage": 1,
+      "background": "office",
+      "alt": "مكتب، نادية وعمر في اجتماع صغير",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "المدير قالت كلام في اجتماع تاني، ونادية لازم تنقله للفريق من غير ما تغيّر معناه.",
+          "seconds": 6
+        },
+        {
+          "type": "text",
+          "ar": "بعد الدرس هتقدر تنقل كلام حد: She said that she would… وتفرّق بين اللي اتقال واللي فهموه.",
+          "seconds": 6
+        }
+      ]
+    },
+    {
+      "sceneId": "s2",
+      "stage": 3,
+      "background": "office",
+      "alt": "نادية بتتكلم وعمر بيسمع",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "We must protect the environment.",
+          "ar": "لازم نحمي البيئة.",
+          "mood": "concern",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "0147769931004412681000346543279877543221100",
+          "envVoice": "m",
+          "blind": true
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w9u1.c1",
+          "kicker": "توقّع",
+          "prompt": "عمر قال إن لازم نحمي البيئة. نادية هتقول إيه كأول خطوة؟",
+          "correctAnswers": [
+            "Do not waste water."
+          ],
+          "options": [
+            "Do not waste water.",
+            "She said that she would call me.",
+            "I am looking forward to meeting you."
+          ],
+          "hints": [
+            "أول خطوة عملية في الشغل، مش كلام اجتماعي."
+          ],
+          "errorCategories": [
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: Do not waste water.. — الخطوة بتبقى فعل واضح: مترميش مية.",
+            "wrongCategory": {
+              "meaning": "التانية نقل كلام والتالتة مجاملة — الاتنين مش خطوة."
+            },
+            "rule": "الخطوة بتبقى فعل واضح: مترميش مية."
+          },
+          "masteryTargets": [
+            "obj.w9.g1"
+          ],
+          "evidence": "recognition"
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "Do not waste water.",
+          "ar": "مترميش مية على الفاضي.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "000000004899995113799401148996565420000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "branch",
+          "branchId": "v-w9u1.b1",
+          "kicker": "اختار",
+          "prompt": "بقوا بيتكلموا عن خطة البيئة. عمر يكمل بإيه؟",
+          "options": [
+            {
+              "label": "She said that she would call me.",
+              "goto": "s2a",
+              "why": "نقل كلام المدير، فالفريق عرف المطلوب بالظبط."
+            },
+            {
+              "label": "I am looking forward to meeting you.",
+              "goto": "s2b",
+              "why": "مجاملة في الآخر مش خطة. الاجتماع خلص من غير قرار."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "s2a",
+      "stage": 3,
+      "background": "office",
+      "alt": "عمر بيكتب في النوتة",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "She said that she would call me.",
+          "ar": "هي قالت إنها هتكلّمني.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "0013357211998148512326647311699633321",
+          "envVoice": "m"
+        },
+        {
+          "type": "text",
+          "ar": "الكلام اتنقل بدقة، والفريق بقى عارف المطلوب.",
+          "seconds": 4
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "We recycle plastic bottles at home.",
+          "ar": "بنعيد تدوير البلاستيك في البيت.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "00000000367558302983177113889301311277443133227997643200000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s2b",
+      "stage": 3,
+      "background": "office",
+      "alt": "نادية وعمر بيقفلوا اللابتوب",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "I am looking forward to meeting you.",
+          "ar": "متشوق لمقابلتك.",
+          "mood": "smile",
+          "gesture": "open",
+          "listenGesture": "rest",
+          "env": "0177555942564007997563101334645533343321",
+          "envVoice": "m"
+        },
+        {
+          "type": "text",
+          "ar": "الاجتماع خلص بمجاملة. مفيش خطة، والمدير هتسأل تاني.",
+          "seconds": 4
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "Solar energy is clean and cheap.",
+          "ar": "الطاقة الشمسية نظيفة ورخيصة.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "000000000006766667414899962244342001165553442121444200100000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s3",
+      "stage": 4,
+      "background": "office",
+      "alt": "نادية بتشرح الكلام المنقول",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "المنقول: said that + ماضي · will بتبقى would · can بتبقى could.",
+          "seconds": 6
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "She said that she would call me.",
+          "ar": "هي قالت إنها هتكلّمني.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "000000001115300796528501246546411169999555200000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "text",
+          "ar": "والضمائر بتتغير: I → she، وmy → her.",
+          "seconds": 6
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "The man who lives next door is a doctor.",
+          "ar": "الراجل اللي ساكن جنبنا دكتور.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "004579998556546998642137851100189987651331367520033210",
+          "envVoice": "m"
+        },
+        {
+          "type": "slow",
+          "note": "ركّز على would call — will call بقت would call."
+        }
+      ]
+    },
+    {
+      "sceneId": "s4",
+      "stage": 5,
+      "background": "office",
+      "alt": "عمر بينقل الكلام",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w9u1.c2",
+          "kicker": "دورك",
+          "prompt": "انقل الكلام: She will call me tomorrow. → She said that she ____ call me tomorrow.",
+          "correctAnswers": [
+            "would"
+          ],
+          "acceptedVariants": [
+            "would call me tomorrow",
+            "she would",
+            "would"
+          ],
+          "hints": [
+            "will في الكلام المنقول بتبقى إيه؟"
+          ],
+          "errorCategories": [
+            "verb-form",
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: would. — will → would في الكلام المنقول.",
+            "wrongCategory": {
+              "verb-form": "will → would في الكلام المنقول.",
+              "meaning": "المعنى لسه مستقبل، بس الصيغة بتبقى would."
+            },
+            "rule": "will → would في الكلام المنقول."
+          },
+          "masteryTargets": [
+            "obj.w9.g1"
+          ],
+          "evidence": "production"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w9u1.c3",
+          "kicker": "دورك",
+          "prompt": "انقل الكلام: I use LED lights. → He said that he ____ LED lights.",
+          "correctAnswers": [
+            "used"
+          ],
+          "acceptedVariants": [
+            "used led lights",
+            "used",
+            "he used"
+          ],
+          "hints": [
+            "المضارع في الكلام المنقول بيرجع ماضي."
+          ],
+          "errorCategories": [
+            "verb-form",
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: used. — مضارع → ماضي في الكلام المنقول.",
+            "wrongCategory": {
+              "verb-form": "use → used في الكلام المنقول.",
+              "meaning": "الكلام عن عادة، بس المنقول بيمشي خطوة للماضي."
+            },
+            "rule": "مضارع → ماضي في الكلام المنقول."
+          },
+          "masteryTargets": [
+            "obj.w9.g1"
+          ],
+          "evidence": "production"
+        }
+      ]
+    },
+    {
+      "sceneId": "s5",
+      "stage": 6,
+      "background": "home",
+      "alt": "بيت، هانا وعمر في المطبخ",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "We save electricity by using LED lights.",
+          "ar": "بنوفر الكهرباء بلمبات LED.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "000000004899100455147661012630042442055444562466313445422444345553100000000000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "The climate in Egypt is hot and dry.",
+          "ar": "الجو في مصر حر وجاف.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "00461119985571025423665227620011002411129995000014421479874310",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "We recycle plastic bottles at home.",
+          "ar": "بنعيد تدوير البلاستيك في البيت.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "00000000367558302983177113889301311277443133227997643200000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s6",
+      "stage": 7,
+      "background": "home",
+      "alt": "هانا وعمر على البلكونة",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "موقف جديد: صاحبك بيقولك كلام مديره. نفس المهارة، مكان تاني.",
+          "seconds": 5
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w9u1.c4",
+          "kicker": "موقف جديد",
+          "prompt": "صاحبك قالك: «هتكلّمني بكرة». انقله بالإنجليزي: She said that…",
+          "correctAnswers": [
+            "She said that she would call me"
+          ],
+          "acceptedVariants": [
+            "she said that she would call me",
+            "She said that she would call me tomorrow",
+            "She said she would call me"
+          ],
+          "hints": [
+            "will → would، والضمير بيتغير."
+          ],
+          "errorCategories": [
+            "verb-form",
+            "word-order"
+          ],
+          "feedback": {
+            "correct": "صح: She said that she would call me. — said that + ماضي، وwill → would.",
+            "wrongCategory": {
+              "verb-form": "would call، مش will call.",
+              "word-order": "said that + الفاعل + would + الفعل."
+            },
+            "rule": "said that + ماضي، وwill → would."
+          },
+          "masteryTargets": [
+            "obj.w9.g1"
+          ],
+          "evidence": "production",
+          "transfer": true
+        }
+      ]
+    }
+  ],
+  "measuredSpokenSeconds": 24
+}

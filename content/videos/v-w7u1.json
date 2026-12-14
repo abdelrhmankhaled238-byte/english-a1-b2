@@ -6,13 +6,13 @@
   "level": "B1",
   "format": "conversation",
   "formatLabel": "محادثة نصيحة",
-  "title": "قبل السفر: نصيحة وشرط",
-  "canDo": "تدّي نصيحة بـ should، وتقول شرط بـ If + مضارع + will",
+  "title": "البطارية هتقف قبل المكالمة",
+  "canDo": "تنصح حد بـ should / have to، وتقول شرط ووقت: If…, will… / as soon as…",
   "objectives": [
     "obj.w7.g1",
     "obj.w7.g2"
   ],
-  "estimatedSeconds": 95,
+  "estimatedSeconds": 165,
   "captions": "en",
   "cast": [
     {
@@ -26,6 +26,12 @@
       "name": "Omar",
       "side": "right",
       "voice": "m"
+    },
+    {
+      "id": "hana",
+      "name": "Hana",
+      "side": "left",
+      "voice": "f"
     }
   ],
   "scenes": [
@@ -33,7 +39,7 @@
       "sceneId": "s1",
       "stage": 1,
       "background": "office",
-      "alt": "مكتب، منى وعمر قاعدين",
+      "alt": "مكتب، منى وعمر قاعدين قدام لابتوب",
       "cast": [
         "mona",
         "omar"
@@ -41,13 +47,13 @@
       "beats": [
         {
           "type": "text",
-          "ar": "عمر مسافر بكرة، وفيه تأخير في رحلته. منى عايزة تقوله يعمل إيه من غير ما تقلق عليه.",
-          "seconds": 5
+          "ar": "عمر عنده مكالمة شغل بعد نص ساعة، والتليفون بيقفل لوحده. منى شايفة إن المشكلة هتتحل في دقيقة.",
+          "seconds": 6
         },
         {
           "type": "text",
-          "ar": "بعد الدرس هتقدر تدّي نصيحة وتقول شرط: You should… / If it rains, we will…",
-          "seconds": 5
+          "ar": "بعد الدرس هتقدر تنصح حد وتقول شرط ووقت: should / have to / might · If…, will… · as soon as…",
+          "seconds": 6
         }
       ]
     },
@@ -55,7 +61,7 @@
       "sceneId": "s2",
       "stage": 3,
       "background": "office",
-      "alt": "عمر بيقول لمى فيه تأخير",
+      "alt": "عمر بيبص على التليفون، منى جنبه",
       "cast": [
         "mona",
         "omar"
@@ -64,62 +70,74 @@
         {
           "type": "line",
           "speaker": "omar",
-          "en": "There is a delay of one hour.",
-          "ar": "في تأخير ساعة.",
-          "blind": true,
-          "env": "0128998376148537886678215985576553421",
-          "envVoice": "m"
+          "en": "My battery is almost dead.",
+          "ar": "البطارية خلصت خلاص.",
+          "mood": "concern",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "017983699665667661389845510008976520",
+          "envVoice": "m",
+          "blind": true
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w7u1.c1",
+          "kicker": "توقّع",
+          "prompt": "البطارية على آخر نفس والمكالمة بعد نص ساعة. منى هتنصحه بإيه؟",
+          "correctAnswers": [
+            "Save your work every few minutes."
+          ],
+          "options": [
+            "Save your work every few minutes.",
+            "You should check your flight before you leave.",
+            "You can download the app for free."
+          ],
+          "hints": [
+            "فكّر إيه اللي بيضيع لو الجهاز قفل دلوقتي."
+          ],
+          "errorCategories": [
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: Save your work every few minutes.. — النصيحة بتخص المشكلة اللي قدامك: البطارية هتقف ← احفظ شغلك.",
+            "wrongCategory": {
+              "meaning": "التانية عن السفر والتالتة عن التنزيل — مش حل لمشكلة البطارية."
+            },
+            "rule": "النصيحة بتخص المشكلة اللي قدامك: البطارية هتقف ← احفظ شغلك."
+          },
+          "masteryTargets": [
+            "obj.w7.g1"
+          ],
+          "evidence": "recognition"
+        },
+        {
+          "type": "line",
+          "speaker": "mona",
+          "en": "Save your work every few minutes.",
+          "ar": "احفظ شغلك كل كام دقيقة.",
+          "mood": "think",
+          "gesture": "open",
+          "listenGesture": "rest",
+          "env": "0000000000299718975786113893696103789997630000000000000",
+          "envVoice": "f"
         },
         {
           "type": "branch",
           "branchId": "v-w7u1.b1",
           "kicker": "اختار",
-          "prompt": "عمر مسافر بكرة وفيه تأخير. تنصحه بإيه؟",
+          "prompt": "منى نصحتك. ترد بإيه؟",
           "options": [
             {
-              "label": "You should check your flight before you leave.",
+              "label": "I need to charge my phone.",
               "goto": "s2a",
-              "why": "نصيحة عملية: يتأكد من الرحلة قبل ما يخرج."
+              "why": "قبلت النصيحة واتحركت: شحنت وحفظت. المكالمة هتحصل والملف سليم."
             },
             {
-              "label": "I must finish the report today.",
+              "label": "I use this device for work.",
               "goto": "s2b",
-              "why": "ده مش نصيحة ليه، ده كلام عن نفسك. المحادثة هتاخد اتجاه تاني."
+              "why": "دي حجة مش حل. الوقت بيمشي والجهاز هيفصل."
             }
           ]
-        }
-      ]
-    },
-    {
-      "sceneId": "s2b",
-      "stage": 3,
-      "background": "office",
-      "alt": "عمر بيتكلم عن شغله بدل ما يرد على النصيحة",
-      "cast": [
-        "mona",
-        "omar"
-      ],
-      "beats": [
-        {
-          "type": "line",
-          "speaker": "omar",
-          "en": "I must finish the report today.",
-          "ar": "لازم أخلّص التقرير النهاردة.",
-          "env": "02897587211089565210458921199501517876421",
-          "envVoice": "m"
-        },
-        {
-          "type": "text",
-          "ar": "إنت قلت اللي في دماغك، بس ما ساعدتوش. منى هترجع للسؤال العملي.",
-          "seconds": 4
-        },
-        {
-          "type": "line",
-          "speaker": "mona",
-          "en": "Hurry up or you will miss the train.",
-          "ar": "استعجل وإلا هتفوتك القطر.",
-          "env": "000000008998864996015876554767760037021776554410000000",
-          "envVoice": "f"
         }
       ]
     },
@@ -127,7 +145,7 @@
       "sceneId": "s2a",
       "stage": 3,
       "background": "office",
-      "alt": "عمر بيسمع نصيحة منى",
+      "alt": "عمر بيشحن التليفون ومنى بتساعده",
       "cast": [
         "mona",
         "omar"
@@ -135,34 +153,68 @@
       "beats": [
         {
           "type": "line",
-          "speaker": "mona",
-          "en": "You should check your flight before you leave.",
-          "ar": "لازم تتأكد من رحلتك قبل ما تخرج.",
-          "env": "000000004894247312584015620039961036200555443457753310000000000",
-          "envVoice": "f"
-        },
-        {
-          "type": "line",
           "speaker": "omar",
-          "en": "It might rain this evening.",
-          "ar": "يمكن تمطر النهاردة بالليل.",
-          "env": "00424998329975449511456422321",
+          "en": "I need to charge my phone.",
+          "ar": "محتاج أشحن تليفوني.",
+          "mood": "neutral",
+          "gesture": "point",
+          "listenGesture": "rest",
+          "env": "0289866642312299972127631156432110",
           "envVoice": "m"
         },
         {
-          "type": "line",
-          "speaker": "mona",
-          "en": "If it rains, we will stay at home.",
-          "ar": "لو مطرت، هنقعد في البيت.",
-          "env": "000000007803853689965553000002676720038885215998654310000000",
-          "envVoice": "f"
+          "type": "text",
+          "ar": "عمل بالنصيحة: شحن التليفون وحدّث التطبيق قبل المكالمة.",
+          "seconds": 4
         },
         {
           "type": "line",
           "speaker": "mona",
-          "en": "Call me as soon as you arrive.",
-          "ar": "كلّمني أول ما توصل.",
-          "env": "00000011799569755100599997247798567766555420000000000",
+          "en": "Please update the app before you start.",
+          "ar": "حدّث التطبيق قبل ما تبدأ.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "000000115892693004761045689950016511179766400179973101000000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s2b",
+      "stage": 3,
+      "background": "office",
+      "alt": "عمر بيبص على شاشة سودا",
+      "cast": [
+        "mona",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "Can you repair my laptop?",
+          "ar": "تقدر تصلّح اللابتوب؟",
+          "mood": "concern",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "00578985992148875468853871019997100",
+          "envVoice": "m"
+        },
+        {
+          "type": "text",
+          "ar": "ما حفظش الشغل. الجهاز قفل، والملف ضاع قبل المكالمة.",
+          "seconds": 4
+        },
+        {
+          "type": "line",
+          "speaker": "mona",
+          "en": "We need to find a solution.",
+          "ar": "محتاجين نلاقي حل.",
+          "mood": "concern",
+          "gesture": "open",
+          "listenGesture": "rest",
+          "env": "000000005899961550354463310144565221433310000000",
           "envVoice": "f"
         }
       ]
@@ -171,7 +223,7 @@
       "sceneId": "s3",
       "stage": 4,
       "background": "office",
-      "alt": "منى بتشرح الفرق بين should وmust",
+      "alt": "منى بتشرح الفرق بين should وhave to",
       "cast": [
         "mona",
         "omar"
@@ -179,27 +231,39 @@
       "beats": [
         {
           "type": "text",
-          "ar": "should = نصيحة · must / have to = لازم · might = يمكن يحصل",
-          "seconds": 5
+          "ar": "should = نصيحة · have to = لازم من ظروف برّه · might = يمكن يحصل",
+          "seconds": 6
         },
         {
           "type": "line",
           "speaker": "omar",
-          "en": "I must finish the report today.",
-          "ar": "لازم أخلّص التقرير النهاردة.",
-          "env": "02897587211089565210458921199501517876421",
-          "envVoice": "m",
+          "en": "It might rain this evening.",
+          "ar": "يمكن تمطر النهاردة بالليل.",
           "mood": "neutral",
-          "gesture": "raise"
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "00424998329975449511456422321",
+          "envVoice": "m"
         },
         {
           "type": "text",
-          "ar": "الشرط الأول: If + مضارع بسيط، وبعدها will + الفعل.",
-          "seconds": 5
+          "ar": "الشرط الأول: If + مضارع، والنتيجة will + فعل. وجمل الوقت: before / as soon as / until + مضارع.",
+          "seconds": 6
+        },
+        {
+          "type": "line",
+          "speaker": "mona",
+          "en": "If it rains, we will stay at home.",
+          "ar": "لو مطرت، هنقعد في البيت.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "000000007803853689965553000002676720038885215998654310000000",
+          "envVoice": "f"
         },
         {
           "type": "slow",
-          "note": "ركّز على will stay — الشرط الأول: will في النص التاني"
+          "note": "ركّز على will stay — will في النتيجة، مش في الشرط."
         }
       ]
     },
@@ -215,33 +279,31 @@
       "beats": [
         {
           "type": "checkpoint",
-          "checkpointId": "v-w7u1.c1",
+          "checkpointId": "v-w7u1.c2",
           "kicker": "دورك",
-          "prompt": "انصح عمر بالإنجليزي: «لازم تتأكد من رحلتك» (نصيحة بـ should).",
+          "prompt": "انصحه بالإنجليزي: «لازم تشحن تليفونك قبل المكالمة» (have to).",
           "correctAnswers": [
-            "You should check your flight"
+            "You have to charge your phone before the meeting"
           ],
           "acceptedVariants": [
-            "You should check your flight before you leave",
-            "you should check your flight.",
-            "You should check your flight."
+            "you have to charge your phone before the meeting",
+            "You must charge your phone before the meeting",
+            "You have to charge your phone"
           ],
           "hints": [
-            "should + الفعل في المصدر: check."
+            "have to + الفعل في المصدر، وبعدها before + الحدث."
           ],
           "errorCategories": [
             "verb-form",
-            "word-order",
-            "spelling"
+            "word-order"
           ],
           "feedback": {
-            "correct": "صح: You should check your flight. — should + فعل مصدر.",
+            "correct": "صح: You have to charge your phone before the meeting. — have to + فعل في المصدر = لازم.",
             "wrongCategory": {
-              "verb-form": "بعد should الفعل بيجي في المصدر: check، مش checks ولا checked.",
-              "word-order": "should بتجي بعد الفاعل: You should check…",
-              "spelling": "راجع spelling check."
+              "verb-form": "بعد have to الفعل في المصدر: charge، مش charges ولا charging.",
+              "word-order": "have to بتجي بعد الفاعل: You have to charge…"
             },
-            "rule": "should + فعل في المصدر."
+            "rule": "have to + فعل في المصدر = لازم."
           },
           "masteryTargets": [
             "obj.w7.g1"
@@ -250,30 +312,31 @@
         },
         {
           "type": "checkpoint",
-          "checkpointId": "v-w7u1.c2",
+          "checkpointId": "v-w7u1.c3",
           "kicker": "دورك",
-          "prompt": "كمّل الشرط الأول: If it rains, we ____ at home. (stay)",
+          "prompt": "كمّل الشرط: If the battery dies, we ____ (lose) the file.",
           "correctAnswers": [
-            "will stay"
+            "will lose"
           ],
           "acceptedVariants": [
-            "we will stay",
-            "will stay at home"
+            "we will lose",
+            "will lose the file",
+            "we will lose the file"
           ],
           "hints": [
-            "الشرط الأول: will + الفعل في النص التاني."
+            "النتيجة في الشرط الأول: will + الفعل."
           ],
           "errorCategories": [
             "verb-form",
             "agreement"
           ],
           "feedback": {
-            "correct": "صح: If it rains, we will stay at home.",
+            "correct": "صح: will lose. — If + مضارع، will + فعل في المصدر.",
             "wrongCategory": {
-              "verb-form": "بعد will الفعل في المصدر: will stay.",
+              "verb-form": "بعد will الفعل في المصدر: will lose.",
               "agreement": "will مش بتتغير مع we."
             },
-            "rule": "If + مضارع بسيط، will + فعل في المصدر."
+            "rule": "If + مضارع، will + فعل في المصدر."
           },
           "masteryTargets": [
             "obj.w7.g2"
@@ -285,125 +348,101 @@
     {
       "sceneId": "s5",
       "stage": 6,
-      "background": "street",
-      "alt": "في الشارع، عربية واقفة",
+      "background": "home",
+      "alt": "بيت، هانا داخلة وعمر قاعد في الحر",
       "cast": [
-        "mona",
+        "hana",
         "omar"
       ],
       "beats": [
         {
           "type": "line",
-          "speaker": "omar",
-          "en": "We have a problem with the car.",
-          "ar": "عندنا مشكلة في العربية.",
-          "env": "019986977811798149547605501599987421",
-          "envVoice": "m",
-          "mood": "neutral",
-          "gesture": "raise"
-        },
-        {
-          "type": "line",
-          "speaker": "mona",
-          "en": "It is dangerous to drive fast.",
-          "ar": "خطر إنك تسوق بسرعة.",
-          "env": "0000000178574103579642667301331355667410067644331000100000000",
-          "envVoice": "f",
-          "mood": "neutral",
-          "gesture": "raise"
+          "speaker": "hana",
+          "en": "The air conditioner is broken.",
+          "ar": "التكييف باظ.",
+          "mood": "concern",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "000000003498678731698464233444431035773025443200000000",
+          "envVoice": "f"
         },
         {
           "type": "line",
           "speaker": "omar",
           "en": "We need to find a solution.",
           "ar": "محتاجين نلاقي حل.",
+          "mood": "think",
+          "gesture": "raise",
+          "listenGesture": "rest",
           "env": "017875685362059875353105658952132210",
-          "envVoice": "m",
-          "mood": "neutral",
-          "gesture": "raise"
+          "envVoice": "m"
         },
         {
-          "type": "checkpoint",
-          "checkpointId": "v-w7u1.c3",
-          "kicker": "دورك",
-          "prompt": "انصحه بالإنجليزي: «لازم تروح دلوقتي» (استخدم must).",
-          "correctAnswers": [
-            "You must go now"
-          ],
-          "acceptedVariants": [
-            "You have to go now",
-            "you must go now.",
-            "You must go now."
-          ],
-          "hints": [
-            "must + فعل في المصدر."
-          ],
-          "errorCategories": [
-            "verb-form",
-            "word-order"
-          ],
-          "feedback": {
-            "correct": "صح: You must go now. — must + فعل في المصدر.",
-            "wrongCategory": {
-              "verb-form": "بعد must الفعل في المصدر: go، مش goes ولا went.",
-              "word-order": "must بتجي بعد الفاعل: You must go…"
-            },
-            "rule": "must / have to + فعل في المصدر."
-          },
-          "masteryTargets": [
-            "obj.w7.g1"
-          ],
-          "evidence": "production"
+          "type": "line",
+          "speaker": "hana",
+          "en": "Wait here until I come back.",
+          "ar": "استنى هنا لحد ما أرجع.",
+          "mood": "neutral",
+          "gesture": "open",
+          "listenGesture": "rest",
+          "env": "000000003499941129887654115587413887399787300100000000",
+          "envVoice": "f"
         }
       ]
     },
     {
       "sceneId": "s6",
       "stage": 7,
-      "background": "office",
-      "alt": "آخر سؤال، عمر بيسمع",
+      "background": "home",
+      "alt": "هانا راجعة بالتكييف",
       "cast": [
-        "mona",
+        "hana",
         "omar"
       ],
       "beats": [
         {
+          "type": "text",
+          "ar": "موقف جديد: في بيت صحابك النت فصل قبل مكالمة مهمة. نفس المهارة، مكان تاني.",
+          "seconds": 5
+        },
+        {
           "type": "checkpoint",
           "checkpointId": "v-w7u1.c4",
-          "kicker": "اسمع",
-          "prompt": "اسمع الجملة. معناها إيه؟",
-          "audioPrompt": "Call me as soon as you arrive.",
-          "audioSpeaker": "mona",
-          "options": [
-            "كلّمني أول ما توصل",
-            "كلّمني بعد أسبوع",
-            "متكلّمنيش خالص"
-          ],
+          "kicker": "موقف جديد",
+          "prompt": "النت فصل قبل مكالمة مهمة. انصح صاحبك بجملة واحدة فيها should.",
           "correctAnswers": [
-            "كلّمني أول ما توصل"
+            "You should call the internet company"
+          ],
+          "acceptedVariants": [
+            "you should call the internet company",
+            "You should restart the router",
+            "You should check the connection",
+            "You should call the internet company."
           ],
           "hints": [
-            "as soon as = أول ما."
+            "should + الفعل في المصدر، والحل بتاع المشكلة نفسها."
           ],
           "errorCategories": [
+            "verb-form",
             "meaning"
           ],
           "feedback": {
-            "correct": "صح: as soon as you arrive = أول ما توصل.",
+            "correct": "صح: You should call the internet company. — should + فعل في المصدر = نصيحة.",
             "wrongCategory": {
-              "meaning": "as soon as معناها أول ما، مش بعد فترة."
+              "verb-form": "بعد should الفعل في المصدر: call.",
+              "meaning": "النصيحة لازم تخص النت، مش موضوع تاني."
             },
-            "rule": "as soon as + مضارع = أول ما تحصل الحاجة."
+            "rule": "should + فعل في المصدر = نصيحة."
           },
           "masteryTargets": [
+            "obj.w7.g1",
             "obj.w7.g2"
           ],
-          "evidence": "recognition",
+          "evidence": "production",
           "transfer": true
         }
       ]
     }
   ],
-  "measuredSpokenSeconds": 50.1,
-  "referenceModel": true
+  "measuredSpokenSeconds": 20.3
 }

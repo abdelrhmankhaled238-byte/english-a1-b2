@@ -1,0 +1,446 @@
+{
+  "videoId": "v-w8u6",
+  "contentVersion": 2,
+  "reviewStatus": "needs-human-review",
+  "unitId": "w8u6",
+  "level": "B1",
+  "format": "conversation",
+  "formatLabel": "محادثة قرار",
+  "title": "يتطوّع ولا يذاكر؟",
+  "canDo": "تتكلم عن التطوّع والصدقة، وتدي نصيحة بالشرط الثاني",
+  "objectives": [
+    "obj.w8.g2",
+    "obj.w8.g1"
+  ],
+  "estimatedSeconds": 169,
+  "captions": "en",
+  "cast": [
+    {
+      "id": "nadia",
+      "name": "Nadia",
+      "side": "left",
+      "voice": "f"
+    },
+    {
+      "id": "omar",
+      "name": "Omar",
+      "side": "right",
+      "voice": "m"
+    },
+    {
+      "id": "hana",
+      "name": "Hana",
+      "side": "left",
+      "voice": "f"
+    }
+  ],
+  "scenes": [
+    {
+      "sceneId": "s1",
+      "stage": 1,
+      "background": "office",
+      "alt": "مكتب، نادية وعمر قاعدين جانب بعض",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "عمر عايز يتطوّع في المستشفى، وخايف يضيع وقت المذاكرة. نادية عندها تجربة تانية.",
+          "seconds": 6
+        },
+        {
+          "type": "text",
+          "ar": "بعد الدرس هتقدر تتكلم عن التطوّع والصدقة، وتدي نصيحة: If I were you, I would…",
+          "seconds": 6
+        }
+      ]
+    },
+    {
+      "sceneId": "s2",
+      "stage": 3,
+      "background": "office",
+      "alt": "نادية وعمر قاعدين وعمر بيقرا ورقة",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "She volunteers at the hospital on Fridays.",
+          "ar": "هي بتتطوّع في المستشفى يوم الجمعة.",
+          "mood": "concern",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "000000001128938998798411566641530534674011746565431078965432000000000000",
+          "envVoice": "f",
+          "blind": true
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w8u6.c1",
+          "kicker": "توقّع",
+          "prompt": "نادية بتتكلم عن التطوّع. عمر هيكمل بإيه؟",
+          "correctAnswers": [
+            "He gave money to a charity."
+          ],
+          "options": [
+            "He gave money to a charity.",
+            "Who invented the telephone?",
+            "The bridge was built in 2010."
+          ],
+          "hints": [
+            "الموضوع عن العطاء، مش عن اختراع ولا كوبري."
+          ],
+          "errorCategories": [
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: He gave money to a charity.. — الرد بيكمل نفس الموضوع: التطوّع والعطاء.",
+            "wrongCategory": {
+              "meaning": "التانية سؤال عن اختراع والتالتة عن كوبري — مش عن العطاء."
+            },
+            "rule": "الرد بيكمل نفس الموضوع: التطوّع والعطاء."
+          },
+          "masteryTargets": [
+            "obj.w8.g2"
+          ],
+          "evidence": "recognition"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "He gave money to a charity.",
+          "ar": "هو تبرّع بفلوس لجمعية خيرية.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "0054178993367974441169721248997523211",
+          "envVoice": "m"
+        },
+        {
+          "type": "branch",
+          "branchId": "v-w8u6.b1",
+          "kicker": "اختار",
+          "prompt": "عمر قرب ياخد قرار. نادية تقول إيه؟",
+          "options": [
+            {
+              "label": "My family supports my decision.",
+              "goto": "s2a",
+              "why": "طمّنته إن القرار مش هيمشي لوحده، فاتشجع."
+            },
+            {
+              "label": "Who invented the telephone?",
+              "goto": "s2b",
+              "why": "سؤال بره الموضوع. القرار لسه معلق."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "s2a",
+      "stage": 3,
+      "background": "office",
+      "alt": "عمر بيبتسم ونادية بتشجعه",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "My family supports my decision.",
+          "ar": "عيلتي بتدعم قراري.",
+          "mood": "smile",
+          "gesture": "open",
+          "listenGesture": "rest",
+          "env": "000000008999500665337940351118970014765313200155324444310000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "text",
+          "ar": "القرار بقى أسهل لما عرف إن حد وراه.",
+          "seconds": 4
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "We must protect the environment.",
+          "ar": "لازم نحمي البيئة.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "0147769931004412681000346543279877543221100",
+          "envVoice": "m"
+        }
+      ]
+    },
+    {
+      "sceneId": "s2b",
+      "stage": 3,
+      "background": "office",
+      "alt": "عمر بيبص للسقف",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "Who invented the telephone?",
+          "ar": "مين اخترع التليفون؟",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "0000000037899963879135215113566403754321000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "text",
+          "ar": "الكلام راح لاختراعات. القرار لسه معلق.",
+          "seconds": 4
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "The bridge was built in 2010.",
+          "ar": "الكوبري اتبنى سنة ٢٠١٠.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "0042118996311132100676410001231115420488751234211443111",
+          "envVoice": "m"
+        }
+      ]
+    },
+    {
+      "sceneId": "s3",
+      "stage": 4,
+      "background": "office",
+      "alt": "نادية بتشرح الشرط الثاني والمجهول",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "الشرط الثاني: If + ماضي، والنتيجة would + المصدر.",
+          "seconds": 6
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "If I were you, I would study more.",
+          "ar": "لو أنا مكانك، كنت ذاكرت أكتر.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "0151099866874234433110002887672111039745546999964210",
+          "envVoice": "m"
+        },
+        {
+          "type": "text",
+          "ar": "والمجهول: was / were + التصريف التالت — الفاعل مش مهم.",
+          "seconds": 6
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "The bridge was built in 2010.",
+          "ar": "الكوبري اتبنى سنة ٢٠١٠.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "0000000026636997237862117973015551178359983467311565554420000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "slow",
+          "note": "ركّز على was built — was + التصريف التالت."
+        }
+      ]
+    },
+    {
+      "sceneId": "s4",
+      "stage": 5,
+      "background": "office",
+      "alt": "نادية بتراجع مع عمر",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w8u6.c2",
+          "kicker": "دورك",
+          "prompt": "انصحه بالشرط الثاني: «لو أنا مكانك، كنت اتطوّعت في المستشفى».",
+          "correctAnswers": [
+            "If I were you, I would volunteer at the hospital"
+          ],
+          "acceptedVariants": [
+            "if i were you, i would volunteer at the hospital",
+            "If I were you I would volunteer at the hospital",
+            "if i were you, i would volunteer at the hospital."
+          ],
+          "hints": [
+            "If I were you + would + المصدر."
+          ],
+          "errorCategories": [
+            "verb-form",
+            "word-order"
+          ],
+          "feedback": {
+            "correct": "صح: If I were you, I would volunteer at the hospital. — If I were you, I would + مصدر.",
+            "wrongCategory": {
+              "verb-form": "بعد would المصدر: volunteer، مش volunteered.",
+              "word-order": "If I were you بتجي الأول."
+            },
+            "rule": "If I were you, I would + مصدر."
+          },
+          "masteryTargets": [
+            "obj.w8.g2"
+          ],
+          "evidence": "production"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w8u6.c3",
+          "kicker": "دورك",
+          "prompt": "كمّل بالمبني للمجهول: The telephone ____ (invent) in 1876.",
+          "correctAnswers": [
+            "was invented"
+          ],
+          "acceptedVariants": [
+            "was invented in 1876",
+            "was invented"
+          ],
+          "hints": [
+            "was + التصريف التالت: invented."
+          ],
+          "errorCategories": [
+            "verb-form",
+            "agreement"
+          ],
+          "feedback": {
+            "correct": "صح: was invented. — was/were + التصريف التالت.",
+            "wrongCategory": {
+              "verb-form": "المجهول = was + invented.",
+              "agreement": "الماضي مع مفرد: was، مش were."
+            },
+            "rule": "was/were + التصريف التالت."
+          },
+          "masteryTargets": [
+            "obj.w8.g1"
+          ],
+          "evidence": "production"
+        }
+      ]
+    },
+    {
+      "sceneId": "s5",
+      "stage": 6,
+      "background": "classroom",
+      "alt": "فصل، هانا وعمر قدام سبورة عليها صور",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "Who invented the telephone?",
+          "ar": "مين اخترع التليفون؟",
+          "mood": "think",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "0000000037899963879135215113566403754321000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "Scientists discovered a new planet.",
+          "ar": "العلماء اكتشفوا كوكب جديد.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "000059976520144300000025111189667596579751114997431000",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "The book was published last year.",
+          "ar": "الكتاب اتنشر السنة اللي فاتت.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "000000003453894015410037525531111476662001456765310000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s6",
+      "stage": 7,
+      "background": "classroom",
+      "alt": "هانا وعمر في المكتبة",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "موقف جديد: صاحبك عايز يتطوّع بس خايف يضيع وقت المذاكرة. نفس المهارة، مكان تاني.",
+          "seconds": 5
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w8u6.c4",
+          "kicker": "موقف جديد",
+          "prompt": "صاحبك خايف يتطوّع يضيع وقته. انصحه بالشرط الثاني.",
+          "correctAnswers": [
+            "If I were you, I would volunteer at the hospital"
+          ],
+          "acceptedVariants": [
+            "if i were you, i would volunteer at the hospital",
+            "If I were you, I would try it for one day",
+            "If I were you, I would volunteer on Fridays",
+            "if i were you, i would volunteer at the hospital."
+          ],
+          "hints": [
+            "If I were you + would + المصدر."
+          ],
+          "errorCategories": [
+            "verb-form",
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: If I were you, I would volunteer at the hospital. — If I were you, I would + مصدر.",
+            "wrongCategory": {
+              "verb-form": "بعد would المصدر: volunteer.",
+              "meaning": "النصيحة لازم تخص القرار اللي قدامه."
+            },
+            "rule": "If I were you, I would + مصدر."
+          },
+          "masteryTargets": [
+            "obj.w8.g2"
+          ],
+          "evidence": "production",
+          "transfer": true
+        }
+      ]
+    }
+  ],
+  "measuredSpokenSeconds": 23.8
+}

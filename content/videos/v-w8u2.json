@@ -1,0 +1,448 @@
+{
+  "videoId": "v-w8u2",
+  "contentVersion": 2,
+  "reviewStatus": "needs-human-review",
+  "unitId": "w8u2",
+  "level": "B1",
+  "format": "conversation",
+  "formatLabel": "محادثة تلفزيون",
+  "title": "سلسلة جديدة ومين بيمشي الناس",
+  "canDo": "تتكلم عن برنامج وإعلان، وتقول رأيك في تأثير الميديا",
+  "objectives": [
+    "obj.w8.g1",
+    "obj.w8.g2"
+  ],
+  "estimatedSeconds": 170,
+  "captions": "en",
+  "cast": [
+    {
+      "id": "nadia",
+      "name": "Nadia",
+      "side": "left",
+      "voice": "f"
+    },
+    {
+      "id": "omar",
+      "name": "Omar",
+      "side": "right",
+      "voice": "m"
+    },
+    {
+      "id": "hana",
+      "name": "Hana",
+      "side": "left",
+      "voice": "f"
+    }
+  ],
+  "scenes": [
+    {
+      "sceneId": "s1",
+      "stage": 1,
+      "background": "home",
+      "alt": "بيت، نادية وعمر قاعدين قدام تلفزيون",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "نادية وعمر خلصوا سلسلة جديدة، وكل واحد شاف حاجة تانية في نفس الحلقة.",
+          "seconds": 6
+        },
+        {
+          "type": "text",
+          "ar": "بعد الدرس هتقدر تتكلم عن برنامج وإعلان، وتقول رأيك في تأثير الميديا بالمجهول والشرط الثاني.",
+          "seconds": 6
+        }
+      ]
+    },
+    {
+      "sceneId": "s2",
+      "stage": 3,
+      "background": "home",
+      "alt": "نادية وعمر على الكنبة والتلفزيون شغال",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "We watched a new series last week.",
+          "ar": "اتفرجنا على سلسلة جديدة الأسبوع اللي فات.",
+          "mood": "concern",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "00000000245438971111334445520014554311355420102443101000000000",
+          "envVoice": "f",
+          "blind": true
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w8u2.c1",
+          "kicker": "توقّع",
+          "prompt": "نادية بتتكلم عن السلسلة. عمر هيسأل عن إيه؟",
+          "correctAnswers": [
+            "The documentary is about the Nile."
+          ],
+          "options": [
+            "The documentary is about the Nile.",
+            "I saw an advertisement for a new phone.",
+            "Media can influence people's opinions."
+          ],
+          "hints": [
+            "سؤال طبيعي بعد ذكر سلسلة أو برنامج."
+          ],
+          "errorCategories": [
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: The documentary is about the Nile.. — السؤال بيكمل الموضوع: البرنامج عن إيه؟",
+            "wrongCategory": {
+              "meaning": "التانية عن إعلان والتالتة عن رأي عام — مش سؤال عن السلسلة."
+            },
+            "rule": "السؤال بيكمل الموضوع: البرنامج عن إيه؟"
+          },
+          "masteryTargets": [
+            "obj.w8.g1"
+          ],
+          "evidence": "recognition"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "The documentary is about the Nile.",
+          "ar": "الوثائقي عن النيل.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "0159489984015469687766971417995153477866421",
+          "envVoice": "m"
+        },
+        {
+          "type": "branch",
+          "branchId": "v-w8u2.b1",
+          "kicker": "اختار",
+          "prompt": "بقوا بيتكلموا عن السلسلة. نادية تكمل بإيه؟",
+          "options": [
+            {
+              "label": "Media can influence people's opinions.",
+              "goto": "s2a",
+              "why": "نقلت الكلام لمستوى تاني: تأثير الميديا. المحادثة بقى لها معنى."
+            },
+            {
+              "label": "I saw an advertisement for a new phone.",
+              "goto": "s2b",
+              "why": "قفزت لموضوع تاني، والكلام عن السلسلة اتقطع."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "s2a",
+      "stage": 3,
+      "background": "home",
+      "alt": "نادية وعمر بيتكلموا بجدية",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "Media can influence people's opinions.",
+          "ar": "الميديا تقدر تأثر على آراء الناس.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "00000000699627663025433598103443200143024313113454333322100000000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "text",
+          "ar": "الكلام طلع من السلسلة لتأثير الميديا. المحادثة بقى لها رأي.",
+          "seconds": 4
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "Many teenagers spend hours on social media.",
+          "ar": "مراهقين كتير بيقعدوا ساعات على السوشيال ميديا.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "014965551135455224311107852567886641235532005884145434323333211",
+          "envVoice": "m"
+        }
+      ]
+    },
+    {
+      "sceneId": "s2b",
+      "stage": 3,
+      "background": "home",
+      "alt": "عمر بيبص على التليفون",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "I saw an advertisement for a new phone.",
+          "ar": "شفت إعلان عن تليفون جديد.",
+          "mood": "smile",
+          "gesture": "open",
+          "listenGesture": "rest",
+          "env": "00000000798400588899674251135564155310354557873006998543310000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "text",
+          "ar": "قفزت للإعلانات. السلسلة وتأثيرها اتنسيوا.",
+          "seconds": 4
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "My favourite programme starts at nine.",
+          "ar": "برنامجي المفضل بيبدأ الساعة تسعة.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "016897315992871017983179642111999510264123555311",
+          "envVoice": "m"
+        }
+      ]
+    },
+    {
+      "sceneId": "s3",
+      "stage": 4,
+      "background": "home",
+      "alt": "نادية بتشرح المجهول والشرط الثاني",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "المجهول للعادات: is / are + التصريف التالت، لما الفاعل مش مهم.",
+          "seconds": 6
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "The documentary is about the Nile.",
+          "ar": "الوثائقي عن النيل.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "0159489984015469687766971417995153477866421",
+          "envVoice": "m"
+        },
+        {
+          "type": "text",
+          "ar": "والشرط الثاني: If + ماضي، would + مصدر — حاجة مش واقعية دلوقتي.",
+          "seconds": 6
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "What would you do if you won the lottery?",
+          "ar": "هتعمل إيه لو كسبت اللوتري؟",
+          "mood": "think",
+          "gesture": "open",
+          "listenGesture": "rest",
+          "env": "000000014993435844877721556999648998565432100000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "slow",
+          "note": "ركّز على would do — would + مصدر."
+        }
+      ]
+    },
+    {
+      "sceneId": "s4",
+      "stage": 5,
+      "background": "home",
+      "alt": "نادية بتراجع مع عمر",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w8u2.c2",
+          "kicker": "دورك",
+          "prompt": "اكتب بالمجهول: «الإعلان اتعرض امبارح» (show).",
+          "correctAnswers": [
+            "The advertisement was shown yesterday"
+          ],
+          "acceptedVariants": [
+            "the advertisement was shown yesterday",
+            "The advertisement was shown yesterday.",
+            "The ad was shown yesterday"
+          ],
+          "hints": [
+            "was + التصريف التالت: shown."
+          ],
+          "errorCategories": [
+            "verb-form",
+            "word-order"
+          ],
+          "feedback": {
+            "correct": "صح: The advertisement was shown yesterday. — was/were + التصريف التالت.",
+            "wrongCategory": {
+              "verb-form": "was + shown، مش was show.",
+              "word-order": "was قبل الفعل: was shown."
+            },
+            "rule": "was/were + التصريف التالت."
+          },
+          "masteryTargets": [
+            "obj.w8.g1"
+          ],
+          "evidence": "production"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w8u2.c3",
+          "kicker": "دورك",
+          "prompt": "كمّل: If I won the lottery, I ____ (travel) around the world.",
+          "correctAnswers": [
+            "would travel"
+          ],
+          "acceptedVariants": [
+            "i would travel",
+            "would travel around the world",
+            "i would travel around the world"
+          ],
+          "hints": [
+            "النتيجة في الشرط الثاني: would + المصدر."
+          ],
+          "errorCategories": [
+            "verb-form",
+            "agreement"
+          ],
+          "feedback": {
+            "correct": "صح: would travel. — If + ماضي، would + مصدر.",
+            "wrongCategory": {
+              "verb-form": "بعد would المصدر: travel، مش travelled.",
+              "agreement": "would مش بتتغير مع I."
+            },
+            "rule": "If + ماضي، would + مصدر."
+          },
+          "masteryTargets": [
+            "obj.w8.g2"
+          ],
+          "evidence": "production"
+        }
+      ]
+    },
+    {
+      "sceneId": "s5",
+      "stage": 6,
+      "background": "classroom",
+      "alt": "فصل، هانا وعمر قاعدين قدام سبورة",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "My favourite programme starts at nine.",
+          "ar": "برنامجي المفضل بيبدأ الساعة تسعة.",
+          "mood": "smile",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "0000000069981006773296101478626765410169920441566897555310000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "This channel shows many documentaries.",
+          "ar": "القناة دي بتعرض وثائقيات كتير.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "018931113698666422389851256876528996115447521345422100",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "I saw an advertisement for a new phone.",
+          "ar": "شفت إعلان عن تليفون جديد.",
+          "mood": "neutral",
+          "gesture": "open",
+          "listenGesture": "rest",
+          "env": "00000000798400588899674251135564155310354557873006998543310000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s6",
+      "stage": 7,
+      "background": "classroom",
+      "alt": "هانا وعمر بره الفصل",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "موقف جديد: صاحبك بيقول إن كل حاجة على السوشيال ميديا حقيقية. نفس المهارة، مكان تاني.",
+          "seconds": 5
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w8u2.c4",
+          "kicker": "موقف جديد",
+          "prompt": "صاحبك مصدّق كل حاجة على السوشيال ميديا. رد عليه بجملة فيها If I were you.",
+          "correctAnswers": [
+            "If I were you, I would check the facts"
+          ],
+          "acceptedVariants": [
+            "if i were you, i would check the facts",
+            "If I were you I would read more",
+            "If I were you, I would check the news",
+            "if i were you, i would check the facts"
+          ],
+          "hints": [
+            "If I were you + would + مصدر."
+          ],
+          "errorCategories": [
+            "verb-form",
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: If I were you, I would check the facts. — If I were you, I would + فعل.",
+            "wrongCategory": {
+              "verb-form": "بعد would المصدر: check.",
+              "meaning": "النصيحة لازم تخص التأكد من الخبر."
+            },
+            "rule": "If I were you, I would + فعل."
+          },
+          "masteryTargets": [
+            "obj.w8.g2",
+            "obj.w8.g1"
+          ],
+          "evidence": "production",
+          "transfer": true
+        }
+      ]
+    }
+  ],
+  "measuredSpokenSeconds": 25.3
+}

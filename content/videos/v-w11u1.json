@@ -1,0 +1,450 @@
+{
+  "videoId": "v-w11u1",
+  "contentVersion": 2,
+  "reviewStatus": "needs-human-review",
+  "unitId": "w11u1",
+  "level": "B2",
+  "format": "conversation",
+  "formatLabel": "مناقشة دليل",
+  "title": "خبر علمي: نصدّق إيه؟",
+  "canDo": "تفرّق بين الدليل والتخمين، وتناقش دراسة بحدودها، وتكتب تقييم قصير",
+  "objectives": [
+    "obj.b2.speculation",
+    "obj.b2.gerund-infinitive",
+    "obj.b2.evaluate"
+  ],
+  "estimatedSeconds": 168,
+  "captions": "off",
+  "cast": [
+    {
+      "id": "nadia",
+      "name": "Nadia",
+      "side": "left",
+      "voice": "f"
+    },
+    {
+      "id": "omar",
+      "name": "Omar",
+      "side": "right",
+      "voice": "m"
+    },
+    {
+      "id": "hana",
+      "name": "Hana",
+      "side": "left",
+      "voice": "f"
+    }
+  ],
+  "scenes": [
+    {
+      "sceneId": "s1",
+      "stage": 1,
+      "background": "office",
+      "alt": "مكتب، نادية وعمر قدام شاشة فيها نتايج دراسة",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "عمر قرا خبر عن دراسة جديدة وقال «أكيد صح». نادية بتسأل سؤال واحد: الدليل فين؟",
+          "seconds": 6
+        },
+        {
+          "type": "text",
+          "ar": "بعد الدرس هتقدر تقيّم خبر علمي: إيه الدليل، وإيه حدود الدراسة، وإيه استنتاجك.",
+          "seconds": 6
+        }
+      ]
+    },
+    {
+      "sceneId": "s2",
+      "stage": 3,
+      "background": "office",
+      "alt": "عمر بيشاور على الشاشة ونادية بتقرا",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "There is no evidence for this theory.",
+          "ar": "مفيش دليل على النظرية دي.",
+          "mood": "concern",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "005885237999699265555311154287210444442110",
+          "envVoice": "m",
+          "blind": true
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w11u1.c1",
+          "kicker": "توقّع",
+          "prompt": "عمر قال إن مفيش دليل. نادية هترد بإيه؟",
+          "correctAnswers": [
+            "The theory has been tested many times."
+          ],
+          "options": [
+            "The theory has been tested many times.",
+            "Technology has changed our lives.",
+            "The results were surprising."
+          ],
+          "hints": [
+            "لو فيه اختبارات، يبقى فيه دليل."
+          ],
+          "errorCategories": [
+            "meaning",
+            "register"
+          ],
+          "feedback": {
+            "correct": "صح: The theory has been tested many times.. — الرد في مناقشة دليل بيجيب اختبار أو مصدر.",
+            "wrongCategory": {
+              "meaning": "التانية كلام عام والتالتة نتيجة من غير مصدر — مش دليل.",
+              "register": "في مناقشة علمية، الرد بيجيب دليل مش رأي."
+            },
+            "rule": "الرد في مناقشة دليل بيجيب اختبار أو مصدر."
+          },
+          "masteryTargets": [
+            "obj.b2.evaluate"
+          ],
+          "evidence": "recognition"
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "The theory has been tested many times.",
+          "ar": "النظرية اتجربت مرات كتير.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "0000000027300699899856620355521159410162567777411466655443200000000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "branch",
+          "branchId": "v-w11u1.b1",
+          "kicker": "اختار",
+          "prompt": "بقى فيه كلام عن اختبارات. عمر يكمل بإيه؟",
+          "options": [
+            {
+              "label": "What conclusion can we draw?",
+              "goto": "s2a",
+              "why": "سأل عن الاستنتاج، فالمناقشة بقى لها نتيجة."
+            },
+            {
+              "label": "I am certain that he is right.",
+              "goto": "s2b",
+              "why": "ثقة من غير دليل. المناقشة اتقفلت من غير استنتاج."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "s2a",
+      "stage": 3,
+      "background": "office",
+      "alt": "نادية وعمر بيكتبوا ملاحظات",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "What conclusion can we draw?",
+          "ar": "إيه الاستنتاج اللي نوصله؟",
+          "mood": "think",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "019811255119964365531343354115899851",
+          "envVoice": "m"
+        },
+        {
+          "type": "text",
+          "ar": "الاستنتاج بقى مبني على اختبارات، مش على حماس.",
+          "seconds": 4
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "We need to analyse the data carefully.",
+          "ar": "لازم نحلل البيانات بحرص.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "0000000037999640152347896566531004313653611135540154333210000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s2b",
+      "stage": 3,
+      "background": "office",
+      "alt": "عمر بيبص على الشاشة",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "I am certain that he is right.",
+          "ar": "أنا متأكد إنه صح.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "02998775101596133354123588522378743100",
+          "envVoice": "m"
+        },
+        {
+          "type": "text",
+          "ar": "الثقة سبقت الدليل. مفيش استنتاج، والخبر لسه مجهول.",
+          "seconds": 4
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "From my point of view, it is a good idea.",
+          "ar": "من وجهة نظري، دي فكرة كويسة.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "000000005989987501466722431235998765313658445149797513455542100000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s3",
+      "stage": 4,
+      "background": "office",
+      "alt": "نادية بتشرح التخمين",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "التخمين: must have / might have / can't have + التصريف التالت.",
+          "seconds": 6
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "She must have forgotten the meeting.",
+          "ar": "أكيد نسيت الاجتماع.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "00000000011256776200352005418994333333314332100000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "text",
+          "ar": "وبعد حروف الجر بنستخدم الفعل + ing: good at learning · interested in doing.",
+          "seconds": 6
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "I enjoy learning languages.",
+          "ar": "أنا بحب أتعلم لغات.",
+          "mood": "smile",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "0179866623998369756556765324312321100",
+          "envVoice": "m"
+        },
+        {
+          "type": "slow",
+          "note": "ركّز على must have forgotten — must have + التصريف التالت."
+        }
+      ]
+    },
+    {
+      "sceneId": "s4",
+      "stage": 5,
+      "background": "office",
+      "alt": "عمر بيكتب التقييم",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w11u1.c2",
+          "kicker": "دورك",
+          "prompt": "كمّل التخمين: They tested it twice, so the result ____ a coincidence. (can't have)",
+          "correctAnswers": [
+            "can't have been"
+          ],
+          "acceptedVariants": [
+            "cannot have been",
+            "can not have been",
+            "can't have been a coincidence"
+          ],
+          "hints": [
+            "can't have + التصريف التالت للنفي القوي."
+          ],
+          "errorCategories": [
+            "verb-form",
+            "word-order"
+          ],
+          "feedback": {
+            "correct": "صح: can't have been. — can't have + p.p. = مستحيل يكون حصل.",
+            "wrongCategory": {
+              "verb-form": "can't have + been، مش can't be.",
+              "word-order": "have بعد can't، وبعدها التصريف التالت."
+            },
+            "rule": "can't have + p.p. = مستحيل يكون حصل."
+          },
+          "masteryTargets": [
+            "obj.b2.speculation"
+          ],
+          "evidence": "production"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w11u1.c3",
+          "kicker": "دورك",
+          "prompt": "اكتب بالإنجليزي: «أنا مهتم أتعلم لغات» (interested in + ing).",
+          "correctAnswers": [
+            "I am interested in learning languages"
+          ],
+          "acceptedVariants": [
+            "i am interested in learning languages",
+            "I'm interested in learning languages",
+            "I am interested in learning languages."
+          ],
+          "hints": [
+            "بعد حرف الجر الفعل + ing."
+          ],
+          "errorCategories": [
+            "verb-form",
+            "word-order"
+          ],
+          "feedback": {
+            "correct": "صح: I am interested in learning languages. — حرف جر + فعل + ing.",
+            "wrongCategory": {
+              "verb-form": "interested in learning — مش to learn.",
+              "word-order": "in + الفعل + ing."
+            },
+            "rule": "حرف جر + فعل + ing."
+          },
+          "masteryTargets": [
+            "obj.b2.gerund-infinitive"
+          ],
+          "evidence": "production"
+        }
+      ]
+    },
+    {
+      "sceneId": "s5",
+      "stage": 6,
+      "background": "classroom",
+      "alt": "فصل، هانا وعمر في مناقشة",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "The debate was about online education.",
+          "ar": "النقاش كان عن التعليم الأونلاين.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "00000000458366369993136337289981146786678976424011566232555410000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "I partly agree with you.",
+          "ar": "أنا موافقك جزئيًا.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "0299311489972456555621587654312444211",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "Furthermore, it saves a lot of time.",
+          "ar": "وكمان، بيوفر وقت كتير.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "00000000895888789875300015400015674226458999411135777554310000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s6",
+      "stage": 7,
+      "background": "classroom",
+      "alt": "هانا وعمر في المكتبة",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "موقف جديد: صاحبك مصدّق إعلان عن دواء جديد. نفس المهارة، مكان تاني.",
+          "seconds": 5
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w11u1.c4",
+          "kicker": "موقف جديد",
+          "prompt": "صاحبك مصدّق إعلان دواء من غير دراسة. قول له رأيك بجملة واحدة عن الدليل.",
+          "correctAnswers": [
+            "There is no evidence for this claim"
+          ],
+          "acceptedVariants": [
+            "there is no evidence for this claim",
+            "There is no evidence for this claim.",
+            "We need evidence before we believe it",
+            "The claim has not been tested"
+          ],
+          "hints": [
+            "قول: مفيش دليل، أو محتاجين اختبار."
+          ],
+          "errorCategories": [
+            "meaning",
+            "word-order"
+          ],
+          "feedback": {
+            "correct": "صح: There is no evidence for this claim. — تقييم ادّعاء = دليل، حدود، استنتاج.",
+            "wrongCategory": {
+              "meaning": "التقييم بيمسك الدليل، مش الثقة.",
+              "word-order": "There is + no evidence + for + الادّعاء."
+            },
+            "rule": "تقييم ادّعاء = دليل، حدود، استنتاج."
+          },
+          "masteryTargets": [
+            "obj.b2.evaluate"
+          ],
+          "evidence": "production",
+          "transfer": true
+        }
+      ]
+    }
+  ],
+  "measuredSpokenSeconds": 23.4
+}

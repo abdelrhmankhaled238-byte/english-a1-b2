@@ -1,0 +1,445 @@
+{
+  "videoId": "v-w9u5",
+  "contentVersion": 2,
+  "reviewStatus": "needs-human-review",
+  "unitId": "w9u5",
+  "level": "B1",
+  "format": "conversation",
+  "formatLabel": "محادثة ترتيب",
+  "title": "الاجتماع اتأجل",
+  "canDo": "تتكلم عن ترتيبات متغيرة بالأفعال المركبة، وتوصف حاجة بجملة وصل",
+  "objectives": [
+    "obj.w9.g2",
+    "obj.w9.g1"
+  ],
+  "estimatedSeconds": 166,
+  "captions": "en",
+  "cast": [
+    {
+      "id": "nadia",
+      "name": "Nadia",
+      "side": "left",
+      "voice": "f"
+    },
+    {
+      "id": "omar",
+      "name": "Omar",
+      "side": "right",
+      "voice": "m"
+    },
+    {
+      "id": "hana",
+      "name": "Hana",
+      "side": "left",
+      "voice": "f"
+    }
+  ],
+  "scenes": [
+    {
+      "sceneId": "s1",
+      "stage": 1,
+      "background": "office",
+      "alt": "مكتب، نادية وعمر قدام جدول اجتماعات",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "رحلة عمر الساعة ستة، والاجتماع في نفس الوقت. لازم حد يأجل حاجة، والكلام لازم يبقى واضح.",
+          "seconds": 6
+        },
+        {
+          "type": "text",
+          "ar": "بعد الدرس هتقدر تتعامل مع ترتيبات متغيرة: put off / turn on / find out / take off.",
+          "seconds": 6
+        }
+      ]
+    },
+    {
+      "sceneId": "s2",
+      "stage": 3,
+      "background": "office",
+      "alt": "نادية وعمر بيبصوا على الجدول",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "The plane takes off at six.",
+          "ar": "الطيارة بتقلع الساعة ستة.",
+          "mood": "concern",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "00410139943316851101999510014300017520000000",
+          "envVoice": "m",
+          "blind": true
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w9u5.c1",
+          "kicker": "توقّع",
+          "prompt": "الطيارة الساعة ستة والاجتماع في نفس الوقت. نادية هتقول إيه؟",
+          "correctAnswers": [
+            "We put off the meeting until Monday."
+          ],
+          "options": [
+            "We put off the meeting until Monday.",
+            "Please turn on the light.",
+            "They set up a small business."
+          ],
+          "hints": [
+            "الاجتماع لازم يتغير ميعاده."
+          ],
+          "errorCategories": [
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: We put off the meeting until Monday.. — لما الميعاد يتعارض، بنأجّل.",
+            "wrongCategory": {
+              "meaning": "التانية عن النور والتالتة عن مشروع — مش ميعاد."
+            },
+            "rule": "لما الميعاد يتعارض، بنأجّل."
+          },
+          "masteryTargets": [
+            "obj.w9.g2"
+          ],
+          "evidence": "recognition"
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "We put off the meeting until Monday.",
+          "ar": "أجّلنا الاجتماع لحد الاثنين.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "00000000358950287993003555685643333114655568846532100000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "branch",
+          "branchId": "v-w9u5.b1",
+          "kicker": "اختار",
+          "prompt": "الاجتماع اتأجل. عمر يكمل بإيه؟",
+          "options": [
+            {
+              "label": "I found out the truth yesterday.",
+              "goto": "s2a",
+              "why": "دخل معلومة جديدة تخص القرار، فالترتيب بقى صح."
+            },
+            {
+              "label": "Please turn on the light.",
+              "goto": "s2b",
+              "why": "طلب صغير بره الموضوع. الترتيب لسه ناقص."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "s2a",
+      "stage": 3,
+      "background": "office",
+      "alt": "نادية وعمر بيقفلوا الجدول",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "I found out the truth yesterday.",
+          "ar": "عرفت الحقيقة امبارح.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "01651199974972021116653013895111225421",
+          "envVoice": "m"
+        },
+        {
+          "type": "text",
+          "ar": "الترتيب بقى كامل، والسفر مش هيتعارض مع الشغل.",
+          "seconds": 4
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "They set up a small business.",
+          "ar": "هم عملوا مشروع صغير.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "000000003597100889601520059999436314554100000000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s2b",
+      "stage": 3,
+      "background": "office",
+      "alt": "عمر بيبص على الباب",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "Please turn on the light.",
+          "ar": "من فضلك شغّل النور.",
+          "mood": "neutral",
+          "gesture": "open",
+          "listenGesture": "rest",
+          "env": "0028882114997589579779852100",
+          "envVoice": "m"
+        },
+        {
+          "type": "text",
+          "ar": "طلب نور وخلاص. الاجتماع لسه متعارض مع الطيارة.",
+          "seconds": 4
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "Turn off the TV before you sleep.",
+          "ar": "اقفل التلفزيون قبل ما تنام.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "0000001157785589500240115652357844410353331013554300100000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s3",
+      "stage": 4,
+      "background": "office",
+      "alt": "نادية بتشرح الأفعال المركبة",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "أفعال مركبة: put off (يأجل) · find out (يعرف) · take off (يقلع) · set up (يعمل مشروع).",
+          "seconds": 6
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "We put off the meeting until Monday.",
+          "ar": "أجّلنا الاجتماع لحد الاثنين.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "00000000358950287993003555685643333114655568846532100000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "text",
+          "ar": "والفعل المركب بيتفصل: turn the light on / turn it on.",
+          "seconds": 6
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "Please turn on the light.",
+          "ar": "من فضلك شغّل النور.",
+          "mood": "neutral",
+          "gesture": "open",
+          "listenGesture": "rest",
+          "env": "0028882114997589579779852100",
+          "envVoice": "m"
+        },
+        {
+          "type": "slow",
+          "note": "ركّز على put off — الفعل + المفعول + off."
+        }
+      ]
+    },
+    {
+      "sceneId": "s4",
+      "stage": 5,
+      "background": "office",
+      "alt": "عمر بيكتب الترتيب الجديد",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w9u5.c2",
+          "kicker": "دورك",
+          "prompt": "اكتب بالإنجليزي: «أجّلنا الاجتماع لحد الاثنين» (put off).",
+          "correctAnswers": [
+            "We put off the meeting until Monday"
+          ],
+          "acceptedVariants": [
+            "we put off the meeting until monday",
+            "We put the meeting off until Monday",
+            "We put off the meeting until Monday."
+          ],
+          "hints": [
+            "put off + المفعول، أو put + المفعول + off."
+          ],
+          "errorCategories": [
+            "word-order",
+            "verb-form"
+          ],
+          "feedback": {
+            "correct": "صح: We put off the meeting until Monday. — put off = يأجل، وput مبيتغيرش.",
+            "wrongCategory": {
+              "word-order": "put off the meeting أو put the meeting off — الاتنين صح.",
+              "verb-form": "put مبيتغيرش في الماضي: put، مش putted."
+            },
+            "rule": "put off = يأجل، وput مبيتغيرش."
+          },
+          "masteryTargets": [
+            "obj.w9.g2"
+          ],
+          "evidence": "production"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w9u5.c3",
+          "kicker": "دورك",
+          "prompt": "كمّل بالفعل المركب: Please turn ____ the light. (شغّل)",
+          "correctAnswers": [
+            "on"
+          ],
+          "acceptedVariants": [
+            "on the light",
+            "on"
+          ],
+          "hints": [
+            "turn + on = شغّل."
+          ],
+          "errorCategories": [
+            "meaning",
+            "word-order"
+          ],
+          "feedback": {
+            "correct": "صح: on. — turn on = شغّل · turn off = اقفل.",
+            "wrongCategory": {
+              "meaning": "turn on = شغّل، وturn off = اقفل.",
+              "word-order": "turn on the light أو turn the light on."
+            },
+            "rule": "turn on = شغّل · turn off = اقفل."
+          },
+          "masteryTargets": [
+            "obj.w9.g2"
+          ],
+          "evidence": "production"
+        }
+      ]
+    },
+    {
+      "sceneId": "s5",
+      "stage": 6,
+      "background": "home",
+      "alt": "بيت، هانا وعمر قاعدين بالليل",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "Turn off the TV before you sleep.",
+          "ar": "اقفل التلفزيون قبل ما تنام.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "0000001157785589500240115652357844410353331013554300100000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "I found out the truth yesterday.",
+          "ar": "عرفت الحقيقة امبارح.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "01651199974972021116653013895111225421",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "We put off the meeting until Monday.",
+          "ar": "أجّلنا الاجتماع لحد الاثنين.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "00000000358950287993003555685643333114655568846532100000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s6",
+      "stage": 7,
+      "background": "home",
+      "alt": "هانا وعمر في المطبخ",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "موقف جديد: صاحبك عايز يبدأ مشروع صغير. نفس المهارة، مكان تاني.",
+          "seconds": 5
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w9u5.c4",
+          "kicker": "موقف جديد",
+          "prompt": "قول له بالإنجليزي: «هم عملوا مشروع صغير» (set up).",
+          "correctAnswers": [
+            "They set up a small business"
+          ],
+          "acceptedVariants": [
+            "they set up a small business",
+            "They set up a small business.",
+            "They set a small business up"
+          ],
+          "hints": [
+            "set up = يعمل مشروع، وset مبيتغيرش."
+          ],
+          "errorCategories": [
+            "word-order",
+            "verb-form"
+          ],
+          "feedback": {
+            "correct": "صح: They set up a small business. — set up = يبدأ مشروع.",
+            "wrongCategory": {
+              "word-order": "set up + المفعول.",
+              "verb-form": "set في الماضي زي المضارع."
+            },
+            "rule": "set up = يبدأ مشروع."
+          },
+          "masteryTargets": [
+            "obj.w9.g2"
+          ],
+          "evidence": "production",
+          "transfer": true
+        }
+      ]
+    }
+  ],
+  "measuredSpokenSeconds": 21.2
+}

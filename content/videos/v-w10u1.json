@@ -6,14 +6,14 @@
   "level": "B2",
   "format": "conversation",
   "formatLabel": "مناقشة قرار",
-  "title": "قرار مهني: آخد المخاطرة ولا لأ؟",
+  "title": "عرض الشغل: تاخد المخاطرة؟",
   "canDo": "تدّي رأي مدعوم بسبب، وتتكلم عن قرار فات بالشرط الثالث وwish",
   "objectives": [
-    "obj.b2.opinion",
     "obj.b2.third-conditional",
-    "obj.b2.wish-past"
+    "obj.b2.wish-past",
+    "obj.b2.opinion"
   ],
-  "estimatedSeconds": 100,
+  "estimatedSeconds": 172,
   "captions": "off",
   "cast": [
     {
@@ -27,6 +27,12 @@
       "name": "Omar",
       "side": "right",
       "voice": "m"
+    },
+    {
+      "id": "hana",
+      "name": "Hana",
+      "side": "left",
+      "voice": "f"
     }
   ],
   "scenes": [
@@ -34,7 +40,7 @@
       "sceneId": "s1",
       "stage": 1,
       "background": "office",
-      "alt": "مكتب، نادية وعمر بيتكلموا في قرار شغل",
+      "alt": "مكتب، نادية وعمر قاعدين جانب بعض",
       "cast": [
         "nadia",
         "omar"
@@ -42,7 +48,7 @@
       "beats": [
         {
           "type": "text",
-          "ar": "عمر جاله عرض شغل أحسن، بس بيخاف يسيبه الحالي. نادية شايفة القرار من ناحية تانية.",
+          "ar": "عمر جاله عرض شغل أحسن، بس خايف يسيبه الحالي. نادية شايفة القرار من ناحية تانية.",
           "seconds": 6
         },
         {
@@ -56,7 +62,7 @@
       "sceneId": "s2",
       "stage": 3,
       "background": "office",
-      "alt": "عمر بيشرح العرض ونادية بتعترض",
+      "alt": "عمر بيشرح العرض ونادية بتسمع",
       "cast": [
         "nadia",
         "omar"
@@ -67,68 +73,74 @@
           "speaker": "omar",
           "en": "My employer offered me a promotion.",
           "ar": "صاحب الشغل عرض عليّ ترقية.",
-          "blind": true,
+          "mood": "concern",
+          "gesture": "raise",
+          "listenGesture": "rest",
           "env": "00489864311898889999961242244677102755565321221",
-          "envVoice": "m"
+          "envVoice": "m",
+          "blind": true
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w10u1.c1",
+          "kicker": "توقّع",
+          "prompt": "عمر جاله عرض ترقية. نادية هتبدأ بإيه؟",
+          "correctAnswers": [
+            "The main disadvantage is the long hours."
+          ],
+          "options": [
+            "The main disadvantage is the long hours.",
+            "She achieved all her goals.",
+            "Technology has changed our lives."
+          ],
+          "hints": [
+            "قرار شغل محتاج الطرف التاني، مش مجاملة."
+          ],
+          "errorCategories": [
+            "meaning",
+            "register"
+          ],
+          "feedback": {
+            "correct": "صح: The main disadvantage is the long hours.. — في مناقشة قرار: الطرف التاني الأول.",
+            "wrongCategory": {
+              "meaning": "التانية عن حد تاني والتالتة عن التكنولوجيا — مش عن العرض.",
+              "register": "الرد في مناقشة قرار بيبدأ باللي لازم يتوزن."
+            },
+            "rule": "في مناقشة قرار: الطرف التاني الأول."
+          },
+          "masteryTargets": [
+            "obj.b2.opinion"
+          ],
+          "evidence": "recognition"
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "The main disadvantage is the long hours.",
+          "ar": "أكبر عيب هو ساعات العمل الطويلة.",
+          "mood": "think",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "000000013879996454550053246656314431135531044457988744444321000000000000",
+          "envVoice": "f"
         },
         {
           "type": "branch",
           "branchId": "v-w10u1.b1",
           "kicker": "اختار",
-          "prompt": "عمر بيسألك رأيك. تبدأ بإيه؟",
+          "prompt": "نادية فتحت الناحية التانية. ترد بإيه؟",
           "options": [
             {
-              "label": "In my opinion, this is the best option.",
+              "label": "As far as I am concerned, it is too risky.",
               "goto": "s2a",
-              "why": "رأي واضح من الأول، وبعده السبب. ده اللي المستمع محتاجه."
+              "why": "موقف واضح ضد المخاطرة، فالقرار اتحسم بالنقاش مش بالحماس."
             },
             {
-              "label": "As far as I am concerned, it is too risky.",
+              "label": "In my opinion, this is the best option.",
               "goto": "s2b",
-              "why": "رأي مضاد. المحادثة هتتحول لجدال، وهتسمع السبب من الناحية التانية."
+              "why": "موقف مؤيد من الأول، فالعيوب اتنسيوا والقرار اتاخد بسرعة."
             }
           ]
-        }
-      ]
-    },
-    {
-      "sceneId": "s2b",
-      "stage": 3,
-      "background": "office",
-      "alt": "عمر بياخد الناحية التانية والنقاش بيكمل",
-      "cast": [
-        "nadia",
-        "omar"
-      ],
-      "beats": [
-        {
-          "type": "line",
-          "speaker": "nadia",
-          "en": "On the other hand, the salary is low.",
-          "ar": "من ناحية تانية، المرتب قليل.",
-          "env": "0000000089887787684466554431000327500477576676541124655421000000",
-          "envVoice": "f"
-        },
-        {
-          "type": "text",
-          "ar": "خدت الناحية التانية، فالنقاش محتاج رأي واضح منك في الآخر.",
-          "seconds": 4
-        },
-        {
-          "type": "line",
-          "speaker": "omar",
-          "en": "In my opinion, this is the best option.",
-          "ar": "في رأيي، ده أحسن اختيار.",
-          "env": "0144579987741145433332210001685124310621997210899821122211",
-          "envVoice": "m"
-        },
-        {
-          "type": "line",
-          "speaker": "nadia",
-          "en": "My workload has doubled this month.",
-          "ar": "شغلي اتضاعف الشهر ده.",
-          "env": "0000000058876477501266522356310169747521430034442100000000000",
-          "envVoice": "f"
         }
       ]
     },
@@ -136,7 +148,7 @@
       "sceneId": "s2a",
       "stage": 3,
       "background": "office",
-      "alt": "نادية بتعترض على رأي عمر",
+      "alt": "نادية وعمر بيتكلموا بجدية",
       "cast": [
         "nadia",
         "omar"
@@ -147,22 +159,64 @@
           "speaker": "nadia",
           "en": "As far as I am concerned, it is too risky.",
           "ar": "بالنسبة ليّا، ده خطر زيادة.",
+          "mood": "concern",
+          "gesture": "raise",
+          "listenGesture": "rest",
           "env": "00000000799301068878717889951563004666554200000005748300119985477510101554210000000",
           "envVoice": "f"
         },
         {
+          "type": "text",
+          "ar": "الموقف بقى واضح: مخاطرة. عمر فكر تاني قبل ما يوقّع.",
+          "seconds": 4
+        },
+        {
           "type": "line",
           "speaker": "omar",
-          "en": "The main disadvantage is the long hours.",
-          "ar": "أكبر عيب هو ساعات العمل الطويلة.",
-          "env": "001556677766639327414777541564211231004535899975336777654311000",
+          "en": "The job has many benefits.",
+          "ar": "الشغل فيه مزايا كتير.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "00651128999971124412579555259765312320000000",
           "envVoice": "m"
+        }
+      ]
+    },
+    {
+      "sceneId": "s2b",
+      "stage": 3,
+      "background": "office",
+      "alt": "عمر بيوقّع على ورقة",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "In my opinion, this is the best option.",
+          "ar": "في رأيي، ده أحسن اختيار.",
+          "mood": "smile",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "0144579987741145433332210001685124310621997210899821122211",
+          "envVoice": "m"
+        },
+        {
+          "type": "text",
+          "ar": "اتحمس من الأول. وقّع قبل ما يسأل عن المرتب.",
+          "seconds": 4
         },
         {
           "type": "line",
           "speaker": "nadia",
           "en": "On the other hand, the salary is low.",
           "ar": "من ناحية تانية، المرتب قليل.",
+          "mood": "concern",
+          "gesture": "raise",
+          "listenGesture": "rest",
           "env": "0000000089887787684466554431000327500477576676541124655421000000",
           "envVoice": "f"
         }
@@ -172,7 +226,7 @@
       "sceneId": "s3",
       "stage": 4,
       "background": "office",
-      "alt": "نادية بتتكلم عن قرار فات",
+      "alt": "نادية بتشرح الشرط الثالث",
       "cast": [
         "nadia",
         "omar"
@@ -180,37 +234,39 @@
       "beats": [
         {
           "type": "text",
-          "ar": "الشرط الثالث بيحكي عن حاجة ما حصلتش في الماضي: If I had known, I would have…",
+          "ar": "الشرط الثالث: If + had + التصريف التالت، would have + التصريف التالت.",
           "seconds": 6
         },
         {
           "type": "line",
           "speaker": "omar",
-          "en": "I regret not studying harder.",
-          "ar": "أنا نادم إني ماذاكرتش أكتر.",
-          "env": "0199675179933479710089775554437983531",
-          "envVoice": "m",
+          "en": "If I had studied harder, I would have passed.",
+          "ar": "لو كنت ذاكرت أكتر، كنت نجحت.",
           "mood": "neutral",
-          "gesture": "raise"
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "0046169984479411007845311179963542100001896496940014875100000",
+          "envVoice": "m"
         },
         {
           "type": "text",
-          "ar": "wish + الماضي التام = ندم على حاجة فاتت: I wish I had studied more.",
+          "ar": "wish + had + التصريف التالت = ندم على حاجة فاتت.",
           "seconds": 6
         },
         {
           "type": "line",
           "speaker": "nadia",
-          "en": "If only I had more time.",
+          "en": "I wish I had more time.",
           "ar": "يا ريت كان عندي وقت أكتر.",
-          "env": "000000005840089899988424994445541135765433210000000",
-          "envVoice": "f",
-          "mood": "neutral",
-          "gesture": "raise"
+          "mood": "concern",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "000000017886377323796337952569840146774333310000000",
+          "envVoice": "f"
         },
         {
           "type": "slow",
-          "note": "ركّز على had studied — الندم على حاجة فاتت"
+          "note": "ركّز على would have passed — would have + التصريف التالت."
         }
       ]
     },
@@ -218,7 +274,7 @@
       "sceneId": "s4",
       "stage": 5,
       "background": "office",
-      "alt": "عمر بيكتب الشرط الثالث",
+      "alt": "عمر بيكتب القرار",
       "cast": [
         "nadia",
         "omar"
@@ -226,30 +282,31 @@
       "beats": [
         {
           "type": "checkpoint",
-          "checkpointId": "v-w10u1.c1",
+          "checkpointId": "v-w10u1.c2",
           "kicker": "دورك",
-          "prompt": "كمّل الشرط الثالث: I did not know the salary, so I did not apply. → If I ____ the salary, I would have applied.",
+          "prompt": "كمّل الشرط الثالث: If I had known the salary, I ____ (not accept) the offer.",
           "correctAnswers": [
-            "had known"
+            "would not have accepted"
           ],
           "acceptedVariants": [
-            "If I had known",
-            "if i had known"
+            "wouldn't have accepted",
+            "would not have accepted the offer",
+            "i would not have accepted"
           ],
           "hints": [
-            "الشرط الثالث: if + had + التصريف التالت."
+            "الجزء التاني: would have + التصريف التالت، والنفي بعد would."
           ],
           "errorCategories": [
             "verb-form",
             "word-order"
           ],
           "feedback": {
-            "correct": "صح: If I had known the salary, I would have applied.",
+            "correct": "صح: would not have accepted. — would (not) have + التصريف التالت.",
             "wrongCategory": {
-              "verb-form": "الشرط الثالث: if + had + past participle: had known.",
-              "word-order": "had بيجي قبل الفعل: had known."
+              "verb-form": "would have + accepted، مش would not accepted.",
+              "word-order": "not بتجي بعد would: would not have accepted."
             },
-            "rule": "If + had + التصريف التالت، would have + التصريف التالت."
+            "rule": "would (not) have + التصريف التالت."
           },
           "masteryTargets": [
             "obj.b2.third-conditional"
@@ -258,32 +315,31 @@
         },
         {
           "type": "checkpoint",
-          "checkpointId": "v-w10u1.c2",
+          "checkpointId": "v-w10u1.c3",
           "kicker": "دورك",
           "prompt": "اكتب الندم بالإنجليزي: «يا ريتني سألت قبل ما أوافق».",
           "correctAnswers": [
             "I wish I had asked before I agreed"
           ],
           "acceptedVariants": [
-            "i wish i had asked before i agreed.",
-            "I wish I had asked before I agreed."
+            "i wish i had asked before i agreed",
+            "I wish I had asked before I agreed.",
+            "I wish I had asked first"
           ],
           "hints": [
-            "wish + had + التصريف التالت: had asked."
+            "wish + had + التصريف التالت."
           ],
           "errorCategories": [
             "verb-form",
-            "word-order",
-            "spelling"
+            "word-order"
           ],
           "feedback": {
-            "correct": "صح: I wish I had asked before I agreed. — wish + had + past participle.",
+            "correct": "صح: I wish I had asked before I agreed. — wish + had + التصريف التالت = ندم.",
             "wrongCategory": {
-              "verb-form": "بعد wish بنستخدم had + التصريف التالت، مش asked لوحدها.",
-              "word-order": "الترتيب: I wish + I had asked + before I agreed.",
-              "spelling": "راجع spelling asked وagreed."
+              "verb-form": "بعد wish بنستخدم had + asked، مش asked لوحدها.",
+              "word-order": "الترتيب: I wish + I had asked + before I agreed."
             },
-            "rule": "wish + (that) + had + التصريف التالت = ندم على الماضي."
+            "rule": "wish + had + التصريف التالت = ندم."
           },
           "masteryTargets": [
             "obj.b2.wish-past"
@@ -296,113 +352,90 @@
       "sceneId": "s5",
       "stage": 6,
       "background": "home",
-      "alt": "نادية وعمر في مكان تاني، بيتكلموا عن حد ساب الشغل",
+      "alt": "بيت، هانا وعمر قاعدين على الترابيزة",
       "cast": [
-        "nadia",
+        "hana",
         "omar"
       ],
       "beats": [
         {
           "type": "line",
-          "speaker": "nadia",
-          "en": "She resigned to start her own business.",
-          "ar": "استقالت عشان تبدأ مشروعها.",
-          "env": "00000000111665751476799244016851355456896685234331000000000000",
-          "envVoice": "f",
-          "mood": "neutral",
-          "gesture": "raise"
+          "speaker": "hana",
+          "en": "My workload has doubled this month.",
+          "ar": "شغلي اتضاعف الشهر ده.",
+          "mood": "concern",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "0000000058876477501266522356310169747521430034442100000000000",
+          "envVoice": "f"
         },
         {
           "type": "line",
           "speaker": "omar",
-          "en": "Starting a business is a risk.",
-          "ar": "إنك تبدأ مشروع ده خطر.",
-          "env": "001110399855323362059811355300023166741178710000000",
-          "envVoice": "m",
+          "en": "The plan is good. However, it is expensive.",
+          "ar": "الخطة كويسة، بس مكلفة.",
           "mood": "neutral",
-          "gesture": "raise"
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "006301189886653244110069995311169899834542100001545125111129864035331100",
+          "envVoice": "m"
         },
         {
           "type": "line",
-          "speaker": "nadia",
-          "en": "The job has many benefits.",
-          "ar": "الشغل فيه مزايا كتير.",
-          "env": "00000000336621588974246421345897336673035410000000000000",
-          "envVoice": "f",
+          "speaker": "hana",
+          "en": "Despite the rain, we went out.",
+          "ar": "رغم المطر، خرجنا.",
           "mood": "neutral",
-          "gesture": "raise"
-        },
-        {
-          "type": "checkpoint",
-          "checkpointId": "v-w10u1.c3",
-          "kicker": "دورك",
-          "prompt": "اختار الربط اللي يناسب المعنى: «The salary is good. ____, the hours are long.»",
-          "options": [
-            "However",
-            "Therefore",
-            "Despite"
-          ],
-          "correctAnswers": [
-            "However"
-          ],
-          "hints": [
-            "الجملة التانية بتناقض الأولى، مش نتيجتها."
-          ],
-          "errorCategories": [
-            "register",
-            "meaning"
-          ],
-          "feedback": {
-            "correct": "صح: However — بتناقض اللي قبلها، وده الربط الصح في الرأي المدعوم.",
-            "wrongCategory": {
-              "meaning": "Therefore معناها «عشان كده» (نتيجة)، إحنا عايزين تناقض.",
-              "register": "Despite بتيجي قبل اسم أو ing، مش قبل جملة كاملة."
-            },
-            "rule": "However = لكن في بداية الجملة التانية. Therefore = نتيجة. Despite + اسم."
-          },
-          "masteryTargets": [
-            "obj.b2.opinion"
-          ],
-          "evidence": "recognition"
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "0000000056200187630674465544431268737995278888410100000000",
+          "envVoice": "f"
         }
       ]
     },
     {
       "sceneId": "s6",
       "stage": 7,
-      "background": "office",
-      "alt": "آخر سؤال",
+      "background": "home",
+      "alt": "هانا وعمر على البلكونة",
       "cast": [
-        "nadia",
+        "hana",
         "omar"
       ],
       "beats": [
         {
+          "type": "text",
+          "ar": "موقف جديد: صاحبك رفض عرض شغل من غير ما يسأل عن المرتب. نفس المهارة، مكان تاني.",
+          "seconds": 5
+        },
+        {
           "type": "checkpoint",
           "checkpointId": "v-w10u1.c4",
-          "kicker": "دورك",
-          "prompt": "كمّل: If I had known, I ____ (not accept) the offer.",
+          "kicker": "موقف جديد",
+          "prompt": "صاحبك نادم إنه ما سألش عن المرتب. قول له ندمه بالشرط الثالث.",
           "correctAnswers": [
-            "would not have accepted"
+            "If I had asked about the salary, I would have accepted"
           ],
           "acceptedVariants": [
-            "wouldn't have accepted",
-            "would not have accepted."
+            "if i had asked about the salary, i would have accepted",
+            "If I had asked about the salary I would have accepted",
+            "If I had asked about the salary, I would have taken the job",
+            "if i had asked about the salary, i would have accepted."
           ],
           "hints": [
-            "الجزء التاني من الشرط الثالث: would have + التصريف التالت."
+            "If + had + التصريف التالت، would have + التصريف التالت."
           ],
           "errorCategories": [
             "verb-form",
             "word-order"
           ],
           "feedback": {
-            "correct": "صح: I would not have accepted the offer.",
+            "correct": "صح: If I had asked about the salary, I would have accepted. — If + had + p.p., would have + p.p.",
             "wrongCategory": {
-              "verb-form": "would have + التصريف التالت: accepted، ومش would not accepted.",
-              "word-order": "not بتجي بعد would: would not have accepted."
+              "verb-form": "would have + accepted.",
+              "word-order": "الشرط الأول، وبعده النتيجة."
             },
-            "rule": "would (not) have + التصريف التالت."
+            "rule": "If + had + p.p., would have + p.p."
           },
           "masteryTargets": [
             "obj.b2.third-conditional"
@@ -413,6 +446,5 @@
       ]
     }
   ],
-  "measuredSpokenSeconds": 57.6,
-  "referenceModel": true
+  "measuredSpokenSeconds": 27
 }

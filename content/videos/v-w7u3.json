@@ -1,0 +1,448 @@
+{
+  "videoId": "v-w7u3",
+  "contentVersion": 2,
+  "reviewStatus": "needs-human-review",
+  "unitId": "w7u3",
+  "level": "B1",
+  "format": "conversation",
+  "formatLabel": "محادثة حل مشكلة",
+  "title": "ملف اتمسح قبل ما يتبعت",
+  "canDo": "تطلب حاجة ضايعة، وتنصح بـ should، وتقول شرط: If you delete it, you will…",
+  "objectives": [
+    "obj.w7.g1",
+    "obj.w7.g2"
+  ],
+  "estimatedSeconds": 167,
+  "captions": "en",
+  "cast": [
+    {
+      "id": "mona",
+      "name": "Mona",
+      "side": "left",
+      "voice": "f"
+    },
+    {
+      "id": "omar",
+      "name": "Omar",
+      "side": "right",
+      "voice": "m"
+    },
+    {
+      "id": "hana",
+      "name": "Hana",
+      "side": "left",
+      "voice": "f"
+    }
+  ],
+  "scenes": [
+    {
+      "sceneId": "s1",
+      "stage": 1,
+      "background": "office",
+      "alt": "مكتب، منى بتدور في اللابتوب وعمر جانبها",
+      "cast": [
+        "mona",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "منى مسحت ملف مهم قبل ما تبعته، والاجتماع بعد ساعة. عمر عنده فكرة تانية غير اللي هي بتعمله.",
+          "seconds": 6
+        },
+        {
+          "type": "text",
+          "ar": "بعد الدرس هتقدر تنصح بـ should، وتقول نتيجة شرطية: If you delete it, you will lose it.",
+          "seconds": 6
+        }
+      ]
+    },
+    {
+      "sceneId": "s2",
+      "stage": 3,
+      "background": "office",
+      "alt": "منى بتدور على الملف وعمر بيقرب",
+      "cast": [
+        "mona",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "mona",
+          "en": "I sent him a message an hour ago.",
+          "ar": "بعتله رسالة من ساعة.",
+          "mood": "concern",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "000000039971037431179966675117523666789765215665310000000",
+          "envVoice": "f",
+          "blind": true
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w7u3.c1",
+          "kicker": "توقّع",
+          "prompt": "منى بعتت رسالة ومستنية رد، والملف مش معاها. عمر هينصحها بإيه؟",
+          "correctAnswers": [
+            "Search for the answer on the internet."
+          ],
+          "options": [
+            "Search for the answer on the internet.",
+            "It is dangerous to drive fast.",
+            "Can you share the photos with me?"
+          ],
+          "hints": [
+            "الملف مش موجود — إيه أول خطوة عملية؟"
+          ],
+          "errorCategories": [
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: Search for the answer on the internet.. — النصيحة بتمسك المشكلة اللي قدامك: دوّر على الحل الأول.",
+            "wrongCategory": {
+              "meaning": "التانية عن السواقة والتالتة طلب صور — مش حل للملف الضايع."
+            },
+            "rule": "النصيحة بتمسك المشكلة اللي قدامك: دوّر على الحل الأول."
+          },
+          "masteryTargets": [
+            "obj.w7.g1"
+          ],
+          "evidence": "recognition"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "Search for the answer on the internet.",
+          "ar": "دوّر على الحل على النت.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "00129993111678898621667778533677444323210",
+          "envVoice": "m"
+        },
+        {
+          "type": "branch",
+          "branchId": "v-w7u3.b1",
+          "kicker": "اختار",
+          "prompt": "عمر نصحك تدوّر. ترد بإيه؟",
+          "options": [
+            {
+              "label": "Can you share the photos with me?",
+              "goto": "s2a",
+              "why": "طلبت اللي محتاجه فعلاً، فالمحادثة رجّعت الملف."
+            },
+            {
+              "label": "Do not delete the file.",
+              "goto": "s2b",
+              "why": "ده تحذير متأخر — الملف اتمسح خلاص، والوقت بيمشي."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "s2a",
+      "stage": 3,
+      "background": "office",
+      "alt": "عمر بيبعت الملف لمنى",
+      "cast": [
+        "mona",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "mona",
+          "en": "Can you share the photos with me?",
+          "ar": "تقدر تشاركني الصور؟",
+          "mood": "neutral",
+          "gesture": "open",
+          "listenGesture": "rest",
+          "env": "000000014689874326772430057736651054017998100000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "text",
+          "ar": "طلبت الملف اللي محتاجه، ووصلها. المشكلة اتحلت في دقيقة.",
+          "seconds": 4
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "Save your work every few minutes.",
+          "ar": "احفظ شغلك كل كام دقيقة.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "00012986525997799820005982465312676555321000000",
+          "envVoice": "m"
+        }
+      ]
+    },
+    {
+      "sceneId": "s2b",
+      "stage": 3,
+      "background": "office",
+      "alt": "منى وعمر بيبصوا على شاشة فاضية",
+      "cast": [
+        "mona",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "mona",
+          "en": "Do not delete the file.",
+          "ar": "متمسحش الملف.",
+          "mood": "concern",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "000000005899751025435760034103675544321000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "text",
+          "ar": "حذّرتها بعد ما اتمسح. مفيش ملف، والاجتماع قرّب.",
+          "seconds": 4
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "Is it safe to use this website?",
+          "ar": "الموقع ده آمن؟",
+          "mood": "concern",
+          "gesture": "open",
+          "listenGesture": "rest",
+          "env": "0153485111199931002322488311263114992111985100",
+          "envVoice": "m"
+        }
+      ]
+    },
+    {
+      "sceneId": "s3",
+      "stage": 4,
+      "background": "office",
+      "alt": "عمر بيشرح قاعدة should",
+      "cast": [
+        "mona",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "بعد should / must / might الفعل في المصدر، من غير to.",
+          "seconds": 6
+        },
+        {
+          "type": "line",
+          "speaker": "mona",
+          "en": "You should check your flight before you leave.",
+          "ar": "لازم تتأكد من رحلتك قبل ما تخرج.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "000000004894247312584015620039961036200555443457753310000000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "text",
+          "ar": "الشرط الأول: If + مضارع، والنتيجة will + فعل. وجمل الوقت بـ before / as soon as.",
+          "seconds": 6
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "Call me as soon as you arrive.",
+          "ar": "كلّمني أول ما توصل.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "001699964455656311676555531135877756786532100",
+          "envVoice": "m"
+        },
+        {
+          "type": "slow",
+          "note": "ركّز على should check — من غير to."
+        }
+      ]
+    },
+    {
+      "sceneId": "s4",
+      "stage": 5,
+      "background": "office",
+      "alt": "منى بتكتب نصيحة",
+      "cast": [
+        "mona",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w7u3.c2",
+          "kicker": "دورك",
+          "prompt": "انصحها بالإنجليزي: «احفظي شغلك قبل ما تقفلي» (should).",
+          "correctAnswers": [
+            "You should save your work before you close"
+          ],
+          "acceptedVariants": [
+            "you should save your work before you close",
+            "You should save your work every few minutes",
+            "You should save your work"
+          ],
+          "hints": [
+            "should + الفعل في المصدر، وبعدها before + الحدث."
+          ],
+          "errorCategories": [
+            "verb-form",
+            "word-order"
+          ],
+          "feedback": {
+            "correct": "صح: You should save your work before you close. — should + فعل في المصدر = نصيحة.",
+            "wrongCategory": {
+              "verb-form": "بعد should الفعل في المصدر: save، مش saves ولا saving.",
+              "word-order": "should بتجي بعد الفاعل: You should save…"
+            },
+            "rule": "should + فعل في المصدر = نصيحة."
+          },
+          "masteryTargets": [
+            "obj.w7.g1"
+          ],
+          "evidence": "production"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w7u3.c3",
+          "kicker": "دورك",
+          "prompt": "كمّل الشرط: If you delete the file, you ____ (lose) it.",
+          "correctAnswers": [
+            "will lose"
+          ],
+          "acceptedVariants": [
+            "you will lose",
+            "will lose it",
+            "you will lose it"
+          ],
+          "hints": [
+            "النتيجة في الشرط الأول: will + الفعل."
+          ],
+          "errorCategories": [
+            "verb-form",
+            "agreement"
+          ],
+          "feedback": {
+            "correct": "صح: will lose. — If + مضارع، will + فعل في المصدر.",
+            "wrongCategory": {
+              "verb-form": "بعد will الفعل في المصدر: will lose.",
+              "agreement": "will مش بتتغير مع you."
+            },
+            "rule": "If + مضارع، will + فعل في المصدر."
+          },
+          "masteryTargets": [
+            "obj.w7.g2"
+          ],
+          "evidence": "production"
+        }
+      ]
+    },
+    {
+      "sceneId": "s5",
+      "stage": 6,
+      "background": "street",
+      "alt": "محطة، هانا وعمر واقفين جانب بعض",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "I lost my wallet on the bus.",
+          "ar": "ضيّعت محفظتي في الأتوبيس.",
+          "mood": "concern",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "000000017764566520011654434899766412444522896410000000000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "We need to find a solution.",
+          "ar": "محتاجين نلاقي حل.",
+          "mood": "think",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "env": "017875685362059875353105658952132210",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "Wait here until I come back.",
+          "ar": "استنى هنا لحد ما أرجع.",
+          "mood": "neutral",
+          "gesture": "open",
+          "listenGesture": "rest",
+          "env": "000000003499941129887654115587413887399787300100000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s6",
+      "stage": 7,
+      "background": "street",
+      "alt": "هانا راجعة من مكتب المحطة",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "موقف جديد: صاحبك مسح ملف بالغلط على جهازه. نفس المهارة، مكان تاني.",
+          "seconds": 5
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w7u3.c4",
+          "kicker": "موقف جديد",
+          "prompt": "صاحبك مسح ملف بالغلط. انصحه بجملة واحدة فيها should.",
+          "correctAnswers": [
+            "You should check the recycle bin"
+          ],
+          "acceptedVariants": [
+            "you should check the recycle bin",
+            "You should look in the recycle bin",
+            "You should search for the file",
+            "You should check the recycle bin."
+          ],
+          "hints": [
+            "should + الفعل في المصدر، والحل بيخص الملف الممسوح."
+          ],
+          "errorCategories": [
+            "verb-form",
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: You should check the recycle bin. — should + فعل في المصدر = نصيحة.",
+            "wrongCategory": {
+              "verb-form": "بعد should الفعل في المصدر: check.",
+              "meaning": "النصيحة لازم تخص الملف اللي اتمسح."
+            },
+            "rule": "should + فعل في المصدر = نصيحة."
+          },
+          "masteryTargets": [
+            "obj.w7.g1",
+            "obj.w7.g2"
+          ],
+          "evidence": "production",
+          "transfer": true
+        }
+      ]
+    }
+  ],
+  "measuredSpokenSeconds": 22
+}
