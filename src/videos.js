@@ -21,6 +21,7 @@ export const VIDEOS = [
   { id: 'v-w3u3', unitId: 'w3u3', level: 'A1', format: 'conversation', title: "البيت والمدينة: أقدر أعمل إيه هنا؟", seconds: 90 },
   { id: 'v-w3u4', unitId: 'w3u4', level: 'A1', format: 'conversation', title: "البيت والمدينة: فين ألاقي اللي محتاجه", seconds: 90 },
   { id: 'v-w3u5', unitId: 'w3u5', level: 'A1', format: 'conversation', title: "البيت والمدينة: العمارة والدور", seconds: 90 },
+  { id: 'v-w3u6', unitId: 'w3u6', level: 'A1', format: 'conversation', title: "البيت والمدينة: قريب ولا بعيد؟", seconds: 90 },
   { id: 'v-w4u1', unitId: 'w4u1', level: 'A2', format: 'conversation', title: "في المحل: السعر والمقاس", seconds: 95 },
   { id: 'v-w4u2', unitId: 'w4u2', level: 'A2', format: 'conversation', title: "في المحطة: التذكرة والميعاد", seconds: 100 },
   { id: 'v-w4u3', unitId: 'w4u3', level: 'A2', format: 'conversation', title: "في المحل: المقاس والسعر", seconds: 95 },

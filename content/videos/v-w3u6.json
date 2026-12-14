@@ -1,0 +1,362 @@
+{
+  "videoId": "v-w3u6",
+  "unitId": "w3u6",
+  "level": "A1",
+  "title": "البيت والمدينة: قريب ولا بعيد؟",
+  "format": "conversation",
+  "formatLabel": "محادثة في الشارع",
+  "captions": "both",
+  "contentVersion": 1,
+  "estimatedSeconds": 90,
+  "objectives": [
+    "obj.w3.g1",
+    "obj.w3.g2",
+    "obj.w3.words6"
+  ],
+  "canDo": "تسأل إذا كان فيه حاجة قريبة، وتعرف المسافة وهل ينفع تمشي",
+  "reviewStatus": "needs-human-review",
+  "cast": [
+    {
+      "id": "hana",
+      "name": "Hana",
+      "side": "left",
+      "voice": "f"
+    },
+    {
+      "id": "omar",
+      "name": "Omar",
+      "side": "right",
+      "voice": "m"
+    }
+  ],
+  "scenes": [
+    {
+      "sceneId": "s1",
+      "stage": 1,
+      "background": "street",
+      "alt": "شارع فيه سوبر ماركت وجامع بعيد",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "عمر محتاج سوبر ماركت، وواقف في شارع مش يعرفه.",
+          "seconds": 4
+        },
+        {
+          "type": "text",
+          "ar": "بعد الدرس ده هتسأل: Is there a supermarket near here? وتعرف: five minutes on foot.",
+          "seconds": 5
+        }
+      ]
+    },
+    {
+      "sceneId": "s2",
+      "stage": 3,
+      "background": "street",
+      "alt": "عمر بيسأل هانا وهي بتشاور ورا الجامع",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "Is there a supermarket near here?",
+          "ar": "فيه سوبر ماركت قريب من هنا؟",
+          "blind": true,
+          "mood": "think",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "551688971018614548730210234432023432",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "Yes, there is one behind the mosque.",
+          "ar": "أيوه، فيه واحد ورا الجامع.",
+          "mood": "smile",
+          "gesture": "point",
+          "listenGesture": "smile",
+          "env": "000000489983000036788623379999754323556635567863100010000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s3",
+      "stage": 4,
+      "background": "street",
+      "alt": "جامع وممر وراه",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w3u6.c1",
+          "kicker": "وقفة",
+          "prompt": "اسأل إذا كان فيه سوبر ماركت قريب من هنا.",
+          "correctAnswers": [
+            "Is there a supermarket near here"
+          ],
+          "acceptedVariants": [
+            "is there a supermarket near here",
+            "Is there a supermarket near here?",
+            "Is there a supermarket near here"
+          ],
+          "hints": [
+            "السؤال: Is there + a + الاسم + near here؟"
+          ],
+          "errorCategories": [
+            "question-form",
+            "word-order"
+          ],
+          "feedback": {
+            "correct": "صح: Is there a supermarket near here? — سؤال وجود.",
+            "wrongCategory": {
+              "question-form": "السؤال بيبدأ بـ Is there، مش There is.",
+              "word-order": "الترتيب: Is + there + a supermarket + near here?"
+            },
+            "rule": "Is there + اسم مفرد + near here?"
+          },
+          "masteryTargets": [
+            "obj.w3.g1"
+          ],
+          "evidence": "production"
+        }
+      ]
+    },
+    {
+      "sceneId": "s4",
+      "stage": 5,
+      "background": "street",
+      "alt": "هانا بتشاور على الممر ورا الجامع",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "It is five minutes on foot.",
+          "ar": "خمس دقايق مشي.",
+          "mood": "smile",
+          "gesture": "point",
+          "listenGesture": "smile",
+          "env": "00000067572003998872787661015656301998730100000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "branch",
+          "branchId": "v-w3u6.b1",
+          "kicker": "اختار",
+          "prompt": "هي قالت «ورا الجامع» بسرعة. إنت مش متأكد سمعت صح. تعمل إيه؟",
+          "options": [
+            {
+              "label": "It is behind the mosque?",
+              "goto": "s4a",
+              "why": "بترجّع الكلام عليها تتأكد، فهي بتأكد أو تصحح قبل ما تمشي."
+            },
+            {
+              "label": "Thank you.",
+              "goto": "s4b",
+              "why": "مؤدب، بس مش بيتأكد من حاجة — لو سمعت غلط هتمشي في الاتجاه الغلط."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "s4a",
+      "stage": 5,
+      "background": "street",
+      "alt": "هانا بتأكد بالكلام وبإيدها",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "رجّعت الكلام عليها: أكدتلك المكان، فمشيت وانت متأكد.",
+          "seconds": 4
+        },
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "Yes, there is one behind the mosque.",
+          "ar": "أيوه، فيه واحد ورا الجامع.",
+          "mood": "smile",
+          "gesture": "nod",
+          "listenGesture": "smile",
+          "env": "000000489983000036788623379999754323556635567863100010000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s4b",
+      "stage": 5,
+      "background": "street",
+      "alt": "عمر بيمشي وهو بيبص حواليه",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "شكرتها ومشيت: مؤدب، بس لو الكلام كان مش واضح هتدور على غير هدى.",
+          "seconds": 5
+        },
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "It is five minutes on foot.",
+          "ar": "خمس دقايق مشي.",
+          "mood": "think",
+          "gesture": "point",
+          "listenGesture": "think",
+          "env": "00000067572003998872787661015656301998730100000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s5",
+      "stage": 6,
+      "background": "street",
+      "alt": "سوبر ماركت صغير جانب الجامع",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "How far is it?",
+          "ar": "هو بعيد قد إيه؟",
+          "mood": "think",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "18951019999765761375200",
+          "envVoice": "m"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w3u6.c2",
+          "kicker": "وقفة",
+          "prompt": "اسأل هو بعيد قد إيه.",
+          "correctAnswers": [
+            "How far is it"
+          ],
+          "acceptedVariants": [
+            "how far is it",
+            "How far is it?",
+            "How far is it from here"
+          ],
+          "hints": [
+            "السؤال عن المسافة: How far is it؟"
+          ],
+          "errorCategories": [
+            "question-form"
+          ],
+          "feedback": {
+            "correct": "صح: How far is it? — سؤال عن المسافة.",
+            "wrongCategory": {
+              "question-form": "المسافة بتتسأل بـ How far، مش How long للوقت."
+            },
+            "rule": "How far = المسافة، How long = المدة."
+          },
+          "masteryTargets": [
+            "obj.w3.g2"
+          ],
+          "evidence": "production"
+        }
+      ]
+    },
+    {
+      "sceneId": "s6",
+      "stage": 7,
+      "background": "home",
+      "alt": "خريطة صغيرة على الطربيزة",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w3u6.c3",
+          "kicker": "توقّع",
+          "prompt": "إيه الجملة اللي بتسأل عن المسافة؟",
+          "options": [
+            "How far is it?",
+            "Is there a supermarket near here?",
+            "It is five minutes on foot."
+          ],
+          "correctAnswers": [
+            "How far is it?"
+          ],
+          "hints": [
+            "دور على How far."
+          ],
+          "errorCategories": [
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: How far is it? — دي السؤال عن المسافة.",
+            "wrongCategory": {
+              "meaning": "التانية سؤال وجود، والتالتة إجابة عن المسافة."
+            },
+            "rule": "How far = المسافة."
+          },
+          "masteryTargets": [
+            "obj.w3.g2"
+          ],
+          "evidence": "recognition"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w3u6.c4",
+          "kicker": "موقف جديد",
+          "prompt": "واحد جديد في الحي بيسألك فيه صيدلية قريبة. اسأله سؤال الوجود.",
+          "correctAnswers": [
+            "Is there a supermarket near here"
+          ],
+          "acceptedVariants": [
+            "is there a supermarket near here",
+            "Is there a supermarket near here?",
+            "Is there a pharmacy near here"
+          ],
+          "hints": [
+            "نفس سؤال الوجود، بس إنت اللي بتسأل."
+          ],
+          "errorCategories": [
+            "question-form"
+          ],
+          "feedback": {
+            "correct": "صح: Is there … near here? — نفس المهارة في موقف جديد.",
+            "wrongCategory": {
+              "question-form": "السؤال بيبدأ بـ Is there."
+            },
+            "rule": "Is there + a + الاسم + near here?"
+          },
+          "masteryTargets": [
+            "obj.w3.g1"
+          ],
+          "evidence": "production",
+          "transfer": true
+        }
+      ]
+    }
+  ]
+}
