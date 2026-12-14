@@ -1,6 +1,6 @@
 {
   "videoId": "v-w11u1",
-  "contentVersion": 1,
+  "contentVersion": 2,
   "reviewStatus": "needs-human-review",
   "unitId": "w11u1",
   "level": "B2",
@@ -49,7 +49,7 @@
       "beats": [
         {
           "type": "text",
-          "ar": "عمر قرا عنوان خبر: «النوم أقل من ست ساعات بيخليك تنسى». مقتنع بيه، ونادية بتقرا الدراسة اللي وراه.",
+          "ar": "بعد قرار الترقية وساعات الليل، عمر قرا عنوان: «النوم أقل من ست ساعات بيخليك تنسى». مقتنع بيه على طول.",
           "seconds": 4
         },
         {
@@ -80,6 +80,17 @@
           "listenGesture": "smile",
           "env": "017864667628742562331045359878228837941024244311",
           "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "You read it because of the night shifts.",
+          "ar": "قريته عشان شيفتات الليل.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "envVoice": "f",
+          "env": "0000005686279677103511463262136666791122476410000000000000"
         },
         {
           "type": "checkpoint",
@@ -182,6 +193,11 @@
               "label": "Everyone knows that already.",
               "goto": "s2a",
               "why": "الحسم من غير سؤال خلّى النقاش يقف: نادية سابت الموضوع."
+            },
+            {
+              "label": "Let me read the study before I believe either of you.",
+              "goto": "s2c",
+              "why": "قريت الدراسة بنفسك. كانت ورا حاجز دفع، فجبت الملخص بس: ١٢٠ متطوع وتلات أسابيع. القرار بقى على دليل ناقص، مش على عنوان."
             }
           ]
         }
@@ -229,6 +245,34 @@
           "type": "text",
           "ar": "سألت عن الدراسة نفسها، فبقى فيه حاجة يتناقشوا فيها: مين اتدرس، وإزاي اتجمع الدليل.",
           "seconds": 4
+        }
+      ]
+    },
+    {
+      "sceneId": "s2c",
+      "stage": 3,
+      "background": "office",
+      "alt": "عمر بيقرا على اللابتوب ونادية جانبها",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "قريت الدراسة بنفسك. كانت ورا حاجز دفع، فجبت الملخص بس: ١٢٠ متطوع وتلات أسابيع. القرار بقى على دليل ناقص.",
+          "seconds": 7
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "An abstract is not the study. Ask for the full text.",
+          "ar": "الملخص مش الدراسة. اطلب النص الكامل.",
+          "mood": "neutral",
+          "gesture": "point",
+          "listenGesture": "rest",
+          "envVoice": "f",
+          "env": "00000069988541001698201541686860151004774443100000000000001895111118647104996038951110010000000"
         }
       ]
     },
@@ -441,6 +485,11 @@
           ],
           "evidence": "production",
           "transfer": true
+        },
+        {
+          "type": "text",
+          "ar": "الدراسة كانت أضعف من العنوان، والقرار لسه معلّق. والمقابلة على الترقية بعد أسبوعين.",
+          "seconds": 7
         }
       ]
     }

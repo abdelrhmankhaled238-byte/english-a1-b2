@@ -1,6 +1,6 @@
 {
   "videoId": "v-w12u1",
-  "contentVersion": 1,
+  "contentVersion": 2,
   "reviewStatus": "needs-human-review",
   "unitId": "w12u1",
   "level": "B2",
@@ -49,7 +49,7 @@
       "beats": [
         {
           "type": "text",
-          "ar": "عمر في مقابلة شغل. المحاوِرة سابته يجب على سؤال واحد صعب، وسؤاله التاني مش اللي بيبان على السطح.",
+          "ar": "بعد أسبوعين من الترقية والخبر عن النوم، عمر قاعد في مقابلة الترقية. المحاوِرة سألته عن حاجة غلطت فيها.",
           "seconds": 4
         },
         {
@@ -80,6 +80,17 @@
           "listenGesture": "think",
           "env": "000001478445769981001776045446732785214899999654323444883256267563656443200000000",
           "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "It was the month the night shifts started.",
+          "ar": "كان الشهر اللي بدأت فيه شيفتات الليل.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "envVoice": "m",
+          "env": "7859813645997200065399731235972110011039963421"
         },
         {
           "type": "checkpoint",
@@ -182,6 +193,11 @@
               "label": "I would work harder next time.",
               "goto": "s2a",
               "why": "إجابة عامة عن المجهود، والسؤال كان عن قرار. المحاوِرة سألت تاني."
+            },
+            {
+              "label": "I would have asked for a second person on testing.",
+              "goto": "s2c",
+              "why": "جوابك كان عن الفريق مش عن مجهودك. المحاوِرة سألت: يعني محتاج فريق عشان تشتغل؟ وضطرت تشرح الفرق بين دعم وإغاثة."
             }
           ]
         }
@@ -229,6 +245,34 @@
           "type": "text",
           "ar": "جوابك كان قرار محدد: تسمية الخطر من أول أسبوع. ده اللي المحاوِرة كتبته.",
           "seconds": 4
+        }
+      ]
+    },
+    {
+      "sceneId": "s2c",
+      "stage": 3,
+      "background": "office",
+      "alt": "نادية بتكتب ملاحظة وعمر قدامها",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "جوابك كان عن الفريق مش عن مجهودك. المحاوِرة سألت: يعني محتاج فريق عشان تشتغل؟ واضطريت تشرح الفرق بين دعم وإغاثة.",
+          "seconds": 7
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "So do you need a team to work?",
+          "ar": "يعني محتاج فريق عشان تشتغل؟",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "rest",
+          "envVoice": "f",
+          "env": "0000000069744777677463118999216478960010000000"
         }
       ]
     },
@@ -439,6 +483,11 @@
           ],
           "evidence": "production",
           "transfer": true
+        },
+        {
+          "type": "text",
+          "ar": "الترقية بدأت بسؤال عن المخاطرة وخلصت بمقابلة. عمر حكى عن غلطة من غير تجميل، وقال اللي بجيبه: حكم تحت ضغط.",
+          "seconds": 8
         }
       ]
     }
