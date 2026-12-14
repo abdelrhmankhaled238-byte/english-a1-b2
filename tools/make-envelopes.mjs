@@ -32,7 +32,7 @@ function envelope(file) {
 
 const dir = 'content/videos';
 let total = 0, lines = 0;
-for (const f of fs.readdirSync(dir).filter((x) => x.endsWith('.json'))) {
+for (const f of fs.readdirSync(dir).filter((x) => x.endsWith('.json') && x !== 'index.json')) {
   const p = `${dir}/${f}`;
   const v = JSON.parse(fs.readFileSync(p, 'utf8'));
   const voices = Object.fromEntries((v.cast || []).map((c) => [c.id, c.voice || 'f']));
