@@ -90,8 +90,118 @@ function cafe(g) {
   g.appendChild(svg('rect', { x: 210, y: 132, width: 16, height: 18, rx: 3, fill: '#ffffff' }));
 }
 
+function ward(g) {
+  /* A bed rail, a drip stand and a curtain: the room reads as a ward before a word is spoken. */
+  g.appendChild(svg('rect', { x: 0, y: 0, width: 390, height: 260, fill: '#eef3f4' }));
+  g.appendChild(svg('rect', { x: 0, y: 196, width: 390, height: 64, fill: '#dfe8ea' }));
+  g.appendChild(svg('path', { d: 'M226 34q10 0 10 10v168q0 10-10 10', stroke: '#cdd9dc', 'stroke-width': 7, fill: 'none' }));
+  g.appendChild(svg('rect', { x: 236, y: 30, width: 96, height: 176, rx: 4, fill: '#e4ecee' }));
+  for (let i = 0; i < 5; i += 1) g.appendChild(svg('rect', { x: 244, y: 42 + i * 34, width: 80, height: 3, fill: '#cfdadd' }));
+  g.appendChild(svg('rect', { x: 22, y: 168, width: 150, height: 14, rx: 5, fill: '#c9d6da' }));
+  g.appendChild(svg('rect', { x: 22, y: 182, width: 150, height: 40, rx: 4, fill: '#d7e2e5' }));
+  g.appendChild(svg('rect', { x: 34, y: 150, width: 44, height: 20, rx: 5, fill: '#fbfdfd' }));
+  g.appendChild(svg('path', { d: 'M186 96v96', stroke: '#b9c8cc', 'stroke-width': 4, fill: 'none' }));
+  g.appendChild(svg('rect', { x: 178, y: 150, width: 18, height: 26, rx: 4, fill: '#e9f2f4' }));
+  g.appendChild(svg('path', { d: 'M186 92q-9 0-9 9v6', stroke: '#b9c8cc', 'stroke-width': 4, fill: 'none' }));
+}
+function gate(g) {
+  /* A gate desk and a departure board: the place is the airport, not a generic room. */
+  g.appendChild(svg('rect', { x: 0, y: 0, width: 390, height: 260, fill: '#eaf0f6' }));
+  g.appendChild(svg('rect', { x: 0, y: 186, width: 390, height: 74, fill: '#dde5ee' }));
+  g.appendChild(svg('rect', { x: 30, y: 26, width: 148, height: 66, rx: 4, fill: '#22303d' }));
+  for (let i = 0; i < 3; i += 1) {
+    g.appendChild(svg('rect', { x: 40, y: 38 + i * 17, width: 76, height: 4, rx: 2, fill: '#8fd7c8', opacity: String(0.85 - i * 0.2) }));
+    g.appendChild(svg('rect', { x: 126, y: 38 + i * 17, width: 40, height: 4, rx: 2, fill: '#f2f7f9', opacity: '0.6' }));
+  }
+  g.appendChild(svg('rect', { x: 238, y: 34, width: 122, height: 84, rx: 5, fill: '#cfe3ef' }));
+  g.appendChild(svg('path', { d: 'M238 96h122M299 34v84', stroke: '#b6cddb', 'stroke-width': 3, fill: 'none' }));
+  g.appendChild(svg('path', { d: 'M262 118l20-10 20 6 14-12', stroke: '#9fbccd', 'stroke-width': 3, fill: 'none' }));
+  g.appendChild(svg('rect', { x: 0, y: 146, width: 140, height: 12, rx: 4, fill: '#b9c4cf' }));
+  g.appendChild(svg('rect', { x: 0, y: 158, width: 140, height: 60, fill: '#a9b6c2' }));
+}
+function dining(g) {
+  /* Two covers, a menu board and hanging lamps: a restaurant table, not a living room. */
+  g.appendChild(svg('rect', { x: 0, y: 0, width: 390, height: 260, fill: '#f6efe4' }));
+  g.appendChild(svg('rect', { x: 0, y: 200, width: 390, height: 60, fill: '#e6d9c6' }));
+  g.appendChild(svg('rect', { x: 116, y: 24, width: 86, height: 56, rx: 4, fill: '#3d2f26' }));
+  g.appendChild(svg('rect', { x: 126, y: 34, width: 66, height: 4, rx: 2, fill: '#e9dcc9' }));
+  g.appendChild(svg('rect', { x: 126, y: 46, width: 46, height: 3, rx: 1.5, fill: '#e9dcc9', opacity: '.7' }));
+  g.appendChild(svg('rect', { x: 126, y: 56, width: 56, height: 3, rx: 1.5, fill: '#e9dcc9', opacity: '.5' }));
+  [[70, 40], [318, 44]].forEach(([x, y]) => {
+    g.appendChild(svg('path', { d: `M${x} 0v${y - 12}`, stroke: '#c2ac8e', 'stroke-width': 2.5, fill: 'none' }));
+    g.appendChild(svg('path', { d: `M${x - 16} ${y + 12}q16-22 32 0z`, fill: '#d9b382' }));
+  });
+  g.appendChild(svg('ellipse', { cx: 195, cy: 214, rx: 128, ry: 20, fill: '#dccbb2' }));
+  g.appendChild(svg('rect', { x: 148, y: 166, width: 96, height: 10, rx: 4, fill: '#b98f63' }));
+  g.appendChild(svg('rect', { x: 190, y: 176, width: 12, height: 40, fill: '#a87f57' }));
+  g.appendChild(svg('circle', { cx: 176, cy: 160, r: 9, fill: '#ffffff' }));
+  g.appendChild(svg('circle', { cx: 216, cy: 160, r: 9, fill: '#ffffff' }));
+}
+
+/* --- what the week is about: two objects per unit, drawn where the people are not -------------
+   The place comes from the scene, because the Arabic narration names it; the unit adds its own
+   identity on top: an accent colour of its own and two objects that say what the week is about
+   before a word is read. A drip stand in the sick week, a price board in the shopping week. The
+   cast is never touched here, so the two leads read the same in every lesson. */
+const PROPS = {
+  clock: (g) => {
+    g.appendChild(svg('circle', { cx: 23, cy: 23, r: 19, fill: '#fbfaf7', stroke: '#8b8074', 'stroke-width': 2 }));
+    g.appendChild(svg('path', { d: 'M23 11v12l8 6', stroke: '#5d5348', 'stroke-width': 2.4, fill: 'none', 'stroke-linecap': 'round' }));
+  },
+  bag: (g) => {
+    g.appendChild(svg('rect', { x: 6, y: 16, width: 34, height: 26, rx: 5, fill: '#c98f5f' }));
+    g.appendChild(svg('path', { d: 'M15 16v-5q8-6 16 0v5', stroke: '#a8724a', 'stroke-width': 2.6, fill: 'none' }));
+  },
+  papers: (g) => {
+    g.appendChild(svg('rect', { x: 5, y: 10, width: 34, height: 30, rx: 3, fill: '#fbfaf7', stroke: '#b9b0a1', 'stroke-width': 1.6 }));
+    [18, 24, 30].forEach((y) => g.appendChild(svg('rect', { x: 11, y, width: 22, height: 2.6, rx: 1.3, fill: '#b9b0a1' })));
+  },
+  phone: (g) => {
+    g.appendChild(svg('rect', { x: 12, y: 8, width: 22, height: 34, rx: 5, fill: '#2f4a55' }));
+    g.appendChild(svg('rect', { x: 15, y: 13, width: 16, height: 22, rx: 2, fill: '#9fd6cc' }));
+  },
+  price: (g) => {
+    g.appendChild(svg('rect', { x: 4, y: 12, width: 36, height: 26, rx: 3, fill: '#fbfaf7', stroke: '#8b8074', 'stroke-width': 1.6 }));
+    g.appendChild(svg('text', { x: 22, y: 30, 'text-anchor': 'middle', 'font-size': 12, fill: '#8a5a2b', text: '10%' }));
+  },
+  menu: (g) => {
+    g.appendChild(svg('rect', { x: 8, y: 8, width: 28, height: 34, rx: 3, fill: '#3d2f26' }));
+    [17, 24, 31].forEach((y) => g.appendChild(svg('rect', { x: 13, y, width: 18, height: 2.4, rx: 1.2, fill: '#e9dcc9' })));
+  },
+  drip: (g) => {
+    g.appendChild(svg('path', { d: 'M30 6v10q0 4-4 4H16v30', stroke: '#9aa9ad', 'stroke-width': 3, fill: 'none', 'stroke-linecap': 'round' }));
+    g.appendChild(svg('rect', { x: 12, y: 18, width: 12, height: 18, rx: 5, fill: '#e9f2f4', stroke: '#9aa9ad', 'stroke-width': 1.6 }));
+    g.appendChild(svg('rect', { x: 6, y: 44, width: 30, height: 4, rx: 2, fill: '#9aa9ad' }));
+  }
+};
+
+/* One accent per unit so two units in the same week are not the same room, and the objects the week
+   is about. Keyed by week; the unit's own tone comes from its position in the week. */
+const WEEK_PROPS = {
+  w1: ['clock', 'bag'], w2: ['menu', 'clock'], w3: ['bag', 'papers'], w4: ['price', 'bag'],
+  w5: ['drip', 'papers'], w6: ['papers', 'clock'], w7: ['phone', 'papers'], w8: ['papers', 'phone'],
+  w9: ['phone', 'papers'], w10: ['papers', 'clock'], w11: ['papers', 'phone'], w12: ['papers', 'clock']
+};
+const UNIT_TONES = ['#0c6b60', '#8a5a2b', '#3a5f8a', '#7a4a6a', '#4f7a3a', '#9c4a3a', '#4a6a7a'];
+const TONE_FALLBACK = '#0c6b60';
+
+/* The unit's stage dressing: accent + objects, derived from the unit id alone so it is the same on
+   every load and needs no lesson file to change. */
+export function unitStage(unitId) {
+  const id = String(unitId || '');
+  const m = /^(w\d+)(u\d+)$/.exec(id);
+  const week = m ? m[1] : '';
+  const unitNo = m ? Number(m[2].slice(1)) : 1;
+  const props = WEEK_PROPS[week] || [];
+  const tone = UNIT_TONES[(Math.max(1, unitNo) - 1) % UNIT_TONES.length] || TONE_FALLBACK;
+  return { tone, props };
+}
+
 const BACKGROUNDS = {
   classroom: (g) => { board(g); windowPane(g); desk(g, 24, 150); desk(g, 252, 150); plant(g, 356, 210); },
+  hospital: (g) => { ward(g); plant(g, 60, 226); },
+  airport: (g) => { gate(g); plant(g, 356, 226); },
+  restaurant: (g) => { dining(g); plant(g, 60, 226); },
   shop: (g) => { counter(g); shelf(g); },
   office: (g) => { deskOffice(g); windowPane(g, 246); plant(g, 40, 200); },
   home: (g) => { cafe(g); },
@@ -416,7 +526,20 @@ function build(host, ctx, lesson, videoId) {
     const root = svg('svg', { viewBox: '0 0 390 260', class: 'vid-svg', role: 'img', 'aria-label': scene.alt || 'مشهد' });
     const cam = svg('g', { class: 'vid-cam' });
     const bg = svg('g', {});
+    const stageUnit = unitStage(lesson.unitId);
     (BACKGROUNDS[scene.background] || BACKGROUNDS.classroom)(bg);
+    /* the unit's own tone and objects, drawn over the place the scene asked for and behind the
+       people, so nothing the learner reads ever changes */
+    bg.appendChild(svg('rect', { x: 0, y: 0, width: 390, height: 260, fill: stageUnit.tone, opacity: '0.06' }));
+    bg.appendChild(svg('rect', { x: 0, y: 0, width: 390, height: 7, fill: stageUnit.tone, opacity: '0.85' }));
+    const propAt = [8, 336];
+    stageUnit.props.forEach((name, i) => {
+      const draw = PROPS[name];
+      if (!draw) return;
+      const g2 = svg('g', { transform: `translate(${propAt[i] || 8} ${198})`, opacity: '0.95' });
+      draw(g2);
+      bg.appendChild(g2);
+    });
     cam.appendChild(bg);
     const speaking = beat.type === 'line' ? beat.speaker : null;
     (scene.cast || []).forEach((id, i) => {

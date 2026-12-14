@@ -21,7 +21,7 @@ for(const file of fs.readdirSync('content/videos').filter(f=>f.endsWith('.json')
   const stages=new Set();
   v.scenes.forEach((s)=>{
     stages.add(s.stage);
-    if(!['classroom','shop','office','home','street'].includes(s.background)) probs.push(`scene ${s.sceneId}: unknown background ${s.background}`);
+    if(!['classroom','shop','office','home','street','hospital','airport','restaurant'].includes(s.background)) probs.push(`scene ${s.sceneId}: unknown background ${s.background}`);
     if(!s.alt) probs.push(`scene ${s.sceneId}: no alt text`);
     (s.cast||[]).forEach(c=>{ if(!(v.cast||[]).some(x=>x.id===c)) probs.push(`scene ${s.sceneId}: cast ${c} not declared`); });
     (s.beats||[]).forEach((b,j)=>{
