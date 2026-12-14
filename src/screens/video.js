@@ -189,7 +189,7 @@ let runToken = 0;
 let currentAudio = null;
 
 /* Resolves to 'neural' | 'device' | 'silent' | 'stopped'. */
-function speak(text, voice, rate, token) {
+function speak(text, voice, rate, token, onRefused) {
   return new Promise((resolve) => {
     const done = (kind) => resolve(token === runToken ? kind : 'stopped');
     const src = clipFor(text, voice);
@@ -205,10 +205,14 @@ function speak(text, voice, rate, token) {
            same clip once more, and only then say the device voice is being used. */
         setTimeout(() => {
           if (token !== runToken) return done('stopped');
-          audio.play().then(() => {}).catch(() => {
+          audio.play().then(() => {}).catch((err2) => {
             if (token !== runToken) return done('stopped');
-            console.warn('recorded clip refused, falling back to the device voice', err && err.name, text);
-            deviceVoice(text, rate, token).then(done);
+            /* The recording exists but the browser refused to start it. That is a policy or a
+               device problem, not a missing clip, so it is never papered over with another voice:
+               the learner gets a play button and one tap fixes it. */
+            console.warn('recorded clip refused', err && err.name, err2 && err2.name, text);
+            if (onRefused) { onRefused(); done('refused'); }
+            else deviceVoice(text, rate, token).then(done);
           });
         }, 220);
       });
@@ -296,7 +300,7 @@ function build(host, ctx, lesson, videoId) {
   const captionEn = el('p', { class: 'vid-cap-en', dir: 'ltr', 'aria-live': 'polite' });
   const captionAr = el('p', { class: 'vid-cap-ar' });
   const voiceTag = el('span', { class: 'vid-voice-tag is-hidden', text: 'صوت الجهاز' });
-  const captionBox = el('div', { class: 'vid-captions is-hidden' }, [voiceTag, captionEn, captionAr]);
+  const captionBox = el('div', { class: 'vid-captions is-hidden', role: 'button', tabindex: '0', 'aria-label': 'اسمع الجملة تاني' }, [voiceTag, captionEn, captionAr]);
   const overlay = el('div', { class: 'vid-overlay is-hidden' });
   const progressBar = el('div', { class: 'vid-progress-bar' });
   const progressTrack = el('div', { class: 'vid-progress-track' }, [progressBar]);
@@ -334,6 +338,13 @@ function build(host, ctx, lesson, videoId) {
     speedBtn.textContent = `السرعة: ${pref.speed}×`;
   }
   paintToggles();
+
+  captionBox.addEventListener('click', () => {
+    const item = beats[index];
+    if (!item || item.beat.type !== 'line') return;
+    playing = true;
+    show(index);
+  });
 
   function cycleCaptions() {
     pref.captions = pref.captions === 'en' ? 'both' : pref.captions === 'both' ? 'off' : 'en';
@@ -473,7 +484,11 @@ function build(host, ctx, lesson, videoId) {
       highlightSpeaker(item.beat.speaker);
       const voice = c.voice || (c.side === 'right' ? 'm' : 'f');
       startMouth(item.beat, my);
-      speak(item.beat.en, voice, pref.speed, my).then((kind) => {
+      speak(item.beat.en, voice, pref.speed, my, () => {
+        if (my !== token) return;
+        voiceTag.textContent = 'اضغط على الجملة عشان تسمعها';
+        voiceTag.classList.remove('is-hidden');
+      }).then((kind) => {
         if (my !== token) return;
         if (kind === 'device') { voiceTag.textContent = 'صوت الجهاز'; voiceTag.classList.remove('is-hidden'); }
         if (kind === 'silent') { voiceTag.textContent = 'مفيش صوت على الجهاز — اقرأ الجملة'; voiceTag.classList.remove('is-hidden'); }
