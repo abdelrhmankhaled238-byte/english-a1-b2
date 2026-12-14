@@ -1,23 +1,24 @@
 {
   "videoId": "v-w9u7",
-  "contentVersion": 2,
+  "contentVersion": 1,
   "reviewStatus": "needs-human-review",
   "unitId": "w9u7",
   "level": "B1",
   "format": "conversation",
-  "formatLabel": "محادثة تشجيع",
-  "title": "متوتر قبل المقابلة",
-  "canDo": "توصف شخصيتك وحد تاني بجملة وصل، وتتكلم عن التوتر والثقة",
+  "formatLabel": "محادثة تحضير مقابلة",
+  "title": "نقطة قوتك: كلام ولا دليل؟",
+  "canDo": "تدافع عن نقطة قوتك بموقف ونتيجة، وتنقل كلام حد عنك، وتوصف نفسك بدقة",
   "objectives": [
-    "obj.w9.g2",
-    "obj.w9.g1"
+    "obj.w9.g1",
+    "obj.w9.g2"
   ],
-  "estimatedSeconds": 105,
+  "estimatedSeconds": 160,
+  "measuredSpokenSeconds": 24.6,
   "captions": "en",
   "cast": [
     {
-      "id": "nadia",
-      "name": "Nadia",
+      "id": "hana",
+      "name": "Hana",
       "side": "left",
       "voice": "f"
     },
@@ -28,8 +29,8 @@
       "voice": "m"
     },
     {
-      "id": "hana",
-      "name": "Hana",
+      "id": "mona",
+      "name": "Mona",
       "side": "left",
       "voice": "f"
     }
@@ -39,21 +40,21 @@
       "sceneId": "s1",
       "stage": 1,
       "background": "office",
-      "alt": "مكتب، عمر بيمسك ورقة مقابلة ونادية جانبه",
+      "alt": "مكتب صغير، هانا بتسأل وعمر قاعد قدامها",
       "cast": [
-        "nadia",
+        "hana",
         "omar"
       ],
       "beats": [
         {
           "type": "text",
-          "ar": "عمر عنده مقابلة شغل بكرة، وواثق إنه هيتلخبط. نادية فاكراله حاجة هو نسيها.",
-          "seconds": 6
+          "ar": "عمر عنده مقابلة بكرة، وهانا بتعمله تدريب. سألته عن نقطة قوته، فرد بكلام عام.",
+          "seconds": 4
         },
         {
           "type": "text",
-          "ar": "بعد الدرس هتقدر توصف حد بجملة وصل، وتتكلم عن الثقة والتوتر بكلام واضح.",
-          "seconds": 6
+          "ar": "بعد الدرس هتقدر تدافع عن نقطة قوتك بموقف ونتيجة، وتنقل كلام حد عنك، وتوصف نفسك بدقة.",
+          "seconds": 5
         }
       ]
     },
@@ -61,81 +62,125 @@
       "sceneId": "s2",
       "stage": 3,
       "background": "office",
-      "alt": "نادية وعمر قاعدين وعمر متوتر",
+      "alt": "هانا بتكتب ملاحظات وعمر قدامها",
       "cast": [
-        "nadia",
+        "hana",
         "omar"
       ],
       "beats": [
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "Are you nervous before interviews?",
+          "ar": "بتتوتر قبل المقابلات؟",
+          "blind": true,
+          "mood": "neutral",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "00000069765654676277100252016997546426524567300000000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w9u7.c1",
+          "kicker": "توقّع",
+          "prompt": "قبل ما تسمع: هانا بتدرب عمر على المقابلة. إيه السؤال اللي هتسأله بعد كده؟",
+          "options": [
+            "نقطة قوتك إيه بالدليل؟",
+            "هتلبس إيه في المقابلة؟",
+            "المقابلة فين؟"
+          ],
+          "correctAnswers": [
+            "نقطة قوتك إيه بالدليل؟"
+          ],
+          "hints": [
+            "التدريب على السؤال اللي بيتسأل فعلاً."
+          ],
+          "errorCategories": [
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: السؤال عن نقطة القوة هو سؤال المقابلة الحقيقي.",
+            "wrongCategory": {
+              "meaning": "التاني والتالت تفاصيل مش هتتسأل في التدريب."
+            },
+            "rule": "في المقابلة: نقطة قوة + موقف يثبتها."
+          },
+          "masteryTargets": [
+            "obj.w9.words7"
+          ],
+          "evidence": "recognition"
+        },
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "What are you good at?",
+          "ar": "إنت شاطر في إيه؟",
+          "mood": "think",
+          "gesture": "raise",
+          "listenGesture": "think",
+          "env": "000000237965444145488400000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "I am always polite to everyone.",
+          "ar": "أنا مؤدب مع الكل دايماً.",
+          "mood": "neutral",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "898762106999997200788874113248626773454321",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "I feel confident about the exam.",
+          "ar": "حاسس بثقة في الامتحان.",
+          "mood": "smile",
+          "gesture": "open",
+          "listenGesture": "smile",
+          "env": "017951147971158763142641033167730467411156543211",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "She is very generous with her time.",
+          "ar": "هي كريمة بوقتها جدًا.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "think",
+          "env": "0000000001119999532577788522378998620116411551146899554420000000",
+          "envVoice": "f"
+        },
         {
           "type": "line",
           "speaker": "omar",
           "en": "I am nervous before interviews.",
           "ar": "بتوتر قبل المقابلات.",
           "mood": "concern",
-          "gesture": "raise",
-          "listenGesture": "rest",
+          "gesture": "point",
+          "listenGesture": "concern",
           "env": "0198665677999724411045105896257659642222321100",
-          "envVoice": "m",
-          "blind": true
-        },
-        {
-          "type": "checkpoint",
-          "checkpointId": "v-w9u7.c1",
-          "kicker": "توقّع",
-          "prompt": "عمر متوتر قبل المقابلة. نادية هتقول إيه؟",
-          "correctAnswers": [
-            "He is always polite to everyone."
-          ],
-          "options": [
-            "He is always polite to everyone.",
-            "She is very generous with her time.",
-            "We must cooperate to protect nature."
-          ],
-          "hints": [
-            "هي بتفكّره بحاجة كويسة في نفسه."
-          ],
-          "errorCategories": [
-            "meaning"
-          ],
-          "feedback": {
-            "correct": "صح: He is always polite to everyone.. — التشجيع بيمسك نقطة قوة حقيقية فيه.",
-            "wrongCategory": {
-              "meaning": "التانية عن واحدة تانية والتالتة عن البيئة — مش عن عمر."
-            },
-            "rule": "التشجيع بيمسك نقطة قوة حقيقية فيه."
-          },
-          "masteryTargets": [
-            "obj.w9.g2"
-          ],
-          "evidence": "recognition"
-        },
-        {
-          "type": "line",
-          "speaker": "nadia",
-          "en": "He is always polite to everyone.",
-          "ar": "هو دايمًا مؤدب مع الكل.",
-          "mood": "smile",
-          "gesture": "open",
-          "listenGesture": "rest",
-          "env": "00000000378627998773101356774101233486367544444310000000",
-          "envVoice": "f"
+          "envVoice": "m"
         },
         {
           "type": "branch",
           "branchId": "v-w9u7.b1",
           "kicker": "اختار",
-          "prompt": "نادية فكّرته بنقطة قوة. عمر يرد بإيه؟",
+          "prompt": "جوابك كان كلام عام من غير مثال. تعمل إيه؟",
           "options": [
             {
-              "label": "I feel confident about the exam.",
-              "goto": "s2a",
-              "why": "الكلام حوّل التوتر لثقة، فبقى جاهز."
+              "label": "I will give one situation and one result.",
+              "goto": "s2b",
+              "why": "حكيت موقف واحد ونتيجته، فالسؤال وقف عند كده."
             },
             {
-              "label": "She is very generous with her time.",
-              "goto": "s2b",
-              "why": "عن حد تاني. التوتر زي ما هو."
+              "label": "I will say I am good at everything.",
+              "goto": "s2a",
+              "why": "الجواب العام خلّى هانا تسأل تاني وتالت، ومن غير موقف الكلام مش بيقنع."
             }
           ]
         }
@@ -145,37 +190,26 @@
       "sceneId": "s2a",
       "stage": 3,
       "background": "office",
-      "alt": "عمر بيبتسم ونادية بتشجعه",
+      "alt": "هانا بتحط القلم وعمر بيبص للورقة",
       "cast": [
-        "nadia",
+        "hana",
         "omar"
       ],
       "beats": [
         {
-          "type": "line",
-          "speaker": "omar",
-          "en": "I feel confident about the exam.",
-          "ar": "حاسس إني واثق في الامتحان.",
-          "mood": "smile",
-          "gesture": "raise",
-          "listenGesture": "rest",
-          "env": "017951147971158763142641033167730467411156543211",
-          "envVoice": "m"
-        },
-        {
           "type": "text",
-          "ar": "التوتر قل، والكلام بقى عن حاجة هو شاطر فيها.",
+          "ar": "الجواب العام خلّى هانا تسأل تاني وتالت. من غير موقف، الكلام مش بيقنع.",
           "seconds": 4
         },
         {
           "type": "line",
-          "speaker": "nadia",
-          "en": "She is very generous with her time.",
-          "ar": "هي كريمة بوقتها جدًا.",
-          "mood": "neutral",
-          "gesture": "raise",
-          "listenGesture": "rest",
-          "env": "0000000001119999532577788522378998620116411551146899554420000000",
+          "speaker": "hana",
+          "en": "Give me an example.",
+          "ar": "اديني مثال.",
+          "mood": "concern",
+          "gesture": "point",
+          "listenGesture": "concern",
+          "env": "0000003479513799776213665411555410000000",
           "envVoice": "f"
         }
       ]
@@ -184,38 +218,16 @@
       "sceneId": "s2b",
       "stage": 3,
       "background": "office",
-      "alt": "عمر بيبص على الورقة",
+      "alt": "عمر بيحكي موقف وهانا بتكتب",
       "cast": [
-        "nadia",
+        "hana",
         "omar"
       ],
       "beats": [
         {
-          "type": "line",
-          "speaker": "nadia",
-          "en": "She is very generous with her time.",
-          "ar": "هي كريمة بوقتها جدًا.",
-          "mood": "neutral",
-          "gesture": "raise",
-          "listenGesture": "rest",
-          "env": "0000000001119999532577788522378998620116411551146899554420000000",
-          "envVoice": "f"
-        },
-        {
           "type": "text",
-          "ar": "الكلام راح لواحدة تانية. عمر لسه متوتر.",
+          "ar": "حكيت موقف واحد ونتيجته، فالسؤال وقف عند كده، وهانا كتبت الجملة زي ما هي.",
           "seconds": 4
-        },
-        {
-          "type": "line",
-          "speaker": "omar",
-          "en": "We must cooperate to protect nature.",
-          "ar": "لازم نتعاون عشان نحمي الطبيعة.",
-          "mood": "neutral",
-          "gesture": "raise",
-          "listenGesture": "rest",
-          "env": "0179779611113879996048985113016414930104652134311",
-          "envVoice": "m"
         }
       ]
     },
@@ -223,47 +235,47 @@
       "sceneId": "s3",
       "stage": 4,
       "background": "office",
-      "alt": "نادية بتشرح جمل الوصل",
+      "alt": "هانا بتشرح وعمر بيسمع",
       "cast": [
-        "nadia",
+        "hana",
         "omar"
       ],
       "beats": [
         {
+          "type": "line",
+          "speaker": "hana",
+          "en": "The manager said you were the best candidate.",
+          "ar": "المدير قال إنك أحسن مرشح.",
+          "mood": "smile",
+          "gesture": "raise",
+          "listenGesture": "smile",
+          "env": "0000012799764454362003774254551441698200111478997536531000000000",
+          "envVoice": "f"
+        },
+        {
           "type": "text",
-          "ar": "جمل الوصل بتحل محل الضمير: the man who lives… مش who he lives.",
-          "seconds": 6
+          "ar": "في النقل الفعل بيرجع: are → were، و you → I. من غير الرجوع، الكلام بيبقى عن حد تاني.",
+          "seconds": 7
         },
         {
           "type": "line",
           "speaker": "omar",
-          "en": "The man who lives next door is a doctor.",
-          "ar": "الراجل اللي ساكن جنبنا دكتور.",
+          "en": "The colleague who trained me is here.",
+          "ar": "الزميل اللي دربني موجود هنا.",
           "mood": "neutral",
-          "gesture": "raise",
-          "listenGesture": "rest",
-          "env": "004579998556546998642137851100189987651331367520033210",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "4511799766731136411798965455677641157785421",
           "envVoice": "m"
         },
         {
           "type": "text",
-          "ar": "who للشخص · which للحاجة · that للاتنين في الكلام العادي.",
-          "seconds": 6
-        },
-        {
-          "type": "line",
-          "speaker": "nadia",
-          "en": "He is always polite to everyone.",
-          "ar": "هو دايمًا مؤدب مع الكل.",
-          "mood": "neutral",
-          "gesture": "raise",
-          "listenGesture": "rest",
-          "env": "00000000378627998773101356774101233486367544444310000000",
-          "envVoice": "f"
+          "ar": "who بتحدد مين: الزميل اللي دربني، مش أي زميل. الوصف هو الدليل.",
+          "seconds": 7
         },
         {
           "type": "slow",
-          "note": "ركّز على who lives — من غير he."
+          "note": "اسمع you were — الضمير والفعل اتغيروا في النقل"
         }
       ]
     },
@@ -271,9 +283,9 @@
       "sceneId": "s4",
       "stage": 5,
       "background": "office",
-      "alt": "عمر بيكتب وصفه لنفسه",
+      "alt": "وقفة أسئلة على اللي سمعناه",
       "cast": [
-        "nadia",
+        "hana",
         "omar"
       ],
       "beats": [
@@ -281,32 +293,32 @@
           "type": "checkpoint",
           "checkpointId": "v-w9u7.c2",
           "kicker": "دورك",
-          "prompt": "وصفه بجملة وصل: «الراجل اللي ساكن جنبنا دكتور» (who).",
+          "prompt": "انقل الكلام: You are the best candidate. → She said that I ____ the best candidate.",
           "correctAnswers": [
-            "The man who lives next door is a doctor"
+            "was"
           ],
           "acceptedVariants": [
-            "the man who lives next door is a doctor",
-            "The man who lives next door is a doctor.",
-            "The man who lives next door is a doctor"
+            "was"
           ],
           "hints": [
-            "who + الفعل، ومن غير he."
+            "are → was، و you → I."
           ],
           "errorCategories": [
-            "word-order",
-            "verb-form"
+            "meaning",
+            "agreement",
+            "spelling"
           ],
           "feedback": {
-            "correct": "صح: The man who lives next door is a doctor. — الاسم + who + فعل.",
+            "correct": "صح: was — are بترجع was.",
             "wrongCategory": {
-              "word-order": "who بعد الاسم على طول.",
-              "verb-form": "lives مع المفرد."
+              "meaning": "النقل بيرجّع الفعل ويغيّر الضمير.",
+              "agreement": "I معاها was.",
+              "spelling": "was مش were."
             },
-            "rule": "الاسم + who + فعل."
+            "rule": "are → was، you → I في الكلام المنقول."
           },
           "masteryTargets": [
-            "obj.w9.g2"
+            "obj.w9.g1"
           ],
           "evidence": "production"
         },
@@ -314,29 +326,30 @@
           "type": "checkpoint",
           "checkpointId": "v-w9u7.c3",
           "kicker": "دورك",
-          "prompt": "كمّل بجملة وصل: She is the colleague ____ helped me.",
+          "prompt": "وصفه بجملة وصل: «الزميل اللي دربني موجود هنا» (who).",
           "correctAnswers": [
-            "who"
+            "The colleague who trained me is here"
           ],
           "acceptedVariants": [
-            "that",
-            "who/that",
-            "who helped me"
+            "the colleague who trained me is here.",
+            "The colleague who trained me is here."
           ],
           "hints": [
-            "شخص → who أو that."
+            "who + trained me، وبعدها is here."
           ],
           "errorCategories": [
             "meaning",
-            "word-order"
+            "word-order",
+            "spelling"
           ],
           "feedback": {
-            "correct": "صح: who. — who / that للشخص.",
+            "correct": "صح: The colleague who trained me is here.",
             "wrongCategory": {
-              "meaning": "who / that للأشخاص.",
-              "word-order": "بتيجي بعد الاسم على طول، وبعدها الفعل."
+              "meaning": "who بتحدد أي زميل.",
+              "word-order": "The colleague + who trained me + is here.",
+              "spelling": "train → trained (بس زوّد ed)."
             },
-            "rule": "who / that للشخص."
+            "rule": "who + فعل، وبعدها الجملة الأساسية."
           },
           "masteryTargets": [
             "obj.w9.g2"
@@ -349,43 +362,43 @@
       "sceneId": "s5",
       "stage": 6,
       "background": "home",
-      "alt": "بيت، هانا وعمر قاعدين على الكنبة",
+      "alt": "منى وعمر في البيت بيتكلموا عن المقابلة",
       "cast": [
-        "hana",
+        "mona",
         "omar"
       ],
       "beats": [
         {
           "type": "line",
-          "speaker": "hana",
-          "en": "I feel confident about the exam.",
-          "ar": "حاسة إني واثقة في الامتحان.",
+          "speaker": "mona",
+          "en": "He is always polite to everyone.",
+          "ar": "هو مؤدب مع الكل دايماً.",
           "mood": "smile",
-          "gesture": "raise",
-          "listenGesture": "rest",
-          "env": "00000000775105876114999910536544358611553115444443310000000",
+          "gesture": "open",
+          "listenGesture": "smile",
+          "env": "00000000378627998773101356774101233486367544444310000000",
           "envVoice": "f"
         },
         {
           "type": "line",
           "speaker": "omar",
-          "en": "I am nervous before interviews.",
-          "ar": "بتوتر قبل المقابلات.",
-          "mood": "concern",
-          "gesture": "raise",
-          "listenGesture": "rest",
-          "env": "0198665677999724411045105896257659642222321100",
-          "envVoice": "m"
-        },
-        {
-          "type": "line",
-          "speaker": "hana",
           "en": "She is very generous with her time.",
           "ar": "هي كريمة بوقتها جدًا.",
           "mood": "neutral",
           "gesture": "raise",
-          "listenGesture": "rest",
-          "env": "0000000001119999532577788522378998620116411551146899554420000000",
+          "listenGesture": "think",
+          "env": "00122798898842129998742113995676310341266311476643210",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "mona",
+          "en": "That is the strength which matters in a team.",
+          "ar": "دي القوة اللي بتفرق في فريق.",
+          "mood": "neutral",
+          "gesture": "point",
+          "listenGesture": "think",
+          "env": "0000003358647510440001567664101451111757655413654011799744410000000",
           "envVoice": "f"
         }
       ]
@@ -394,45 +407,40 @@
       "sceneId": "s6",
       "stage": 7,
       "background": "home",
-      "alt": "هانا وعمر في المطبخ",
+      "alt": "سؤال في موقف جديد عن وصف نقطة قوة",
       "cast": [
-        "hana",
+        "mona",
         "omar"
       ],
       "beats": [
         {
-          "type": "text",
-          "ar": "موقف جديد: صاحبك متوتر قبل مقابلة شغل. نفس المهارة، مكان تاني.",
-          "seconds": 5
-        },
-        {
           "type": "checkpoint",
           "checkpointId": "v-w9u7.c4",
           "kicker": "موقف جديد",
-          "prompt": "طمّنه بجملة وصل تصف نقطة قوة فيه.",
+          "prompt": "طمّنه بجملة وصل تصف نقطة قوة فيه: «إنت الشخص اللي بيشتغل تحت ضغط» (who).",
           "correctAnswers": [
-            "You are the person who works hard"
+            "You are the person who works well under pressure"
           ],
           "acceptedVariants": [
-            "you are the person who works hard",
-            "You are the person who always helps",
-            "You are someone who works hard",
-            "you are the person who works hard."
+            "You are the person who works well under pressure.",
+            "you are the person who works well under pressure."
           ],
           "hints": [
-            "who بعد الشخص، وبعدها الفعل."
+            "who + works well under pressure."
           ],
           "errorCategories": [
+            "meaning",
             "word-order",
-            "verb-form"
+            "spelling"
           ],
           "feedback": {
-            "correct": "صح: You are the person who works hard. — الاسم + who + فعل.",
+            "correct": "صح: You are the person who works well under pressure.",
             "wrongCategory": {
-              "word-order": "who بعد the person.",
-              "verb-form": "works مع المفرد."
+              "meaning": "who بتربط الوصف بالشخص.",
+              "word-order": "You are the person + who works well + under pressure.",
+              "spelling": "works بالـ s لأنه للشخص."
             },
-            "rule": "الاسم + who + فعل."
+            "rule": "the person who + فعل = وصف بدليل."
           },
           "masteryTargets": [
             "obj.w9.g2"
@@ -442,6 +450,5 @@
         }
       ]
     }
-  ],
-  "measuredSpokenSeconds": 24.5
+  ]
 }

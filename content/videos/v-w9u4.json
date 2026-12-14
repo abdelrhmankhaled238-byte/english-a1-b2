@@ -1,18 +1,19 @@
 {
   "videoId": "v-w9u4",
-  "contentVersion": 2,
+  "contentVersion": 1,
   "reviewStatus": "needs-human-review",
   "unitId": "w9u4",
   "level": "B1",
   "format": "conversation",
-  "formatLabel": "محادثة وصف",
-  "title": "اللي ساكن جنبنا",
-  "canDo": "توصف حد أو حاجة بجملة وصل (who / which)، وتتكلم عن العلاقات",
+  "formatLabel": "محادثة في الشغل",
+  "title": "أي زميل بالظبط؟ الوصف اللي يمنع الغلط",
+  "canDo": "توصف شخص بدقة عشان مفيش لبس، وتفرّق بين who و which، وتنقل كلام حد من غير ما تغيّره",
   "objectives": [
-    "obj.w9.g2",
-    "obj.w9.g1"
+    "obj.w9.g1",
+    "obj.w9.g2"
   ],
-  "estimatedSeconds": 100,
+  "estimatedSeconds": 158,
+  "measuredSpokenSeconds": 23.2,
   "captions": "en",
   "cast": [
     {
@@ -39,7 +40,7 @@
       "sceneId": "s1",
       "stage": 1,
       "background": "office",
-      "alt": "مكتب، نادية وعمر بيتكلموا عن زميل",
+      "alt": "مكتب فيه فريقين، نادية وعمر واقفين بين المكاتب",
       "cast": [
         "nadia",
         "omar"
@@ -47,13 +48,13 @@
       "beats": [
         {
           "type": "text",
-          "ar": "عمر بيحكي عن زميل بيساعد الكل، ونادية مش عارفة هو مين. الوصف من غير جملة وصل بيبقى ناقص.",
-          "seconds": 6
+          "ar": "في الشغل اتنين زمايل بنفس الاسم. عمر بعت ملف لـ«الزميل اللي ساعدني»، والملف راح للشخص الغلط.",
+          "seconds": 4
         },
         {
           "type": "text",
-          "ar": "بعد الدرس هتقدر توصف حد بجملة وصل: The man who lives next door…",
-          "seconds": 6
+          "ar": "بعد الدرس هتقدر توصف شخص بدقة عشان مفيش لبس، وتفرّق بين who و which، وتنقل كلام حد من غير ما تغيّره.",
+          "seconds": 5
         }
       ]
     },
@@ -61,7 +62,7 @@
       "sceneId": "s2",
       "stage": 3,
       "background": "office",
-      "alt": "عمر بيشاور على المكتب اللي جنبه",
+      "alt": "نادية بتمسك الملف وعمر بيشرح",
       "cast": [
         "nadia",
         "omar"
@@ -70,45 +71,78 @@
         {
           "type": "line",
           "speaker": "omar",
-          "en": "I get along with my colleagues.",
-          "ar": "أنا على وفاق مع زمايلي.",
-          "mood": "concern",
-          "gesture": "raise",
-          "listenGesture": "rest",
-          "env": "0299349697578987245203761117986343200000",
-          "envVoice": "m",
-          "blind": true
+          "en": "The colleague who helped me with the report.",
+          "ar": "الزميل اللي ساعدني في التقرير.",
+          "blind": true,
+          "mood": "neutral",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "2621299968731000046259820112354451173683105852100",
+          "envVoice": "m"
         },
         {
           "type": "checkpoint",
           "checkpointId": "v-w9u4.c1",
           "kicker": "توقّع",
-          "prompt": "عمر قال إنه على وفاق مع زمايليه. نادية هتقول إيه عن واحدة منهم؟",
-          "correctAnswers": [
-            "She looks after her grandmother."
-          ],
+          "prompt": "قبل ما تسمع: فيه اتنين بنفس الاسم. نادية هتسأل عمر إيه؟",
           "options": [
-            "She looks after her grandmother.",
-            "I am looking for my keys.",
-            "I look forward to meeting you."
+            "أي زميل بالظبط؟",
+            "الاجتماع كان إمتى؟",
+            "هو اتكلم عن إيه؟"
+          ],
+          "correctAnswers": [
+            "أي زميل بالظبط؟"
           ],
           "hints": [
-            "مثال على زميل بيتصرف كويس."
+            "اللبس في الاسم، فالسؤال عن التحديد."
           ],
           "errorCategories": [
             "meaning"
           ],
           "feedback": {
-            "correct": "صح: She looks after her grandmother.. — المثال بيكمل الموضوع: زميل بيساعد.",
+            "correct": "صح: السؤال عن التحديد، لأن الاسم مش كفاية.",
             "wrongCategory": {
-              "meaning": "التانية عن مفاتيح ضايعة والتالتة مجاملة — مش وصف زميل."
+              "meaning": "التاني والتالت مش عن مين الشخص."
             },
-            "rule": "المثال بيكمل الموضوع: زميل بيساعد."
+            "rule": "لما الاسم يتكرر، الوصف هو اللي بيحدد."
           },
           "masteryTargets": [
-            "obj.w9.g2"
+            "obj.w9.words4"
           ],
           "evidence": "recognition"
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "Which one do you mean?",
+          "ar": "أي واحد تقصد؟",
+          "mood": "think",
+          "gesture": "raise",
+          "listenGesture": "think",
+          "env": "00000036750216899676658748433200000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "The colleague who helped me with the report.",
+          "ar": "الزميل اللي ساعدني في التقرير.",
+          "mood": "neutral",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "2621299968731000046259820112354451173683105852100",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "I get along with my colleagues.",
+          "ar": "أنا على وفاق مع زمايلي.",
+          "mood": "smile",
+          "gesture": "open",
+          "listenGesture": "smile",
+          "env": "0299349697578987245203761117986343200000",
+          "envVoice": "m"
         },
         {
           "type": "line",
@@ -117,25 +151,36 @@
           "ar": "هي بتراعي جدتها.",
           "mood": "neutral",
           "gesture": "raise",
-          "listenGesture": "rest",
+          "listenGesture": "think",
           "env": "0000000011137668410599611443431156696588633643210000000",
           "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "The man who lives next door is a doctor.",
+          "ar": "الراجل اللي ساكن جنبنا دكتور.",
+          "mood": "neutral",
+          "gesture": "point",
+          "listenGesture": "think",
+          "env": "004579998556546998642137851100189987651331367520033210",
+          "envVoice": "m"
         },
         {
           "type": "branch",
           "branchId": "v-w9u4.b1",
           "kicker": "اختار",
-          "prompt": "بقوا بيتكلموا عن الزمايل. عمر يكمل بإيه؟",
+          "prompt": "في اتنين بنفس الاسم. تعمل إيه؟",
           "options": [
             {
-              "label": "I forgave him for his mistake.",
-              "goto": "s2a",
-              "why": "كمّل الموضوع بموقف حصل، فالكلام بقى له قصة."
+              "label": "I will say which team he is in.",
+              "goto": "s2b",
+              "why": "قلت اسم التيم، فالكلام وصل لصاحبه من أول مرة."
             },
             {
-              "label": "I am looking for my keys.",
-              "goto": "s2b",
-              "why": "غيّر الموضوع خالص. الزميل اتنسي."
+              "label": "He will understand.",
+              "goto": "s2a",
+              "why": "محددتش، والملف راح لزميل تاني، والمراجعة اتأخرت يومين."
             }
           ]
         }
@@ -145,38 +190,27 @@
       "sceneId": "s2a",
       "stage": 3,
       "background": "office",
-      "alt": "نادية وعمر بيضحكوا",
+      "alt": "نادية بتبص في الملف وعمر بيبص للشاشة",
       "cast": [
         "nadia",
         "omar"
       ],
       "beats": [
         {
-          "type": "line",
-          "speaker": "nadia",
-          "en": "I forgave him for his mistake.",
-          "ar": "سامحته على غلطته.",
-          "mood": "smile",
-          "gesture": "raise",
-          "listenGesture": "rest",
-          "env": "000000059951176239997169941666416751001787630100000000",
-          "envVoice": "f"
-        },
-        {
           "type": "text",
-          "ar": "الموضوع بقى قصة كاملة، والعلاقة اتحسنت.",
+          "ar": "محددتش، والملف راح لزميل تاني. المراجعة اتأخرت يومين، واللي ساعدك مكانش عارف حاجة.",
           "seconds": 4
         },
         {
           "type": "line",
-          "speaker": "omar",
-          "en": "I look forward to meeting you.",
-          "ar": "متشوق لمقابلتك.",
-          "mood": "smile",
-          "gesture": "open",
-          "listenGesture": "rest",
-          "env": "018967811059986511245673443445665510",
-          "envVoice": "m"
+          "speaker": "nadia",
+          "en": "The colleague who helped me was in the other team.",
+          "ar": "الزميل اللي ساعدني كان في التيم التاني.",
+          "mood": "concern",
+          "gesture": "raise",
+          "listenGesture": "concern",
+          "env": "00000037811778787214654695114655614665562651116875544310000000",
+          "envVoice": "f"
         }
       ]
     },
@@ -184,38 +218,16 @@
       "sceneId": "s2b",
       "stage": 3,
       "background": "office",
-      "alt": "عمر بيدور في جيبه",
+      "alt": "عمر بيكتب اسم التيم على الملف",
       "cast": [
         "nadia",
         "omar"
       ],
       "beats": [
         {
-          "type": "line",
-          "speaker": "nadia",
-          "en": "I am looking for my keys.",
-          "ar": "بدور على مفاتيحي.",
-          "mood": "neutral",
-          "gesture": "raise",
-          "listenGesture": "rest",
-          "env": "0000000177778995412563034455301144332100000000000",
-          "envVoice": "f"
-        },
-        {
           "type": "text",
-          "ar": "غيّر الموضوع. الزميل وموضوعه اتنسيوا.",
+          "ar": "قلت اسم التيم، فالكلام وصل لصاحبه من أول مرة.",
           "seconds": 4
-        },
-        {
-          "type": "line",
-          "speaker": "omar",
-          "en": "Never give up on your dreams.",
-          "ar": "مستسلمش لأحلامك.",
-          "mood": "neutral",
-          "gesture": "raise",
-          "listenGesture": "rest",
-          "env": "0138956961866981498435531365432211000",
-          "envVoice": "m"
         }
       ]
     },
@@ -223,47 +235,47 @@
       "sceneId": "s3",
       "stage": 4,
       "background": "office",
-      "alt": "نادية بتشرح جمل الوصل",
+      "alt": "نادية بتشرح وعمر بيسمع",
       "cast": [
         "nadia",
         "omar"
       ],
       "beats": [
         {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "The team which started last year is bigger.",
+          "ar": "التيم اللي بدأ السنة اللي فاتت أكبر.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "think",
+          "env": "00000013750118976963010189464259875101256664102861544310000000",
+          "envVoice": "f"
+        },
+        {
           "type": "text",
-          "ar": "جمل الوصل: who للشخص · which للحاجة · where للمكان.",
-          "seconds": 6
+          "ar": "who للناس، which للأشياء، where للمكان. من غير الوصف، الاسم أو الحاجة مبهمين.",
+          "seconds": 7
         },
         {
           "type": "line",
           "speaker": "omar",
-          "en": "The man who lives next door is a doctor.",
-          "ar": "الراجل اللي ساكن جنبنا دكتور.",
+          "en": "She said that she would call me.",
+          "ar": "هي قالت إنها هتصل بيا.",
           "mood": "neutral",
-          "gesture": "raise",
-          "listenGesture": "rest",
-          "env": "004579998556546998642137851100189987651331367520033210",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "0013357211998148512326647311699633321",
           "envVoice": "m"
         },
         {
           "type": "text",
-          "ar": "والضمير بيتشال: the man who lives — مش who he lives.",
-          "seconds": 6
-        },
-        {
-          "type": "line",
-          "speaker": "nadia",
-          "en": "She looks after her grandmother.",
-          "ar": "هي بتراعي جدتها.",
-          "mood": "neutral",
-          "gesture": "raise",
-          "listenGesture": "rest",
-          "env": "0000000011137668410599611443431156696588633643210000000",
-          "envVoice": "f"
+          "ar": "في النقل الفعل بيرجع: will → would، is → was. الوصف بيتنقل زي ما هو.",
+          "seconds": 7
         },
         {
           "type": "slow",
-          "note": "ركّز على who lives — مفيش he بعد who."
+          "note": "اسمع which started — الوصف بيحدد أي تيم"
         }
       ]
     },
@@ -271,7 +283,7 @@
       "sceneId": "s4",
       "stage": 5,
       "background": "office",
-      "alt": "عمر بيكتب الوصف",
+      "alt": "وقفة أسئلة على اللي سمعناه",
       "cast": [
         "nadia",
         "omar"
@@ -281,32 +293,30 @@
           "type": "checkpoint",
           "checkpointId": "v-w9u4.c2",
           "kicker": "دورك",
-          "prompt": "وصفه بجملة وصل: «الراجل اللي ساكن جنبنا دكتور» (who).",
+          "prompt": "انقل الكلام: I will call you tomorrow. → She said that she ____ call me tomorrow.",
           "correctAnswers": [
-            "The man who lives next door is a doctor"
+            "would"
           ],
           "acceptedVariants": [
-            "the man who lives next door is a doctor",
-            "The man who lives next door is a doctor.",
-            "The man who lives next door is a doctor"
+            "would"
           ],
           "hints": [
-            "who + الفعل، ومن غير he."
+            "will → would."
           ],
           "errorCategories": [
-            "word-order",
-            "verb-form"
+            "meaning",
+            "spelling"
           ],
           "feedback": {
-            "correct": "صح: The man who lives next door is a doctor. — الاسم + who + فعل = وصف الشخص.",
+            "correct": "صح: would.",
             "wrongCategory": {
-              "word-order": "who بتجي بعد الاسم على طول: The man who lives…",
-              "verb-form": "بعد who الفعل بياخد -s مع المفرد: lives."
+              "meaning": "النقل بيرجّع الفعل للماضي.",
+              "spelling": "would مش will."
             },
-            "rule": "الاسم + who + فعل = وصف الشخص."
+            "rule": "will → would في الكلام المنقول."
           },
           "masteryTargets": [
-            "obj.w9.g2"
+            "obj.w9.g1"
           ],
           "evidence": "production"
         },
@@ -314,29 +324,30 @@
           "type": "checkpoint",
           "checkpointId": "v-w9u4.c3",
           "kicker": "دورك",
-          "prompt": "كمّل بجملة وصل: This is the book ____ I told you about.",
+          "prompt": "اوصفه بجملة وصل: «الراجل اللي ساكن جنبنا دكتور» (who).",
           "correctAnswers": [
-            "which"
+            "The man who lives next door is a doctor"
           ],
           "acceptedVariants": [
-            "that",
-            "which/that",
-            "which i told you about"
+            "the man who lives next door is a doctor.",
+            "The man who lives next door is a doctor."
           ],
           "hints": [
-            "الحاجة (book) بتاخد which أو that."
+            "who + lives next door."
           ],
           "errorCategories": [
             "meaning",
-            "word-order"
+            "word-order",
+            "spelling"
           ],
           "feedback": {
-            "correct": "صح: which. — which / that للحاجة · who للشخص.",
+            "correct": "صح: The man who lives next door is a doctor.",
             "wrongCategory": {
-              "meaning": "which / that للحاجات، وwho للأشخاص.",
-              "word-order": "بتيجي بعد الاسم على طول."
+              "meaning": "who بتربط الوصف بالراجل.",
+              "word-order": "The man + who lives next door + is a doctor.",
+              "spelling": "lives بالـ s للشخص المفرد."
             },
-            "rule": "which / that للحاجة · who للشخص."
+            "rule": "who + فعل للشخص، وبعدها الجملة الأساسية."
           },
           "masteryTargets": [
             "obj.w9.g2"
@@ -348,8 +359,8 @@
     {
       "sceneId": "s5",
       "stage": 6,
-      "background": "classroom",
-      "alt": "فصل، هانا وعمر قاعدين",
+      "background": "home",
+      "alt": "هانا وعمر في البيت بيتكلموا عن كتاب",
       "cast": [
         "hana",
         "omar"
@@ -358,34 +369,34 @@
         {
           "type": "line",
           "speaker": "hana",
-          "en": "I look forward to meeting you.",
-          "ar": "متشوقة لمقابلتك.",
+          "en": "This is the book which I told you about.",
+          "ar": "ده الكتاب اللي قلتلك عليه.",
           "mood": "smile",
           "gesture": "open",
-          "listenGesture": "rest",
-          "env": "0000000155545631101688676311356699864444443310000000",
+          "listenGesture": "smile",
+          "env": "00000034891027511747993015315740146645898388654010000000",
           "envVoice": "f"
         },
         {
           "type": "line",
           "speaker": "omar",
-          "en": "I am looking for my keys.",
-          "ar": "بدور على مفاتيحي.",
-          "mood": "neutral",
+          "en": "Which one do you mean?",
+          "ar": "أي واحد تقصد؟",
+          "mood": "think",
           "gesture": "raise",
-          "listenGesture": "rest",
-          "env": "029976689326651375874102554321000",
+          "listenGesture": "think",
+          "env": "5962239976234544456543211",
           "envVoice": "m"
         },
         {
           "type": "line",
           "speaker": "hana",
-          "en": "Never give up on your dreams.",
-          "ar": "مستسلمش لأحلامك.",
-          "mood": "smile",
-          "gesture": "raise",
-          "listenGesture": "rest",
-          "env": "000000005788824873385495066554531468964433200000000000",
+          "en": "The one which has a blue cover.",
+          "ar": "اللي غلافه أزرق.",
+          "mood": "neutral",
+          "gesture": "point",
+          "listenGesture": "think",
+          "env": "00000023874798798501145143114574013772654420000000",
           "envVoice": "f"
         }
       ]
@@ -393,18 +404,13 @@
     {
       "sceneId": "s6",
       "stage": 7,
-      "background": "classroom",
-      "alt": "هانا وعمر بره الفصل",
+      "background": "home",
+      "alt": "سؤال في موقف جديد عن وصف جار",
       "cast": [
         "hana",
         "omar"
       ],
       "beats": [
-        {
-          "type": "text",
-          "ar": "موقف جديد: صاحبك بيتكلم عن جاره اللي بيساعد أمه. نفس المهارة، مكان تاني.",
-          "seconds": 5
-        },
         {
           "type": "checkpoint",
           "checkpointId": "v-w9u4.c4",
@@ -414,24 +420,25 @@
             "The man who lives next door helps his mother"
           ],
           "acceptedVariants": [
-            "the man who lives next door helps his mother",
-            "The man who lives next door helps his mother.",
-            "The man who lives next door helps"
+            "the man who lives next door helps his mother.",
+            "The man who lives next door helps his mother."
           ],
           "hints": [
-            "who + فعل، ومن غير he."
+            "who + lives next door، وبعدها helps his mother."
           ],
           "errorCategories": [
+            "meaning",
             "word-order",
-            "verb-form"
+            "spelling"
           ],
           "feedback": {
-            "correct": "صح: The man who lives next door helps his mother. — الاسم + who + فعل.",
+            "correct": "صح: The man who lives next door helps his mother.",
             "wrongCategory": {
-              "word-order": "who بعد الاسم على طول.",
-              "verb-form": "helps مع المفرد في المضارع."
+              "meaning": "who بتربط الوصف بالراجل.",
+              "word-order": "The man + who lives next door + helps his mother.",
+              "spelling": "helps بالـ s للشخص المفرد."
             },
-            "rule": "الاسم + who + فعل."
+            "rule": "who + فعل، وبعدها الجملة الأساسية."
           },
           "masteryTargets": [
             "obj.w9.g2"
@@ -441,6 +448,5 @@
         }
       ]
     }
-  ],
-  "measuredSpokenSeconds": 21
+  ]
 }

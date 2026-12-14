@@ -1,18 +1,19 @@
 {
   "videoId": "v-w9u3",
-  "contentVersion": 2,
+  "contentVersion": 1,
   "reviewStatus": "needs-human-review",
   "unitId": "w9u3",
   "level": "B1",
   "format": "conversation",
-  "formatLabel": "محادثة علاقات",
-  "title": "خناقة على الفلوس",
-  "canDo": "تنقل كلام حد في خناقة، وتقول رأيك وموقفك من غير ما تكسر العلاقة",
+  "formatLabel": "محادثة بين صاحبين",
+  "title": "خناقة على الفلوس: مين يعتذر الأول؟",
+  "canDo": "تحافظ على علاقة وإنت مختلف، وتعتذر من غير ما تسيب حقك، وتنقل كلام حد بهدوء",
   "objectives": [
     "obj.w9.g1",
     "obj.w9.g2"
   ],
-  "estimatedSeconds": 100,
+  "estimatedSeconds": 159,
+  "measuredSpokenSeconds": 24.1,
   "captions": "en",
   "cast": [
     {
@@ -28,8 +29,8 @@
       "voice": "m"
     },
     {
-      "id": "hana",
-      "name": "Hana",
+      "id": "mona",
+      "name": "Mona",
       "side": "left",
       "voice": "f"
     }
@@ -38,8 +39,8 @@
     {
       "sceneId": "s1",
       "stage": 1,
-      "background": "office",
-      "alt": "مكتب، نادية وعمر قاعدين وشكلهم متضايقين",
+      "background": "home",
+      "alt": "كافيه، نادية وعمر قاعدين بعيد عن بعض",
       "cast": [
         "nadia",
         "omar"
@@ -47,21 +48,21 @@
       "beats": [
         {
           "type": "text",
-          "ar": "صاحبين اتخانقوا على الفلوس، وكل واحد نقل كلام التاني بشكل مختلف. نادية عايزة تعرف إيه اللي اتقال بالظبط.",
-          "seconds": 6
+          "ar": "عمر ونادية اتخانقوا على الفلوس، والاتنين مستنيين اعتذار. صاحبهم بيسأل: مين هيبدأ؟",
+          "seconds": 4
         },
         {
           "type": "text",
-          "ar": "بعد الدرس هتقدر تنقل كلام حد في خناقة، وتقول رأيك من غير ما تكسر العلاقة.",
-          "seconds": 6
+          "ar": "بعد الدرس هتقدر تحافظ على علاقة وإنت مختلف، وتعتذر من غير ما تسيب حقك، وتنقل كلام حد بهدوء.",
+          "seconds": 5
         }
       ]
     },
     {
       "sceneId": "s2",
       "stage": 3,
-      "background": "office",
-      "alt": "نادية وعمر بيتكلموا بهدوء",
+      "background": "home",
+      "alt": "نادية بتبص في كوبايتها وعمر ساكت",
       "cast": [
         "nadia",
         "omar"
@@ -70,43 +71,43 @@
         {
           "type": "line",
           "speaker": "nadia",
-          "en": "They argued about money.",
-          "ar": "اتخانقوا على الفلوس.",
+          "en": "We argued about money.",
+          "ar": "اتخانقنا على الفلوس.",
+          "blind": true,
           "mood": "concern",
-          "gesture": "raise",
-          "listenGesture": "rest",
-          "env": "00000001698899964885439963465444210000000",
-          "envVoice": "f",
-          "blind": true
+          "gesture": "open",
+          "listenGesture": "concern",
+          "env": "000000379889996475638994346554420000000",
+          "envVoice": "f"
         },
         {
           "type": "checkpoint",
           "checkpointId": "v-w9u3.c1",
           "kicker": "توقّع",
-          "prompt": "اتخانقوا على الفلوس. عمر هيقول إيه؟",
-          "correctAnswers": [
-            "A good relationship needs trust."
-          ],
+          "prompt": "قبل ما تسمع: الاتنين زعلانين ومستنيين اعتذار. صاحبهم بيسأل إيه؟",
           "options": [
-            "A good relationship needs trust.",
-            "He apologised for being late.",
-            "I disagree with that idea."
+            "مين هيبدأ يعتذر؟",
+            "الفلوس كانت كام؟",
+            "مين كان معاه حق؟"
+          ],
+          "correctAnswers": [
+            "مين هيبدأ يعتذر؟"
           ],
           "hints": [
-            "السبب الحقيقي ورا خناقة الفلوس إيه؟"
+            "السؤال اللي بيحرّك الموقف، مش اللي بيحكم."
           ],
           "errorCategories": [
             "meaning"
           ],
           "feedback": {
-            "correct": "صح: A good relationship needs trust.. — الرد بيروح للسبب الحقيقي: الثقة.",
+            "correct": "صح: السؤال عن اللي هيبدأ، لأن الوقفة هي المشكلة.",
             "wrongCategory": {
-              "meaning": "التانية عن التأخير والتالتة رفض رأي — مش سبب الخناقة."
+              "meaning": "التاني تفصيلة والتالت حكم. الاتنين مش هيحرّكوا حاجة."
             },
-            "rule": "الرد بيروح للسبب الحقيقي: الثقة."
+            "rule": "في الخلاف: مين يبدأ، مش مين الصح."
           },
           "masteryTargets": [
-            "obj.w9.g1"
+            "obj.w9.words3"
           ],
           "evidence": "recognition"
         },
@@ -115,57 +116,22 @@
           "speaker": "omar",
           "en": "A good relationship needs trust.",
           "ar": "العلاقة الكويسة محتاجة ثقة.",
-          "mood": "think",
+          "mood": "neutral",
           "gesture": "raise",
-          "listenGesture": "rest",
+          "listenGesture": "think",
           "env": "004621199335764775223332237111234675321111167310000",
           "envVoice": "m"
         },
         {
-          "type": "branch",
-          "branchId": "v-w9u3.b1",
-          "kicker": "اختار",
-          "prompt": "الكلام بقى عن الثقة. نادية تكمل بإيه؟",
-          "options": [
-            {
-              "label": "He apologised for being late.",
-              "goto": "s2a",
-              "why": "نقلت تصرف واضح، فالموضوع بقى له حل."
-            },
-            {
-              "label": "I disagree with that idea.",
-              "goto": "s2b",
-              "why": "رفضت الفكرة من غير بديل. الخناقة لسه مفتوحة."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "sceneId": "s2a",
-      "stage": 3,
-      "background": "office",
-      "alt": "نادية وعمر بيكتبوا",
-      "cast": [
-        "nadia",
-        "omar"
-      ],
-      "beats": [
-        {
           "type": "line",
           "speaker": "nadia",
-          "en": "He apologised for being late.",
-          "ar": "هو اعتذر إنه اتأخر.",
+          "en": "I disagree about the money, but I trust him.",
+          "ar": "أنا مختلف معاه في الفلوس، بس واثقة فيه.",
           "mood": "neutral",
-          "gesture": "raise",
-          "listenGesture": "rest",
-          "env": "0000000039960127866842587752011385265443346553001000000000",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "00000166316500351135552575104445799654420016795111451001444321000000",
           "envVoice": "f"
-        },
-        {
-          "type": "text",
-          "ar": "الكلام بقى له تفاصيل، والموضوع قرب يتقفل.",
-          "seconds": 4
         },
         {
           "type": "line",
@@ -174,104 +140,150 @@
           "ar": "أنا موافقك تمامًا.",
           "mood": "smile",
           "gesture": "open",
-          "listenGesture": "rest",
+          "listenGesture": "smile",
           "env": "0199997229999622662164113752235311",
           "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "He apologised for being late.",
+          "ar": "هو اعتذر إنه اتأخر.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "think",
+          "env": "0000000039960127866842587752011385265443346553001000000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "I trust my best friend.",
+          "ar": "أنا واثق في أعز صاحب ليا.",
+          "mood": "neutral",
+          "gesture": "point",
+          "listenGesture": "think",
+          "env": "02783126993101465415972101187653210",
+          "envVoice": "m"
+        },
+        {
+          "type": "branch",
+          "branchId": "v-w9u3.b1",
+          "kicker": "اختار",
+          "prompt": "الخناقة واقفة والاتنين مستنيين. تعمل إيه؟",
+          "options": [
+            {
+              "label": "I will apologise first, then we can talk.",
+              "goto": "s2b",
+              "why": "اعتذرت الأول، وبعدها اتكلمتوا في الفلوس بهدوء. الاتنين كسبوا."
+            },
+            {
+              "label": "He should apologise first.",
+              "goto": "s2a",
+              "why": "استنيت اعتذار، والعلاقة فضلت واقفة أسبوعين، والخلاف كبر."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "s2a",
+      "stage": 3,
+      "background": "home",
+      "alt": "عمر قاعد لوحده ونادية مشيت",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "استنيت اعتذار، والعلاقة فضلت واقفة أسبوعين. الخلاف على الفلوس كبر لحد ما بقى خلاف على كل حاجة.",
+          "seconds": 4
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "I disagree with that idea.",
+          "ar": "أنا مختلف مع الفكرة دي.",
+          "mood": "concern",
+          "gesture": "raise",
+          "listenGesture": "concern",
+          "env": "00000001897274036214689978500896687314568864310000000",
+          "envVoice": "f"
         }
       ]
     },
     {
       "sceneId": "s2b",
       "stage": 3,
-      "background": "office",
-      "alt": "عمر بيبص بعيد",
+      "background": "home",
+      "alt": "عمر ونادية بيتكلموا بهدوء",
       "cast": [
         "nadia",
         "omar"
       ],
       "beats": [
         {
-          "type": "line",
-          "speaker": "nadia",
-          "en": "I disagree with that idea.",
-          "ar": "أنا مش موافق على الفكرة دي.",
-          "mood": "concern",
-          "gesture": "raise",
-          "listenGesture": "rest",
-          "env": "00000001897274036214689978500896687314568864310000000",
-          "envVoice": "f"
-        },
-        {
           "type": "text",
-          "ar": "رفضت الفكرة وبس. مفيش حل، والاتنين لسه زعلانين.",
+          "ar": "اعتذرت الأول، وبعدها اتكلمتوا في الفلوس بهدوء. الاعتذار مكانش تنازل عن حقك.",
           "seconds": 4
-        },
-        {
-          "type": "line",
-          "speaker": "omar",
-          "en": "I trust my best friend.",
-          "ar": "أنا واثق في أعز صاحبي.",
-          "mood": "neutral",
-          "gesture": "raise",
-          "listenGesture": "rest",
-          "env": "02783126993101465415972101187653210",
-          "envVoice": "m"
         }
       ]
     },
     {
       "sceneId": "s3",
       "stage": 4,
-      "background": "office",
-      "alt": "نادية بتشرح نقل الكلام",
+      "background": "home",
+      "alt": "نادية وعمر بيتكلموا عن الاعتذار",
       "cast": [
         "nadia",
         "omar"
       ],
       "beats": [
         {
-          "type": "text",
-          "ar": "المنقول: said that + ماضي · told + الشخص + that.",
-          "seconds": 6
-        },
-        {
           "type": "line",
           "speaker": "nadia",
           "en": "She said that she would call me.",
-          "ar": "هي قالت إنها هتكلّمني.",
+          "ar": "هي قالت إنها هتصل بيا.",
           "mood": "neutral",
           "gesture": "raise",
-          "listenGesture": "rest",
+          "listenGesture": "think",
           "env": "000000001115300796528501246546411169999555200000000",
           "envVoice": "f"
         },
         {
           "type": "text",
-          "ar": "والضمائر بتتغير: I → he، وmy → his.",
-          "seconds": 6
+          "ar": "لما تنقل اعتذار حد، الفعل بيرجع خطوة: «I am sorry» بتبقى said he was sorry.",
+          "seconds": 7
         },
         {
           "type": "line",
           "speaker": "omar",
-          "en": "He apologised for being late.",
-          "ar": "هو اعتذر إنه اتأخر.",
+          "en": "The friend who apologised first kept the relationship.",
+          "ar": "الصاحب اللي اعتذر الأول حافظ على العلاقة.",
           "mood": "neutral",
-          "gesture": "raise",
-          "listenGesture": "rest",
-          "env": "00599921599959615765311113145787655885310000",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "451189865311377401887861378764111018751000158500345735753212311244",
           "envVoice": "m"
         },
         {
+          "type": "text",
+          "ar": "جملة الوصل بتحدد مين: who للشخص. «الصاحب» لوحده مش كفاية في خناقة.",
+          "seconds": 7
+        },
+        {
           "type": "slow",
-          "note": "ركّز على said that she would — will بقت would."
+          "note": "اسمع who apologised — الوصف بيحدد الشخص"
         }
       ]
     },
     {
       "sceneId": "s4",
       "stage": 5,
-      "background": "office",
-      "alt": "نادية بتكتب اللي اتقال",
+      "background": "home",
+      "alt": "وقفة أسئلة على اللي سمعناه",
       "cast": [
         "nadia",
         "omar"
@@ -281,29 +293,27 @@
           "type": "checkpoint",
           "checkpointId": "v-w9u3.c2",
           "kicker": "دورك",
-          "prompt": "انقل الكلام: I am sorry I am late. → He said that he ____ sorry.",
+          "prompt": "انقل الكلام: I will talk to him. → She said that she ____ talk to him.",
           "correctAnswers": [
-            "was"
+            "would"
           ],
           "acceptedVariants": [
-            "was sorry",
-            "he was",
-            "was"
+            "would"
           ],
           "hints": [
-            "am في الكلام المنقول بتبقى was."
+            "will → would."
           ],
           "errorCategories": [
-            "verb-form",
-            "meaning"
+            "meaning",
+            "spelling"
           ],
           "feedback": {
-            "correct": "صح: was. — am → was في الكلام المنقول.",
+            "correct": "صح: would — will بترجع في النقل.",
             "wrongCategory": {
-              "verb-form": "am → was في الكلام المنقول.",
-              "meaning": "الكلام عن حالة في الماضي، فالماضي هو الصح."
+              "meaning": "النقل بيرجّع الفعل.",
+              "spelling": "would مش will."
             },
-            "rule": "am → was في الكلام المنقول."
+            "rule": "will → would في الكلام المنقول."
           },
           "masteryTargets": [
             "obj.w9.g1"
@@ -314,32 +324,34 @@
           "type": "checkpoint",
           "checkpointId": "v-w9u3.c3",
           "kicker": "دورك",
-          "prompt": "انقل الكلام: She will call me. → She told me that she ____ call me.",
+          "prompt": "وصفه بجملة وصل: «الصاحب اللي اعتذر الأول حافظ على العلاقة» (who).",
           "correctAnswers": [
-            "would"
+            "The friend who apologised first kept the relationship"
           ],
           "acceptedVariants": [
-            "would call me",
-            "she would",
-            "would"
+            "The friend who apologized first kept the relationship",
+            "the friend who apologised first kept the relationship.",
+            "The friend who apologised first kept the relationship."
           ],
           "hints": [
-            "will → would، وtold + الشخص."
+            "who + apologised first، وبعدها kept the relationship."
           ],
           "errorCategories": [
-            "verb-form",
-            "meaning"
+            "meaning",
+            "word-order",
+            "spelling"
           ],
           "feedback": {
-            "correct": "صح: would. — told + الشخص + that + ماضي.",
+            "correct": "صح: The friend who apologised first kept the relationship.",
             "wrongCategory": {
-              "verb-form": "will بتبقى would.",
-              "meaning": "told me إنها بتتكلم معايا أنا."
+              "meaning": "who بتحدد أي صاحب.",
+              "word-order": "The friend + who apologised first + kept the relationship.",
+              "spelling": "apologise → apologised (بس زوّد d)."
             },
-            "rule": "told + الشخص + that + ماضي."
+            "rule": "who + فعل، وبعدها الجملة الأساسية."
           },
           "masteryTargets": [
-            "obj.w9.g1"
+            "obj.w9.g2"
           ],
           "evidence": "production"
         }
@@ -348,44 +360,44 @@
     {
       "sceneId": "s5",
       "stage": 6,
-      "background": "home",
-      "alt": "بيت، هانا وعمر قاعدين",
+      "background": "office",
+      "alt": "منى وعمر في المكتب بيتكلموا عن صاحبة زعلانة",
       "cast": [
-        "hana",
+        "mona",
         "omar"
       ],
       "beats": [
         {
           "type": "line",
-          "speaker": "hana",
-          "en": "I trust my best friend.",
-          "ar": "أنا واثق في أعز صاحبي.",
-          "mood": "smile",
-          "gesture": "raise",
-          "listenGesture": "rest",
-          "env": "000000014653013871001166418941011047975543100000000",
+          "speaker": "mona",
+          "en": "My sister is upset with her friend.",
+          "ar": "أختي زعلانة من صاحبتها.",
+          "mood": "concern",
+          "gesture": "open",
+          "listenGesture": "concern",
+          "env": "000000367763003300146412511005995113411231003664322110000000",
           "envVoice": "f"
         },
         {
           "type": "line",
           "speaker": "omar",
-          "en": "I agree with you completely.",
-          "ar": "أنا موافقك تمامًا.",
-          "mood": "smile",
-          "gesture": "open",
-          "listenGesture": "rest",
-          "env": "0199997229999622662164113752235311",
+          "en": "He apologised for being late.",
+          "ar": "هو اعتذر إنه اتأخر.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "think",
+          "env": "00599921599959615765311113145787655885310000",
           "envVoice": "m"
         },
         {
           "type": "line",
-          "speaker": "hana",
-          "en": "I get along with my colleagues.",
-          "ar": "أنا على وفاق مع زمايلي.",
-          "mood": "neutral",
-          "gesture": "raise",
-          "listenGesture": "rest",
-          "env": "000000019971797976997665204653115876765421100000000000",
+          "speaker": "mona",
+          "en": "We get along now.",
+          "ar": "إحنا متفقين دلوقتي.",
+          "mood": "smile",
+          "gesture": "point",
+          "listenGesture": "smile",
+          "env": "00000037971675866889997656655431000000",
           "envVoice": "f"
         }
       ]
@@ -393,18 +405,13 @@
     {
       "sceneId": "s6",
       "stage": 7,
-      "background": "home",
-      "alt": "هانا وعمر في المطبخ",
+      "background": "office",
+      "alt": "سؤال في موقف جديد عن نقل اعتذار",
       "cast": [
-        "hana",
+        "mona",
         "omar"
       ],
       "beats": [
-        {
-          "type": "text",
-          "ar": "موقف جديد: صاحبك حكالك إن صاحبه اتأخر واتأسف. نفس المهارة، مكان تاني.",
-          "seconds": 5
-        },
         {
           "type": "checkpoint",
           "checkpointId": "v-w9u3.c4",
@@ -414,24 +421,26 @@
             "He said that he was sorry for being late"
           ],
           "acceptedVariants": [
-            "he said that he was sorry for being late",
-            "He said that he was sorry he was late",
-            "He said he was sorry for being late"
+            "He said he was sorry for being late",
+            "he said that he was sorry for being late.",
+            "He said that he was sorry for being late."
           ],
           "hints": [
-            "am → was، وI → he."
+            "am → was، و I → he."
           ],
           "errorCategories": [
-            "verb-form",
-            "word-order"
+            "meaning",
+            "word-order",
+            "spelling"
           ],
           "feedback": {
-            "correct": "صح: He said that he was sorry for being late. — said that + ماضي، والضمير بيتغير.",
+            "correct": "صح: He said that he was sorry for being late.",
             "wrongCategory": {
-              "verb-form": "am sorry → was sorry.",
-              "word-order": "said that + الفاعل + was + الصفة."
+              "meaning": "النقل بيغيّر الضمير ويرجّع الفعل.",
+              "word-order": "He said that + he was sorry + for being late.",
+              "spelling": "was مش is، و being بعد for."
             },
-            "rule": "said that + ماضي، والضمير بيتغير."
+            "rule": "said that + he was sorry for + الفعل + ing."
           },
           "masteryTargets": [
             "obj.w9.g1"
@@ -441,6 +450,5 @@
         }
       ]
     }
-  ],
-  "measuredSpokenSeconds": 20.3
+  ]
 }

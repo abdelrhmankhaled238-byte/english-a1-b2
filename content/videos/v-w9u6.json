@@ -1,18 +1,19 @@
 {
   "videoId": "v-w9u6",
-  "contentVersion": 2,
+  "contentVersion": 1,
   "reviewStatus": "needs-human-review",
   "unitId": "w9u6",
   "level": "B1",
   "format": "conversation",
   "formatLabel": "محادثة أزمة",
-  "title": "خلص البنزين على الطريق",
-  "canDo": "تتعامل مع أزمة صغيرة بالأفعال المركبة، وتتكلم عن الضغط",
+  "title": "البنزين خلص والاجتماع بعد ساعة",
+  "canDo": "تاخد قرار تحت ضغط، وتقول اللي هيحصل، وتتعامل مع المشكلة بأفعال مركبة",
   "objectives": [
-    "obj.w9.g2",
-    "obj.w9.g1"
+    "obj.w9.g1",
+    "obj.w9.g2"
   ],
-  "estimatedSeconds": 100,
+  "estimatedSeconds": 157,
+  "measuredSpokenSeconds": 21.7,
   "captions": "en",
   "cast": [
     {
@@ -39,7 +40,7 @@
       "sceneId": "s1",
       "stage": 1,
       "background": "street",
-      "alt": "طريق سريع، نادية وعمر واقفين جانب العربية",
+      "alt": "عربية واقفة على جانب الطريق، نادية وعمر جانبها",
       "cast": [
         "nadia",
         "omar"
@@ -47,13 +48,13 @@
       "beats": [
         {
           "type": "text",
-          "ar": "العربية وقفت على الطريق السريع، والبنزين خلص. اللي بعد كده بيتوقف على الكلام مش على الحظ.",
-          "seconds": 6
+          "ar": "العربية وقفت على الطريق والبنزين خلص، والاجتماع بعد ساعة. القرار في دقيقة، والوقت بيعدي.",
+          "seconds": 4
         },
         {
           "type": "text",
-          "ar": "بعد الدرس هتقدر تتعامل مع أزمة بأفعال مركبة: run out of / come up with / deal with.",
-          "seconds": 6
+          "ar": "بعد الدرس هتقدر تاخد قرار تحت ضغط، وتقول اللي هيحصل، وتتعامل مع المشكلة بأفعال مركبة.",
+          "seconds": 5
         }
       ]
     },
@@ -61,7 +62,7 @@
       "sceneId": "s2",
       "stage": 3,
       "background": "street",
-      "alt": "عمر بيبص على التانك ونادية جانب العربية",
+      "alt": "نادية بتبص على العربية وعمر بيبص على الساعة",
       "cast": [
         "nadia",
         "omar"
@@ -69,73 +70,106 @@
       "beats": [
         {
           "type": "line",
-          "speaker": "omar",
+          "speaker": "nadia",
           "en": "We ran out of petrol.",
           "ar": "خلص البنزين.",
+          "blind": true,
           "mood": "concern",
-          "gesture": "raise",
-          "listenGesture": "rest",
-          "env": "018769977589976101497113431",
-          "envVoice": "m",
-          "blind": true
+          "gesture": "open",
+          "listenGesture": "concern",
+          "env": "0000000037996677547656310164113554210000000",
+          "envVoice": "f"
         },
         {
           "type": "checkpoint",
           "checkpointId": "v-w9u6.c1",
           "kicker": "توقّع",
-          "prompt": "البنزين خلص على الطريق. نادية هتعمل إيه؟",
-          "correctAnswers": [
-            "She came up with a great idea."
-          ],
+          "prompt": "قبل ما تسمع: البنزين خلص والاجتماع بعد ساعة. إيه اللي عمر هيسأل عنه؟",
           "options": [
-            "She came up with a great idea.",
-            "Stress is bad for your health.",
-            "Carry on with your work."
+            "فيه محطة قريبة ولا لأ؟",
+            "الاجتماع كان عن إيه؟",
+            "مين اللي سايق؟"
+          ],
+          "correctAnswers": [
+            "فيه محطة قريبة ولا لأ؟"
           ],
           "hints": [
-            "الموقف محتاج حل، مش نصيحة عامة."
+            "أول حاجة بتحل المشكلة هي أقرب محطة."
           ],
           "errorCategories": [
             "meaning"
           ],
           "feedback": {
-            "correct": "صح: She came up with a great idea.. — الأزمة بتحتاج فكرة، مش كلام.",
+            "correct": "صح: أقرب محطة هي الخطوة العملية الأولى.",
             "wrongCategory": {
-              "meaning": "التانية كلام عن الضغط والتالتة عن الشغل — مش حل."
+              "meaning": "التاني والتالت مش عن الحل."
             },
-            "rule": "الأزمة بتحتاج فكرة، مش كلام."
+            "rule": "تحت الضغط: أول خطوة عملية، مش أول تفسير."
           },
           "masteryTargets": [
-            "obj.w9.g2"
+            "obj.w9.words6"
           ],
           "evidence": "recognition"
         },
         {
           "type": "line",
           "speaker": "nadia",
+          "en": "There is a station two kilometres away.",
+          "ar": "في محطة على بعد كيلومترين.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "think",
+          "env": "00000033689833710157832166621177114789963552144556643210000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
           "en": "She came up with a great idea.",
           "ar": "هي جابت فكرة عظيمة.",
-          "mood": "think",
+          "mood": "smile",
           "gesture": "open",
-          "listenGesture": "rest",
-          "env": "0000000011145114788998103403411466558631344454310000000",
+          "listenGesture": "smile",
+          "env": "00126831498689713614511598859985226897521",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "How do you deal with stress?",
+          "ar": "بتتعامل مع التوتر إزاي؟",
+          "mood": "think",
+          "gesture": "raise",
+          "listenGesture": "think",
+          "env": "000000016983578748877655300001699531000000000000",
           "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "We need to find a solution.",
+          "ar": "محتاجين نلاقي حل.",
+          "mood": "neutral",
+          "gesture": "point",
+          "listenGesture": "think",
+          "env": "017875685362059875353105658952132210",
+          "envVoice": "m"
         },
         {
           "type": "branch",
           "branchId": "v-w9u6.b1",
           "kicker": "اختار",
-          "prompt": "فيه فكرة على الطاولة. عمر يرد بإيه؟",
+          "prompt": "محطة على كيلومترين، والاجتماع بعد ساعة. تعمل إيه؟",
           "options": [
             {
-              "label": "How do you deal with stress?",
-              "goto": "s2a",
-              "why": "سأل عن طريقة التنفيذ، فالفكرة بقت خطة."
+              "label": "Let us call the meeting first.",
+              "goto": "s2b",
+              "why": "اتصلت بدري، فبدأوا متأخرين عشر دقايق، وحضرت."
             },
             {
-              "label": "Stress is bad for your health.",
-              "goto": "s2b",
-              "why": "حقيقة عامة مش تنفيذ. العربية لسه واقفة."
+              "label": "Carry on and hope we make it.",
+              "goto": "s2a",
+              "why": "مشيت على أمل تلحق، والاجتماع بدأ من غيرك، واللي اتكلم في غيابك هو اللي اتقرر."
             }
           ]
         }
@@ -145,37 +179,26 @@
       "sceneId": "s2a",
       "stage": 3,
       "background": "street",
-      "alt": "نادية وعمر بيمشوا ناحية المحطة",
+      "alt": "عمر بيمشي بسرعة ونادية واقفة",
       "cast": [
         "nadia",
         "omar"
       ],
       "beats": [
         {
-          "type": "line",
-          "speaker": "omar",
-          "en": "How do you deal with stress?",
-          "ar": "بتتعامل مع الضغط إزاي؟",
-          "mood": "neutral",
-          "gesture": "open",
-          "listenGesture": "rest",
-          "env": "00159555653157798575111111687310000",
-          "envVoice": "m"
-        },
-        {
           "type": "text",
-          "ar": "الفكرة بقت خطة، والعربية اتحركت.",
+          "ar": "مشيت على أمل تلحق، والاجتماع بدأ من غيرك. اللي اتكلم في غيابك هو اللي اتقرر.",
           "seconds": 4
         },
         {
           "type": "line",
           "speaker": "nadia",
-          "en": "Carry on with your work.",
-          "ar": "كمّل شغلك.",
-          "mood": "neutral",
+          "en": "Stress is bad for your health.",
+          "ar": "التوتر وحش لصحتك.",
+          "mood": "concern",
           "gesture": "raise",
-          "listenGesture": "rest",
-          "env": "0000000138999978766661287479976301000000000",
+          "listenGesture": "concern",
+          "env": "000000000001477200652117778721055542369975200000000000",
           "envVoice": "f"
         }
       ]
@@ -184,38 +207,16 @@
       "sceneId": "s2b",
       "stage": 3,
       "background": "street",
-      "alt": "عمر واقف جانب العربية",
+      "alt": "عمر بيتكلم في التليفون ونادية بتمشي",
       "cast": [
         "nadia",
         "omar"
       ],
       "beats": [
         {
-          "type": "line",
-          "speaker": "nadia",
-          "en": "Stress is bad for your health.",
-          "ar": "الضغط مضر بصحتك.",
-          "mood": "concern",
-          "gesture": "raise",
-          "listenGesture": "rest",
-          "env": "000000000001477200652117778721055542369975200000000000",
-          "envVoice": "f"
-        },
-        {
           "type": "text",
-          "ar": "قال حقيقة عن الضغط. مفيش خطة، والعربية زي ما هي.",
+          "ar": "اتصلت بدري، فبدأوا متأخرين عشر دقايق، وحضرت.",
           "seconds": 4
-        },
-        {
-          "type": "line",
-          "speaker": "omar",
-          "en": "How do you deal with stress?",
-          "ar": "بتتعامل مع الضغط إزاي؟",
-          "mood": "think",
-          "gesture": "raise",
-          "listenGesture": "rest",
-          "env": "00159555653157798575111111687310000",
-          "envVoice": "m"
         }
       ]
     },
@@ -223,47 +224,47 @@
       "sceneId": "s3",
       "stage": 4,
       "background": "street",
-      "alt": "نادية بتشرح الأفعال المركبة",
+      "alt": "نادية وعمر قاعدين في العربية",
       "cast": [
         "nadia",
         "omar"
       ],
       "beats": [
         {
-          "type": "text",
-          "ar": "أفعال مركبة: run out of (يخلص) · come up with (يجيب فكرة) · deal with (يتعامل).",
-          "seconds": 6
-        },
-        {
           "type": "line",
           "speaker": "nadia",
-          "en": "She came up with a great idea.",
-          "ar": "هي جابت فكرة عظيمة.",
+          "en": "He said he would deal with it after the break.",
+          "ar": "هو قال إنه هيتعامل معاها بعد البريك.",
           "mood": "neutral",
           "gesture": "raise",
-          "listenGesture": "rest",
-          "env": "0000000011145114788998103403411466558631344454310000000",
+          "listenGesture": "think",
+          "env": "00000039700884126676216899867225487511543724788640100000000",
           "envVoice": "f"
         },
         {
           "type": "text",
-          "ar": "الأفعال دي مبيتفصلش: come up with an idea، مش come an idea up with.",
-          "seconds": 6
+          "ar": "النقل بيرجّع الفعل: will → would. وبيفيد إن الكلام اتقال قبل كده.",
+          "seconds": 7
         },
         {
           "type": "line",
           "speaker": "omar",
-          "en": "How do you deal with stress?",
-          "ar": "بتتعامل مع الضغط إزاي؟",
+          "en": "The station which is two kilometres away is open.",
+          "ar": "المحطة اللي على بعد كيلومترين فاتحة.",
           "mood": "neutral",
-          "gesture": "raise",
-          "listenGesture": "rest",
-          "env": "00159555653157798575111111687310000",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "341089553234335211341001176511696765655674123359997521341211593032210",
           "envVoice": "m"
         },
         {
+          "type": "text",
+          "ar": "which للأشياء والمكان القريب: the station which is… لو شلت الوصف، الجملة مبهمة.",
+          "seconds": 7
+        },
+        {
           "type": "slow",
-          "note": "ركّز على came up with — الفعل + حرف الجر مع بعض."
+          "note": "اسمع ran out of — الفعل المركب مالوش تصريف"
         }
       ]
     },
@@ -271,7 +272,7 @@
       "sceneId": "s4",
       "stage": 5,
       "background": "street",
-      "alt": "عمر بيكتب الخطة",
+      "alt": "وقفة أسئلة على اللي سمعناه",
       "cast": [
         "nadia",
         "omar"
@@ -281,32 +282,30 @@
           "type": "checkpoint",
           "checkpointId": "v-w9u6.c2",
           "kicker": "دورك",
-          "prompt": "اكتب بالإنجليزي: «هي جابت فكرة عظيمة» (come up with).",
+          "prompt": "انقل الكلام: I will deal with it after the break. → He said that he ____ deal with it after the break.",
           "correctAnswers": [
-            "She came up with a great idea"
+            "would"
           ],
           "acceptedVariants": [
-            "she came up with a great idea",
-            "She came up with a great idea.",
-            "She came up with a good idea"
+            "would"
           ],
           "hints": [
-            "came up with + المفعول، مفيش فصل."
+            "will → would."
           ],
           "errorCategories": [
-            "word-order",
-            "verb-form"
+            "meaning",
+            "spelling"
           ],
           "feedback": {
-            "correct": "صح: She came up with a great idea. — come up with = يجيب فكرة، وcome → came.",
+            "correct": "صح: would.",
             "wrongCategory": {
-              "word-order": "came up with + the idea — الحاجة بعد حرف الجر.",
-              "verb-form": "come في الماضي came."
+              "meaning": "النقل بيرجّع الفعل.",
+              "spelling": "would مش will."
             },
-            "rule": "come up with = يجيب فكرة، وcome → came."
+            "rule": "will → would في الكلام المنقول."
           },
           "masteryTargets": [
-            "obj.w9.g2"
+            "obj.w9.g1"
           ],
           "evidence": "production"
         },
@@ -314,31 +313,33 @@
           "type": "checkpoint",
           "checkpointId": "v-w9u6.c3",
           "kicker": "دورك",
-          "prompt": "كمّل: We ran ____ petrol. (خلصنا البنزين)",
+          "prompt": "اكتب بالإنجليزي: «هي جابت فكرة عظيمة» (come up with).",
           "correctAnswers": [
-            "out of"
+            "She came up with a great idea"
           ],
           "acceptedVariants": [
-            "out of petrol",
-            "out of"
+            "she came up with a great idea.",
+            "She came up with a great idea."
           ],
           "hints": [
-            "run + ____ = يخلص منه."
+            "come → came، و up with مابتتغيرش."
           ],
           "errorCategories": [
             "meaning",
+            "vocabulary",
             "word-order"
           ],
           "feedback": {
-            "correct": "صح: out of. — run out of + اسم = خلص منه.",
+            "correct": "صح: She came up with a great idea.",
             "wrongCategory": {
-              "meaning": "run out of = يخلص منه.",
-              "word-order": "out of بتيجي مع بعض قبل الاسم."
+              "meaning": "المعنى: جابت فكرة، مش رفضتها.",
+              "vocabulary": "come up with = يجيب فكرة.",
+              "word-order": "She + came up with + a great idea."
             },
-            "rule": "run out of + اسم = خلص منه."
+            "rule": "come up with + فكرة، والفعل الأساسي بيتصرّف: came."
           },
           "masteryTargets": [
-            "obj.w9.g2"
+            "obj.w9.words6"
           ],
           "evidence": "production"
         }
@@ -347,8 +348,8 @@
     {
       "sceneId": "s5",
       "stage": 6,
-      "background": "classroom",
-      "alt": "فصل، هانا وعمر قاعدين جانب بعض",
+      "background": "home",
+      "alt": "هانا وعمر في البيت بعد يوم صعب",
       "cast": [
         "hana",
         "omar"
@@ -357,34 +358,34 @@
         {
           "type": "line",
           "speaker": "hana",
-          "en": "How do you deal with stress?",
-          "ar": "بتتعامل مع الضغط إزاي؟",
-          "mood": "think",
-          "gesture": "raise",
-          "listenGesture": "rest",
-          "env": "000000016983578748877655300001699531000000000000",
+          "en": "Stress is bad for your health.",
+          "ar": "التوتر وحش لصحتك.",
+          "mood": "concern",
+          "gesture": "open",
+          "listenGesture": "concern",
+          "env": "000000000001477200652117778721055542369975200000000000",
           "envVoice": "f"
         },
         {
           "type": "line",
           "speaker": "omar",
-          "en": "Stress is bad for your health.",
-          "ar": "الضغط مضر بصحتك.",
-          "mood": "concern",
+          "en": "Carry on with your work.",
+          "ar": "كمّل شغلك.",
+          "mood": "neutral",
           "gesture": "raise",
-          "listenGesture": "rest",
-          "env": "000111998203311098784125368424884100",
+          "listenGesture": "think",
+          "env": "007998697999655512498359841000",
           "envVoice": "m"
         },
         {
           "type": "line",
           "speaker": "hana",
-          "en": "Carry on with your work.",
-          "ar": "كمّلي شغلك.",
-          "mood": "neutral",
-          "gesture": "raise",
-          "listenGesture": "rest",
-          "env": "0000000138999978766661287479976301000000000",
+          "en": "I will take a short break.",
+          "ar": "هاخد بريك قصير.",
+          "mood": "smile",
+          "gesture": "point",
+          "listenGesture": "smile",
+          "env": "000000898771186164222896105899610100000000",
           "envVoice": "f"
         }
       ]
@@ -392,45 +393,41 @@
     {
       "sceneId": "s6",
       "stage": 7,
-      "background": "classroom",
-      "alt": "هانا وعمر في المكتبة",
+      "background": "home",
+      "alt": "سؤال في موقف جديد عن وصف حل",
       "cast": [
         "hana",
         "omar"
       ],
       "beats": [
         {
-          "type": "text",
-          "ar": "موقف جديد: صاحبك خلص بنزين على الطريق السريع. نفس المهارة، مكان تاني.",
-          "seconds": 5
-        },
-        {
           "type": "checkpoint",
           "checkpointId": "v-w9u6.c4",
           "kicker": "موقف جديد",
-          "prompt": "اكتب بالإنجليزي: «خلص البنزين» بفعل مركب.",
+          "prompt": "صاحبك عنده مشكلة وزميله جاب حل بسيط. اوصف الحل بجملة وصل: «الحل اللي جابه زميلك كان بسيط» (which).",
           "correctAnswers": [
-            "We ran out of petrol"
+            "The solution which your colleague came up with was simple"
           ],
           "acceptedVariants": [
-            "we ran out of petrol",
-            "We ran out of petrol.",
-            "I ran out of petrol"
+            "The solution which your colleague came up with was simple.",
+            "the solution which your colleague came up with was simple."
           ],
           "hints": [
-            "run out of + اللي خلص."
+            "which + your colleague came up with، وبعدها was simple."
           ],
           "errorCategories": [
+            "meaning",
             "word-order",
-            "verb-form"
+            "spelling"
           ],
           "feedback": {
-            "correct": "صح: We ran out of petrol. — run out of = يخلص منه.",
+            "correct": "صح: The solution which your colleague came up with was simple.",
             "wrongCategory": {
-              "word-order": "out of قبل الاسم.",
-              "verb-form": "run في الماضي ran."
+              "meaning": "which بتربط الحل بالوصف.",
+              "word-order": "The solution + which your colleague came up with + was simple.",
+              "spelling": "came مش come في الماضي."
             },
-            "rule": "run out of = يخلص منه."
+            "rule": "which + الوصف، وبعدها الجملة الأساسية."
           },
           "masteryTargets": [
             "obj.w9.g2"
@@ -440,6 +437,5 @@
         }
       ]
     }
-  ],
-  "measuredSpokenSeconds": 18.9
+  ]
 }

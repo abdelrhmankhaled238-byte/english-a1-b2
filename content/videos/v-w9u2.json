@@ -1,18 +1,19 @@
 {
   "videoId": "v-w9u2",
-  "contentVersion": 2,
+  "contentVersion": 1,
   "reviewStatus": "needs-human-review",
   "unitId": "w9u2",
   "level": "B1",
   "format": "conversation",
-  "formatLabel": "محادثة بيئة",
-  "title": "العاصفة والكلام اللي اتقال",
-  "canDo": "تنقل كلام خبير عن المناخ، وتتكلم عن مشكلة بيئية وسببها",
+  "formatLabel": "محادثة عن ندوة",
+  "title": "خبير قال كلام: تنقله ولا تتأكد؟",
+  "canDo": "تنقل كلام خبير بدقة، وتسأل عن اللي قصده، وتفرّق بين السبب الوحيد وواحد من الأسباب",
   "objectives": [
     "obj.w9.g1",
     "obj.w9.g2"
   ],
-  "estimatedSeconds": 105,
+  "estimatedSeconds": 161,
+  "measuredSpokenSeconds": 26,
   "captions": "en",
   "cast": [
     {
@@ -38,8 +39,8 @@
     {
       "sceneId": "s1",
       "stage": 1,
-      "background": "street",
-      "alt": "شارع فيه شجر مكسور بعد عاصفة",
+      "background": "office",
+      "alt": "قاعة ندوة صغيرة، نادية وعمر قاعدين وسط ناس",
       "cast": [
         "nadia",
         "omar"
@@ -47,21 +48,21 @@
       "beats": [
         {
           "type": "text",
-          "ar": "عاصفة كسرت حاجات في الحي، وواحد من الجيران قال كلام عن المناخ. نادية عايزة تنقله بدقة.",
-          "seconds": 6
+          "ar": "في ندوة عن المناخ، خبير قال إن البنزين هو السبب الوحيد. نادية نقلت كلامه، وعمر مش متأكد.",
+          "seconds": 4
         },
         {
           "type": "text",
-          "ar": "بعد الدرس هتقدر تنقل كلام حد عن مشكلة بيئية، وتقول السبب والنتيجة.",
-          "seconds": 6
+          "ar": "بعد الدرس هتقدر تنقل كلام خبير بدقة، وتسأل عن اللي قصده، وتفرّق بين سبب وسبب وحيد.",
+          "seconds": 5
         }
       ]
     },
     {
       "sceneId": "s2",
       "stage": 3,
-      "background": "street",
-      "alt": "نادية وعمر واقفين قدام شجرة مكسورة",
+      "background": "office",
+      "alt": "نادية بتقول لعمر اللي سمعه",
       "cast": [
         "nadia",
         "omar"
@@ -69,73 +70,117 @@
       "beats": [
         {
           "type": "line",
-          "speaker": "omar",
-          "en": "The storm damaged many houses.",
-          "ar": "العاصفة بوّظت بيوت كتير.",
-          "mood": "concern",
-          "gesture": "raise",
-          "listenGesture": "rest",
-          "env": "0164111999966399956521113589655569986211331100",
-          "envVoice": "m",
-          "blind": true
+          "speaker": "nadia",
+          "en": "She said the fuel was the only cause.",
+          "ar": "هي قالت إن البنزين هو السبب الوحيد.",
+          "blind": true,
+          "mood": "neutral",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "0000000117600894665003787666542363104545689962137987543100000000000",
+          "envVoice": "f"
         },
         {
           "type": "checkpoint",
           "checkpointId": "v-w9u2.c1",
           "kicker": "توقّع",
-          "prompt": "العاصفة كسرت حاجات. نادية هتربطها بإيه؟",
-          "correctAnswers": [
-            "Global warming is a danger for everyone."
-          ],
+          "prompt": "قبل ما تسمع: نادية نقلت كلام الخبير. إيه اللي عمر هيسأل عنه؟",
           "options": [
-            "Global warming is a danger for everyone.",
-            "We should reduce plastic use.",
-            "Forests give us clean air."
+            "هي قال كده بالنص كده؟",
+            "الخبير منين؟",
+            "الندوة كانت فين؟"
+          ],
+          "correctAnswers": [
+            "هي قال كده بالنص كده؟"
           ],
           "hints": [
-            "سبب العواصف القوية في الكلام ده."
+            "كلمة «وحيد» بتغيّر المعنى، فلازم نتأكد منها."
           ],
           "errorCategories": [
             "meaning"
           ],
           "feedback": {
-            "correct": "صح: Global warming is a danger for everyone.. — العاصفة ليها سبب أكبر: تغيّر المناخ.",
+            "correct": "صح: التأكد من النص، لأن كلمة واحدة بتغيّر المعنى.",
             "wrongCategory": {
-              "meaning": "التانية حل والتالتة فايدة الشجر — الاتنين مش سبب."
+              "meaning": "التاني والتالت مش عن الكلام نفسه."
             },
-            "rule": "العاصفة ليها سبب أكبر: تغيّر المناخ."
+            "rule": "كلمة «وحيد» أو «دايماً» بتحتاج تأكيد قبل النقل."
           },
           "masteryTargets": [
-            "obj.w9.g1"
+            "obj.w9.words2"
           ],
           "evidence": "recognition"
         },
         {
           "type": "line",
+          "speaker": "omar",
+          "en": "Are you sure he said that?",
+          "ar": "متأكدة إنه قال كده؟",
+          "mood": "think",
+          "gesture": "raise",
+          "listenGesture": "think",
+          "env": "576663227963133029721997510",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
           "speaker": "nadia",
+          "en": "He said it twice, in the same words.",
+          "ar": "قالها مرتين بنفس الكلام.",
+          "mood": "neutral",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "0000000783006747301117996543000001465430005886443444332100000000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
           "en": "Global warming is a danger for everyone.",
           "ar": "الاحتباس الحراري خطر على الكل.",
+          "mood": "neutral",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "01126579962555346875543323146411666541543104414624654452211",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "Fuel prices have gone up.",
+          "ar": "أسعار البنزين زادت.",
           "mood": "concern",
           "gesture": "raise",
-          "listenGesture": "rest",
-          "env": "00000000479995698634654444445335215579925641046535954876565443200000000",
+          "listenGesture": "concern",
+          "env": "0000000089897013886104521499415865599830010000000",
           "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "Forests give us clean air.",
+          "ar": "الغابات بتدينا هوا نضيف.",
+          "mood": "neutral",
+          "gesture": "point",
+          "listenGesture": "think",
+          "env": "00006997421000016735310012765323455421",
+          "envVoice": "m"
         },
         {
           "type": "branch",
           "branchId": "v-w9u2.b1",
           "kicker": "اختار",
-          "prompt": "الكلام بقى عن المناخ. عمر يكمل بإيه؟",
+          "prompt": "الكلام قوي وممكن يتنقل غلط. تعمل إيه؟",
           "options": [
             {
-              "label": "We should reduce plastic use.",
-              "goto": "s2a",
-              "why": "من الكلام لفعل ممكن يبدأوا بيه."
+              "label": "Let us ask him what he meant.",
+              "goto": "s2b",
+              "why": "سألته، وقال إنه كان بيشرح سبب واحد من أسباب كتير. النقل بقى دقيق."
             },
             {
-              "label": "Forests give us clean air.",
-              "goto": "s2b",
-              "why": "حقيقة حلوة بس مفيش فعل. المشكلة لسه من غير خطة."
+              "label": "Let us share it as it is.",
+              "goto": "s2a",
+              "why": "نشرت الكلام، والخبير بعدها قال إنه قصده سبب واحد من كذا سبب. التصحيح مجاش لحد."
             }
           ]
         }
@@ -144,38 +189,27 @@
     {
       "sceneId": "s2a",
       "stage": 3,
-      "background": "street",
-      "alt": "عمر بيجمع بلاستيك في كيس",
+      "background": "office",
+      "alt": "عمر بيبص على تليفونه ونادية بتقوم",
       "cast": [
         "nadia",
         "omar"
       ],
       "beats": [
         {
-          "type": "line",
-          "speaker": "omar",
-          "en": "We should reduce plastic use.",
-          "ar": "لازم نقلل استخدام البلاستيك.",
-          "mood": "neutral",
-          "gesture": "raise",
-          "listenGesture": "rest",
-          "env": "0177995389338529631016999410231002443110000",
-          "envVoice": "m"
-        },
-        {
           "type": "text",
-          "ar": "من الكلام لفعل. الخطة بدأت بحاجة صغيرة.",
+          "ar": "نشرت الكلام، والخبير بعدها قال إنه قصده سبب واحد من أسباب كتير. التصحيح مجاش لحد.",
           "seconds": 4
         },
         {
           "type": "line",
           "speaker": "nadia",
-          "en": "Fuel prices have gone up.",
-          "ar": "أسعار الوقود غليت.",
+          "en": "Global warming is a danger for everyone.",
+          "ar": "الاحتباس الحراري خطر على الكل.",
           "mood": "concern",
           "gesture": "raise",
-          "listenGesture": "rest",
-          "env": "0000000089897013886104521499415865599830010000000",
+          "listenGesture": "concern",
+          "env": "00000000479995698634654444445335215579925641046535954876565443200000000",
           "envVoice": "f"
         }
       ]
@@ -183,95 +217,73 @@
     {
       "sceneId": "s2b",
       "stage": 3,
-      "background": "street",
-      "alt": "نادية وعمر بيبصوا على الشجر",
+      "background": "office",
+      "alt": "نادية وعمر بيسألوا الخبير بعد الندوة",
       "cast": [
         "nadia",
         "omar"
       ],
       "beats": [
         {
-          "type": "line",
-          "speaker": "omar",
-          "en": "Forests give us clean air.",
-          "ar": "الغابات بتدينا هوا نضيف.",
-          "mood": "neutral",
-          "gesture": "raise",
-          "listenGesture": "rest",
-          "env": "00006997421000016735310012765323455421",
-          "envVoice": "m"
-        },
-        {
           "type": "text",
-          "ar": "فضلوا بيوصفوا الطبيعة. مفيش خطوة، والعاصفة هتتكرر.",
+          "ar": "سألته، وقال إنه كان بيشرح سبب واحد من أسباب كتير. النقل بقى دقيق.",
           "seconds": 4
-        },
-        {
-          "type": "line",
-          "speaker": "nadia",
-          "en": "Many species are in danger.",
-          "ar": "أنواع كتير بقت في خطر.",
-          "mood": "concern",
-          "gesture": "raise",
-          "listenGesture": "rest",
-          "env": "0000000189646810104750046624664442354799424543200000000",
-          "envVoice": "f"
         }
       ]
     },
     {
       "sceneId": "s3",
       "stage": 4,
-      "background": "street",
-      "alt": "نادية بتشرح نقل الكلام",
+      "background": "office",
+      "alt": "نادية بتشرح وعمر بيسمع",
       "cast": [
         "nadia",
         "omar"
       ],
       "beats": [
         {
-          "type": "text",
-          "ar": "المنقول: said that + ماضي · will → would · can → could.",
-          "seconds": 6
-        },
-        {
           "type": "line",
           "speaker": "nadia",
-          "en": "She said that she would call me.",
-          "ar": "هي قالت إنها هتكلّمني.",
+          "en": "He said the forests were in danger.",
+          "ar": "هو قال إن الغابات كانت في خطر.",
           "mood": "neutral",
           "gesture": "raise",
-          "listenGesture": "rest",
-          "env": "000000001115300796528501246546411169999555200000000",
+          "listenGesture": "think",
+          "env": "000000464003853541004776641001344443134589823332210000000",
           "envVoice": "f"
         },
         {
           "type": "text",
-          "ar": "والمضارع التام بيرجع ماضي تام: have gone → had gone.",
-          "seconds": 6
+          "ar": "النقل بيرجّع الفعل: are → were، is → was. من غير الرجوع، الوقت بيبقى غامض.",
+          "seconds": 7
         },
         {
           "type": "line",
           "speaker": "omar",
-          "en": "Fuel prices have gone up.",
-          "ar": "أسعار الوقود غليت.",
-          "mood": "concern",
-          "gesture": "raise",
-          "listenGesture": "rest",
-          "env": "001566971059951242147851189847973000",
+          "en": "The expert who spoke first was clearer.",
+          "ar": "الخبير اللي اتكلم الأول كان أوضح.",
+          "mood": "neutral",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "3689971111886311366111099931007997111551012899532",
           "envVoice": "m"
         },
         {
+          "type": "text",
+          "ar": "جملة الوصل بتحدد أي خبير: who للناس، which للأشياء. «الخبير» لوحده مبهم.",
+          "seconds": 7
+        },
+        {
           "type": "slow",
-          "note": "ركّز على would call — will بقت would."
+          "note": "اسمع were in danger — الفعل رجع للماضي في النقل"
         }
       ]
     },
     {
       "sceneId": "s4",
       "stage": 5,
-      "background": "street",
-      "alt": "عمر بينقل الكلام",
+      "background": "office",
+      "alt": "وقفة أسئلة على اللي سمعناه",
       "cast": [
         "nadia",
         "omar"
@@ -281,28 +293,29 @@
           "type": "checkpoint",
           "checkpointId": "v-w9u2.c2",
           "kicker": "دورك",
-          "prompt": "انقل الكلام: The prices have gone up. → He said that the prices ____ up.",
+          "prompt": "انقل الكلام: The forests are in danger. → He said that the forests ____ in danger.",
           "correctAnswers": [
-            "had gone"
+            "were"
           ],
           "acceptedVariants": [
-            "had gone up",
-            "had gone"
+            "were"
           ],
           "hints": [
-            "المضارع التام في المنقول بيمشي خطوة للماضي التام."
+            "are بترجع were في النقل."
           ],
           "errorCategories": [
-            "verb-form",
-            "meaning"
+            "meaning",
+            "spelling",
+            "agreement"
           ],
           "feedback": {
-            "correct": "صح: had gone. — have gone → had gone في الكلام المنقول.",
+            "correct": "صح: were — are بترجع خطوة للماضي.",
             "wrongCategory": {
-              "verb-form": "have gone → had gone.",
-              "meaning": "الترتيب الزمني بيتحفظ: الحاجة حصلت قبل الكلام."
+              "meaning": "النقل بيرجّع الفعل للماضي.",
+              "spelling": "were مش where.",
+              "agreement": "forests جمع، فبتاخد were."
             },
-            "rule": "have gone → had gone في الكلام المنقول."
+            "rule": "are → were، is → was في الكلام المنقول."
           },
           "masteryTargets": [
             "obj.w9.g1"
@@ -313,32 +326,33 @@
           "type": "checkpoint",
           "checkpointId": "v-w9u2.c3",
           "kicker": "دورك",
-          "prompt": "انقل الكلام: We will reduce plastic use. → She said that they ____ reduce plastic use.",
+          "prompt": "وصف الخبير بجملة وصل: «الخبير اللي اتكلم الأول كان أوضح» (who).",
           "correctAnswers": [
-            "would"
+            "The expert who spoke first was clearer"
           ],
           "acceptedVariants": [
-            "would reduce plastic use",
-            "they would",
-            "would"
+            "the expert who spoke first was clearer.",
+            "The expert who spoke first was clearer."
           ],
           "hints": [
-            "will → would."
+            "who + spoke first، وبعدها was clearer."
           ],
           "errorCategories": [
-            "verb-form",
-            "meaning"
+            "meaning",
+            "word-order",
+            "spelling"
           ],
           "feedback": {
-            "correct": "صح: would. — will → would، والضمير بيتغير.",
+            "correct": "صح: The expert who spoke first was clearer.",
             "wrongCategory": {
-              "verb-form": "will بتبقى would في المنقول.",
-              "meaning": "we بتتحول they لو اللي بيتكلم مش هو."
+              "meaning": "who بتربط الوصف بالخبير.",
+              "word-order": "The expert + who spoke first + was clearer.",
+              "spelling": "spoke تصريف تالت من speak."
             },
-            "rule": "will → would، والضمير بيتغير."
+            "rule": "who + فعل + باقي الوصف، وبعدها الجملة الأساسية."
           },
           "masteryTargets": [
-            "obj.w9.g1"
+            "obj.w9.g2"
           ],
           "evidence": "production"
         }
@@ -347,8 +361,8 @@
     {
       "sceneId": "s5",
       "stage": 6,
-      "background": "classroom",
-      "alt": "فصل، هانا وعمر جانب بعض",
+      "background": "home",
+      "alt": "هانا وعمر في البيت بيتكلموا عن العاصفة",
       "cast": [
         "hana",
         "omar"
@@ -357,34 +371,34 @@
         {
           "type": "line",
           "speaker": "hana",
-          "en": "Many species are in danger.",
-          "ar": "أنواع كتير بقت في خطر.",
+          "en": "The storm damaged many houses.",
+          "ar": "العاصفة بوّظت بيوت كتير.",
           "mood": "concern",
-          "gesture": "raise",
-          "listenGesture": "rest",
-          "env": "0000000189646810104750046624664442354799424543200000000",
+          "gesture": "open",
+          "listenGesture": "concern",
+          "env": "0000000024400015876995765653121155897722575200333210000000000",
           "envVoice": "f"
         },
         {
           "type": "line",
           "speaker": "omar",
-          "en": "Forests give us clean air.",
-          "ar": "الغابات بتدينا هوا نضيف.",
-          "mood": "neutral",
+          "en": "Who told you that?",
+          "ar": "مين قالك ده؟",
+          "mood": "think",
           "gesture": "raise",
-          "listenGesture": "rest",
-          "env": "00006997421000016735310012765323455421",
+          "listenGesture": "think",
+          "env": "493189732454398642100",
           "envVoice": "m"
         },
         {
           "type": "line",
           "speaker": "hana",
-          "en": "We should reduce plastic use.",
-          "ar": "لازم نقلل استخدام البلاستيك.",
+          "en": "My neighbour said the storm damaged many houses.",
+          "ar": "جاري قال إن العاصفة بوّظت بيوت كتير.",
           "mood": "neutral",
-          "gesture": "raise",
-          "listenGesture": "rest",
-          "env": "000000005798117447622679410157760034100566520000000000000",
+          "gesture": "point",
+          "listenGesture": "think",
+          "env": "000000489989875538600264124100157666535444444121255675412465200232100000000000",
           "envVoice": "f"
         }
       ]
@@ -392,45 +406,42 @@
     {
       "sceneId": "s6",
       "stage": 7,
-      "background": "classroom",
-      "alt": "هانا وعمر في الفصل",
+      "background": "home",
+      "alt": "سؤال في موقف جديد عن نقل كلام خبير",
       "cast": [
         "hana",
         "omar"
       ],
       "beats": [
         {
-          "type": "text",
-          "ar": "موقف جديد: صاحبك بيقولك كلام خبير عن العاصفة. نفس المهارة، مكان تاني.",
-          "seconds": 5
-        },
-        {
           "type": "checkpoint",
           "checkpointId": "v-w9u2.c4",
           "kicker": "موقف جديد",
-          "prompt": "صاحبك نقل كلام الخبير: «العاصفة بوّظت بيوت كتير». انقله: He said that…",
+          "prompt": "صاحبك نقل كلام الخبير: «العاصفة بوّظت بيوت كتير». انقله بالإنجليزي: He said that…",
           "correctAnswers": [
             "He said that the storm had damaged many houses"
           ],
           "acceptedVariants": [
-            "he said that the storm had damaged many houses",
-            "He said that the storm damaged many houses",
-            "He said the storm had damaged many houses"
+            "He said the storm had damaged many houses",
+            "he said that the storm had damaged many houses.",
+            "He said that the storm had damaged many houses."
           ],
           "hints": [
-            "الماضي البسيط في المنقول بيبقى ماضي تام."
+            "الماضي البسيط بيرجع past perfect: damaged → had damaged."
           ],
           "errorCategories": [
-            "verb-form",
-            "word-order"
+            "meaning",
+            "word-order",
+            "spelling"
           ],
           "feedback": {
-            "correct": "صح: He said that the storm had damaged many houses. — said that + ماضي تام للحدث اللي قبل الكلام.",
+            "correct": "صح: had damaged — حاجة حصلت قبل النقل.",
             "wrongCategory": {
-              "verb-form": "damaged → had damaged في المنقول.",
-              "word-order": "said that + الفاعل + had + التصريف التالت."
+              "meaning": "الحدث قبل الكلام، فبيرجع خطوة: had damaged.",
+              "word-order": "He said that + the storm had damaged + many houses.",
+              "spelling": "had + damaged (التصريف التالت)."
             },
-            "rule": "said that + ماضي تام للحدث اللي قبل الكلام."
+            "rule": "past simple → past perfect في النقل: damaged → had damaged."
           },
           "masteryTargets": [
             "obj.w9.g1"
@@ -440,6 +451,5 @@
         }
       ]
     }
-  ],
-  "measuredSpokenSeconds": 21.8
+  ]
 }
