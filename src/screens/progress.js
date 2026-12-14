@@ -216,11 +216,13 @@ export function reportScreen(ctx) {
   const firstNow = plan[0];
   const firstBefore = plain[0];
   const lines = [];
-  if (firstNow && firstBefore && firstNow.id !== firstBefore.id) {
-    lines.push(`«${TASK_AR[firstNow.id] || firstNow.title}» بقى أول مهمة في يومك.`);
-  }
-  added.forEach((task) => lines.push(`«${TASK_AR[task.id] || task.title}» دخل الخطة عشان المهارة دي.`));
-  dropped.forEach((task) => lines.push(`«${TASK_AR[task.id] || task.title}» خرج من يومك الضيق، ومكانه خده اللي إنت محتاجه.`));
+  const promoted = firstNow && firstBefore && firstNow.id !== firstBefore.id ? firstNow.id : '';
+  if (promoted) lines.push(`«${TASK_AR[promoted] || firstNow.title}» بقى أول مهمة في يومك.`);
+  added.forEach((task) => {
+    if (task.id === promoted) return;
+    lines.push(`«${TASK_AR[task.id] || task.title}» دخل الخطة عشان المهارة دي.`);
+  });
+  dropped.forEach((task) => lines.push(`«${TASK_AR[task.id] || task.title}» خرج من يومك الضيق عشان المكان يبقى للي إنت محتاجه.`));
   focus.objectives.slice(0, 2).forEach((objective) => {
     lines.push(`وحدة «${objective.title || objective.unitId}»: بتعرفها لما تشوفها ومش بتنتجها لوحدك، فرجعتلك في الخطة.`);
   });
