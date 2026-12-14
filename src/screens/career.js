@@ -190,14 +190,15 @@ export function careerTrack(ctx, trackId) {
 
     /* diagnostic: only the tracks that have one */
     const diag = (ctx.state.careerDiag && ctx.state.careerDiag[track.id]) || null;
-    if (examById(career, `diag-${track.id}`)) body.appendChild(el('div', { class: 'card stack' }, [
+    const diagExam = examById(career, `diag-${track.id}`);
+    if (diagExam) body.appendChild(el('div', { class: 'card stack' }, [
       el('div', { class: 'row-between' }, [
         el('p', { class: 'card-title', text: 'اختبار البداية' }),
-        el('span', { class: 'pill' + (diag ? ' good' : ''), text: diag ? `قال ${diag.level}` : '20 دقيقة' })
+        el('span', { class: 'pill' + (diag ? ' good' : ''), text: diag ? `قال ${diag.level}` : `${fmt.n(diagExam.minutes || 20)} دقيقة` })
       ]),
       el('p', { class: 'card-sub', text: diag
         ? `آخر مرة: ${fmt.n(diag.pct)}٪ · ناقص عندك: ${(diag.missing || []).length ? diag.missing.join('، ') : 'مفيش، الستة موجودين'}`
-        : 'ستة أسئلة قصيرة، واحد لكل نوع سؤال. بيقولنا انت جاهز لإيه من الستة، وإيه اللي ناقص.' }),
+        : (diagExam.intro || 'اختبار قصير بيقولنا انت جاهز لإيه.') }),
       el('button', { class: 'btn btn-block', onclick: () => ctx.go(`#/career/diag/${track.id}`) }, [diag ? 'اعمله تاني' : 'ابدأ الاختبار'])
     ]));
 
