@@ -55,9 +55,12 @@ for (const f of fs.readdirSync(dir).filter((x) => x.endsWith('.json'))) {
 /* The player asks for the lesson with ?v=<contentVersion> so a deploy is never half-visible: the
    index is fetched network-first, and a lesson URL changes whenever the lesson does. */
 const index = {};
-for (const f of fs.readdirSync(dir).filter((x) => x.endsWith('.json'))) {
-  const v = JSON.parse(fs.readFileSync(`${dir}/${f}`, 'utf8'));
-  index[v.videoId] = v.contentVersion || 1;
+for (const f of fs.readdirSync(dir).filter((x) => x.endsWith('.json') && x !== 'index.json')) {
+  const text = fs.readFileSync(`${dir}/${f}`, 'utf8');
+  const v = JSON.parse(text);
+  /* a content hash, not a hand-maintained number: any edit to the file changes the lesson URL, so a
+     deploy can never be served from an older cached copy under the same stamp */
+  index[v.videoId] = `${v.contentVersion || 1}-${fnv(text)}`;
 }
 fs.writeFileSync(`${dir}/index.json`, JSON.stringify(index, null, 2) + '\n');
 console.log('version index:', JSON.stringify(index));
