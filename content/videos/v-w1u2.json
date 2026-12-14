@@ -1,0 +1,387 @@
+{
+  "videoId": "v-w1u2",
+  "unitId": "w1u2",
+  "level": "A1",
+  "title": "عيلتي وأصحابي",
+  "format": "conversation",
+  "formatLabel": "محادثة في البيت",
+  "captions": "both",
+  "contentVersion": 1,
+  "estimatedSeconds": 95,
+  "objectives": [
+    "obj.a1.my",
+    "obj.a1.isare",
+    "obj.a1.family"
+  ],
+  "canDo": "تعرّف بأفراد عيلتك وأصحابك وتقول مين معاك",
+  "reviewStatus": "needs-human-review",
+  "cast": [
+    {
+      "id": "hana",
+      "name": "Hana",
+      "side": "left",
+      "voice": "f"
+    },
+    {
+      "id": "omar",
+      "name": "Omar",
+      "side": "right",
+      "voice": "m"
+    }
+  ],
+  "scenes": [
+    {
+      "sceneId": "s1",
+      "stage": 1,
+      "background": "home",
+      "alt": "صالة فيها صور عيلة على الحيطة",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "هانا وعمر قاعدين، وعمر بيبص على صور العيلة على الحيطة.",
+          "seconds": 4
+        },
+        {
+          "type": "text",
+          "ar": "بعد الدرس ده هتعرّف بأهل بيتك: This is my mother / My brother is a student.",
+          "seconds": 5
+        }
+      ]
+    },
+    {
+      "sceneId": "s2",
+      "stage": 3,
+      "background": "home",
+      "alt": "هانا بتشاور على صورة بنت",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "This is my sister.",
+          "ar": "دي أختي.",
+          "blind": true,
+          "mood": "smile",
+          "gesture": "point",
+          "listenGesture": "smile",
+          "env": "000000349921563887620285101366420000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "I have one brother.",
+          "ar": "عندي أخ واحد.",
+          "mood": "smile",
+          "gesture": "open",
+          "listenGesture": "smile",
+          "env": "018864587983489745289623221",
+          "envVoice": "m"
+        }
+      ]
+    },
+    {
+      "sceneId": "s3",
+      "stage": 4,
+      "background": "home",
+      "alt": "صورة أم على الحيطة",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "This is my mother.",
+          "ar": "دي أمي.",
+          "mood": "happy",
+          "gesture": "point",
+          "listenGesture": "smile",
+          "env": "000000559501844876657986965310000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w1u2.c1",
+          "kicker": "وقفة",
+          "prompt": "عرّف أمك بجملة واحدة.",
+          "correctAnswers": [
+            "This is my mother"
+          ],
+          "acceptedVariants": [
+            "this is my mother",
+            "This is my mother.",
+            "This is my mum",
+            "She is my mother"
+          ],
+          "hints": [
+            "للتعريف: This is + my + الشخص."
+          ],
+          "errorCategories": [
+            "determiner",
+            "word-order"
+          ],
+          "feedback": {
+            "correct": "صح: This is my mother. — تعريف مباشر.",
+            "wrongCategory": {
+              "determiner": "بنقول my مش me: my mother.",
+              "word-order": "الترتيب: This is + my mother."
+            },
+            "rule": "This is + my + فرد من العيلة."
+          },
+          "masteryTargets": [
+            "obj.a1.my"
+          ],
+          "evidence": "production"
+        }
+      ]
+    },
+    {
+      "sceneId": "s4",
+      "stage": 5,
+      "background": "home",
+      "alt": "عمر بيشاور على صورة شاب",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "My brother is a student.",
+          "ar": "أخويا طالب.",
+          "mood": "smile",
+          "gesture": "point",
+          "listenGesture": "smile",
+          "env": "69951799558654623311025554210",
+          "envVoice": "m"
+        },
+        {
+          "type": "branch",
+          "branchId": "v-w1u2.b1",
+          "kicker": "اختار",
+          "prompt": "عايز تقول إن أبوك مدرس. تقول إيه؟",
+          "options": [
+            {
+              "label": "My father is a teacher.",
+              "goto": "s4a",
+              "why": "الفرد المفرد بياخد is، وبعدها a + الوظيفة."
+            },
+            {
+              "label": "Your family is big.",
+              "goto": "s4b",
+              "why": "دي جملة عن العيلة كلها، مش عن أبوك."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "s4a",
+      "stage": 5,
+      "background": "home",
+      "alt": "صورة أب لابس قميص",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "رد مناسب: مفرد + is + a + الوظيفة.",
+          "seconds": 3
+        },
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "My father is a teacher.",
+          "ar": "أبويا مدرس.",
+          "mood": "smile",
+          "gesture": "nod",
+          "listenGesture": "smile",
+          "env": "0000002999710589954866413301155111333310000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s4b",
+      "stage": 5,
+      "background": "home",
+      "alt": "هانا بتبصله بتركيز",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "الرد مش على السؤال: إنت سألت عن أبوك، وهي ردت عن العيلة كلها.",
+          "seconds": 4
+        },
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "My father is a teacher.",
+          "ar": "أبويا مدرس.",
+          "mood": "think",
+          "gesture": "nod",
+          "listenGesture": "think",
+          "env": "0000002999710589954866413301155111333310000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s5",
+      "stage": 6,
+      "background": "home",
+      "alt": "هانا بتسأل وعمر بيسمع",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "Are you married?",
+          "ar": "إنت متجوز؟",
+          "mood": "think",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "0000005987677998887776100000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w1u2.c2",
+          "kicker": "وقفة",
+          "prompt": "اسأل صاحبك إذا كان متجوز.",
+          "correctAnswers": [
+            "Are you married"
+          ],
+          "acceptedVariants": [
+            "are you married",
+            "Are you married?",
+            "Are you married"
+          ],
+          "hints": [
+            "السؤال بـ Are you + الصفة."
+          ],
+          "errorCategories": [
+            "be",
+            "question-form"
+          ],
+          "feedback": {
+            "correct": "صح: Are you married? — سؤال بـ Are you.",
+            "wrongCategory": {
+              "be": "مع you بنستخدم are مش is.",
+              "question-form": "السؤال بيبدأ بالفعل: Are you married?"
+            },
+            "rule": "Are you + الصفة؟ للسؤال عنك."
+          },
+          "masteryTargets": [
+            "obj.a1.isare"
+          ],
+          "evidence": "production"
+        }
+      ]
+    },
+    {
+      "sceneId": "s6",
+      "stage": 7,
+      "background": "home",
+      "alt": "صورة بيت وأسرة مجتمعة",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "My sister is at home.",
+          "ar": "أختي في البيت.",
+          "mood": "smile",
+          "gesture": "point",
+          "listenGesture": "smile",
+          "env": "39961158211158767417732269853221",
+          "envVoice": "m"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w1u2.c3",
+          "kicker": "توقّع",
+          "prompt": "إيه الجملة اللي بتسأل سؤال؟",
+          "options": [
+            "Are you married?",
+            "My sister is at home.",
+            "Your family is big."
+          ],
+          "correctAnswers": [
+            "Are you married?"
+          ],
+          "hints": [
+            "دور على الجملة اللي بتبدأ بفعل."
+          ],
+          "errorCategories": [
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: Are you married? — دي الوحيدة اللي سؤال.",
+            "wrongCategory": {
+              "meaning": "التانيتين خبر، مفيش سؤال فيهم."
+            },
+            "rule": "السؤال بيبدأ بـ Are أو Is أو Do."
+          },
+          "masteryTargets": [
+            "obj.a1.isare"
+          ],
+          "evidence": "recognition"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w1u2.c4",
+          "kicker": "موقف جديد",
+          "prompt": "صاحبك عندك في البيت، وأختك داخلة. عرّفه عليها بجملة واحدة.",
+          "correctAnswers": [
+            "This is my sister"
+          ],
+          "acceptedVariants": [
+            "this is my sister",
+            "This is my sister.",
+            "She is my sister"
+          ],
+          "hints": [
+            "نفس تعريف الأهل، بس لصاحبك مش لنفسك."
+          ],
+          "errorCategories": [
+            "determiner"
+          ],
+          "feedback": {
+            "correct": "صح: This is my sister. — نفس المهارة في موقف جديد.",
+            "wrongCategory": {
+              "determiner": "my sister، مش me sister."
+            },
+            "rule": "This is + my + الفرد، لأي حد تعرّفه."
+          },
+          "masteryTargets": [
+            "obj.a1.family"
+          ],
+          "evidence": "production",
+          "transfer": true
+        }
+      ]
+    }
+  ]
+}
