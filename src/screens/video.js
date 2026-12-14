@@ -144,73 +144,60 @@ function dining(g) {
    before a word is read. A drip stand in the sick week, a price board in the shopping week. The
    cast is never touched here, so the two leads read the same in every lesson. */
 const PROPS = {
-  /* Every object stands on the floor: a soft shadow under it, a base that meets that shadow, and a
-     height that reads against a 190 px figure. Drawn from its base point (y = 46 is the floor). */
   clock: (g) => {
-    g.appendChild(svg('ellipse', { cx: 23, cy: 46, rx: 17, ry: 4, fill: '#3b3229', opacity: '.18' }));
-    g.appendChild(svg('rect', { x: 8, y: 4, width: 30, height: 42, rx: 4, fill: '#7a5a3a' }));
-    g.appendChild(svg('circle', { cx: 23, cy: 18, r: 9, fill: '#fbfaf7' }));
-    g.appendChild(svg('path', { d: 'M23 12v6l4 3', stroke: '#5d5348', 'stroke-width': 2, fill: 'none' }));
-    g.appendChild(svg('path', { d: 'M14 34h18v6H14z', fill: '#5f4529' }));
+    g.appendChild(svg('circle', { cx: 23, cy: 23, r: 19, fill: '#fbfaf7', stroke: '#8b8074', 'stroke-width': 2 }));
+    g.appendChild(svg('path', { d: 'M23 11v12l8 6', stroke: '#5d5348', 'stroke-width': 2.4, fill: 'none', 'stroke-linecap': 'round' }));
   },
   bag: (g) => {
-    g.appendChild(svg('ellipse', { cx: 23, cy: 46, rx: 18, ry: 4, fill: '#3b3229', opacity: '.18' }));
-    g.appendChild(svg('rect', { x: 6, y: 20, width: 34, height: 26, rx: 5, fill: '#c98f5f' }));
-    g.appendChild(svg('rect', { x: 6, y: 20, width: 34, height: 7, rx: 3, fill: '#b87d4e' }));
-    g.appendChild(svg('path', { d: 'M16 20v-6q7-5 14 0v6', stroke: '#8a5f3b', 'stroke-width': 2.6, fill: 'none' }));
+    g.appendChild(svg('rect', { x: 6, y: 16, width: 34, height: 26, rx: 5, fill: '#c98f5f' }));
+    g.appendChild(svg('path', { d: 'M15 16v-5q8-6 16 0v5', stroke: '#a8724a', 'stroke-width': 2.6, fill: 'none' }));
   },
   papers: (g) => {
-    g.appendChild(svg('ellipse', { cx: 23, cy: 46, rx: 18, ry: 4, fill: '#3b3229', opacity: '.18' }));
-    g.appendChild(svg('rect', { x: 8, y: 34, width: 30, height: 12, rx: 2, fill: '#cfc6b6' }));
-    g.appendChild(svg('rect', { x: 6, y: 26, width: 34, height: 10, rx: 2, fill: '#e6ddcc' }));
-    g.appendChild(svg('rect', { x: 9, y: 18, width: 28, height: 10, rx: 2, fill: '#fbfaf7', stroke: '#b9b0a1', 'stroke-width': 1.2 }));
-    g.appendChild(svg('rect', { x: 13, y: 22, width: 18, height: 2, fill: '#b9b0a1' }));
+    g.appendChild(svg('rect', { x: 5, y: 10, width: 34, height: 30, rx: 3, fill: '#fbfaf7', stroke: '#b9b0a1', 'stroke-width': 1.6 }));
+    [18, 24, 30].forEach((y) => g.appendChild(svg('rect', { x: 11, y, width: 22, height: 2.6, rx: 1.3, fill: '#b9b0a1' })));
   },
   phone: (g) => {
-    /* a side table with the phone on it: the object needs something to stand on to have weight */
-    g.appendChild(svg('ellipse', { cx: 23, cy: 46, rx: 20, ry: 4, fill: '#3b3229', opacity: '.18' }));
-    g.appendChild(svg('rect', { x: 4, y: 30, width: 38, height: 7, rx: 2, fill: '#c9a882' }));
-    g.appendChild(svg('rect', { x: 9, y: 37, width: 5, height: 9, fill: '#b3936f' }));
-    g.appendChild(svg('rect', { x: 32, y: 37, width: 5, height: 9, fill: '#b3936f' }));
-    g.appendChild(svg('rect', { x: 17, y: 10, width: 14, height: 20, rx: 3, fill: '#2f4a55' }));
-    g.appendChild(svg('rect', { x: 19, y: 13, width: 10, height: 13, rx: 1, fill: '#9fd6cc' }));
+    g.appendChild(svg('rect', { x: 12, y: 8, width: 22, height: 34, rx: 5, fill: '#2f4a55' }));
+    g.appendChild(svg('rect', { x: 15, y: 13, width: 16, height: 22, rx: 2, fill: '#9fd6cc' }));
   },
   price: (g) => {
-    /* an A-frame sign standing on the pavement */
-    g.appendChild(svg('ellipse', { cx: 23, cy: 46, rx: 17, ry: 4, fill: '#3b3229', opacity: '.18' }));
-    g.appendChild(svg('path', { d: 'M12 46L20 12h6l8 34z', fill: '#d9cdb8' }));
-    g.appendChild(svg('rect', { x: 8, y: 12, width: 30, height: 22, rx: 2, fill: '#fbfaf7', stroke: '#8b8074', 'stroke-width': 1.4 }));
-    g.appendChild(svg('text', { x: 23, y: 28, 'text-anchor': 'middle', 'font-size': 11, fill: '#8a5a2b', text: '10%' }));
+    g.appendChild(svg('rect', { x: 4, y: 12, width: 36, height: 26, rx: 3, fill: '#fbfaf7', stroke: '#8b8074', 'stroke-width': 1.6 }));
+    g.appendChild(svg('text', { x: 22, y: 30, 'text-anchor': 'middle', 'font-size': 12, fill: '#8a5a2b', text: '10%' }));
   },
   menu: (g) => {
-    g.appendChild(svg('ellipse', { cx: 23, cy: 46, rx: 17, ry: 4, fill: '#3b3229', opacity: '.18' }));
-    g.appendChild(svg('path', { d: 'M14 46h18', stroke: '#6b5642', 'stroke-width': 3, 'stroke-linecap': 'round' }));
-    g.appendChild(svg('rect', { x: 13, y: 40, width: 20, height: 6, rx: 2, fill: '#6b5642' }));
-    g.appendChild(svg('rect', { x: 9, y: 8, width: 28, height: 32, rx: 3, fill: '#3d2f26' }));
-    [17, 24, 31].forEach((y) => g.appendChild(svg('rect', { x: 14, y, width: 18, height: 2.4, rx: 1.2, fill: '#e9dcc9' })));
+    g.appendChild(svg('rect', { x: 8, y: 8, width: 28, height: 34, rx: 3, fill: '#3d2f26' }));
+    [17, 24, 31].forEach((y) => g.appendChild(svg('rect', { x: 13, y, width: 18, height: 2.4, rx: 1.2, fill: '#e9dcc9' })));
   },
   drip: (g) => {
-    g.appendChild(svg('ellipse', { cx: 23, cy: 46, rx: 16, ry: 4, fill: '#3b3229', opacity: '.18' }));
-    g.appendChild(svg('path', { d: 'M26 46V16q0-4-4-4h-6', stroke: '#9aa9ad', 'stroke-width': 3, fill: 'none', 'stroke-linecap': 'round' }));
-    g.appendChild(svg('path', { d: 'M12 44h20', stroke: '#9aa9ad', 'stroke-width': 3, 'stroke-linecap': 'round' }));
-    g.appendChild(svg('rect', { x: 14, y: 14, width: 12, height: 18, rx: 5, fill: '#e9f2f4', stroke: '#9aa9ad', 'stroke-width': 1.6 }));
-    g.appendChild(svg('circle', { cx: 20, cy: 46, r: 3, fill: '#7d8b8f' }));
-    g.appendChild(svg('circle', { cx: 32, cy: 46, r: 3, fill: '#7d8b8f' }));
+    g.appendChild(svg('path', { d: 'M30 6v10q0 4-4 4H16v30', stroke: '#9aa9ad', 'stroke-width': 3, fill: 'none', 'stroke-linecap': 'round' }));
+    g.appendChild(svg('rect', { x: 12, y: 18, width: 12, height: 18, rx: 5, fill: '#e9f2f4', stroke: '#9aa9ad', 'stroke-width': 1.6 }));
+    g.appendChild(svg('rect', { x: 6, y: 44, width: 30, height: 4, rx: 2, fill: '#9aa9ad' }));
   }
 };
+
+/* One accent per unit so two units in the same week are not the same room, and the objects the week
+   is about. Keyed by week; the unit's own tone comes from its position in the week. */
+const WEEK_PROPS = {
+  w1: ['clock', 'bag'], w2: ['menu', 'clock'], w3: ['bag', 'papers'], w4: ['price', 'bag'],
+  w5: ['drip', 'papers'], w6: ['papers', 'clock'], w7: ['phone', 'papers'], w8: ['papers', 'phone'],
+  w9: ['phone', 'papers'], w10: ['papers', 'clock'], w11: ['papers', 'phone'], w12: ['papers', 'clock']
+};
+const UNIT_TONES = ['#0c6b60', '#8a5a2b', '#3a5f8a', '#7a4a6a', '#4f7a3a', '#9c4a3a', '#4a6a7a'];
+const TONE_FALLBACK = '#0c6b60';
 
 /* Where an object can stand in each place, worked out from that template's own furniture so nothing
    is ever drawn behind a plant, a desk or a counter. Two slots per place, wall line first. */
 const PROP_SLOTS = {
-  classroom: [[12, 250], [332, 250]],
-  shop: [[12, 250], [332, 250]],
-  office: [[12, 250], [332, 250]],
-  home: [[12, 250], [332, 250]],
-  street: [[12, 250], [332, 250]],
-  hospital: [[12, 250], [332, 250]],
-  airport: [[12, 250], [332, 250]],
-  restaurant: [[12, 250], [332, 250]]
+  classroom: [[6, 104], [336, 104]],   /* board ends at y104, desks start at y150, plant at 342/166 */
+  shop: [[8, 52], [210, 52]],          /* counter is the whole floor from y150, shelf starts at x268 */
+  office: [[188, 54], [150, 210]],     /* desk 30-180, window 246-358, plant 26-54 at y156-222 */
+  home: [[6, 108], [336, 108]],        /* wall panels end at y86, the table is centred from y150 */
+  street: [[10, 14], [334, 14]],       /* houses start at y64, so the sky is the only free wall */
+  hospital: [[196, 24], [340, 120]],   /* curtain from x226, bed 22-172 from y150, drip stand at 178 */
+  airport: [[186, 30], [200, 126]],    /* board 30-178, window 238-360, desk 0-140 from y146 */
+  restaurant: [[10, 118], [336, 118]]  /* menu board 116-202, lamps at y40-64, table from y166 */
 };
+
 /* The unit's stage dressing: accent + objects, derived from the unit id alone so it is the same on
    every load and needs no lesson file to change. */
 export function unitStage(unitId) {
@@ -224,12 +211,12 @@ export function unitStage(unitId) {
 }
 
 const BACKGROUNDS = {
-  classroom: (g) => { board(g); windowPane(g); desk(g, 24, 150); desk(g, 252, 150); },
-  hospital: (g) => { ward(g); },
-  airport: (g) => { gate(g); },
-  restaurant: (g) => { dining(g); },
+  classroom: (g) => { board(g); windowPane(g); desk(g, 24, 150); desk(g, 252, 150); plant(g, 356, 210); },
+  hospital: (g) => { ward(g); plant(g, 60, 226); },
+  airport: (g) => { gate(g); plant(g, 356, 226); },
+  restaurant: (g) => { dining(g); plant(g, 60, 226); },
   shop: (g) => { counter(g); shelf(g); },
-  office: (g) => { deskOffice(g); windowPane(g, 246); },
+  office: (g) => { deskOffice(g); windowPane(g, 246); plant(g, 40, 200); },
   home: (g) => { cafe(g); },
   street: (g) => { houses(g); }
 };
