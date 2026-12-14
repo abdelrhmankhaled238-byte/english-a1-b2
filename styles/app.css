@@ -271,7 +271,11 @@ bdi.num { white-space: nowrap; }
      is ~140px above it and ~240px below it, plus the 65px bar, so the frame's height is capped by
      the viewport height minus that chrome (443px) and the width follows at 3:2. On a phone the
      width cap wins, so nothing changes at 390x844. */
-  width: min(100%, calc((100dvh - 443px) * 1.5)); margin-inline: auto; }
+  width: min(100%, calc((100dvh - 500px) * 1.5)); margin-inline: auto; }
+/* On a short desktop window the foot note is the first thing to go, so the controls stay above the
+   fixed tab bar instead of under it. Measured at 1280x720: frame 220, captions 94, progress 20,
+   controls 44, toggles 44, all of it ending 38px above the bar, with no page scroll. */
+@media (max-height: 800px) { .vid-foot { display: none; } }
 .vid-stage, .vid-svg { display: block; width: 100%; height: 100%; }
 .vid-stage { background: #eef1f2; }
 .vid-person { transition: transform .18s ease; }
