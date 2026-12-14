@@ -1,0 +1,375 @@
+{
+  "videoId": "v-w2u2",
+  "unitId": "w2u2",
+  "level": "A1",
+  "title": "الروتين اليومي: الأكل والنفي",
+  "format": "conversation",
+  "formatLabel": "محادثة في المطبخ",
+  "captions": "both",
+  "contentVersion": 1,
+  "estimatedSeconds": 135,
+  "objectives": [
+    "obj.w2.g1",
+    "obj.w2.g2",
+    "obj.w2.words2"
+  ],
+  "canDo": "تحكي إيه اللي بتاكله وتشربه في يومك، وتنفي حاجة مش بتعملها",
+  "reviewStatus": "needs-human-review",
+  "cast": [
+    {
+      "id": "hana",
+      "name": "Hana",
+      "side": "left",
+      "voice": "f"
+    },
+    {
+      "id": "omar",
+      "name": "Omar",
+      "side": "right",
+      "voice": "m"
+    }
+  ],
+  "scenes": [
+    {
+      "sceneId": "s1",
+      "stage": 1,
+      "background": "home",
+      "alt": "مطبخ فيه طربيزة وعليها فطار",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "هانا وعمر بيفطروا، وكل واحد بيحكي عيلته بتاكل إيه.",
+          "seconds": 4
+        },
+        {
+          "type": "text",
+          "ar": "بعد الدرس ده هتحكي أكل وشرب بالمضارع البسيط، وتنفي: I do not drink coffee.",
+          "seconds": 5
+        }
+      ]
+    },
+    {
+      "sceneId": "s2",
+      "stage": 3,
+      "background": "home",
+      "alt": "طبق فيه بيض وكوباية لبن",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "He eats an egg for breakfast.",
+          "ar": "هو بياكل بيضة على الفطار.",
+          "blind": true,
+          "mood": "smile",
+          "gesture": "point",
+          "listenGesture": "smile",
+          "env": "0079876761164311699221166259930003310100",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "The children drink milk in the morning.",
+          "ar": "الأطفال بيشربوا لبن الصبح.",
+          "mood": "happy",
+          "gesture": "open",
+          "listenGesture": "smile",
+          "env": "00000001479111688389762466511889920378778875554420000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s3",
+      "stage": 4,
+      "background": "home",
+      "alt": "هانا بتحكي وعمر بيسمع",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "She eats fruit every day.",
+          "ar": "هي بتاكل فاكهة كل يوم.",
+          "mood": "smile",
+          "gesture": "nod",
+          "listenGesture": "smile",
+          "env": "00000000112299557940110068842399326754899974210000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w2u2.c1",
+          "kicker": "وقفة",
+          "prompt": "قول إنها بتاكل فاكهة كل يوم.",
+          "correctAnswers": [
+            "She eats fruit every day"
+          ],
+          "acceptedVariants": [
+            "she eats fruit every day",
+            "She eats fruit every day.",
+            "She eats fruits every day"
+          ],
+          "hints": [
+            "she + الفعل + s."
+          ],
+          "errorCategories": [
+            "agreement"
+          ],
+          "feedback": {
+            "correct": "صح: She eats fruit every day. — she + eats.",
+            "wrongCategory": {
+              "agreement": "مع she الفعل بياخد s: eats."
+            },
+            "rule": "he / she / it + الفعل + s."
+          },
+          "masteryTargets": [
+            "obj.w2.g1"
+          ],
+          "evidence": "production"
+        }
+      ]
+    },
+    {
+      "sceneId": "s4",
+      "stage": 5,
+      "background": "home",
+      "alt": "أم بتطبخ دجاج في المطبخ",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "My mother cooks chicken on Fridays.",
+          "ar": "أمي بتطبخ فراخ يوم الجمعة.",
+          "mood": "happy",
+          "gesture": "open",
+          "listenGesture": "smile",
+          "env": "016996598595117921100278176578631019996243321000",
+          "envVoice": "m"
+        },
+        {
+          "type": "branch",
+          "branchId": "v-w2u2.b1",
+          "kicker": "اختار",
+          "prompt": "عايز تقول إنك مش بتشرب قهوة بالليل. تقول إيه؟",
+          "options": [
+            {
+              "label": "I do not drink coffee at night.",
+              "goto": "s4a",
+              "why": "النفي بالمضارع البسيط: do not + الفعل زي ما هو."
+            },
+            {
+              "label": "My father drinks tea after lunch.",
+              "goto": "s4b",
+              "why": "دي جملة إثبات عن حد تاني، مش نفي عنك."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "s4a",
+      "stage": 5,
+      "background": "home",
+      "alt": "عمر بيشاور على كوباية الشاي",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "رد مناسب: do not + الفعل، من غير s.",
+          "seconds": 3
+        },
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "I do not drink coffee at night.",
+          "ar": "أنا مش بشرب قهوة بالليل.",
+          "mood": "smile",
+          "gesture": "nod",
+          "listenGesture": "smile",
+          "env": "000000016873899963101566740138983035551245786520100000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s4b",
+      "stage": 5,
+      "background": "home",
+      "alt": "هانا بتبصله ومش فاهمة",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "الرد مش نفي: إنت اتكلمت عن أبوك، وهي سألت عنك إنت.",
+          "seconds": 4
+        },
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "I do not drink coffee at night.",
+          "ar": "أنا مش بشرب قهوة بالليل.",
+          "mood": "think",
+          "gesture": "nod",
+          "listenGesture": "think",
+          "env": "000000016873899963101566740138983035551245786520100000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s5",
+      "stage": 6,
+      "background": "home",
+      "alt": "أب بيشرب شاي بعد الغدا",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "My father drinks tea after lunch.",
+          "ar": "أبويا بيشرب شاي بعد الغدا.",
+          "mood": "smile",
+          "gesture": "point",
+          "listenGesture": "smile",
+          "env": "016861189972652176331101589998304643442210100",
+          "envVoice": "m"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w2u2.c2",
+          "kicker": "وقفة",
+          "prompt": "قول إن أبوك بيشرب شاي بعد الغدا.",
+          "correctAnswers": [
+            "My father drinks tea after lunch"
+          ],
+          "acceptedVariants": [
+            "my father drinks tea after lunch",
+            "My father drinks tea after lunch.",
+            "My father drinks tea after the lunch"
+          ],
+          "hints": [
+            "father مفرد، فالفعل بياخد s."
+          ],
+          "errorCategories": [
+            "agreement",
+            "article"
+          ],
+          "feedback": {
+            "correct": "صح: My father drinks tea after lunch.",
+            "wrongCategory": {
+              "agreement": "father مفرد: drinks مش drink.",
+              "article": "after lunch من غير the."
+            },
+            "rule": "الفاعل المفرد + الفعل + s، وafter lunch من غير the."
+          },
+          "masteryTargets": [
+            "obj.w2.words2"
+          ],
+          "evidence": "production"
+        }
+      ]
+    },
+    {
+      "sceneId": "s6",
+      "stage": 7,
+      "background": "home",
+      "alt": "ليل والدنيا هادية والمطبخ مقفول",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w2u2.c3",
+          "kicker": "توقّع",
+          "prompt": "إيه الجملة اللي فيها نفي؟",
+          "options": [
+            "I do not drink coffee at night.",
+            "She eats fruit every day.",
+            "The children drink milk in the morning."
+          ],
+          "correctAnswers": [
+            "I do not drink coffee at night."
+          ],
+          "hints": [
+            "دور على do not."
+          ],
+          "errorCategories": [
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: I do not drink coffee at night. — دي الجملة المنفية.",
+            "wrongCategory": {
+              "meaning": "التانيتين إثبات، مفيش فيهم نفي."
+            },
+            "rule": "النفي في المضارع البسيط: do not + الفعل."
+          },
+          "masteryTargets": [
+            "obj.w2.g2"
+          ],
+          "evidence": "recognition"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w2u2.c4",
+          "kicker": "موقف جديد",
+          "prompt": "صاحبك عرض عليك قهوة بالليل. قول إنك مش بتشرب قهوة بالليل.",
+          "correctAnswers": [
+            "I do not drink coffee at night"
+          ],
+          "acceptedVariants": [
+            "i do not drink coffee at night",
+            "I don't drink coffee at night",
+            "I do not drink coffee at night."
+          ],
+          "hints": [
+            "do not + drink، من غير s."
+          ],
+          "errorCategories": [
+            "tense",
+            "agreement"
+          ],
+          "feedback": {
+            "correct": "صح: I do not drink coffee at night. — نفس المهارة في موقف جديد.",
+            "wrongCategory": {
+              "tense": "بعد do not الفعل بيرجع لأصله: drink.",
+              "agreement": "مفيش s بعد do not."
+            },
+            "rule": "do not + الفعل الأصلي."
+          },
+          "masteryTargets": [
+            "obj.w2.g2"
+          ],
+          "evidence": "production",
+          "transfer": true
+        }
+      ]
+    }
+  ]
+}

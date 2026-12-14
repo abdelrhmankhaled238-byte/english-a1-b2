@@ -1,0 +1,361 @@
+{
+  "videoId": "v-w2u3",
+  "unitId": "w2u3",
+  "level": "A1",
+  "title": "الروتين اليومي: السوق والمواعيد",
+  "format": "conversation",
+  "formatLabel": "محادثة في السوق",
+  "captions": "both",
+  "contentVersion": 1,
+  "estimatedSeconds": 135,
+  "objectives": [
+    "obj.w2.g1",
+    "obj.w2.words3"
+  ],
+  "canDo": "تقول بتشتري إيه من السوق، وتقول المحل بيفتح وبيقفل الساعة كام",
+  "reviewStatus": "needs-human-review",
+  "cast": [
+    {
+      "id": "hana",
+      "name": "Hana",
+      "side": "left",
+      "voice": "f"
+    },
+    {
+      "id": "omar",
+      "name": "Omar",
+      "side": "right",
+      "voice": "m"
+    }
+  ],
+  "scenes": [
+    {
+      "sceneId": "s1",
+      "stage": 1,
+      "background": "street",
+      "alt": "سوق خضار فيه صناديق وأكشاك",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "هانا وعمر في السوق، وبيتكلموا عن الخضار والمواعيد.",
+          "seconds": 4
+        },
+        {
+          "type": "text",
+          "ar": "بعد الدرس ده هتقول بتشتري إيه، والمحل بيفتح الساعة كام: The shop opens at nine.",
+          "seconds": 5
+        }
+      ]
+    },
+    {
+      "sceneId": "s2",
+      "stage": 3,
+      "background": "street",
+      "alt": "كشك خضار مليان طماطم وخيار",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "I buy vegetables from the market.",
+          "ar": "بشتري خضار من السوق.",
+          "blind": true,
+          "mood": "smile",
+          "gesture": "point",
+          "listenGesture": "smile",
+          "env": "0000000199974776764495021162555300276655676730366400000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "Vegetables are good for you.",
+          "ar": "الخضار كويسة ليك.",
+          "mood": "smile",
+          "gesture": "open",
+          "listenGesture": "smile",
+          "env": "008991213326521696128721057633211",
+          "envVoice": "m"
+        }
+      ]
+    },
+    {
+      "sceneId": "s3",
+      "stage": 4,
+      "background": "street",
+      "alt": "عمر بيمسك كيس خضار",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w2u3.c1",
+          "kicker": "وقفة",
+          "prompt": "قول إنك بتشتري خضار من السوق.",
+          "correctAnswers": [
+            "I buy vegetables from the market"
+          ],
+          "acceptedVariants": [
+            "i buy vegetables from the market",
+            "I buy vegetables from the market.",
+            "I buy vegetables from market"
+          ],
+          "hints": [
+            "from = من، وبعدها المكان."
+          ],
+          "errorCategories": [
+            "preposition"
+          ],
+          "feedback": {
+            "correct": "صح: I buy vegetables from the market. — from + المكان.",
+            "wrongCategory": {
+              "preposition": "بنشتري from السوق، مش in السوق."
+            },
+            "rule": "buy + الحاجة + from + المكان."
+          },
+          "masteryTargets": [
+            "obj.w2.words3"
+          ],
+          "evidence": "production"
+        }
+      ]
+    },
+    {
+      "sceneId": "s4",
+      "stage": 5,
+      "background": "shop",
+      "alt": "محل قافل وورقة مواعيد على الباب",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "The shop opens at nine.",
+          "ar": "المحل بيفتح الساعة تسعة.",
+          "mood": "think",
+          "gesture": "point",
+          "listenGesture": "think",
+          "env": "0043348997069831554269612476642110",
+          "envVoice": "m"
+        },
+        {
+          "type": "branch",
+          "branchId": "v-w2u3.b1",
+          "kicker": "اختار",
+          "prompt": "عايز تقول إن المحل بيقفل الساعة تلاتة. تقول إيه؟",
+          "options": [
+            {
+              "label": "The shop opens at nine.",
+              "goto": "s4a",
+              "why": "نفس شكل الجملة: المحل + الفعل + الساعة."
+            },
+            {
+              "label": "My mother cooks very well.",
+              "goto": "s4b",
+              "why": "دي جملة عن الطبخ، مش عن مواعيد المحل."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "s4a",
+      "stage": 5,
+      "background": "shop",
+      "alt": "هانا بتوافق وبتشاور على الورقة",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "رد مناسب: نفس الشكل بيتكرر مع أي محل أو ميعاد.",
+          "seconds": 3
+        },
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "The bank closes at three.",
+          "ar": "البنك بيقفل الساعة تلاتة.",
+          "mood": "smile",
+          "gesture": "nod",
+          "listenGesture": "smile",
+          "env": "000000015884996401059993552451012555432000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s4b",
+      "stage": 5,
+      "background": "shop",
+      "alt": "هانا بتبصله بتركيز",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "الرد بعيد: إنت سألت عن مواعيد، وهي ردت عن الطبخ.",
+          "seconds": 4
+        },
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "The bank closes at three.",
+          "ar": "البنك بيقفل الساعة تلاتة.",
+          "mood": "think",
+          "gesture": "nod",
+          "listenGesture": "think",
+          "env": "000000015884996401059993552451012555432000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s5",
+      "stage": 6,
+      "background": "shop",
+      "alt": "بنك صغير وورقة مواعيد",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "The bank closes at three.",
+          "ar": "البنك بيقفل الساعة تلاتة.",
+          "mood": "think",
+          "gesture": "point",
+          "listenGesture": "think",
+          "env": "01424995110116998633531226620002897531",
+          "envVoice": "m"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w2u3.c2",
+          "kicker": "وقفة",
+          "prompt": "قول إن البنك بيقفل الساعة تلاتة.",
+          "correctAnswers": [
+            "The bank closes at three"
+          ],
+          "acceptedVariants": [
+            "the bank closes at three",
+            "The bank closes at three.",
+            "The bank closes at 3"
+          ],
+          "hints": [
+            "bank مفرد، فالفعل بياخد s."
+          ],
+          "errorCategories": [
+            "agreement"
+          ],
+          "feedback": {
+            "correct": "صح: The bank closes at three.",
+            "wrongCategory": {
+              "agreement": "bank مفرد: closes مش close."
+            },
+            "rule": "المحل أو البنك مفرد + الفعل + s."
+          },
+          "masteryTargets": [
+            "obj.w2.g1"
+          ],
+          "evidence": "production"
+        }
+      ]
+    },
+    {
+      "sceneId": "s6",
+      "stage": 7,
+      "background": "classroom",
+      "alt": "فصل فيه كراسي وسبورة والساعة عشرة",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w2u3.c3",
+          "kicker": "توقّع",
+          "prompt": "إيه الجملة اللي بتتكلم عن ميعاد؟",
+          "options": [
+            "The class starts at ten.",
+            "Vegetables are good for you.",
+            "My mother cooks very well."
+          ],
+          "correctAnswers": [
+            "The class starts at ten."
+          ],
+          "hints": [
+            "دور على الساعة."
+          ],
+          "errorCategories": [
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: The class starts at ten. — starts at = بيبدأ الساعة.",
+            "wrongCategory": {
+              "meaning": "التانية عن الخضار والتالتة عن الطبخ، مفيش ميعاد فيهم."
+            },
+            "rule": "at + الساعة = في ميعاد محدد."
+          },
+          "masteryTargets": [
+            "obj.w2.words3"
+          ],
+          "evidence": "recognition"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w2u3.c4",
+          "kicker": "موقف جديد",
+          "prompt": "صاحبك سألك الكورس بيبدأ الساعة كام. قول إن الكلاس بيبدأ الساعة عشرة.",
+          "correctAnswers": [
+            "The class starts at ten"
+          ],
+          "acceptedVariants": [
+            "the class starts at ten",
+            "The class starts at ten.",
+            "The class starts at 10"
+          ],
+          "hints": [
+            "class مفرد، فالفعل بياخد s، وبعدها at + الساعة."
+          ],
+          "errorCategories": [
+            "agreement",
+            "preposition"
+          ],
+          "feedback": {
+            "correct": "صح: The class starts at ten. — نفس المهارة في سؤال جديد.",
+            "wrongCategory": {
+              "agreement": "class مفرد: starts.",
+              "preposition": "at + الساعة، مش in."
+            },
+            "rule": "at + الساعة للميعاد المحدد."
+          },
+          "masteryTargets": [
+            "obj.w2.g1"
+          ],
+          "evidence": "production",
+          "transfer": true
+        }
+      ]
+    }
+  ]
+}

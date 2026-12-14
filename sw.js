@@ -1,6 +1,6 @@
 /* Offline support. The shell and the whole course are precached on install; audio is cached
    the first time it is played, so a lesson he has heard keeps working with no network. */
-const VERSION = 'b31-202612141150';
+const VERSION = 'b32-202612141152';
 const SHELL = 'shell-' + VERSION;
 const AUDIO = 'audio-v1';
 const ASSETS = [
@@ -41,6 +41,8 @@ const ASSETS = [
   'content/videos/v-w1u6.json',
   'content/videos/v-w1u7.json',
   'content/videos/v-w2u1.json',
+  'content/videos/v-w2u2.json',
+  'content/videos/v-w2u3.json',
   'content/videos/v-w4u1.json',
   'content/videos/v-w7u1.json',
   'content/videos/v-w10u1.json',
