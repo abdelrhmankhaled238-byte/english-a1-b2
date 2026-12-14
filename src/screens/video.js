@@ -186,7 +186,8 @@ export function videoScreen(ctx, params) {
     fetch(url)
       .then((r) => (r.ok ? r.json() : Promise.reject(new Error(String(r.status)))))
       .then((lesson) => { clear(host); build(host, ctx, lesson, videoId); })
-      .catch(() => {
+      .catch((err) => {
+        console.error('video lesson failed', videoId, err);
         clear(host);
         host.appendChild(el('div', { class: 'card stack' }, [
           el('p', { class: 'card-title', text: 'الدرس مش عارف يفتح' }),
