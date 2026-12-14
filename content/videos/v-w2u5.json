@@ -7,7 +7,7 @@
   "formatLabel": "محادثة في الشارع",
   "captions": "both",
   "contentVersion": 1,
-  "estimatedSeconds": 95,
+  "estimatedSeconds": 80,
   "objectives": [
     "obj.w2.g2",
     "obj.w2.words5"

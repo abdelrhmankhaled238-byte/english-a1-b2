@@ -319,7 +319,7 @@ function build(host, ctx, lesson, videoId) {
   const stage = el('div', { class: 'vid-stage' });
   const captionEn = el('p', { class: 'vid-cap-en', dir: 'ltr', 'aria-live': 'polite' });
   const captionAr = el('p', { class: 'vid-cap-ar' });
-  const voiceTag = el('span', { class: 'vid-voice-tag is-hidden', text: 'صوت الجهاز' });
+  const voiceTag = el('span', { class: 'vid-voice-tag is-hidden', text: '' });
   const captionBox = el('div', { class: 'vid-captions is-hidden', role: 'button', tabindex: '0', 'aria-label': 'اسمع الجملة تاني' }, [voiceTag, captionEn, captionAr]);
   const overlay = el('div', { class: 'vid-overlay is-hidden' });
   const progressBar = el('div', { class: 'vid-progress-bar' });
@@ -388,7 +388,9 @@ function build(host, ctx, lesson, videoId) {
   }
 
   function renderCaption(line, kind) {
-    voiceTag.textContent = 'صوت الجهاز';
+    /* Never label a line before we know: the tag is empty and hidden until a line has actually
+       fallen back to the device voice (the index can still be loading on a first visit). */
+    if (kind === 'device') voiceTag.textContent = 'صوت الجهاز';
     voiceTag.classList.toggle('is-hidden', kind !== 'device');
     if (!line || pref.captions === 'off') {
       captionEn.textContent = '';

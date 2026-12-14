@@ -7,7 +7,7 @@
   "formatLabel": "محادثة في البيت",
   "captions": "both",
   "contentVersion": 1,
-  "estimatedSeconds": 95,
+  "estimatedSeconds": 80,
   "objectives": [
     "obj.a1.my",
     "obj.a1.isare",
