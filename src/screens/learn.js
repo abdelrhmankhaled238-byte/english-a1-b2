@@ -46,7 +46,14 @@ function dayTitle(day, unit, video, ctx) {
 }
 
 function dayMeta(unit, video) {
-  if (!unit) return 'كلمات اليوم · استماع · نطق';
+  if (!unit) return 'كلمات اليوم · استماع ونطق';
+  return `${fmt.n(unit.minutes)} دقيقة · ${video ? 'فيديو وشرح' : 'شرح وتدريب'}`;
+}
+
+/* The hero is the one place with room, so it carries the level the week header would otherwise
+   repeat on every row. */
+function heroMeta(unit, video) {
+  if (!unit) return 'كلمات اليوم · استماع ونطق';
   return `${fmt.n(unit.minutes)} دقيقة · ${unit.level} · ${video ? 'فيديو وشرح وتدريب' : 'شرح وتدريب وكتابة'}`;
 }
 
@@ -158,14 +165,23 @@ function weekHead(ctx, week) {
       el('p', { class: 'card-title', text: week.title }),
       el('p', { class: 'card-sub', text: week.theme })
     ]),
-    side: el('div', { class: 'plan-week-side' }, [
-      el('span', { class: 'pill' + (units.length && done === units.length ? ' good' : ''), text: `${fmt.n(done)} من ${fmt.n(units.length)} وحدة` }),
-      lock.open ? null : el('span', { class: 'pill', text: 'مقفول' })
-    ]),
     done,
     total: units.length,
     lock
   };
+}
+
+/* Under the header: the meter, and the two facts that belong with it — how many of the week's
+   units are closed, and whether the week is open yet. Kept out of the header itself so the
+   week's title gets the full width instead of wrapping around a pill. */
+function weekMetaRow(head) {
+  return el('div', { class: 'plan-week-meter' }, [
+    el('div', { class: 'meter' }, [el('i', { style: `width: ${fmt.pct(head.done, head.total)}%` })]),
+    el('div', { class: 'plan-week-count' }, [
+      el('span', { class: 'card-sub', text: `${fmt.n(head.done)} من ${fmt.n(head.total)} وحدة` }),
+      head.lock.open ? null : el('span', { class: 'pill', text: 'مقفول' })
+    ])
+  ]);
 }
 
 /* One week in the list: a header that folds the days away, the meter under it, and the days
@@ -181,7 +197,6 @@ function weekSection(ctx, week, openByDefault) {
     'aria-hidden': 'true',
     html: "<svg viewBox='0 0 24 24' width='16' height='16' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M6 9l6 6 6-6'/></svg>"
   });
-  head.side.appendChild(chev);
 
   const toggle = el('button', {
     class: 'plan-week-head',
@@ -192,12 +207,10 @@ function weekSection(ctx, week, openByDefault) {
       section.classList.toggle('is-open', !open);
       toggle.setAttribute('aria-expanded', String(!open));
     }
-  }, [head.node, head.side]);
+  }, [head.node, chev]);
 
   section.appendChild(toggle);
-  section.appendChild(el('div', { class: 'plan-week-meter' }, [
-    el('div', { class: 'meter' }, [el('i', { style: `width: ${fmt.pct(head.done, head.total)}%` })])
-  ]));
+  section.appendChild(weekMetaRow(head));
   section.appendChild(body);
   return section;
 }
@@ -218,7 +231,7 @@ function heroCard(ctx) {
       el('span', { class: 'pill' + (status === 'done' ? ' good' : ' now'), text: status === 'done' ? 'خلصتها' : 'النهارده' })
     ]),
     el('p', { class: 'card-title', text: unit ? dayTitle(day, unit, video, ctx) : 'مهام النهارده' }),
-    el('p', { class: 'card-sub', text: unit ? dayMeta(unit, video) : dayMeta(null, null) }),
+    el('p', { class: 'card-sub', text: unit ? heroMeta(unit, video) : heroMeta(null, null) }),
     el('div', { class: 'meter', style: 'margin-top: var(--s2)' }, [el('i', { style: `width: ${fmt.pct(done, total)}%` })]),
     el('p', { class: 'card-sub', text: `مهام النهارده: ${fmt.n(done)} من ${fmt.n(total)}` }),
     el('div', { class: 'row', style: 'gap: var(--s2); margin-top: var(--s2)' }, [
@@ -280,10 +293,8 @@ function weekScreen(ctx, week) {
   const head = weekHead(ctx, week);
   const lock = head.lock;
   host.appendChild(el('section', { class: 'card plan-week is-open' }, [
-    el('div', { class: 'plan-week-head plan-week-head-static' }, [head.node, head.side]),
-    el('div', { class: 'plan-week-meter' }, [
-      el('div', { class: 'meter' }, [el('i', { style: `width: ${fmt.pct(head.done, head.total)}%` })])
-    ]),
+    el('div', { class: 'plan-week-head plan-week-head-static' }, [head.node]),
+    weekMetaRow(head),
     weekBody(ctx, week, !lock.open)
   ]));
   if (!lock.open) {
@@ -317,7 +328,7 @@ export function dayScreen(ctx, params) {
         el('div', { class: 'stack' }, [
           el('p', { class: 'plan-week-k', text: 'وحدة اليوم' }),
           el('p', { class: 'card-title', text: dayTitle(day, unit, video, ctx) }),
-          el('p', { class: 'card-sub', text: dayMeta(unit, video) })
+          el('p', { class: 'card-sub', text: heroMeta(unit, video) })
         ]),
         el('span', { class: 'pill' + (status === 'done' ? ' good' : ''), text: status === 'done' ? 'خلصت' : status === 'started' ? 'كمّل' : 'جديد' })
       ]),

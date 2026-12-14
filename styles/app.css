@@ -386,7 +386,8 @@ bdi.num { white-space: nowrap; }
 .plan-week-side { flex: 0 0 auto; display: flex; align-items: center; gap: var(--s2); padding-top: 2px; }
 .plan-chev { display: grid; place-items: center; color: var(--ink-3); transition: transform .18s ease; }
 .plan-week.is-open .plan-chev { transform: rotate(180deg); }
-.plan-week-meter { padding: 0 var(--s4) var(--s3); }
+.plan-week-meter { padding: 0 var(--s4) var(--s3); display: grid; gap: var(--s2); }
+.plan-week-count { display: flex; align-items: center; justify-content: space-between; gap: var(--s2); }
 
 .plan-days { padding: 0 var(--s4) var(--s2); }
 .plan-days.is-hidden { display: none; }
