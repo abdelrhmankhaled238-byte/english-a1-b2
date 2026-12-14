@@ -1,0 +1,452 @@
+{
+  "videoId": "v-w4u2",
+  "contentVersion": 1,
+  "reviewStatus": "needs-human-review",
+  "unitId": "w4u2",
+  "level": "A2",
+  "format": "conversation",
+  "formatLabel": "محادثة في المحطة",
+  "title": "في المحطة: التذكرة والميعاد",
+  "canDo": "تسأل عن ميعاد القطر وتشتري تذكرة، وتفرّق بين حاجة عملتها امبارح وحاجة لسه بتحصل دلوقتي",
+  "objectives": [
+    "obj.w4.g1",
+    "obj.w4.g2"
+  ],
+  "estimatedSeconds": 150,
+  "measuredSpokenSeconds": 21.6,
+  "captions": "en",
+  "cast": [
+    {
+      "id": "nadia",
+      "name": "Nadia",
+      "side": "left",
+      "voice": "f"
+    },
+    {
+      "id": "omar",
+      "name": "Omar",
+      "side": "right",
+      "voice": "m"
+    },
+    {
+      "id": "hana",
+      "name": "Hana",
+      "side": "left",
+      "voice": "f"
+    }
+  ],
+  "scenes": [
+    {
+      "sceneId": "s1",
+      "stage": 1,
+      "background": "street",
+      "alt": "محطة قطر، نادية وعمر واقفين والشنط جانبهم واللوحة فوق",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "نادية وعمر مسافرين القاهرة بالقطر. الشنط تقيلة، والقطر متأخر، والوقت بيعدي.",
+          "seconds": 4
+        },
+        {
+          "type": "text",
+          "ar": "بعد الدرس هتعرف تسأل عن الميعاد، وتشتري تذكرة، وتحكي عن حاجة حصلت امبارح وحاجة لسه بتحصل.",
+          "seconds": 5
+        }
+      ]
+    },
+    {
+      "sceneId": "s2",
+      "stage": 3,
+      "background": "street",
+      "alt": "عمر شايل شنطة تقيلة ونادية بتبص على لوحة المواعيد",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "My luggage is very heavy.",
+          "ar": "شنطتي تقيلة جدًا.",
+          "blind": true,
+          "mood": "concern",
+          "gesture": "think",
+          "listenGesture": "rest",
+          "env": "017997698516521133211799987433898133211",
+          "envVoice": "m"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w4u2.c1",
+          "kicker": "توقّع",
+          "prompt": "قبل ما تسمع: عمر قال إن شنطته تقيلة وهو واقف في المحطة. نادية بتبص على اللوحة. هتقول إيه؟",
+          "options": [
+            "The train arrives at six.",
+            "The price is too high.",
+            "I have a terrible headache."
+          ],
+          "correctAnswers": [
+            "The train arrives at six."
+          ],
+          "hints": [
+            "في المحطة، أول حاجة بتتقال هي الميعاد."
+          ],
+          "errorCategories": [
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: The train arrives at six. — الميعاد هو أول معلومة في المحطة.",
+            "wrongCategory": {
+              "meaning": "التاني عن سعر في محل، والتالت عن تعب. الاتنين مش كلام في محطة."
+            },
+            "rule": "في المحطة: الميعاد الأول، بعدين التذكرة، بعدين الشنط."
+          },
+          "masteryTargets": [
+            "obj.w4.words2"
+          ],
+          "evidence": "recognition"
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "The train arrives at six.",
+          "ar": "القطر بيوصل الساعة ستة.",
+          "mood": "neutral",
+          "gesture": "point",
+          "listenGesture": "think",
+          "env": "0000000044941156536986999831361001997201100000000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "We left home at five.",
+          "ar": "إحنا سيبنا البيت الساعة خمسة.",
+          "mood": "neutral",
+          "gesture": "open",
+          "listenGesture": "smile",
+          "env": "0188769991011699844674100997421",
+          "envVoice": "m"
+        },
+        {
+          "type": "branch",
+          "branchId": "v-w4u2.b1",
+          "kicker": "اختار",
+          "prompt": "القطر بيوصل ستة، وعندكم وقت. تعمل إيه الأول؟",
+          "options": [
+            {
+              "label": "I bought two train tickets.",
+              "goto": "s3",
+              "why": "تذكرة الأول: من غيرها مفيش سفر. وبعدها تقرا الخريطة براحتك."
+            },
+            {
+              "label": "I looked at the map.",
+              "goto": "s2a",
+              "why": "الخريطة مش تذكرة. الشباك اتزحم وإنت بتقرا، والتذكرة اللي جاية هتبقى أغلى."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "s2a",
+      "stage": 3,
+      "background": "street",
+      "alt": "الشباك مقفول وعمر لسه شايل الخريطة ونادية بتمشي",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "الشباك اتزحم وإنت بتقرا الخريطة. التحذير جالك وإنت ماشي، مش قبل ما تدفع.",
+          "seconds": 4
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "Do not forget your passport.",
+          "ar": "متنساش الباسبور بتاعك.",
+          "mood": "concern",
+          "gesture": "point",
+          "listenGesture": "concern",
+          "env": "00000001599965100663563143025763100355420100000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s3",
+      "stage": 3,
+      "background": "street",
+      "alt": "نادية وعمر قاعدين على مقعد المحطة",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "We stayed in a small hotel.",
+          "ar": "قعدنا في فندق صغير.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "think",
+          "env": "0000000059830016656664200187766225511389774210000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "Last year we visited Aswan.",
+          "ar": "السنة اللي فاتت زرنا أسوان.",
+          "mood": "smile",
+          "gesture": "open",
+          "listenGesture": "smile",
+          "env": "003898510049974588626931166245111478643211",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "I looked at the map.",
+          "ar": "بصّيت على الخريطة.",
+          "mood": "neutral",
+          "gesture": "think",
+          "listenGesture": "neutral",
+          "env": "0000000199988894104605656777651010000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s4",
+      "stage": 4,
+      "background": "street",
+      "alt": "عمر بيحكي ونادية بتسمع، والشمس غايبة",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "Yesterday I went to the market.",
+          "ar": "امبارح رحت السوق.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "think",
+          "env": "0179721144599888869841232755997213100",
+          "envVoice": "m"
+        },
+        {
+          "type": "text",
+          "ar": "went = ماضي go. الماضي البسيط بيحكي عن حاجة خلصت خلاص: went / bought / left.",
+          "seconds": 5
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "We are staying at a small hotel.",
+          "ar": "إحنا قاعدين في فندق صغير دلوقتي.",
+          "mood": "neutral",
+          "gesture": "open",
+          "listenGesture": "smile",
+          "env": "018979995110089676446463111149999841452115777411",
+          "envVoice": "m"
+        },
+        {
+          "type": "text",
+          "ar": "are + staying = مضارع مستمر، حاجة لسه بتحصل. الفرق: We stayed خلص، We are staying دلوقتي.",
+          "seconds": 6
+        },
+        {
+          "type": "slow",
+          "note": "اسمع are staying تاني — الحاجة لسه شغالة دلوقتي"
+        }
+      ]
+    },
+    {
+      "sceneId": "s5",
+      "stage": 5,
+      "background": "street",
+      "alt": "وقفة أسئلة على اللي سمعناه",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w4u2.c2",
+          "kicker": "دورك",
+          "prompt": "حوّل للماضي البسيط: We stay in a small hotel.",
+          "correctAnswers": [
+            "We stayed in a small hotel"
+          ],
+          "acceptedVariants": [
+            "we stayed in a small hotel.",
+            "We stayed in a small hotel."
+          ],
+          "hints": [
+            "stay فعل منتظم: زوّد ed وباقي الجملة زي ما هو."
+          ],
+          "errorCategories": [
+            "spelling",
+            "meaning",
+            "word-order"
+          ],
+          "feedback": {
+            "correct": "صح: We stayed in a small hotel. — stayed = ماضي stay.",
+            "wrongCategory": {
+              "spelling": "stay + ed = stayed، والـ y بتفضل زي ما هي.",
+              "meaning": "الجملة لازم تفضل عن الفندق، والفعل بس هو اللي يتغير.",
+              "word-order": "الترتيب زي ما هو: We + stayed + in a small hotel."
+            },
+            "rule": "الفعل المنتظم + ed = الماضي البسيط."
+          },
+          "masteryTargets": [
+            "obj.w4.g1"
+          ],
+          "evidence": "production"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w4u2.c3",
+          "kicker": "دورك",
+          "prompt": "اكتب بالإنجليزي: «إحنا وصلنا المطار بدري».",
+          "correctAnswers": [
+            "We arrived at the airport early"
+          ],
+          "acceptedVariants": [
+            "we arrived at the airport early.",
+            "We arrived at the airport early."
+          ],
+          "hints": [
+            "arrive → arrived، و at + المكان."
+          ],
+          "errorCategories": [
+            "spelling",
+            "meaning",
+            "word-order"
+          ],
+          "feedback": {
+            "correct": "صح: We arrived at the airport early. — arrived = ماضي arrive.",
+            "wrongCategory": {
+              "spelling": "arrive + ed = arrived (الـ e بتتشال قبل ed).",
+              "meaning": "المعنى: وصلنا المطار بدري، مش سيبنا المطار.",
+              "word-order": "We + arrived + at the airport + early."
+            },
+            "rule": "arrive at + مكان، والفعل المنتظم بياخد ed."
+          },
+          "masteryTargets": [
+            "obj.w4.g1"
+          ],
+          "evidence": "production"
+        }
+      ]
+    },
+    {
+      "sceneId": "s6",
+      "stage": 6,
+      "background": "office",
+      "alt": "نادية وعمر في المكتب بيتكلموا عن رحلة الأقصر",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "We had a nice trip to Luxor.",
+          "ar": "كانت رحلة حلوة للأقصر.",
+          "mood": "smile",
+          "gesture": "open",
+          "listenGesture": "smile",
+          "env": "00000001898589796656675001173004757941114654100000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "The hotel was clean and cheap.",
+          "ar": "الفندق كان نضيف ورخيص.",
+          "mood": "smile",
+          "gesture": "raise",
+          "listenGesture": "smile",
+          "env": "01545997116997353100039656533331113532",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "I bought two train tickets.",
+          "ar": "اشتريت تذكرتين للقطر.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "think",
+          "env": "00000001777369930117871138999921440254200000000000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s7",
+      "stage": 7,
+      "background": "office",
+      "alt": "سؤال في موقف جديد عن صاحب في فندق",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w4u2.c4",
+          "kicker": "موقف جديد",
+          "prompt": "صاحبك قاعد في فندق في الأقصر دلوقتي، وهو لسه هناك. اكتب جملة تقول إنه قاعد هناك (مضارع مستمر).",
+          "correctAnswers": [
+            "He is staying in a hotel"
+          ],
+          "acceptedVariants": [
+            "He's staying in a hotel",
+            "he is staying in a hotel.",
+            "He is staying at a hotel",
+            "He is staying in a small hotel"
+          ],
+          "hints": [
+            "he معاها is، والفعل بياخد ing."
+          ],
+          "errorCategories": [
+            "agreement",
+            "spelling",
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: He is staying in a hotel. — is + staying = لسه قاعد هناك.",
+            "wrongCategory": {
+              "agreement": "he / she / it معاها is، مش are.",
+              "spelling": "stay → staying، والـ y بتفضل.",
+              "meaning": "عشان تبان لسه بتحصل، لازم is + فعل + ing."
+            },
+            "rule": "he / she / it + is + فعل + ing = حاجة لسه بتحصل."
+          },
+          "masteryTargets": [
+            "obj.w4.g2"
+          ],
+          "evidence": "production",
+          "transfer": true
+        }
+      ]
+    }
+  ]
+}

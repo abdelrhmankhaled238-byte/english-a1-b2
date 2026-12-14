@@ -1,0 +1,452 @@
+{
+  "videoId": "v-w4u6",
+  "contentVersion": 1,
+  "reviewStatus": "needs-human-review",
+  "unitId": "w4u6",
+  "level": "A2",
+  "format": "conversation",
+  "formatLabel": "محادثة في الأجازة",
+  "title": "أجازة على البحر: النهارده وامبارح",
+  "canDo": "تحكي عن الجو النهارده وامبارح، وتقول إنت بتعمل إيه في الأجازة",
+  "objectives": [
+    "obj.w4.g1",
+    "obj.w4.g2"
+  ],
+  "estimatedSeconds": 150,
+  "measuredSpokenSeconds": 21,
+  "captions": "en",
+  "cast": [
+    {
+      "id": "nadia",
+      "name": "Nadia",
+      "side": "left",
+      "voice": "f"
+    },
+    {
+      "id": "omar",
+      "name": "Omar",
+      "side": "right",
+      "voice": "m"
+    },
+    {
+      "id": "hana",
+      "name": "Hana",
+      "side": "left",
+      "voice": "f"
+    }
+  ],
+  "scenes": [
+    {
+      "sceneId": "s1",
+      "stage": 1,
+      "background": "home",
+      "alt": "نادية وعمر في شقة صغيرة عند البحر، الشباك مفتوح",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "نادية وعمر في أجازة عند البحر. النهارده شمس، بس امبارح كان مطر، والقرار: يخرجوا ولا يستنوا؟",
+          "seconds": 4
+        },
+        {
+          "type": "text",
+          "ar": "بعد الدرس هتقدر تحكي عن الجو النهارده وامبارح، وتقول إنت بتعمل إيه في الأجازة.",
+          "seconds": 5
+        }
+      ]
+    },
+    {
+      "sceneId": "s2",
+      "stage": 3,
+      "background": "home",
+      "alt": "نادية بتبص من الشباك وعمر لابس جاكت",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "It is sunny today.",
+          "ar": "النهارده شمس.",
+          "blind": true,
+          "mood": "smile",
+          "gesture": "point",
+          "listenGesture": "smile",
+          "env": "0000000058474100179579115577765310000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w4u6.c1",
+          "kicker": "توقّع",
+          "prompt": "قبل ما تسمع: نادية بصّت من الشباك الصبح في يوم أجازة. هتقول إيه؟",
+          "options": [
+            "It is sunny today.",
+            "The price is too high.",
+            "Have you eaten yet?"
+          ],
+          "correctAnswers": [
+            "It is sunny today."
+          ],
+          "hints": [
+            "في يوم أجازة، أول حاجة بتبص عليها هي الشمس."
+          ],
+          "errorCategories": [
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: It is sunny today. — الجو أول حاجة بتتقال في يوم أجازة.",
+            "wrongCategory": {
+              "meaning": "التاني عن سعر، والتالت عن أكل. الاتنين مش كلام عن الجو."
+            },
+            "rule": "الكلام عن الأجازة بيبدأ بالجو النهارده."
+          },
+          "masteryTargets": [
+            "obj.w4.words6"
+          ],
+          "evidence": "recognition"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "Yesterday was rainy.",
+          "ar": "امبارح كان مطر.",
+          "mood": "concern",
+          "gesture": "think",
+          "listenGesture": "concern",
+          "env": "0159841133798776211577654211",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "The sea is blue and calm.",
+          "ar": "البحر أزرق وهادي.",
+          "mood": "smile",
+          "gesture": "open",
+          "listenGesture": "smile",
+          "env": "000000003386100799842115699899841147876754300000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "branch",
+          "branchId": "v-w4u6.b1",
+          "kicker": "اختار",
+          "prompt": "النهارده شمس والبحر هادي، وإنت في أجازة. تعمل إيه؟",
+          "options": [
+            {
+              "label": "We swam at the beach.",
+              "goto": "s3",
+              "why": "شمس وبحر هادي = يوم الشاطئ. النهارده أحسن يوم في الأسبوع."
+            },
+            {
+              "label": "I looked at the map.",
+              "goto": "s2a",
+              "why": "الخريطة مش هتعوّضك يوم شمس. الشمس مشيت وإنت بتقرا."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "s2a",
+      "stage": 3,
+      "background": "home",
+      "alt": "عمر قاعد على الترابيزة بالخريطة والشمس بدأت تغيب",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "قعدت تقرا الخريطة، والشمس مشيت. نادية فكّرتك إنكم في أجازة الأسبوع ده بس.",
+          "seconds": 4
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "We are on holiday this week.",
+          "ar": "إحنا في أجازة الأسبوع ده.",
+          "mood": "concern",
+          "gesture": "open",
+          "listenGesture": "concern",
+          "env": "0000000026888998724997775765145110355301100000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s3",
+      "stage": 3,
+      "background": "street",
+      "alt": "نادية وعمر على الشاطئ والشمس فوقيهم",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "We swam at the beach.",
+          "ar": "عومنا على الشاطئ.",
+          "mood": "smile",
+          "gesture": "open",
+          "listenGesture": "smile",
+          "env": "0159611139988742147307417963101110",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "The weather was great.",
+          "ar": "الجو كان حلو.",
+          "mood": "smile",
+          "gesture": "raise",
+          "listenGesture": "smile",
+          "env": "00000000379869926998851014789996101000000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "I took a photo of the sea.",
+          "ar": "صورت البحر.",
+          "mood": "smile",
+          "gesture": "point",
+          "listenGesture": "smile",
+          "env": "0158511781492018996797651113100254221",
+          "envVoice": "m"
+        }
+      ]
+    },
+    {
+      "sceneId": "s4",
+      "stage": 4,
+      "background": "street",
+      "alt": "عمر ونادية قاعدين بيحكوا عن اليوم",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "Yesterday I went to the market.",
+          "ar": "امبارح رحت السوق.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "think",
+          "env": "0179721144599888869841232755997213100",
+          "envVoice": "m"
+        },
+        {
+          "type": "text",
+          "ar": "went = ماضي go. الماضي البسيط: حاجة حصلت وخلصت، والوقت بيتقال: yesterday / last week.",
+          "seconds": 6
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "We are staying at a small hotel.",
+          "ar": "إحنا قاعدين في فندق صغير دلوقتي.",
+          "mood": "neutral",
+          "gesture": "open",
+          "listenGesture": "smile",
+          "env": "000000004789820047668956410189997335401389875310000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "text",
+          "ar": "are + staying = لسه بتحصل. الفرق: Yesterday was rainy (خلص) و It is sunny today (دلوقتي).",
+          "seconds": 6
+        },
+        {
+          "type": "slow",
+          "note": "اسمع was و is — واحدة خلصت وواحدة لسه"
+        }
+      ]
+    },
+    {
+      "sceneId": "s5",
+      "stage": 5,
+      "background": "street",
+      "alt": "وقفة أسئلة على اللي سمعناه",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w4u6.c2",
+          "kicker": "دورك",
+          "prompt": "حوّل للماضي: We are on holiday this week.",
+          "correctAnswers": [
+            "We were on holiday last week"
+          ],
+          "acceptedVariants": [
+            "we were on holiday last week.",
+            "We were on holiday last week."
+          ],
+          "hints": [
+            "are → were، و this week بتبقى last week."
+          ],
+          "errorCategories": [
+            "agreement",
+            "meaning",
+            "spelling"
+          ],
+          "feedback": {
+            "correct": "صح: We were on holiday last week. — were = ماضي are.",
+            "wrongCategory": {
+              "agreement": "we معاها were، مش was.",
+              "meaning": "الأسبوع اللي فات، مش الأسبوع ده.",
+              "spelling": "were بتتكتب كلمة واحدة."
+            },
+            "rule": "are → were، و this → last لما الكلام يبقى عن اللي فات."
+          },
+          "masteryTargets": [
+            "obj.w4.g1"
+          ],
+          "evidence": "production"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w4u6.c3",
+          "kicker": "دورك",
+          "prompt": "اكتب بالإنجليزي: «امبارح كان مطر».",
+          "correctAnswers": [
+            "Yesterday was rainy"
+          ],
+          "acceptedVariants": [
+            "yesterday was rainy.",
+            "Yesterday was rainy."
+          ],
+          "hints": [
+            "is ماضيها was، و rainy صفة الجو."
+          ],
+          "errorCategories": [
+            "agreement",
+            "meaning",
+            "spelling"
+          ],
+          "feedback": {
+            "correct": "صح: Yesterday was rainy. — was = ماضي is.",
+            "wrongCategory": {
+              "agreement": "مع yesterday بنقول was، مش were.",
+              "meaning": "الجملة عن مطر امبارح، مش شمس النهارده.",
+              "spelling": "rainy بتتكتب بـ y في الآخر."
+            },
+            "rule": "is → was في الماضي، والصفة تفضل زي ما هي."
+          },
+          "masteryTargets": [
+            "obj.w4.g1"
+          ],
+          "evidence": "production"
+        }
+      ]
+    },
+    {
+      "sceneId": "s6",
+      "stage": 6,
+      "background": "office",
+      "alt": "عمر رجع الشغل وبيحكي لهانا عن الأجازة",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "We had a nice trip to Luxor.",
+          "ar": "كانت رحلة حلوة للأقصر.",
+          "mood": "smile",
+          "gesture": "open",
+          "listenGesture": "smile",
+          "env": "00000001898589796656675001173004757941114654100000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "We enjoyed the trip a lot.",
+          "ar": "استمتعنا بالرحلة جدًا.",
+          "mood": "smile",
+          "gesture": "raise",
+          "listenGesture": "smile",
+          "env": "01379987843999961164112991012543888861000",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "I bought two train tickets.",
+          "ar": "اشتريت تذكرتين للقطر.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "think",
+          "env": "00000001777369930117871138999921440254200000000000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s7",
+      "stage": 7,
+      "background": "office",
+      "alt": "سؤال في موقف جديد عن حد بيعوم دلوقتي",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w4u6.c4",
+          "kicker": "موقف جديد",
+          "prompt": "صاحبك في أجازة على البحر دلوقتي وبيعوم كل يوم. اكتب جملة تقول إنه بيعوم دلوقتي (مضارع مستمر).",
+          "correctAnswers": [
+            "He is swimming"
+          ],
+          "acceptedVariants": [
+            "He is swimming now",
+            "He's swimming",
+            "he is swimming.",
+            "He is swimming at the beach"
+          ],
+          "hints": [
+            "he معاها is، و swim بياخد ing."
+          ],
+          "errorCategories": [
+            "agreement",
+            "spelling",
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: He is swimming. — is + swimming = بيعوم دلوقتي.",
+            "wrongCategory": {
+              "agreement": "he معاها is، مش are.",
+              "spelling": "swim → swimming (الـ m بتتكرر).",
+              "meaning": "عشان تبان بيعوم دلوقتي، لازم is + فعل + ing."
+            },
+            "rule": "he / she / it + is + فعل + ing = حاجة لسه بتحصل."
+          },
+          "masteryTargets": [
+            "obj.w4.g2"
+          ],
+          "evidence": "production",
+          "transfer": true
+        }
+      ]
+    }
+  ]
+}

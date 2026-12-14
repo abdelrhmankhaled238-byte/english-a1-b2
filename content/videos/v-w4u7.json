@@ -1,0 +1,453 @@
+{
+  "videoId": "v-w4u7",
+  "contentVersion": 1,
+  "reviewStatus": "needs-human-review",
+  "unitId": "w4u7",
+  "level": "A2",
+  "format": "conversation",
+  "formatLabel": "محادثة عن رحلة",
+  "title": "حكاية رحلة دبي",
+  "canDo": "تحكي رحلة كاملة: سافرت إزاي، عملت إيه، واستمتعت ولا لأ",
+  "objectives": [
+    "obj.w4.g1",
+    "obj.w4.g2"
+  ],
+  "estimatedSeconds": 150,
+  "measuredSpokenSeconds": 21.5,
+  "captions": "en",
+  "cast": [
+    {
+      "id": "hana",
+      "name": "Hana",
+      "side": "left",
+      "voice": "f"
+    },
+    {
+      "id": "omar",
+      "name": "Omar",
+      "side": "right",
+      "voice": "m"
+    },
+    {
+      "id": "nadia",
+      "name": "Nadia",
+      "side": "left",
+      "voice": "f"
+    }
+  ],
+  "scenes": [
+    {
+      "sceneId": "s1",
+      "stage": 1,
+      "background": "home",
+      "alt": "عمر وهانا قاعدين على ترابيزة كافيه، شنطة سفر جانبه",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "عمر رجع من دبي، وهانا بتسأله عن الرحلة: راح إزاي، وعمل إيه هناك، واستمتع ولا لأ.",
+          "seconds": 4
+        },
+        {
+          "type": "text",
+          "ar": "بعد الدرس هتقدر تحكي رحلة كاملة: السفر، واللي عملته، ورأيك في الرحلة.",
+          "seconds": 5
+        }
+      ]
+    },
+    {
+      "sceneId": "s2",
+      "stage": 3,
+      "background": "home",
+      "alt": "عمر بيحكي لهانا وهو بيفتح صور الموبايل",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "We flew to Dubai.",
+          "ar": "سافرنا دبي بالطيارة.",
+          "blind": true,
+          "mood": "smile",
+          "gesture": "open",
+          "listenGesture": "smile",
+          "env": "017875200124789920431789722776531",
+          "envVoice": "m"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w4u7.c1",
+          "kicker": "توقّع",
+          "prompt": "قبل ما تسمع: عمر سافر بالطيارة. إيه اللي متوقّع يقوله بعد كده عن المطار؟",
+          "options": [
+            "We arrived at the airport early.",
+            "She bought a new bag.",
+            "The price is too high."
+          ],
+          "correctAnswers": [
+            "We arrived at the airport early."
+          ],
+          "hints": [
+            "حكاية السفر بتبدأ بالمطار."
+          ],
+          "errorCategories": [
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: We arrived at the airport early. — المطار هو أول مشهد في حكاية الطيارة.",
+            "wrongCategory": {
+              "meaning": "التاني عن شنطة، والتالت عن سعر. الاتنين مش تكمّلة لحكاية سفر."
+            },
+            "rule": "حكاية الرحلة: طيارة → مطار → فندق → اللي عملته."
+          },
+          "masteryTargets": [
+            "obj.w4.words7"
+          ],
+          "evidence": "recognition"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "We arrived at the airport early.",
+          "ar": "وصلنا المطار بدري.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "think",
+          "env": "0169999983116612699960139711697454210",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "My father drove all night.",
+          "ar": "أبويا ساق طول الليل.",
+          "mood": "neutral",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "00000000599951069995795215799745999986655301000000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "branch",
+          "branchId": "v-w4u7.b1",
+          "kicker": "اختار",
+          "prompt": "هانا سألتك: عملت إيه هناك؟ تجاوب بإيه؟",
+          "options": [
+            {
+              "label": "I took a photo of the sea.",
+              "goto": "s3",
+              "why": "الصورة بتخلي الحكاية تتحكي، وهانا هتسأل تاني."
+            },
+            {
+              "label": "I bought two train tickets.",
+              "goto": "s2a",
+              "why": "تذاكر قطر في حكاية طيارة؟ هانا سابتك وبدأت تحكي عن نفسها."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "s2a",
+      "stage": 3,
+      "background": "home",
+      "alt": "هانا بتحكي عن نفسها وعمر ساكت",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "الكلام عن تذاكر القطر في حكاية طيران خلّى هانا تسيبك وتبدأ تحكي عن نفسها.",
+          "seconds": 4
+        },
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "She bought a new bag.",
+          "ar": "هي اشترت شنطة جديدة.",
+          "mood": "neutral",
+          "gesture": "point",
+          "listenGesture": "neutral",
+          "env": "000000001117738995787768845999986421000000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s3",
+      "stage": 3,
+      "background": "home",
+      "alt": "عمر بيفتح الصور على الموبايل وهانا بتبص",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "We swam at the beach.",
+          "ar": "عومنا على الشاطئ.",
+          "mood": "smile",
+          "gesture": "open",
+          "listenGesture": "smile",
+          "env": "0159611139988742147307417963101110",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "The hotel was clean and cheap.",
+          "ar": "الفندق كان نضيف ورخيص.",
+          "mood": "smile",
+          "gesture": "raise",
+          "listenGesture": "smile",
+          "env": "0000000045793497138999555210128997556412389630010000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "I took a photo of the sea.",
+          "ar": "صورت البحر.",
+          "mood": "smile",
+          "gesture": "point",
+          "listenGesture": "smile",
+          "env": "0158511781492018996797651113100254221",
+          "envVoice": "m"
+        }
+      ]
+    },
+    {
+      "sceneId": "s4",
+      "stage": 4,
+      "background": "home",
+      "alt": "عمر بيقارن بين رحلته وإقامة هانا",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "Yesterday I went to the market.",
+          "ar": "امبارح رحت السوق.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "think",
+          "env": "0179721144599888869841232755997213100",
+          "envVoice": "m"
+        },
+        {
+          "type": "text",
+          "ar": "went / flew / took = ماضي شاذ بيتغير شكله. الحكاية كلها ماضي بسيط.",
+          "seconds": 6
+        },
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "We are staying at a small hotel.",
+          "ar": "إحنا قاعدين في فندق صغير دلوقتي.",
+          "mood": "neutral",
+          "gesture": "open",
+          "listenGesture": "smile",
+          "env": "000000004789820047668956410189997335401389875310000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "text",
+          "ar": "are + staying = لسه بتحصل. الفرق: We flew (خلص) و We are staying (دلوقتي).",
+          "seconds": 6
+        },
+        {
+          "type": "slow",
+          "note": "اسمع flew و are staying — الأولى خلصت والتانية لسه"
+        }
+      ]
+    },
+    {
+      "sceneId": "s5",
+      "stage": 5,
+      "background": "home",
+      "alt": "وقفة أسئلة على اللي سمعناه",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w4u7.c2",
+          "kicker": "دورك",
+          "prompt": "حوّل للماضي البسيط: We fly to Dubai.",
+          "correctAnswers": [
+            "We flew to Dubai"
+          ],
+          "acceptedVariants": [
+            "we flew to dubai.",
+            "We flew to Dubai."
+          ],
+          "hints": [
+            "fly ماضيها شاذ: flew."
+          ],
+          "errorCategories": [
+            "meaning",
+            "spelling",
+            "word-order"
+          ],
+          "feedback": {
+            "correct": "صح: We flew to Dubai. — flew = ماضي fly.",
+            "wrongCategory": {
+              "meaning": "الجملة عن السفر بالطيارة، والفعل بس هو اللي يتغير.",
+              "spelling": "fly → flew، مش flied.",
+              "word-order": "We + flew + to Dubai."
+            },
+            "rule": "fly → flew، والمكان بيفضل زي ما هو."
+          },
+          "masteryTargets": [
+            "obj.w4.g1"
+          ],
+          "evidence": "production"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w4u7.c3",
+          "kicker": "دورك",
+          "prompt": "اكتب بالإنجليزي: «صورت البحر».",
+          "correctAnswers": [
+            "I took a photo of the sea"
+          ],
+          "acceptedVariants": [
+            "i took a photo of the sea.",
+            "I took a photo of the sea.",
+            "I took a photo of the beach"
+          ],
+          "hints": [
+            "take ماضيها took، و a photo of + الحاجة."
+          ],
+          "errorCategories": [
+            "meaning",
+            "spelling",
+            "word-order"
+          ],
+          "feedback": {
+            "correct": "صح: I took a photo of the sea. — took = ماضي take.",
+            "wrongCategory": {
+              "meaning": "المعنى: صورت، مش شفت ولا عومت.",
+              "spelling": "take → took، مش taked.",
+              "word-order": "I + took + a photo + of the sea."
+            },
+            "rule": "take a photo of + الحاجة، و take → took."
+          },
+          "masteryTargets": [
+            "obj.w4.g1"
+          ],
+          "evidence": "production"
+        }
+      ]
+    },
+    {
+      "sceneId": "s6",
+      "stage": 6,
+      "background": "office",
+      "alt": "نادية وعمر في المكتب بيتكلموا عن رحلة الأقصر",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "We had a nice trip to Luxor.",
+          "ar": "كانت رحلة حلوة للأقصر.",
+          "mood": "smile",
+          "gesture": "open",
+          "listenGesture": "smile",
+          "env": "00000001898589796656675001173004757941114654100000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "We enjoyed the trip a lot.",
+          "ar": "استمتعنا بالرحلة جدًا.",
+          "mood": "smile",
+          "gesture": "raise",
+          "listenGesture": "smile",
+          "env": "01379987843999961164112991012543888861000",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "I bought two train tickets.",
+          "ar": "اشتريت تذكرتين للقطر.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "think",
+          "env": "00000001777369930117871138999921440254200000000000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s7",
+      "stage": 7,
+      "background": "office",
+      "alt": "سؤال في موقف جديد عن حد لسه بيدور على شغل",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w4u7.c4",
+          "kicker": "موقف جديد",
+          "prompt": "صاحبك لسه في دبي وبيعمل مقابلات شغل هناك. اكتب جملة تقول إنه لسه بيدور على شغل (مضارع مستمر).",
+          "correctAnswers": [
+            "He is looking for work"
+          ],
+          "acceptedVariants": [
+            "He is looking for work",
+            "He's looking for work",
+            "he is looking for work.",
+            "He is looking for a job"
+          ],
+          "hints": [
+            "he معاها is، و look بياخد ing."
+          ],
+          "errorCategories": [
+            "agreement",
+            "spelling",
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: He is looking for work. — is + looking = لسه بيدور.",
+            "wrongCategory": {
+              "agreement": "he معاها is، مش are.",
+              "spelling": "look → looking (بس زوّد ing).",
+              "meaning": "عشان تبان لسه بيدور، لازم is + فعل + ing."
+            },
+            "rule": "he / she / it + is + فعل + ing = حاجة لسه بتحصل."
+          },
+          "masteryTargets": [
+            "obj.w4.g2"
+          ],
+          "evidence": "production",
+          "transfer": true
+        }
+      ]
+    }
+  ]
+}

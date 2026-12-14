@@ -1,0 +1,454 @@
+{
+  "videoId": "v-w4u3",
+  "contentVersion": 1,
+  "reviewStatus": "needs-human-review",
+  "unitId": "w4u3",
+  "level": "A2",
+  "format": "conversation",
+  "formatLabel": "محادثة في محل",
+  "title": "في المحل: المقاس والسعر",
+  "canDo": "تسأل عن المقاس والسعر، تجرّب قبل ما تدفع، وتحكي عن حاجة اشتريتها امبارح",
+  "objectives": [
+    "obj.w4.g1",
+    "obj.w4.g2"
+  ],
+  "estimatedSeconds": 147,
+  "measuredSpokenSeconds": 18.9,
+  "captions": "en",
+  "cast": [
+    {
+      "id": "mona",
+      "name": "Mona",
+      "side": "left",
+      "voice": "f"
+    },
+    {
+      "id": "omar",
+      "name": "Omar",
+      "side": "right",
+      "voice": "m"
+    },
+    {
+      "id": "hana",
+      "name": "Hana",
+      "side": "left",
+      "voice": "f"
+    }
+  ],
+  "scenes": [
+    {
+      "sceneId": "s1",
+      "stage": 1,
+      "background": "shop",
+      "alt": "محل هدوم فيه رفوف ومرايا، منى ورا الكاشير وعمر واقف قدامها",
+      "cast": [
+        "mona",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "عمر داخل محل هدوم عشان يجيب جزمة للفرح، وعاجبه جاكيت كمان، ومحتاج يعرف المقاس والسعر قبل ما يدفع.",
+          "seconds": 4
+        },
+        {
+          "type": "text",
+          "ar": "بعد الدرس هتقدر تسأل عن المقاس والسعر، وتجرّب قبل الدفع، وتحكي عن حاجة اشتريتها.",
+          "seconds": 5
+        }
+      ]
+    },
+    {
+      "sceneId": "s2",
+      "stage": 3,
+      "background": "shop",
+      "alt": "عمر بيبص على الجزمة ومنى بتقيس المقاس",
+      "cast": [
+        "mona",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "I need new shoes.",
+          "ar": "محتاج جزمة جديدة.",
+          "blind": true,
+          "mood": "neutral",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "017866534579533479653100",
+          "envVoice": "m"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w4u3.c1",
+          "kicker": "توقّع",
+          "prompt": "قبل ما تسمع: عمر قال إنه محتاج جزمة. منى واقفة ورا الكاشير. إيه أول سؤال هتسأله؟",
+          "options": [
+            "What size do you wear?",
+            "There is a ten percent discount.",
+            "I have an appointment with the doctor."
+          ],
+          "correctAnswers": [
+            "What size do you wear?"
+          ],
+          "hints": [
+            "قبل السعر، البايع بيسأل عن المقاس."
+          ],
+          "errorCategories": [
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: What size do you wear? — المقاس هو أول سؤال في محل جزمة.",
+            "wrongCategory": {
+              "meaning": "التاني عن خصم، والتالت عن دكتور. الاتنين مش أول سؤال للزبون."
+            },
+            "rule": "في المحل: المقاس الأول، بعدين السعر، بعدين التجربة."
+          },
+          "masteryTargets": [
+            "obj.w4.words3"
+          ],
+          "evidence": "recognition"
+        },
+        {
+          "type": "line",
+          "speaker": "mona",
+          "en": "What size do you wear?",
+          "ar": "بتلبس مقاس كام؟",
+          "mood": "neutral",
+          "gesture": "point",
+          "listenGesture": "think",
+          "env": "00000002589500047775201666567865310000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "How much does it cost?",
+          "ar": "ده بكام؟",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "neutral",
+          "env": "006969811049344014998310000",
+          "envVoice": "m"
+        },
+        {
+          "type": "branch",
+          "branchId": "v-w4u3.b1",
+          "kicker": "اختار",
+          "prompt": "المقاس موجود والسعر عاجبك. تعمل إيه قبل ما تدفع؟",
+          "options": [
+            {
+              "label": "Can I try this jacket?",
+              "goto": "s3",
+              "why": "تجرّب الأول: المقاس مش زي الصورة."
+            },
+            {
+              "label": "I paid by card.",
+              "goto": "s2a",
+              "why": "دفعت قبل ما تقيس. والخصم كان موجود قبل الدفع، إنت سمعته بعدين."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "s2a",
+      "stage": 3,
+      "background": "shop",
+      "alt": "عمر ماسك الكارت ومنى بتبص على الفاتورة",
+      "cast": [
+        "mona",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "دفعت من غير ما تقيس، والخصم كان موجود قبل الدفع. سمعته وإنت خارج.",
+          "seconds": 4
+        },
+        {
+          "type": "line",
+          "speaker": "mona",
+          "en": "There is a ten percent discount.",
+          "ar": "في خصم عشرة في المية.",
+          "mood": "smile",
+          "gesture": "open",
+          "listenGesture": "smile",
+          "env": "000000014699863371136673164005554101661004554321000000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s3",
+      "stage": 3,
+      "background": "shop",
+      "alt": "عمر بيمسك قميص ومنى بتوريه جاكيت تاني",
+      "cast": [
+        "mona",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "How much does this shirt cost?",
+          "ar": "القميص ده بكام؟",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "think",
+          "env": "00797594220861099313269931003884210000",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "mona",
+          "en": "This shirt is cheap.",
+          "ar": "القميص ده رخيص.",
+          "mood": "smile",
+          "gesture": "point",
+          "listenGesture": "smile",
+          "env": "000000004489423288377300123998740011000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "The price is too high.",
+          "ar": "السعر عالي أوي.",
+          "mood": "concern",
+          "gesture": "think",
+          "listenGesture": "concern",
+          "env": "014301499852100031001148794259866321",
+          "envVoice": "m"
+        }
+      ]
+    },
+    {
+      "sceneId": "s4",
+      "stage": 4,
+      "background": "shop",
+      "alt": "عمر بيشرح لمى إزاي دفع",
+      "cast": [
+        "mona",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "I paid by card.",
+          "ar": "دفعت بالكارت.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "think",
+          "env": "0179720118763127841112999854311",
+          "envVoice": "m"
+        },
+        {
+          "type": "text",
+          "ar": "paid = ماضي pay. الماضي البسيط بيقول اللي حصل وخلص: paid / bought / tried.",
+          "seconds": 5
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "We are staying at a small hotel.",
+          "ar": "إحنا قاعدين في فندق صغير دلوقتي.",
+          "mood": "neutral",
+          "gesture": "open",
+          "listenGesture": "smile",
+          "env": "018979995110089676446463111149999841452115777411",
+          "envVoice": "m"
+        },
+        {
+          "type": "text",
+          "ar": "are + staying = لسه بتحصل دلوقتي. الفرق: I paid خلص، We are staying لسه.",
+          "seconds": 6
+        },
+        {
+          "type": "slow",
+          "note": "اسمع paid الأول وبعدها are staying — واحدة خلصت وواحدة لسه"
+        }
+      ]
+    },
+    {
+      "sceneId": "s5",
+      "stage": 5,
+      "background": "shop",
+      "alt": "وقفة أسئلة على اللي سمعناه",
+      "cast": [
+        "mona",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w4u3.c2",
+          "kicker": "دورك",
+          "prompt": "حوّل للماضي البسيط: This shirt is cheap.",
+          "correctAnswers": [
+            "This shirt was cheap"
+          ],
+          "acceptedVariants": [
+            "this shirt was cheap.",
+            "This shirt was cheap."
+          ],
+          "hints": [
+            "is ماضيها was."
+          ],
+          "errorCategories": [
+            "agreement",
+            "meaning",
+            "spelling"
+          ],
+          "feedback": {
+            "correct": "صح: This shirt was cheap. — was = ماضي is.",
+            "wrongCategory": {
+              "agreement": "مع it / this بنقول was، مش were.",
+              "meaning": "الجملة لازم تفضل عن القميص، والفعل بس هو اللي يتغير.",
+              "spelling": "was بتتكتب كلمة واحدة، مش waas ولا waz."
+            },
+            "rule": "is / am → was، و are → were."
+          },
+          "masteryTargets": [
+            "obj.w4.g1"
+          ],
+          "evidence": "production"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w4u3.c3",
+          "kicker": "دورك",
+          "prompt": "اكتب بالإنجليزي: «اشتريت جزمة امبارح».",
+          "correctAnswers": [
+            "I bought shoes yesterday"
+          ],
+          "acceptedVariants": [
+            "I bought new shoes yesterday",
+            "I bought a pair of shoes yesterday",
+            "i bought shoes yesterday.",
+            "I bought shoes yesterday."
+          ],
+          "hints": [
+            "buy ماضيها شاذ: bought."
+          ],
+          "errorCategories": [
+            "meaning",
+            "spelling",
+            "word-order"
+          ],
+          "feedback": {
+            "correct": "صح: I bought shoes yesterday. — bought = ماضي buy.",
+            "wrongCategory": {
+              "meaning": "المعنى لازم يبقى شراء جزمة، مش لبس جزمة.",
+              "spelling": "buy → bought، مش buyed.",
+              "word-order": "I + bought + shoes + yesterday."
+            },
+            "rule": "buy → bought، والزمن بيتقال في آخر الجملة: yesterday."
+          },
+          "masteryTargets": [
+            "obj.w4.g1"
+          ],
+          "evidence": "production"
+        }
+      ]
+    },
+    {
+      "sceneId": "s6",
+      "stage": 6,
+      "background": "home",
+      "alt": "عمر في البيت بيفتح الكيس قدام أخته هانا",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "That phone is expensive.",
+          "ar": "التليفون ده غالي.",
+          "mood": "surprise",
+          "gesture": "point",
+          "listenGesture": "surprise",
+          "env": "0000000044898100598995242100457940354320000000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "Do you have change for fifty pounds?",
+          "ar": "عندك فكة لخمسين جنيه؟",
+          "mood": "neutral",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "00367789411278655321163106610241147765321000",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "He bought a blue shirt.",
+          "ar": "هو اشترى قميص أزرق.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "neutral",
+          "env": "0056239973631369663334985100",
+          "envVoice": "m"
+        }
+      ]
+    },
+    {
+      "sceneId": "s7",
+      "stage": 7,
+      "background": "home",
+      "alt": "سؤال في موقف جديد عن حاجة لسه بتحصل",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w4u3.c4",
+          "kicker": "موقف جديد",
+          "prompt": "أختك بتسألك إنت قاعد فين في السفر. اكتب جملة تقول إنك قاعد في فندق دلوقتي (مضارع مستمر).",
+          "correctAnswers": [
+            "I am staying in a hotel"
+          ],
+          "acceptedVariants": [
+            "I'm staying in a hotel",
+            "i am staying in a hotel.",
+            "I am staying at a hotel",
+            "I am staying in a small hotel"
+          ],
+          "hints": [
+            "I معاها am، والفعل بياخد ing."
+          ],
+          "errorCategories": [
+            "agreement",
+            "spelling",
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: I am staying in a hotel. — am + staying = لسه قاعد.",
+            "wrongCategory": {
+              "agreement": "I معاها am، مش is ولا are.",
+              "spelling": "stay → staying، والـ y بتفضل.",
+              "meaning": "عشان تبان لسه بتحصل، لازم am + فعل + ing."
+            },
+            "rule": "I + am + فعل + ing = حاجة لسه بتحصل."
+          },
+          "masteryTargets": [
+            "obj.w4.g2"
+          ],
+          "evidence": "production",
+          "transfer": true
+        }
+      ]
+    }
+  ]
+}

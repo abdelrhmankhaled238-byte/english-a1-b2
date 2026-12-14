@@ -1,0 +1,453 @@
+{
+  "videoId": "v-w4u5",
+  "contentVersion": 1,
+  "reviewStatus": "needs-human-review",
+  "unitId": "w4u5",
+  "level": "A2",
+  "format": "conversation",
+  "formatLabel": "محادثة في محل",
+  "title": "الخصم والجو: أشتري دلوقتي؟",
+  "canDo": "تسأل عن الخصم، وتقول حاجة حصلت إمتى (ago / last week)، وتحكي عن الجو",
+  "objectives": [
+    "obj.w4.g1",
+    "obj.w4.g2"
+  ],
+  "estimatedSeconds": 149,
+  "measuredSpokenSeconds": 19.5,
+  "captions": "en",
+  "cast": [
+    {
+      "id": "mona",
+      "name": "Mona",
+      "side": "left",
+      "voice": "f"
+    },
+    {
+      "id": "omar",
+      "name": "Omar",
+      "side": "right",
+      "voice": "m"
+    },
+    {
+      "id": "hana",
+      "name": "Hana",
+      "side": "left",
+      "voice": "f"
+    }
+  ],
+  "scenes": [
+    {
+      "sceneId": "s1",
+      "stage": 1,
+      "background": "shop",
+      "alt": "محل بالطو، منى ورا الكاشير وعمر بيبص على بالطو",
+      "cast": [
+        "mona",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "عمر محتاج بالطو، والجو اتغير من يومين. في خصم الأسبوع ده، بس هو لسه مش عارف.",
+          "seconds": 4
+        },
+        {
+          "type": "text",
+          "ar": "بعد الدرس هتقدر تسأل عن الخصم، وتقول حاجة حصلت إمتى، وتحكي عن الجو النهارده وامبارح.",
+          "seconds": 5
+        }
+      ]
+    },
+    {
+      "sceneId": "s2",
+      "stage": 3,
+      "background": "shop",
+      "alt": "عمر بيسأل منى عن سعر البالطو",
+      "cast": [
+        "mona",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "How much does it cost?",
+          "ar": "ده بكام؟",
+          "blind": true,
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "think",
+          "env": "006969811049344014998310000",
+          "envVoice": "m"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w4u5.c1",
+          "kicker": "توقّع",
+          "prompt": "قبل ما تسمع: عمر سأل عن سعر البالطو في محل عنده خصم الأسبوع ده. منى هتقول إيه؟",
+          "options": [
+            "There is a ten percent discount.",
+            "The train arrives at six.",
+            "I have a terrible headache."
+          ],
+          "correctAnswers": [
+            "There is a ten percent discount."
+          ],
+          "hints": [
+            "لما تسأل عن السعر، البايع بيقولك الخصم لو موجود."
+          ],
+          "errorCategories": [
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: There is a ten percent discount. — الخصم هو أول حاجة بيقولها البايع.",
+            "wrongCategory": {
+              "meaning": "التاني عن القطر، والتالت عن تعب. الاتنين مش رد على سؤال سعر."
+            },
+            "rule": "سؤال السعر في محل فيه خصم = الخصم الأول، بعدين السعر."
+          },
+          "masteryTargets": [
+            "obj.w4.words5"
+          ],
+          "evidence": "recognition"
+        },
+        {
+          "type": "line",
+          "speaker": "mona",
+          "en": "There is a ten percent discount.",
+          "ar": "في خصم عشرة في المية.",
+          "mood": "smile",
+          "gesture": "open",
+          "listenGesture": "smile",
+          "env": "000000014699863371136673164005554101661004554321000000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "The price is too high.",
+          "ar": "السعر عالي أوي.",
+          "mood": "concern",
+          "gesture": "think",
+          "listenGesture": "concern",
+          "env": "014301499852100031001148794259866321",
+          "envVoice": "m"
+        },
+        {
+          "type": "branch",
+          "branchId": "v-w4u5.b1",
+          "kicker": "اختار",
+          "prompt": "الخصم بيخلص النهارده، والسعر لسه عالي. تعمل إيه؟",
+          "options": [
+            {
+              "label": "I will take it now.",
+              "goto": "s3",
+              "why": "الخصم بيخلص النهارده. خدته وإنت لابسه، والسعر مكانش هيرجع."
+            },
+            {
+              "label": "I will come back next week.",
+              "goto": "s2a",
+              "why": "استنيت أسبوع، والخصم خلص والجو بقى مطر وإنت من غير بالطو."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "s2a",
+      "stage": 3,
+      "background": "street",
+      "alt": "عمر ماشي في الشارع تحت المطر من غير بالطو",
+      "cast": [
+        "mona",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "استنيت، والخصم خلص، والجو بقى مطر. البالطو رجع بسعره القديم وإنت لسه من غيره.",
+          "seconds": 4
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "Yesterday was rainy.",
+          "ar": "امبارح كان مطر.",
+          "mood": "concern",
+          "gesture": "think",
+          "listenGesture": "concern",
+          "env": "0159841133798776211577654211",
+          "envVoice": "m"
+        }
+      ]
+    },
+    {
+      "sceneId": "s3",
+      "stage": 3,
+      "background": "shop",
+      "alt": "عمر ومنى بيتكلموا وهو ماسك البالطو",
+      "cast": [
+        "mona",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "I visited my uncle last week.",
+          "ar": "زرت عمي الأسبوع اللي فات.",
+          "mood": "neutral",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "01799459533442366556975177699995111246421010",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "mona",
+          "en": "I met him two days ago.",
+          "ar": "قابلته من يومين.",
+          "mood": "smile",
+          "gesture": "point",
+          "listenGesture": "smile",
+          "env": "000000003679974227992117636665133145654310000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "The weather was great.",
+          "ar": "الجو كان حلو.",
+          "mood": "smile",
+          "gesture": "raise",
+          "listenGesture": "smile",
+          "env": "01443999388676110477320000",
+          "envVoice": "m"
+        }
+      ]
+    },
+    {
+      "sceneId": "s4",
+      "stage": 4,
+      "background": "shop",
+      "alt": "عمر بيربط بين اللي حصل واللي بيحصل دلوقتي",
+      "cast": [
+        "mona",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "Yesterday I went to the market.",
+          "ar": "امبارح رحت السوق.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "think",
+          "env": "0179721144599888869841232755997213100",
+          "envVoice": "m"
+        },
+        {
+          "type": "text",
+          "ar": "last week / yesterday / ago = وقت خلص. الفعل معاهم ماضي بسيط: visited / met / was.",
+          "seconds": 6
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "We are staying at a small hotel.",
+          "ar": "إحنا قاعدين في فندق صغير دلوقتي.",
+          "mood": "neutral",
+          "gesture": "open",
+          "listenGesture": "smile",
+          "env": "018979995110089676446463111149999841452115777411",
+          "envVoice": "m"
+        },
+        {
+          "type": "text",
+          "ar": "are + staying = لسه بتحصل. الفرق: I visited (خلص) و We are staying (دلوقتي).",
+          "seconds": 6
+        },
+        {
+          "type": "slow",
+          "note": "اسمع last week و ago — الاتنين بيقفلوا الحكاية في الماضي"
+        }
+      ]
+    },
+    {
+      "sceneId": "s5",
+      "stage": 5,
+      "background": "shop",
+      "alt": "وقفة أسئلة على اللي سمعناه",
+      "cast": [
+        "mona",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w4u5.c2",
+          "kicker": "دورك",
+          "prompt": "حوّل للماضي البسيط: I visit my uncle.",
+          "correctAnswers": [
+            "I visited my uncle"
+          ],
+          "acceptedVariants": [
+            "i visited my uncle.",
+            "I visited my uncle."
+          ],
+          "hints": [
+            "visit فعل منتظم: زوّد ed."
+          ],
+          "errorCategories": [
+            "spelling",
+            "meaning",
+            "word-order"
+          ],
+          "feedback": {
+            "correct": "صح: I visited my uncle. — visited = ماضي visit.",
+            "wrongCategory": {
+              "spelling": "visit + ed = visited، والـ t بتتكرر زي ما هي.",
+              "meaning": "الجملة عن زيارة العم، والفعل بس هو اللي يتغير.",
+              "word-order": "I + visited + my uncle."
+            },
+            "rule": "الفعل المنتظم + ed = الماضي البسيط."
+          },
+          "masteryTargets": [
+            "obj.w4.g1"
+          ],
+          "evidence": "production"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w4u5.c3",
+          "kicker": "دورك",
+          "prompt": "اكتب بالإنجليزي: «اشتريت البالطو الأسبوع اللي فات».",
+          "correctAnswers": [
+            "I bought the coat last week"
+          ],
+          "acceptedVariants": [
+            "i bought the coat last week.",
+            "I bought the coat last week.",
+            "I bought a coat last week"
+          ],
+          "hints": [
+            "buy ماضيها bought، و last week في الآخر."
+          ],
+          "errorCategories": [
+            "meaning",
+            "spelling",
+            "word-order"
+          ],
+          "feedback": {
+            "correct": "صح: I bought the coat last week. — bought = ماضي buy.",
+            "wrongCategory": {
+              "meaning": "المعنى: اشتريت، مش بعت ولا لبست.",
+              "spelling": "buy → bought، مش buyed.",
+              "word-order": "I + bought + the coat + last week."
+            },
+            "rule": "buy → bought، والوقت بيتقال في آخر الجملة."
+          },
+          "masteryTargets": [
+            "obj.w4.g1"
+          ],
+          "evidence": "production"
+        }
+      ]
+    },
+    {
+      "sceneId": "s6",
+      "stage": 6,
+      "background": "home",
+      "alt": "عمر في البيت بيحكي لهانا عن الرحلة",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "We had a nice trip to Luxor.",
+          "ar": "كانت رحلة حلوة للأقصر.",
+          "mood": "smile",
+          "gesture": "open",
+          "listenGesture": "smile",
+          "env": "00000001898589796656675001173004757941114654100000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "It is sunny today.",
+          "ar": "النهارده شمس.",
+          "mood": "smile",
+          "gesture": "raise",
+          "listenGesture": "smile",
+          "env": "01698511119955631444765210",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "I bought two train tickets.",
+          "ar": "اشتريت تذكرتين للقطر.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "think",
+          "env": "00000001777369930117871138999921440254200000000000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s7",
+      "stage": 7,
+      "background": "home",
+      "alt": "سؤال في موقف جديد عن حد لسه قاعد",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w4u5.c4",
+          "kicker": "موقف جديد",
+          "prompt": "صاحبك رجع من السفر وهو قاعد في بيت أخوه دلوقتي. اكتب جملة تقول إنه لسه قاعد عنده (مضارع مستمر).",
+          "correctAnswers": [
+            "He is staying with his brother"
+          ],
+          "acceptedVariants": [
+            "He's staying with his brother",
+            "he is staying with his brother.",
+            "He is staying at his brother house",
+            "He is staying at his brother’s house"
+          ],
+          "hints": [
+            "he معاها is، و stay بياخد ing."
+          ],
+          "errorCategories": [
+            "agreement",
+            "spelling",
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: He is staying with his brother. — is + staying = لسه قاعد.",
+            "wrongCategory": {
+              "agreement": "he معاها is، مش are.",
+              "spelling": "stay → staying، والـ y بتفضل.",
+              "meaning": "عشان تبان لسه قاعد، لازم is + فعل + ing."
+            },
+            "rule": "he / she / it + is + فعل + ing = حاجة لسه بتحصل."
+          },
+          "masteryTargets": [
+            "obj.w4.g2"
+          ],
+          "evidence": "production",
+          "transfer": true
+        }
+      ]
+    }
+  ]
+}

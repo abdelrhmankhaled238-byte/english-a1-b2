@@ -1,0 +1,451 @@
+{
+  "videoId": "v-w4u4",
+  "contentVersion": 1,
+  "reviewStatus": "needs-human-review",
+  "unitId": "w4u4",
+  "level": "A2",
+  "format": "conversation",
+  "formatLabel": "محادثة عند الكاشير",
+  "title": "على الكاشير: أدفع إزاي؟",
+  "canDo": "تدفع بالكارت أو الكاش، تسأل عن الفكة، وتقول اللي حصل في المحل",
+  "objectives": [
+    "obj.w4.g1",
+    "obj.w4.g2"
+  ],
+  "estimatedSeconds": 148,
+  "measuredSpokenSeconds": 20.2,
+  "captions": "en",
+  "cast": [
+    {
+      "id": "nadia",
+      "name": "Nadia",
+      "side": "left",
+      "voice": "f"
+    },
+    {
+      "id": "omar",
+      "name": "Omar",
+      "side": "right",
+      "voice": "m"
+    },
+    {
+      "id": "hana",
+      "name": "Hana",
+      "side": "left",
+      "voice": "f"
+    }
+  ],
+  "scenes": [
+    {
+      "sceneId": "s1",
+      "stage": 1,
+      "background": "shop",
+      "alt": "كاشير محل، نادية وراه وعمر قدامه ماسك جاكيت وست واقفة جانبهم",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "عمر جرّب الجاكيت وعاجبه، ووصل للكاشير ومش عارف يدفع بالكارت ولا كاش، والست اللي جنبه ضاعت شنطتها.",
+          "seconds": 4
+        },
+        {
+          "type": "text",
+          "ar": "بعد الدرس هتقدر تدفع وتسأل عن الفكة، وتحكي عن حاجة حصلت وإنت واقف في المحل.",
+          "seconds": 5
+        }
+      ]
+    },
+    {
+      "sceneId": "s2",
+      "stage": 3,
+      "background": "shop",
+      "alt": "عمر بيمسك جاكيت ونادية بتقيس المقاس",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "Can I try this jacket?",
+          "ar": "أقدر أجرّب الجاكيت ده؟",
+          "blind": true,
+          "mood": "neutral",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "003698322996263101599841541",
+          "envVoice": "m"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w4u4.c1",
+          "kicker": "توقّع",
+          "prompt": "قبل ما تسمع: عمر عايز يجرّب الجاكيت. نادية ورا الكاشير. هتسأله إيه؟",
+          "options": [
+            "What size do you wear?",
+            "I paid by card.",
+            "The train arrives at six."
+          ],
+          "correctAnswers": [
+            "What size do you wear?"
+          ],
+          "hints": [
+            "قبل التجربة، لازم تعرف المقاس."
+          ],
+          "errorCategories": [
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: What size do you wear? — من غير المقاس مفيش تجربة.",
+            "wrongCategory": {
+              "meaning": "التاني عن الدفع، والتالت عن القطر. الاتنين مش سؤال قبل التجربة."
+            },
+            "rule": "قبل ما تجرّب: المقاس. بعدين: السعر. بعدين: الدفع."
+          },
+          "masteryTargets": [
+            "obj.w4.words4"
+          ],
+          "evidence": "recognition"
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "What size do you wear?",
+          "ar": "بتلبس مقاس كام؟",
+          "mood": "neutral",
+          "gesture": "point",
+          "listenGesture": "think",
+          "env": "00000002589500047775201666567865310000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "Do you have change for fifty pounds?",
+          "ar": "عندك فكة لخمسين جنيه؟",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "neutral",
+          "env": "00367789411278655321163106610241147765321000",
+          "envVoice": "m"
+        },
+        {
+          "type": "branch",
+          "branchId": "v-w4u4.b1",
+          "kicker": "اختار",
+          "prompt": "الجاكيت بمية وعشرين، ومعاك مية بس. تعمل إيه؟",
+          "options": [
+            {
+              "label": "I paid by card.",
+              "goto": "s3",
+              "why": "الكارت بيحل مشكلة الفكة على طول، والجاكيت بيوصلك."
+            },
+            {
+              "label": "She lost her bag.",
+              "goto": "s2a",
+              "why": "كلامك عن شنطة الست مش هيدفع حاجة. الطابور وقف والكاشير قفل الدرج."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "s2a",
+      "stage": 3,
+      "background": "shop",
+      "alt": "ست بتدور على شنطتها والطابور واقف",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "اتكلمت عن شنطة الست بدل ما تدفع. الطابور وقف، والكاشير قفل الدرج.",
+          "seconds": 4
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "She lost her bag.",
+          "ar": "هي ضيّعت شنطتها.",
+          "mood": "concern",
+          "gesture": "point",
+          "listenGesture": "concern",
+          "env": "000000001111687589851013642899977532100000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s3",
+      "stage": 3,
+      "background": "shop",
+      "alt": "نادية بتحكي عن الزبونة وعمر بيبص على الفاكهة جانب المحل",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "She wears a red dress.",
+          "ar": "هي لابسة فستان أحمر.",
+          "mood": "neutral",
+          "gesture": "point",
+          "listenGesture": "think",
+          "env": "000000001111699778888414533787621455321000000000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "They sell fresh fruit here.",
+          "ar": "بيبيعوا فاكهة طازة هنا.",
+          "mood": "surprise",
+          "gesture": "open",
+          "listenGesture": "surprise",
+          "env": "007861119997117952111017972112334221",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "There is a ten percent discount.",
+          "ar": "في خصم عشرة في المية.",
+          "mood": "smile",
+          "gesture": "raise",
+          "listenGesture": "smile",
+          "env": "000000014699863371136673164005554101661004554321000000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s4",
+      "stage": 4,
+      "background": "shop",
+      "alt": "عمر بيدفع ونادية بتبص على الماكينة",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "I paid by card.",
+          "ar": "دفعت بالكارت.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "think",
+          "env": "0179720118763127841112999854311",
+          "envVoice": "m"
+        },
+        {
+          "type": "text",
+          "ar": "paid = ماضي pay. الماضي البسيط بيقول اللي خلص: paid / tried / bought.",
+          "seconds": 5
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "We are staying at a small hotel.",
+          "ar": "إحنا قاعدين في فندق صغير دلوقتي.",
+          "mood": "neutral",
+          "gesture": "open",
+          "listenGesture": "smile",
+          "env": "018979995110089676446463111149999841452115777411",
+          "envVoice": "m"
+        },
+        {
+          "type": "text",
+          "ar": "are + staying = لسه بتحصل. الفرق: I paid (خلص) و We are staying (دلوقتي).",
+          "seconds": 6
+        },
+        {
+          "type": "slow",
+          "note": "اسمع are staying — الحاجة لسه شغالة دلوقتي"
+        }
+      ]
+    },
+    {
+      "sceneId": "s5",
+      "stage": 5,
+      "background": "shop",
+      "alt": "وقفة أسئلة على اللي سمعناه",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w4u4.c2",
+          "kicker": "دورك",
+          "prompt": "حوّل للماضي البسيط: I pay by card.",
+          "correctAnswers": [
+            "I paid by card"
+          ],
+          "acceptedVariants": [
+            "i paid by card.",
+            "I paid by card."
+          ],
+          "hints": [
+            "pay ماضيها شاذ: paid."
+          ],
+          "errorCategories": [
+            "meaning",
+            "spelling",
+            "word-order"
+          ],
+          "feedback": {
+            "correct": "صح: I paid by card. — paid = ماضي pay.",
+            "wrongCategory": {
+              "meaning": "الجملة عن الدفع، والفعل بس هو اللي يتغير.",
+              "spelling": "pay → paid، مش payed.",
+              "word-order": "I + paid + by card."
+            },
+            "rule": "pay → paid، و by card بتفضل زي ما هي."
+          },
+          "masteryTargets": [
+            "obj.w4.g1"
+          ],
+          "evidence": "production"
+        },
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w4u4.c3",
+          "kicker": "دورك",
+          "prompt": "اكتب بالإنجليزي: «ضيّعت شنطتي».",
+          "correctAnswers": [
+            "I lost my bag"
+          ],
+          "acceptedVariants": [
+            "i lost my bag.",
+            "I lost my bag."
+          ],
+          "hints": [
+            "lose ماضيها شاذ: lost."
+          ],
+          "errorCategories": [
+            "meaning",
+            "spelling",
+            "word-order"
+          ],
+          "feedback": {
+            "correct": "صح: I lost my bag. — lost = ماضي lose.",
+            "wrongCategory": {
+              "meaning": "المعنى: أنا ضيّعت الشنطة، مش لقيتها.",
+              "spelling": "lose → lost، مش losed.",
+              "word-order": "I + lost + my bag."
+            },
+            "rule": "lose → lost، و my مع الحاجة بتاعتك."
+          },
+          "masteryTargets": [
+            "obj.w4.g1"
+          ],
+          "evidence": "production"
+        }
+      ]
+    },
+    {
+      "sceneId": "s6",
+      "stage": 6,
+      "background": "office",
+      "alt": "عمر بيحكي لزميلته هانا عن المحل",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "That phone is expensive.",
+          "ar": "التليفون ده غالي.",
+          "mood": "surprise",
+          "gesture": "point",
+          "listenGesture": "surprise",
+          "env": "0000000044898100598995242100457940354320000000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "How much does it cost?",
+          "ar": "ده بكام؟",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "neutral",
+          "env": "006969811049344014998310000",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "This shirt is cheap.",
+          "ar": "القميص ده رخيص.",
+          "mood": "smile",
+          "gesture": "point",
+          "listenGesture": "smile",
+          "env": "000000004489423288377300123998740011000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s7",
+      "stage": 7,
+      "background": "office",
+      "alt": "سؤال في موقف جديد عن حد لسه بيدور",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "checkpoint",
+          "checkpointId": "v-w4u4.c4",
+          "kicker": "موقف جديد",
+          "prompt": "زميلتك بتقولك إن صاحبها لسه بيدور على شغل. اكتب جملة تقول إنه لسه بيدور (مضارع مستمر).",
+          "correctAnswers": [
+            "He is looking for a job"
+          ],
+          "acceptedVariants": [
+            "He's looking for a job",
+            "he is looking for a job.",
+            "He is looking for a new job"
+          ],
+          "hints": [
+            "he معاها is، و look بياخد ing."
+          ],
+          "errorCategories": [
+            "agreement",
+            "spelling",
+            "meaning"
+          ],
+          "feedback": {
+            "correct": "صح: He is looking for a job. — is + looking = لسه بيدور.",
+            "wrongCategory": {
+              "agreement": "he معاها is، مش are.",
+              "spelling": "look → looking (بس زوّد ing).",
+              "meaning": "لازم is + فعل + ing عشان تبان لسه بتحصل."
+            },
+            "rule": "he / she / it + is + فعل + ing = حاجة لسه بتحصل."
+          },
+          "masteryTargets": [
+            "obj.w4.g2"
+          ],
+          "evidence": "production",
+          "transfer": true
+        }
+      ]
+    }
+  ]
+}
