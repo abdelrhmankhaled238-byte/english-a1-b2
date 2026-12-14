@@ -1,0 +1,464 @@
+{
+ "unitId": "cc16",
+ "contentVersion": 1,
+ "reviewStatus": "needs-human-review",
+ "level": "B1",
+ "week": 3,
+ "day": 4,
+ "career": {
+  "track": "interviews",
+  "family": "close",
+  "outcome": "تكتب ملاحظة المكالمة في خمس سطور تخلّي أي حد يكمل من غير ما يعيد المكالمة"
+ },
+ "title": "ملاحظة الإغلاق: خمس سطور في وقت الطابور",
+ "communicativeObjective": "تكتب ملاحظة المكالمة في خمس سطور تخلّي أي حد يكمل من غير ما يعيد المكالمة",
+ "learningObjectives": [
+  {
+   "id": "obj.cc.note",
+   "ar": "ملاحظة الإغلاق في وقت الطابور",
+   "skill": "writing"
+  }
+ ],
+ "prerequisiteIds": [],
+ "targetVocabularyIds": [
+  "second refunded",
+  "card in",
+  "if missing"
+ ],
+ "targetGrammarIds": [],
+ "skillTargets": {
+  "speaking": 2,
+  "listening": 2,
+  "writing": 1,
+  "vocab": 3
+ },
+ "estimatedMinutes": 11,
+ "stages": [
+  {
+   "stage": "situation",
+   "title": "الموقف",
+   "scene": "عدّاد الطابور شغال والملاحظة فاضية",
+   "lines": [
+    {
+     "en": "Wrap note, twenty seconds.",
+     "ar": "ملاحظة الإغلاق، عشرين ثانية."
+    },
+    {
+     "en": "Two charges, second refunded ref 8821, card in 3 days, customer called Friday if missing.",
+     "ar": "خصمين، التاني اترجع مرجع 8821، الكارت في 3 أيام، العميل هيتصل الجمعة لو ناقص."
+    },
+    {
+     "en": "Good.",
+     "ar": "تمام."
+    }
+   ],
+   "activities": [
+    {
+     "activityId": "cc16.s2.a1",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.note",
+     "prompt": "عشرين ثانية قبل المكالمة الجاية. تكتب إيه؟",
+     "options": [
+      "Facts, action, reference, date, next step.",
+      "A full paragraph of what the customer said.",
+      "Nothing, the recording has it."
+     ],
+     "correctAnswers": [
+      "Facts, action, reference, date, next step."
+     ],
+     "hints": [
+      "خمس حقائق"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "الإجابة التانية مش بتحل الموقف."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cc.note"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "input",
+   "title": "المدخل",
+   "intro": "تلات جمل من المكالمة.",
+   "items": [
+    {
+     "en": "Two charges, second refunded.",
+     "ar": "خصمين، التاني اترجع.",
+     "word": "second refunded"
+    },
+    {
+     "en": "Card in three days.",
+     "ar": "الكارت في تلات أيام.",
+     "word": "card in"
+    },
+    {
+     "en": "Customer calls Friday if missing.",
+     "ar": "العميل هيتصل الجمعة لو ناقص.",
+     "word": "if missing"
+    }
+   ],
+   "extra": []
+  },
+  {
+   "stage": "noticing",
+   "title": "لاحظ",
+   "notes": [
+    {
+     "id": "note.cc16",
+     "title": "الملاحظة: حقائق ومرجع وتاريخ",
+     "rule": "اللي بيكمل بعدك مش هيعيد المكالمة لو الملاحظة فيها الحقائق والمرجع والتاريخ.",
+     "pair": [
+      {
+       "en": "Two charges, second refunded.",
+       "ar": "خصمين، التاني اترجع."
+      },
+      {
+       "en": "Second refunded, ref 8821.",
+       "ar": "التاني اترجع، مرجع 8821."
+      }
+     ],
+     "arabic": "خمس سطور وبس.",
+     "error": "الغلط الشائع: ملاحظة فيها رأي بلا حقائق."
+    }
+   ]
+  },
+  {
+   "stage": "guided",
+   "title": "تمرين موجّه",
+   "activities": [
+    {
+     "activityId": "cc16.s5.a1",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.note",
+     "prompt": "عشرين ثانية قبل المكالمة الجاية. تكتب إيه؟",
+     "options": [
+      "Facts, action, reference, date, next step.",
+      "A full paragraph of what the customer said.",
+      "Nothing, the recording has it."
+     ],
+     "correctAnswers": [
+      "Facts, action, reference, date, next step."
+     ],
+     "hints": [
+      "خمس حقائق"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "الإجابة التانية مش بتحل الموقف."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cc.note"
+     ]
+    },
+    {
+     "activityId": "cc16.s5.a2",
+     "activityType": "build",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.note",
+     "prompt": "رتّب الملاحظة",
+     "tiles": [
+      "second",
+      "refunded",
+      "ref",
+      "8821"
+     ],
+     "correctAnswers": [
+      "second refunded ref 8821"
+     ],
+     "hints": [
+      "الحقيقة والمرجع"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "second refunded ref 8821."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.note"
+     ]
+    },
+    {
+     "activityId": "cc16.s5.a3",
+     "activityType": "type_sentence",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.note",
+     "prompt": "اكتب بالإنجليزي: خصمين، التاني اترجع.",
+     "correctAnswers": [
+      "Two charges, second refunded."
+     ],
+     "acceptedVariants": [
+      "two charges, second refunded."
+     ],
+     "hints": [
+      "second refunded"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Two charges, second refunded.."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.note"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "retrieval2",
+   "title": "استرجاع نشط",
+   "intro": "اكتب اللي هتقوله.",
+   "activities": [
+    {
+     "activityId": "cc16.s6.a1",
+     "activityType": "type_sentence",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.note",
+     "prompt": "اكتب بالإنجليزي: الكارت في تلات أيام.",
+     "correctAnswers": [
+      "Card in three days."
+     ],
+     "acceptedVariants": [
+      "card in three days."
+     ],
+     "hints": [
+      "card in"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Card in three days.."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.note"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "independent",
+   "title": "استخدم لوحدك",
+   "prompt": "اكتب 30-50 كلمة: ملاحظة إغلاق خمس سطور لأي حد يكمل منها.",
+   "model": "Two charges on order 402719. Second refunded, ref 8821. Card in three working days. Customer will call Friday if it is missing. No escalation needed.",
+   "rubric": {
+    "objectiveId": "obj.cc.note",
+    "minWords": 30,
+    "maxWords": 50,
+    "requiredPhrases": [
+     "ref"
+    ],
+    "linkers": [
+     "and",
+     "so",
+     "then",
+     "but"
+    ],
+    "structures": [
+     {
+      "re": "\\b(ref|working days|friday)\\b",
+      "label": "ملاحظة إغلاق"
+     }
+    ]
+   },
+   "checklist": [
+    "حقائق مش آراء",
+    "مرجع",
+    "خطوة جاية"
+   ],
+   "minWords": 30,
+   "timeWords": []
+  },
+  {
+   "stage": "mastery",
+   "title": "اختبار الإتقان",
+   "passMark": 4,
+   "intro": "نفس الشغل، جمل جديدة. النجاح من 4 من 5.",
+   "activities": [
+    {
+     "activityId": "cc16.s8.a1",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.note",
+     "prompt": "الملاحظة محتاجة سطر زيادة عن نبرة العميل. تكتبها إزاي؟",
+     "options": [
+      "Customer was calm by the end, still frustrated at the start.",
+      "Customer was rude.",
+      "Nothing about tone."
+     ],
+     "correctAnswers": [
+      "Customer was calm by the end, still frustrated at the start."
+     ],
+     "hints": [
+      "وصف مش حكم"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "الإجابة التانية مش بتوصل نفس المعنى."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cc.note"
+     ]
+    },
+    {
+     "activityId": "cc16.s8.a2",
+     "activityType": "type_sentence",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.note",
+     "prompt": "اكتب بالإنجليزي: العميل هيتصل الجمعة لو ناقص.",
+     "correctAnswers": [
+      "Customer calls Friday if missing."
+     ],
+     "acceptedVariants": [
+      "customer calls Friday if missing."
+     ],
+     "hints": [
+      "if missing"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Customer calls Friday if missing.."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.note"
+     ]
+    },
+    {
+     "activityId": "cc16.s8.a3",
+     "activityType": "build",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.note",
+     "prompt": "رتّب",
+     "tiles": [
+      "no",
+      "escalation",
+      "needed"
+     ],
+     "correctAnswers": [
+      "no escalation needed"
+     ],
+     "hints": [
+      "الحالة"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "no escalation needed."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.note"
+     ]
+    },
+    {
+     "activityId": "cc16.s8.a4",
+     "activityType": "transform",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.note",
+     "prompt": "حوّل الحكم لوصف: The customer was difficult.",
+     "correctAnswers": [
+      "The customer asked for the same point three times."
+     ],
+     "acceptedVariants": [
+      "The customer asked for the same point three times."
+     ],
+     "hints": [
+      "وصف"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "صح."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cc.note"
+     ]
+    },
+    {
+     "activityId": "cc16.s8.a5",
+     "activityType": "type_sentence",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.note",
+     "prompt": "اكتب بالإنجليزي: التاني اترجع، مرجع 8821.",
+     "correctAnswers": [
+      "Second refunded, ref 8821."
+     ],
+     "acceptedVariants": [
+      "second refunded, ref 8821."
+     ],
+     "hints": [
+      "من الملاحظة"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Second refunded, ref 8821.."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.note"
+     ]
+    }
+   ]
+  }
+ ],
+ "review": {
+  "wordIds": [
+   "second refunded",
+   "card in",
+   "if missing"
+  ],
+  "objectiveOffsets": {
+   "obj.cc.note": [
+    1,
+    3,
+    7
+   ]
+  }
+ }
+}

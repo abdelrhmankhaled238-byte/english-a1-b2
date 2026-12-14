@@ -1,0 +1,467 @@
+{
+ "unitId": "cc04",
+ "contentVersion": 1,
+ "reviewStatus": "needs-human-review",
+ "level": "B1",
+ "week": 1,
+ "day": 4,
+ "career": {
+  "track": "interviews",
+  "family": "voice",
+  "outcome": "تتكلم بسرعة مفهومة، وتوقف في المكان الصح بدل ما تقرا السكربت بجملة واحدة"
+ },
+ "title": "السرعة والوقف: مكالمة مش قراءة سكربت",
+ "communicativeObjective": "تتكلم بسرعة مفهومة، وتوقف في المكان الصح بدل ما تقرا السكربت بجملة واحدة",
+ "learningObjectives": [
+  {
+   "id": "obj.cc.structure",
+   "ar": "مكالمة 12 دقيقة من الأول للآخر",
+   "skill": "speaking"
+  }
+ ],
+ "prerequisiteIds": [],
+ "targetVocabularyIds": [
+  "was shipped",
+  "will arrive",
+  "between"
+ ],
+ "targetGrammarIds": [],
+ "skillTargets": {
+  "speaking": 2,
+  "listening": 2,
+  "writing": 1,
+  "vocab": 3
+ },
+ "estimatedMinutes": 10,
+ "stages": [
+  {
+   "stage": "situation",
+   "title": "الموقف",
+   "scene": "سكربت طويل على الشاشة",
+   "lines": [
+    {
+     "en": "Your order was shipped on Monday and it will arrive on Thursday between nine and six.",
+     "ar": "طلبك اتشحن الاتنين وبيوصل الخميس بين تسعة وستة."
+    },
+    {
+     "en": "Sorry, Thursday when?",
+     "ar": "معلش، الخميس إمتى؟"
+    },
+    {
+     "en": "Thursday, between nine and six.",
+     "ar": "الخميس، بين تسعة وستة."
+    }
+   ],
+   "activities": [
+    {
+     "activityId": "cc04.s2.a1",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.structure",
+     "prompt": "سكربت فيه جملة طويلة. تقراها إزاي؟",
+     "options": [
+      "I break it into three short pieces and pause between them.",
+      "I read it fast so the customer does not wait.",
+      "I skip the middle part."
+     ],
+     "correctAnswers": [
+      "I break it into three short pieces and pause between them."
+     ],
+     "hints": [
+      "تقطيع ووقف"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "القطع بيخلي المعلومة تتسمع، والسرعة بتخلي العميل يطلب التكرار."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cc.structure"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "input",
+   "title": "المدخل",
+   "intro": "تلات جمل من المكالمة.",
+   "items": [
+    {
+     "en": "Your order was shipped on Monday.",
+     "ar": "طلبك اتشحن الاتنين.",
+     "word": "was shipped"
+    },
+    {
+     "en": "It will arrive on Thursday.",
+     "ar": "بيوصل الخميس.",
+     "word": "will arrive"
+    },
+    {
+     "en": "Between nine and six.",
+     "ar": "بين تسعة وستة.",
+     "word": "between"
+    }
+   ],
+   "extra": []
+  },
+  {
+   "stage": "noticing",
+   "title": "لاحظ",
+   "notes": [
+    {
+     "id": "note.cc04",
+     "title": "السرعة: 3-4 كلمات في النفس",
+     "rule": "الوقف بعد المعلومة بيدي العميل فرصة يكتب. القراءة السريعة بتبان مش محترمة ومش مفهومة.",
+     "pair": [
+      {
+       "en": "Your order was shipped on Monday.",
+       "ar": "طلبك اتشحن الاتنين."
+      },
+      {
+       "en": "It will arrive on Thursday.",
+       "ar": "بيوصل الخميس."
+      }
+     ],
+     "arabic": "قطع، وقفة، وبعدها المعلومة اللي بعدها.",
+     "error": "الغلط الشائع: قراءة السكربت زي ما هو."
+    }
+   ]
+  },
+  {
+   "stage": "guided",
+   "title": "تمرين موجّه",
+   "activities": [
+    {
+     "activityId": "cc04.s5.a1",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.structure",
+     "prompt": "سكربت فيه جملة طويلة. تقراها إزاي؟",
+     "options": [
+      "I break it into three short pieces and pause between them.",
+      "I read it fast so the customer does not wait.",
+      "I skip the middle part."
+     ],
+     "correctAnswers": [
+      "I break it into three short pieces and pause between them."
+     ],
+     "hints": [
+      "تقطيع ووقف"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "القطع بيخلي المعلومة تتسمع، والسرعة بتخلي العميل يطلب التكرار."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cc.structure"
+     ]
+    },
+    {
+     "activityId": "cc04.s5.a2",
+     "activityType": "build",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.structure",
+     "prompt": "رتّب الجملة المقطعة",
+     "tiles": [
+      "Thursday",
+      "between",
+      "nine",
+      "and",
+      "six"
+     ],
+     "correctAnswers": [
+      "Thursday between nine and six"
+     ],
+     "hints": [
+      "معلومة كاملة"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Thursday between nine and six."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.structure"
+     ]
+    },
+    {
+     "activityId": "cc04.s5.a3",
+     "activityType": "type_sentence",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.structure",
+     "prompt": "اكتب بالإنجليزي: طلبك اتشحن الاتنين.",
+     "correctAnswers": [
+      "Your order was shipped on Monday."
+     ],
+     "acceptedVariants": [
+      "your order was shipped on Monday."
+     ],
+     "hints": [
+      "was shipped"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Your order was shipped on Monday.."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.structure"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "retrieval2",
+   "title": "استرجاع نشط",
+   "intro": "اكتب اللي هتقوله.",
+   "activities": [
+    {
+     "activityId": "cc04.s6.a1",
+     "activityType": "type_sentence",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.structure",
+     "prompt": "اكتب بالإنجليزي: بيوصل الخميس.",
+     "correctAnswers": [
+      "It will arrive on Thursday."
+     ],
+     "acceptedVariants": [
+      "it will arrive on Thursday."
+     ],
+     "hints": [
+      "will arrive"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "It will arrive on Thursday.."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.structure"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "independent",
+   "title": "استخدم لوحدك",
+   "prompt": "اكتب 40-60 كلمة: نفس المعلومة مرتين — مرة في جملة طويلة، ومرة مقطعة بوقف.",
+   "model": "Long: your order was shipped on Monday and it will arrive on Thursday between nine and six. Cut: your order was shipped on Monday. It will arrive on Thursday. Between nine and six.",
+   "rubric": {
+    "objectiveId": "obj.cc.structure",
+    "minWords": 40,
+    "maxWords": 60,
+    "requiredPhrases": [
+     "arrive"
+    ],
+    "linkers": [
+     "and",
+     "so",
+     "then",
+     "but"
+    ],
+    "structures": [
+     {
+      "re": "\\b(shipped|arrive|between)\\b",
+      "label": "معلومة مقطعة"
+     }
+    ]
+   },
+   "checklist": [
+    "جملة قصيرة ورا جملة قصيرة",
+    "وقف بعد المعلومة",
+    "مفيش كلمات حشو"
+   ],
+   "minWords": 40,
+   "timeWords": []
+  },
+  {
+   "stage": "mastery",
+   "title": "اختبار الإتقان",
+   "passMark": 4,
+   "intro": "نفس الشغل، جمل جديدة. النجاح من 4 من 5.",
+   "activities": [
+    {
+     "activityId": "cc04.s8.a1",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.structure",
+     "prompt": "العميل قال «معلش؟». تعمل إيه؟",
+     "options": [
+      "I repeat the last piece only, slower.",
+      "I repeat the whole script.",
+      "I speak louder."
+     ],
+     "correctAnswers": [
+      "I repeat the last piece only, slower."
+     ],
+     "hints": [
+      "تكرار الجزء"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "تكرار الجزء بيوصل أسرع، والتكرار الكامل بيطوّل المكالمة."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cc.structure"
+     ]
+    },
+    {
+     "activityId": "cc04.s8.a2",
+     "activityType": "type_sentence",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.structure",
+     "prompt": "اكتب بالإنجليزي: بين تسعة وستة.",
+     "correctAnswers": [
+      "Between nine and six."
+     ],
+     "acceptedVariants": [
+      "between nine and six."
+     ],
+     "hints": [
+      "between"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Between nine and six.."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.structure"
+     ]
+    },
+    {
+     "activityId": "cc04.s8.a3",
+     "activityType": "build",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.structure",
+     "prompt": "رتّب القطع",
+     "tiles": [
+      "it",
+      "will",
+      "arrive",
+      "on",
+      "thursday"
+     ],
+     "correctAnswers": [
+      "it will arrive on thursday"
+     ],
+     "hints": [
+      "معلومة واحدة"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "it will arrive on thursday."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.structure"
+     ]
+    },
+    {
+     "activityId": "cc04.s8.a4",
+     "activityType": "transform",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.structure",
+     "prompt": "قطّع الجملة لنقطتين: Shipped Monday, arrives Thursday.",
+     "correctAnswers": [
+      "Shipped Monday. Arrives Thursday."
+     ],
+     "acceptedVariants": [
+      "Shipped Monday. Arrives Thursday."
+     ],
+     "hints": [
+      "تقطيع"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "صح."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cc.structure"
+     ]
+    },
+    {
+     "activityId": "cc04.s8.a5",
+     "activityType": "type_sentence",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.structure",
+     "prompt": "اكتب بالإنجليزي: بيوصل الخميس.",
+     "correctAnswers": [
+      "It will arrive on Thursday."
+     ],
+     "acceptedVariants": [
+      "it will arrive on Thursday."
+     ],
+     "hints": [
+      "من الملاحظة"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "It will arrive on Thursday.."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.structure"
+     ]
+    }
+   ]
+  }
+ ],
+ "review": {
+  "wordIds": [
+   "was shipped",
+   "will arrive",
+   "between"
+  ],
+  "objectiveOffsets": {
+   "obj.cc.structure": [
+    1,
+    3,
+    7
+   ]
+  }
+ }
+}

@@ -1,0 +1,467 @@
+{
+ "unitId": "cc13",
+ "contentVersion": 1,
+ "reviewStatus": "needs-human-review",
+ "level": "B1",
+ "week": 3,
+ "day": 1,
+ "career": {
+  "track": "interviews",
+  "family": "close",
+  "outcome": "تتحقق من هوية المتصل بأسئلة محددة قبل ما تقول أي حاجة عن الحساب"
+ },
+ "title": "التحقق من الهوية قبل أي معلومة",
+ "communicativeObjective": "تتحقق من هوية المتصل بأسئلة محددة قبل ما تقول أي حاجة عن الحساب",
+ "learningObjectives": [
+  {
+   "id": "obj.cc.structure",
+   "ar": "مكالمة 12 دقيقة من الأول للآخر",
+   "skill": "speaking"
+  }
+ ],
+ "prerequisiteIds": [],
+ "targetVocabularyIds": [
+  "before i open",
+  "last four",
+  "cannot share"
+ ],
+ "targetGrammarIds": [],
+ "skillTargets": {
+  "speaking": 2,
+  "listening": 2,
+  "writing": 1,
+  "vocab": 3
+ },
+ "estimatedMinutes": 11,
+ "stages": [
+  {
+   "stage": "situation",
+   "title": "الموقف",
+   "scene": "متصل بيطلب معلومات حساب",
+   "lines": [
+    {
+     "en": "Can you tell me the balance on this account?",
+     "ar": "ممكن تقولي الرصيد على الحساب ده؟"
+    },
+    {
+     "en": "Before I open the account, I need two checks: your date of birth and the last four digits of the card.",
+     "ar": "قبل ما أفتح الحساب، محتاج تأكيدين: تاريخ الميلاد وآخر أربع أرقام الكارت."
+    },
+    {
+     "en": "Sure.",
+     "ar": "أكيد."
+    }
+   ],
+   "activities": [
+    {
+     "activityId": "cc13.s2.a1",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.structure",
+     "prompt": "متصل طلب رصيد الحساب. أول حاجة تعملها؟",
+     "options": [
+      "I ask for two checks before I open anything.",
+      "I give the balance because he knows the name.",
+      "I ask for the password."
+     ],
+     "correctAnswers": [
+      "I ask for two checks before I open anything."
+     ],
+     "hints": [
+      "تحقق مسبق"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "معرفة الاسم مش تحقق، والباسورد مش بيتقال في التليفون."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cc.structure"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "input",
+   "title": "المدخل",
+   "intro": "تلات جمل من المكالمة.",
+   "items": [
+    {
+     "en": "Before I open the account, I need two checks.",
+     "ar": "قبل ما أفتح الحساب، محتاج تأكيدين.",
+     "word": "before i open"
+    },
+    {
+     "en": "Your date of birth and the last four digits.",
+     "ar": "تاريخ الميلاد وآخر أربع أرقام.",
+     "word": "last four"
+    },
+    {
+     "en": "I cannot share that until the checks are done.",
+     "ar": "مش أقدر أقول ده قبل التأكيد.",
+     "word": "cannot share"
+    }
+   ],
+   "extra": []
+  },
+  {
+   "stage": "noticing",
+   "title": "لاحظ",
+   "notes": [
+    {
+     "id": "note.cc13",
+     "title": "التحقق: أسئلة محددة، ومفيش باسورد",
+     "rule": "الاسم مش تحقق. التحقق أسئلة محددة على الحساب، وبيتقال سببها في جملة.",
+     "pair": [
+      {
+       "en": "Before I open the account, I need two checks.",
+       "ar": "قبل ما أفتح الحساب، محتاج تأكيدين."
+      },
+      {
+       "en": "I need two checks first.",
+       "ar": "محتاج تأكيدين الأول."
+      }
+     ],
+     "arabic": "سبب الحماية.",
+     "error": "الغلط الشائع: مشاركة معلومات بعد الاسم بس."
+    }
+   ]
+  },
+  {
+   "stage": "guided",
+   "title": "تمرين موجّه",
+   "activities": [
+    {
+     "activityId": "cc13.s5.a1",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.structure",
+     "prompt": "متصل طلب رصيد الحساب. أول حاجة تعملها؟",
+     "options": [
+      "I ask for two checks before I open anything.",
+      "I give the balance because he knows the name.",
+      "I ask for the password."
+     ],
+     "correctAnswers": [
+      "I ask for two checks before I open anything."
+     ],
+     "hints": [
+      "تحقق مسبق"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "معرفة الاسم مش تحقق، والباسورد مش بيتقال في التليفون."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cc.structure"
+     ]
+    },
+    {
+     "activityId": "cc13.s5.a2",
+     "activityType": "build",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.structure",
+     "prompt": "رتّب التحقق",
+     "tiles": [
+      "before",
+      "i",
+      "open",
+      "the",
+      "account"
+     ],
+     "correctAnswers": [
+      "before i open the account"
+     ],
+     "hints": [
+      "التحقق أولاً"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "before i open the account."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.structure"
+     ]
+    },
+    {
+     "activityId": "cc13.s5.a3",
+     "activityType": "type_sentence",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.structure",
+     "prompt": "اكتب بالإنجليزي: قبل ما أفتح الحساب، محتاج تأكيدين.",
+     "correctAnswers": [
+      "Before I open the account, I need two checks."
+     ],
+     "acceptedVariants": [
+      "before I open the account, I need two checks."
+     ],
+     "hints": [
+      "before i open"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Before I open the account, I need two checks.."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.structure"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "retrieval2",
+   "title": "استرجاع نشط",
+   "intro": "اكتب اللي هتقوله.",
+   "activities": [
+    {
+     "activityId": "cc13.s6.a1",
+     "activityType": "type_sentence",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.structure",
+     "prompt": "اكتب بالإنجليزي: تاريخ الميلاد وآخر أربع أرقام.",
+     "correctAnswers": [
+      "Your date of birth and the last four digits."
+     ],
+     "acceptedVariants": [
+      "your date of birth and the last four digits."
+     ],
+     "hints": [
+      "last four"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Your date of birth and the last four digits.."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.structure"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "independent",
+   "title": "استخدم لوحدك",
+   "prompt": "اكتب 40-70 كلمة: طلب تحقق من متصل، بأسئلتين محددتين، وشرح إن ده لحمايته.",
+   "model": "Before I open the account, I need two checks: your date of birth and the last four digits of the card on the account. This is to protect your account. Once the checks are done, I can tell you the balance.",
+   "rubric": {
+    "objectiveId": "obj.cc.structure",
+    "minWords": 40,
+    "maxWords": 70,
+    "requiredPhrases": [
+     "before i open"
+    ],
+    "linkers": [
+     "and",
+     "so",
+     "then",
+     "but"
+    ],
+    "structures": [
+     {
+      "re": "\\b(two checks|last four|protect)\\b",
+      "label": "تحقق"
+     }
+    ]
+   },
+   "checklist": [
+    "تحققين محددين",
+    "سبب الحماية",
+    "وعد بالمساعدة بعدها"
+   ],
+   "minWords": 40,
+   "timeWords": []
+  },
+  {
+   "stage": "mastery",
+   "title": "اختبار الإتقان",
+   "passMark": 4,
+   "intro": "نفس الشغل، جمل جديدة. النجاح من 4 من 5.",
+   "activities": [
+    {
+     "activityId": "cc13.s8.a1",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.structure",
+     "prompt": "المتصل قال «أنا صاحب الحساب». تعمل إيه؟",
+     "options": [
+      "I still need the two checks, and I say why.",
+      "I open the account.",
+      "I ask him to go to a branch."
+     ],
+     "correctAnswers": [
+      "I still need the two checks, and I say why."
+     ],
+     "hints": [
+      "التحقق ثابت"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "الإجابة التانية مش بتوصل نفس المعنى."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cc.structure"
+     ]
+    },
+    {
+     "activityId": "cc13.s8.a2",
+     "activityType": "type_sentence",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.structure",
+     "prompt": "اكتب بالإنجليزي: مش أقدر أقول ده قبل التأكيد.",
+     "correctAnswers": [
+      "I cannot share that until the checks are done."
+     ],
+     "acceptedVariants": [
+      "i cannot share that until the checks are done."
+     ],
+     "hints": [
+      "cannot share"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "I cannot share that until the checks are done.."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.structure"
+     ]
+    },
+    {
+     "activityId": "cc13.s8.a3",
+     "activityType": "build",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.structure",
+     "prompt": "رتّب",
+     "tiles": [
+      "i",
+      "cannot",
+      "share",
+      "that",
+      "yet"
+     ],
+     "correctAnswers": [
+      "i cannot share that yet"
+     ],
+     "hints": [
+      "الرفض المؤقت"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "i cannot share that yet."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.structure"
+     ]
+    },
+    {
+     "activityId": "cc13.s8.a4",
+     "activityType": "transform",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.structure",
+     "prompt": "حوّلها لصيغة حماية: Give me your password.",
+     "correctAnswers": [
+      "I need two checks instead: your date of birth and the last four digits."
+     ],
+     "acceptedVariants": [
+      "I need two checks instead: your date of birth and the last four digits."
+     ],
+     "hints": [
+      "حماية"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "صح."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cc.structure"
+     ]
+    },
+    {
+     "activityId": "cc13.s8.a5",
+     "activityType": "type_sentence",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.structure",
+     "prompt": "اكتب بالإنجليزي: محتاج تأكيدين الأول.",
+     "correctAnswers": [
+      "I need two checks first."
+     ],
+     "acceptedVariants": [
+      "i need two checks first."
+     ],
+     "hints": [
+      "من الملاحظة"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "I need two checks first.."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.structure"
+     ]
+    }
+   ]
+  }
+ ],
+ "review": {
+  "wordIds": [
+   "before i open",
+   "last four",
+   "cannot share"
+  ],
+  "objectiveOffsets": {
+   "obj.cc.structure": [
+    1,
+    3,
+    7
+   ]
+  }
+ }
+}

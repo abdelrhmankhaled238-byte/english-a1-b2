@@ -1,0 +1,465 @@
+{
+ "unitId": "cc17",
+ "contentVersion": 1,
+ "reviewStatus": "needs-human-review",
+ "level": "B1",
+ "week": 3,
+ "day": 5,
+ "career": {
+  "track": "interviews",
+  "family": "metrics",
+  "outcome": "ترد على اعتراض بجملة واحدة صادقة، وتعرض حاجة إضافية لو ليها لازمة"
+ },
+ "title": "الاعتراض والبيع الإضافي بلا سكربت",
+ "communicativeObjective": "ترد على اعتراض بجملة واحدة صادقة، وتعرض حاجة إضافية لو ليها لازمة",
+ "learningObjectives": [
+  {
+   "id": "obj.cc.objection",
+   "ar": "اعتراض وبيع إضافي من غير سكربت",
+   "skill": "speaking"
+  }
+ ],
+ "prerequisiteIds": [],
+ "targetVocabularyIds": [
+  "includes",
+  "would",
+  "will not push"
+ ],
+ "targetGrammarIds": [],
+ "skillTargets": {
+  "speaking": 2,
+  "listening": 2,
+  "writing": 1,
+  "vocab": 3
+ },
+ "estimatedMinutes": 12,
+ "stages": [
+  {
+   "stage": "situation",
+   "title": "الموقف",
+   "scene": "عميل بيقول «غالي»",
+   "lines": [
+    {
+     "en": "It is too expensive.",
+     "ar": "غالي أوي."
+    },
+    {
+     "en": "I understand. The price includes the repair for two years. Would the smaller plan work better?",
+     "ar": "فاهمك. السعر شامل التصليح لمدة سنتين. تحب الخطة الأصغر تناسبك أكتر؟"
+    },
+    {
+     "en": "Maybe. Tell me about it.",
+     "ar": "يمكن. كلمني عنها."
+    }
+   ],
+   "activities": [
+    {
+     "activityId": "cc17.s2.a1",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.objection",
+     "prompt": "العميل قال «غالي». ترد إزاي؟",
+     "options": [
+      "I name what the price includes and offer a smaller option.",
+      "I give a discount immediately.",
+      "I say everyone says that."
+     ],
+     "correctAnswers": [
+      "I name what the price includes and offer a smaller option."
+     ],
+     "hints": [
+      "قيمة + بديل"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "الإجابة التانية مش بتحل الموقف."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cc.objection"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "input",
+   "title": "المدخل",
+   "intro": "تلات جمل من المكالمة.",
+   "items": [
+    {
+     "en": "I understand. The price includes the repair for two years.",
+     "ar": "فاهمك. السعر شامل التصليح لمدة سنتين.",
+     "word": "includes"
+    },
+    {
+     "en": "Would the smaller plan work better?",
+     "ar": "تحب الخطة الأصغر تناسبك أكتر؟",
+     "word": "would"
+    },
+    {
+     "en": "I will not push if it does not fit.",
+     "ar": "مش هضغط لو مش مناسب.",
+     "word": "will not push"
+    }
+   ],
+   "extra": []
+  },
+  {
+   "stage": "noticing",
+   "title": "لاحظ",
+   "notes": [
+    {
+     "id": "note.cc17",
+     "title": "الاعتراض: قيمة، بديل، سؤال",
+     "rule": "الخصم الفوري بيعلم العميل إن السعر مش حقيقي. القيمة والبديل بيخلوه يختار.",
+     "pair": [
+      {
+       "en": "I understand. The price includes the repair for two years.",
+       "ar": "فاهمك. السعر شامل التصليح لمدة سنتين."
+      },
+      {
+       "en": "The price includes two years of repair.",
+       "ar": "السعر شامل تصليح سنتين."
+      }
+     ],
+     "arabic": "قيمة قبل خصم.",
+     "error": "الغلط الشائع: خصم فوري على أول اعتراض."
+    }
+   ]
+  },
+  {
+   "stage": "guided",
+   "title": "تمرين موجّه",
+   "activities": [
+    {
+     "activityId": "cc17.s5.a1",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.objection",
+     "prompt": "العميل قال «غالي». ترد إزاي؟",
+     "options": [
+      "I name what the price includes and offer a smaller option.",
+      "I give a discount immediately.",
+      "I say everyone says that."
+     ],
+     "correctAnswers": [
+      "I name what the price includes and offer a smaller option."
+     ],
+     "hints": [
+      "قيمة + بديل"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "الإجابة التانية مش بتحل الموقف."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cc.objection"
+     ]
+    },
+    {
+     "activityId": "cc17.s5.a2",
+     "activityType": "build",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.objection",
+     "prompt": "رتّب العرض",
+     "tiles": [
+      "would",
+      "the",
+      "smaller",
+      "plan",
+      "work",
+      "better"
+     ],
+     "correctAnswers": [
+      "would the smaller plan work better"
+     ],
+     "hints": [
+      "عرض بديل"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "would the smaller plan work better."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.objection"
+     ]
+    },
+    {
+     "activityId": "cc17.s5.a3",
+     "activityType": "type_sentence",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.objection",
+     "prompt": "اكتب بالإنجليزي: فاهمك. السعر شامل التصليح لمدة سنتين.",
+     "correctAnswers": [
+      "I understand. The price includes the repair for two years."
+     ],
+     "acceptedVariants": [
+      "i understand. The price includes the repair for two years."
+     ],
+     "hints": [
+      "includes"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "I understand. The price includes the repair for two years.."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.objection"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "retrieval2",
+   "title": "استرجاع نشط",
+   "intro": "اكتب اللي هتقوله.",
+   "activities": [
+    {
+     "activityId": "cc17.s6.a1",
+     "activityType": "type_sentence",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.objection",
+     "prompt": "اكتب بالإنجليزي: تحب الخطة الأصغر تناسبك أكتر؟",
+     "correctAnswers": [
+      "Would the smaller plan work better?"
+     ],
+     "acceptedVariants": [
+      "would the smaller plan work better?"
+     ],
+     "hints": [
+      "would"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Would the smaller plan work better?."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.objection"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "independent",
+   "title": "استخدم لوحدك",
+   "prompt": "اكتب 50-80 كلمة: رد على «غالي» بالقيمة والبديل، وسؤال واحد.",
+   "model": "I understand. The price includes two years of repair and the delivery. If that is more than you need, the smaller plan covers one year and costs less. Would that work better for you?",
+   "rubric": {
+    "objectiveId": "obj.cc.objection",
+    "minWords": 50,
+    "maxWords": 80,
+    "requiredPhrases": [
+     "includes"
+    ],
+    "linkers": [
+     "and",
+     "so",
+     "then",
+     "but"
+    ],
+    "structures": [
+     {
+      "re": "\\b(includes|smaller plan|would that)\\b",
+      "label": "اعتراض"
+     }
+    ]
+   },
+   "checklist": [
+    "قيمة مش خصم",
+    "بديل حقيقي",
+    "سؤال واحد"
+   ],
+   "minWords": 50,
+   "timeWords": []
+  },
+  {
+   "stage": "mastery",
+   "title": "اختبار الإتقان",
+   "passMark": 4,
+   "intro": "نفس الشغل، جمل جديدة. النجاح من 4 من 5.",
+   "activities": [
+    {
+     "activityId": "cc17.s8.a1",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.objection",
+     "prompt": "العميل قال «مش محتاج». تعمل إيه؟",
+     "options": [
+      "I accept it and confirm what he already has.",
+      "I offer a discount.",
+      "I repeat the benefits."
+     ],
+     "correctAnswers": [
+      "I accept it and confirm what he already has."
+     ],
+     "hints": [
+      "قبول"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "الإجابة التانية مش بتوصل نفس المعنى."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cc.objection"
+     ]
+    },
+    {
+     "activityId": "cc17.s8.a2",
+     "activityType": "type_sentence",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.objection",
+     "prompt": "اكتب بالإنجليزي: مش هضغط لو مش مناسب.",
+     "correctAnswers": [
+      "I will not push if it does not fit."
+     ],
+     "acceptedVariants": [
+      "i will not push if it does not fit."
+     ],
+     "hints": [
+      "will not push"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "I will not push if it does not fit.."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.objection"
+     ]
+    },
+    {
+     "activityId": "cc17.s8.a3",
+     "activityType": "build",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.objection",
+     "prompt": "رتّب",
+     "tiles": [
+      "i",
+      "understand"
+     ],
+     "correctAnswers": [
+      "i understand"
+     ],
+     "hints": [
+      "اعتراف"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "i understand."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.objection"
+     ]
+    },
+    {
+     "activityId": "cc17.s8.a4",
+     "activityType": "transform",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.objection",
+     "prompt": "شيل الضغط: You should buy this now.",
+     "correctAnswers": [
+      "Would the smaller plan work better for you?"
+     ],
+     "acceptedVariants": [
+      "Would the smaller plan work better for you?"
+     ],
+     "hints": [
+      "بلا ضغط"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "صح."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cc.objection"
+     ]
+    },
+    {
+     "activityId": "cc17.s8.a5",
+     "activityType": "type_sentence",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.objection",
+     "prompt": "اكتب بالإنجليزي: السعر شامل تصليح سنتين.",
+     "correctAnswers": [
+      "The price includes two years of repair."
+     ],
+     "acceptedVariants": [
+      "the price includes two years of repair."
+     ],
+     "hints": [
+      "من الملاحظة"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "The price includes two years of repair.."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.objection"
+     ]
+    }
+   ]
+  }
+ ],
+ "review": {
+  "wordIds": [
+   "includes",
+   "would",
+   "will not push"
+  ],
+  "objectiveOffsets": {
+   "obj.cc.objection": [
+    1,
+    3,
+    7
+   ]
+  }
+ }
+}

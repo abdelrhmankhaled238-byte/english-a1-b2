@@ -1,0 +1,466 @@
+{
+ "unitId": "cc05",
+ "contentVersion": 1,
+ "reviewStatus": "needs-human-review",
+ "level": "B1",
+ "week": 1,
+ "day": 5,
+ "career": {
+  "track": "interviews",
+  "family": "listen",
+  "outcome": "تعيد صياغة طلب العميل بكلماتك وتتأكد قبل ما تعمل أي حاجة"
+ },
+ "title": "تأكيد اللي سمعته قبل ما تشتغل عليه",
+ "communicativeObjective": "تعيد صياغة طلب العميل بكلماتك وتتأكد قبل ما تعمل أي حاجة",
+ "learningObjectives": [
+  {
+   "id": "obj.cc.repeat",
+   "ar": "«مش سامعك»: استراتيجيات التكرار",
+   "skill": "speaking"
+  }
+ ],
+ "prerequisiteIds": [],
+ "targetVocabularyIds": [
+  "so the app",
+  "started",
+  "not at"
+ ],
+ "targetGrammarIds": [],
+ "skillTargets": {
+  "speaking": 2,
+  "listening": 2,
+  "writing": 1,
+  "vocab": 3
+ },
+ "estimatedMinutes": 12,
+ "stages": [
+  {
+   "stage": "situation",
+   "title": "الموقف",
+   "scene": "عميل وصف المشكلة بطريقة ملخبطة",
+   "lines": [
+    {
+     "en": "So the app closes when you press pay, and it started this morning?",
+     "ar": "يعني التطبيق بيقفل لما تدوس دفع، وبدأ من الصبح؟"
+    },
+    {
+     "en": "Yes, three times.",
+     "ar": "أيوه، تلات مرات."
+    },
+    {
+     "en": "Thank you. So the problem is at payment, not at login.",
+     "ar": "شكراً. يعني المشكلة في الدفع، مش في الدخول."
+    }
+   ],
+   "activities": [
+    {
+     "activityId": "cc05.s2.a1",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.repeat",
+     "prompt": "العميل حكى المشكلة في 40 ثانية ملخبطة. أول حاجة تعملها؟",
+     "options": [
+      "I summarise it back in two lines and ask if I got it right.",
+      "I start fixing it.",
+      "I ask him to say it again slowly."
+     ],
+     "correctAnswers": [
+      "I summarise it back in two lines and ask if I got it right."
+     ],
+     "hints": [
+      "إعادة صياغة"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "الإعادة بتوفر وقت التصليح الغلط، وبتخلي العميل يحس إنه اتسمع."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cc.repeat"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "input",
+   "title": "المدخل",
+   "intro": "تلات جمل من المكالمة.",
+   "items": [
+    {
+     "en": "So the app closes when you press pay?",
+     "ar": "يعني التطبيق بيقفل لما تدوس دفع؟",
+     "word": "so the app"
+    },
+    {
+     "en": "It started this morning.",
+     "ar": "بدأ من الصبح.",
+     "word": "started"
+    },
+    {
+     "en": "So the problem is at payment, not at login.",
+     "ar": "يعني المشكلة في الدفع، مش في الدخول.",
+     "word": "not at"
+    }
+   ],
+   "extra": []
+  },
+  {
+   "stage": "noticing",
+   "title": "لاحظ",
+   "notes": [
+    {
+     "id": "note.cc05",
+     "title": "إعادة الصياغة: سطرين وسؤال",
+     "rule": "«يعني انت ... صح؟» بتوفر دقايق من التصليح الغلط. وبتخلي العميل يثق إنك سامع.",
+     "pair": [
+      {
+       "en": "So the app closes when you press pay?",
+       "ar": "يعني التطبيق بيقفل لما تدوس دفع؟"
+      },
+      {
+       "en": "So the problem is at payment, not at login.",
+       "ar": "يعني المشكلة في الدفع مش الدخول."
+      }
+     ],
+     "arabic": "سطرين، وبعدها سؤال.",
+     "error": "الغلط الشائع: البدء في الحل قبل التأكد."
+    }
+   ]
+  },
+  {
+   "stage": "guided",
+   "title": "تمرين موجّه",
+   "activities": [
+    {
+     "activityId": "cc05.s5.a1",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.repeat",
+     "prompt": "العميل حكى المشكلة في 40 ثانية ملخبطة. أول حاجة تعملها؟",
+     "options": [
+      "I summarise it back in two lines and ask if I got it right.",
+      "I start fixing it.",
+      "I ask him to say it again slowly."
+     ],
+     "correctAnswers": [
+      "I summarise it back in two lines and ask if I got it right."
+     ],
+     "hints": [
+      "إعادة صياغة"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "الإعادة بتوفر وقت التصليح الغلط، وبتخلي العميل يحس إنه اتسمع."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cc.repeat"
+     ]
+    },
+    {
+     "activityId": "cc05.s5.a2",
+     "activityType": "build",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.repeat",
+     "prompt": "رتّب إعادة الصياغة",
+     "tiles": [
+      "so",
+      "the",
+      "problem",
+      "is",
+      "at",
+      "payment"
+     ],
+     "correctAnswers": [
+      "so the problem is at payment"
+     ],
+     "hints": [
+      "إعادة صياغة"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "so the problem is at payment."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.repeat"
+     ]
+    },
+    {
+     "activityId": "cc05.s5.a3",
+     "activityType": "type_sentence",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.repeat",
+     "prompt": "اكتب بالإنجليزي: يعني التطبيق بيقفل لما تدوس دفع؟",
+     "correctAnswers": [
+      "So the app closes when you press pay?"
+     ],
+     "acceptedVariants": [
+      "so the app closes when you press pay?"
+     ],
+     "hints": [
+      "so the app"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "So the app closes when you press pay?."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.repeat"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "retrieval2",
+   "title": "استرجاع نشط",
+   "intro": "اكتب اللي هتقوله.",
+   "activities": [
+    {
+     "activityId": "cc05.s6.a1",
+     "activityType": "type_sentence",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.repeat",
+     "prompt": "اكتب بالإنجليزي: بدأ من الصبح.",
+     "correctAnswers": [
+      "It started this morning."
+     ],
+     "acceptedVariants": [
+      "it started this morning."
+     ],
+     "hints": [
+      "started"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "It started this morning.."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.repeat"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "independent",
+   "title": "استخدم لوحدك",
+   "prompt": "اكتب 50-80 كلمة: العميل وصف مشكلة ملخبطة، وانت بتعيدها في سطرين وبتسأله يصحح.",
+   "model": "Let me check I have this right. The app closes when you press pay, and it started this morning. It happened three times. So the problem is at payment, not at login. Is that right?",
+   "rubric": {
+    "objectiveId": "obj.cc.repeat",
+    "minWords": 50,
+    "maxWords": 80,
+    "requiredPhrases": [
+     "so the"
+    ],
+    "linkers": [
+     "and",
+     "so",
+     "then",
+     "but"
+    ],
+    "structures": [
+     {
+      "re": "\\b(so the|is that right|let me check)\\b",
+      "label": "إعادة صياغة"
+     }
+    ]
+   },
+   "checklist": [
+    "سطرين بس",
+    "سؤال تصحيح",
+    "نفي الاحتمال الغلط"
+   ],
+   "minWords": 50,
+   "timeWords": []
+  },
+  {
+   "stage": "mastery",
+   "title": "اختبار الإتقان",
+   "passMark": 4,
+   "intro": "نفس الشغل، جمل جديدة. النجاح من 4 من 5.",
+   "activities": [
+    {
+     "activityId": "cc05.s8.a1",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.repeat",
+     "prompt": "العميل قال «مش شغال». تعمل إيه؟",
+     "options": [
+      "I ask one specific question: what happens when you press pay?",
+      "I ask him to explain again.",
+      "I tell him to reinstall the app."
+     ],
+     "correctAnswers": [
+      "I ask one specific question: what happens when you press pay?"
+     ],
+     "hints": [
+      "سؤال محدد"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "«مش شغال» مش معلومة. سؤال واحد محدد بيوصل أسرع."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cc.repeat"
+     ]
+    },
+    {
+     "activityId": "cc05.s8.a2",
+     "activityType": "type_sentence",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.repeat",
+     "prompt": "اكتب بالإنجليزي: يعني المشكلة في الدفع، مش في الدخول.",
+     "correctAnswers": [
+      "So the problem is at payment, not at login."
+     ],
+     "acceptedVariants": [
+      "so the problem is at payment, not at login."
+     ],
+     "hints": [
+      "not at"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "So the problem is at payment, not at login.."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.repeat"
+     ]
+    },
+    {
+     "activityId": "cc05.s8.a3",
+     "activityType": "build",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.repeat",
+     "prompt": "رتّب السؤال",
+     "tiles": [
+      "is",
+      "that",
+      "right"
+     ],
+     "correctAnswers": [
+      "is that right"
+     ],
+     "hints": [
+      "سؤال التصحيح"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "is that right."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.repeat"
+     ]
+    },
+    {
+     "activityId": "cc05.s8.a4",
+     "activityType": "transform",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.repeat",
+     "prompt": "حوّلها لإعادة صياغة: I cannot log in.",
+     "correctAnswers": [
+      "So you cannot log in at all?"
+     ],
+     "acceptedVariants": [
+      "So you cannot log in at all?"
+     ],
+     "hints": [
+      "إعادة صياغة"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "صح."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cc.repeat"
+     ]
+    },
+    {
+     "activityId": "cc05.s8.a5",
+     "activityType": "type_sentence",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.repeat",
+     "prompt": "اكتب بالإنجليزي: يعني المشكلة في الدفع مش الدخول.",
+     "correctAnswers": [
+      "So the problem is at payment, not at login."
+     ],
+     "acceptedVariants": [
+      "so the problem is at payment, not at login."
+     ],
+     "hints": [
+      "من الملاحظة"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "So the problem is at payment, not at login.."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.repeat"
+     ]
+    }
+   ]
+  }
+ ],
+ "review": {
+  "wordIds": [
+   "so the app",
+   "started",
+   "not at"
+  ],
+  "objectiveOffsets": {
+   "obj.cc.repeat": [
+    1,
+    3,
+    7
+   ]
+  }
+ }
+}

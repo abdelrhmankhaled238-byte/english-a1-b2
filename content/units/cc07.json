@@ -1,0 +1,466 @@
+{
+ "unitId": "cc07",
+ "contentVersion": 1,
+ "reviewStatus": "needs-human-review",
+ "level": "B1",
+ "week": 2,
+ "day": 1,
+ "career": {
+  "track": "interviews",
+  "family": "calm",
+  "outcome": "تاخد الكلمة من متصل بيتكلم بسرعة، من غير ما تقاطعه بخشونة"
+ },
+ "title": "مقاطعة مؤدبة: تاخد الكلمة من غير خناقة",
+ "communicativeObjective": "تاخد الكلمة من متصل بيتكلم بسرعة، من غير ما تقاطعه بخشونة",
+ "learningObjectives": [
+  {
+   "id": "obj.cc.calm",
+   "ar": "تهدئة متصل غضبان بالصوت والسرعة والسكوت",
+   "skill": "speaking"
+  }
+ ],
+ "prerequisiteIds": [],
+ "targetVocabularyIds": [
+  "jump in",
+  "make sure",
+  "go ahead"
+ ],
+ "targetGrammarIds": [],
+ "skillTargets": {
+  "speaking": 2,
+  "listening": 2,
+  "writing": 1,
+  "vocab": 3
+ },
+ "estimatedMinutes": 11,
+ "stages": [
+  {
+   "stage": "situation",
+   "title": "الموقف",
+   "scene": "متصل بيتكلم بلا توقف",
+   "lines": [
+    {
+     "en": "...and then they said the same thing again and again and nobody...",
+     "ar": "...وبعدين قالوا نفس الحاجة تاني وتاني ومحدش..."
+    },
+    {
+     "en": "Sorry to jump in, Mrs Hassan. I want to make sure I get this right.",
+     "ar": "معلش هقاطعك يا مدام حسن. عايز أتأكد إني فاهم صح."
+    },
+    {
+     "en": "Go ahead.",
+     "ar": "اتفضل."
+    }
+   ],
+   "activities": [
+    {
+     "activityId": "cc07.s2.a1",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.calm",
+     "prompt": "متصل بيتكلم 40 ثانية من غير وقفة. تاخد الكلمة إزاي؟",
+     "options": [
+      "Sorry to jump in, I want to make sure I get this right. Can I check one detail?",
+      "Wait, wait, slow down.",
+      "I stay silent until he stops."
+     ],
+     "correctAnswers": [
+      "Sorry to jump in, I want to make sure I get this right. Can I check one detail?"
+     ],
+     "hints": [
+      "اعتذار + سبب"
+     ],
+     "feedback": {
+      "correct": "صح. الاعتذار القصير والسبب بيخلي المقاطعة مش وقحة.",
+      "wrongCategory": {
+       "meaning": "«Wait» بأمر بيولّع المكالمة، والسكوت بيطوّل الوقت."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cc.calm"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "input",
+   "title": "المدخل",
+   "intro": "تلات جمل من المكالمة.",
+   "items": [
+    {
+     "en": "Sorry to jump in.",
+     "ar": "معلش هقاطعك.",
+     "word": "jump in"
+    },
+    {
+     "en": "I want to make sure I get this right.",
+     "ar": "عايز أتأكد إني فاهم صح.",
+     "word": "make sure"
+    },
+    {
+     "en": "Go ahead.",
+     "ar": "اتفضل.",
+     "word": "go ahead"
+    }
+   ],
+   "extra": []
+  },
+  {
+   "stage": "noticing",
+   "title": "لاحظ",
+   "notes": [
+    {
+     "id": "note.cc07",
+     "title": "المقاطعة: اعتذار + سبب + سؤال",
+     "rule": "«Sorry to jump in» بتشتغل في أي مكالمة. اللي بعدها لازم سبب حقيقي، مش «معلش» وبس.",
+     "pair": [
+      {
+       "en": "Sorry to jump in.",
+       "ar": "معلش هقاطعك."
+      },
+      {
+       "en": "Sorry to jump in, can I check one detail?",
+       "ar": "معلش هقاطعك، ممكن أتأكد من حاجة؟"
+      }
+     ],
+     "arabic": "اعتذار وسبب.",
+     "error": "الغلط الشائع: المقاطعة بأمر أو بصوت عالي."
+    }
+   ]
+  },
+  {
+   "stage": "guided",
+   "title": "تمرين موجّه",
+   "activities": [
+    {
+     "activityId": "cc07.s5.a1",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.calm",
+     "prompt": "متصل بيتكلم 40 ثانية من غير وقفة. تاخد الكلمة إزاي؟",
+     "options": [
+      "Sorry to jump in, I want to make sure I get this right. Can I check one detail?",
+      "Wait, wait, slow down.",
+      "I stay silent until he stops."
+     ],
+     "correctAnswers": [
+      "Sorry to jump in, I want to make sure I get this right. Can I check one detail?"
+     ],
+     "hints": [
+      "اعتذار + سبب"
+     ],
+     "feedback": {
+      "correct": "صح. الاعتذار القصير والسبب بيخلي المقاطعة مش وقحة.",
+      "wrongCategory": {
+       "meaning": "«Wait» بأمر بيولّع المكالمة، والسكوت بيطوّل الوقت."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cc.calm"
+     ]
+    },
+    {
+     "activityId": "cc07.s5.a2",
+     "activityType": "build",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.calm",
+     "prompt": "رتّب المقاطعة",
+     "tiles": [
+      "sorry",
+      "to",
+      "jump",
+      "in"
+     ],
+     "correctAnswers": [
+      "sorry to jump in"
+     ],
+     "hints": [
+      "اعتذار قصير"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "sorry to jump in."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.calm"
+     ]
+    },
+    {
+     "activityId": "cc07.s5.a3",
+     "activityType": "type_sentence",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.calm",
+     "prompt": "اكتب بالإنجليزي: معلش هقاطعك.",
+     "correctAnswers": [
+      "Sorry to jump in."
+     ],
+     "acceptedVariants": [
+      "sorry to jump in."
+     ],
+     "hints": [
+      "jump in"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Sorry to jump in.."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.calm"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "retrieval2",
+   "title": "استرجاع نشط",
+   "intro": "اكتب اللي هتقوله.",
+   "activities": [
+    {
+     "activityId": "cc07.s6.a1",
+     "activityType": "type_sentence",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.calm",
+     "prompt": "اكتب بالإنجليزي: عايز أتأكد إني فاهم صح.",
+     "correctAnswers": [
+      "I want to make sure I get this right."
+     ],
+     "acceptedVariants": [
+      "i want to make sure I get this right."
+     ],
+     "hints": [
+      "make sure"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "I want to make sure I get this right.."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.calm"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "independent",
+   "title": "استخدم لوحدك",
+   "prompt": "اكتب 40-60 كلمة: مقاطعة مؤدبة لعميل بيتكلم بسرعة، بسبب واضح، وسؤال واحد.",
+   "model": "Sorry to jump in, Mrs Hassan. I want to make sure I get this right before we go further. Can I check one detail: did the charge happen on Monday?",
+   "rubric": {
+    "objectiveId": "obj.cc.calm",
+    "minWords": 40,
+    "maxWords": 60,
+    "requiredPhrases": [
+     "sorry to jump in"
+    ],
+    "linkers": [
+     "and",
+     "so",
+     "then",
+     "but"
+    ],
+    "structures": [
+     {
+      "re": "\\b(sorry to jump in|make sure|can i check)\\b",
+      "label": "مقاطعة مؤدبة"
+     }
+    ]
+   },
+   "checklist": [
+    "اعتذار قصير",
+    "سبب",
+    "سؤال واحد"
+   ],
+   "minWords": 40,
+   "timeWords": []
+  },
+  {
+   "stage": "mastery",
+   "title": "اختبار الإتقان",
+   "passMark": 4,
+   "intro": "نفس الشغل، جمل جديدة. النجاح من 4 من 5.",
+   "activities": [
+    {
+     "activityId": "cc07.s8.a1",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.calm",
+     "prompt": "العميل قال «متقاطعنيش». تعمل إيه؟",
+     "options": [
+      "I let him finish, then summarise what I heard before I ask anything.",
+      "I keep interrupting.",
+      "I hang up."
+     ],
+     "correctAnswers": [
+      "I let him finish, then summarise what I heard before I ask anything."
+     ],
+     "hints": [
+      "سماع وإعادة"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "الإجابة التانية مش بتوصل نفس المعنى."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cc.calm"
+     ]
+    },
+    {
+     "activityId": "cc07.s8.a2",
+     "activityType": "type_sentence",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.calm",
+     "prompt": "اكتب بالإنجليزي: اتفضل.",
+     "correctAnswers": [
+      "Go ahead."
+     ],
+     "acceptedVariants": [
+      "go ahead."
+     ],
+     "hints": [
+      "go ahead"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Go ahead.."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.calm"
+     ]
+    },
+    {
+     "activityId": "cc07.s8.a3",
+     "activityType": "build",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.calm",
+     "prompt": "رتّب",
+     "tiles": [
+      "can",
+      "i",
+      "check",
+      "one",
+      "detail"
+     ],
+     "correctAnswers": [
+      "can i check one detail"
+     ],
+     "hints": [
+      "سؤال واحد"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "can i check one detail."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.calm"
+     ]
+    },
+    {
+     "activityId": "cc07.s8.a4",
+     "activityType": "transform",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.calm",
+     "prompt": "خفّف الأمر: Stop talking.",
+     "correctAnswers": [
+      "Sorry to jump in for a second."
+     ],
+     "acceptedVariants": [
+      "Sorry to jump in for a second."
+     ],
+     "hints": [
+      "تخفيف"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "صح."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cc.calm"
+     ]
+    },
+    {
+     "activityId": "cc07.s8.a5",
+     "activityType": "type_sentence",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.calm",
+     "prompt": "اكتب بالإنجليزي: معلش هقاطعك، ممكن أتأكد من حاجة؟",
+     "correctAnswers": [
+      "Sorry to jump in, can I check one detail?"
+     ],
+     "acceptedVariants": [
+      "sorry to jump in, can I check one detail?"
+     ],
+     "hints": [
+      "من الملاحظة"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Sorry to jump in, can I check one detail?."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.calm"
+     ]
+    }
+   ]
+  }
+ ],
+ "review": {
+  "wordIds": [
+   "jump in",
+   "make sure",
+   "go ahead"
+  ],
+  "objectiveOffsets": {
+   "obj.cc.calm": [
+    1,
+    3,
+    7
+   ]
+  }
+ }
+}

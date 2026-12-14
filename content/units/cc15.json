@@ -1,0 +1,467 @@
+{
+ "unitId": "cc15",
+ "contentVersion": 1,
+ "reviewStatus": "needs-human-review",
+ "level": "B1",
+ "week": 3,
+ "day": 3,
+ "career": {
+  "track": "interviews",
+  "family": "close",
+  "outcome": "تلخص المكالمة في تلات جمل وتتأكد إن العميل فاهم الخطوة الجاية"
+ },
+ "title": "ملخص المكالمة قبل ما تقفل",
+ "communicativeObjective": "تلخص المكالمة في تلات جمل وتتأكد إن العميل فاهم الخطوة الجاية",
+ "learningObjectives": [
+  {
+   "id": "obj.cc.structure",
+   "ar": "مكالمة 12 دقيقة من الأول للآخر",
+   "skill": "speaking"
+  }
+ ],
+ "prerequisiteIds": [],
+ "targetVocabularyIds": [
+  "to summarise",
+  "reaches",
+  "by friday"
+ ],
+ "targetGrammarIds": [],
+ "skillTargets": {
+  "speaking": 2,
+  "listening": 2,
+  "writing": 1,
+  "vocab": 3
+ },
+ "estimatedMinutes": 11,
+ "stages": [
+  {
+   "stage": "situation",
+   "title": "الموقف",
+   "scene": "آخر 40 ثانية في المكالمة",
+   "lines": [
+    {
+     "en": "So, to summarise: the second charge is refunded, ref 8821, and it reaches your card in three working days.",
+     "ar": "خلاصة الكلام: الخصم التاني اترجع، مرجع 8821، وبيوصل الكارت في تلات أيام عمل."
+    },
+    {
+     "en": "And if it does not?",
+     "ar": "ولو موصلش؟"
+    },
+    {
+     "en": "If it is not there by Friday, call us and quote 8821.",
+     "ar": "لو مش موجود الجمعة، اتصل بينا وقول 8821."
+    }
+   ],
+   "activities": [
+    {
+     "activityId": "cc15.s2.a1",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.structure",
+     "prompt": "آخر 40 ثانية. تقول إيه؟",
+     "options": [
+      "I summarise what was done, what happens next, and when.",
+      "I ask if there is anything else.",
+      "I say goodbye."
+     ],
+     "correctAnswers": [
+      "I summarise what was done, what happens next, and when."
+     ],
+     "hints": [
+      "ملخص + الخطوة"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "الإجابة التانية مش بتحل الموقف."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cc.structure"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "input",
+   "title": "المدخل",
+   "intro": "تلات جمل من المكالمة.",
+   "items": [
+    {
+     "en": "To summarise: the second charge is refunded.",
+     "ar": "خلاصة الكلام: الخصم التاني اترجع.",
+     "word": "to summarise"
+    },
+    {
+     "en": "It reaches your card in three working days.",
+     "ar": "بيوصل الكارت في تلات أيام عمل.",
+     "word": "reaches"
+    },
+    {
+     "en": "If it is not there by Friday, call us.",
+     "ar": "لو مش موجود الجمعة، اتصل بينا.",
+     "word": "by friday"
+    }
+   ],
+   "extra": []
+  },
+  {
+   "stage": "noticing",
+   "title": "لاحظ",
+   "notes": [
+    {
+     "id": "note.cc15",
+     "title": "الإقفال: اللي اتعمل، اللي جاي، ومتى",
+     "rule": "العميل بيفتكر آخر 30 ثانية. الملخص هو اللي بيتحكي عنه بعدين.",
+     "pair": [
+      {
+       "en": "To summarise: the second charge is refunded.",
+       "ar": "خلاصة الكلام: الخصم التاني اترجع."
+      },
+      {
+       "en": "To summarise, it reaches your card in three working days.",
+       "ar": "خلاصة الكلام، بيوصل الكارت في تلات أيام عمل."
+      }
+     ],
+     "arabic": "تلات حاجات وبس.",
+     "error": "الغلط الشائع: قفل من غير ملخص."
+    }
+   ]
+  },
+  {
+   "stage": "guided",
+   "title": "تمرين موجّه",
+   "activities": [
+    {
+     "activityId": "cc15.s5.a1",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.structure",
+     "prompt": "آخر 40 ثانية. تقول إيه؟",
+     "options": [
+      "I summarise what was done, what happens next, and when.",
+      "I ask if there is anything else.",
+      "I say goodbye."
+     ],
+     "correctAnswers": [
+      "I summarise what was done, what happens next, and when."
+     ],
+     "hints": [
+      "ملخص + الخطوة"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "الإجابة التانية مش بتحل الموقف."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cc.structure"
+     ]
+    },
+    {
+     "activityId": "cc15.s5.a2",
+     "activityType": "build",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.structure",
+     "prompt": "رتّب الملخص",
+     "tiles": [
+      "to",
+      "summarise",
+      "the",
+      "charge",
+      "is",
+      "refunded"
+     ],
+     "correctAnswers": [
+      "to summarise the charge is refunded"
+     ],
+     "hints": [
+      "الملخص"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "to summarise the charge is refunded."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.structure"
+     ]
+    },
+    {
+     "activityId": "cc15.s5.a3",
+     "activityType": "type_sentence",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.structure",
+     "prompt": "اكتب بالإنجليزي: خلاصة الكلام: الخصم التاني اترجع.",
+     "correctAnswers": [
+      "To summarise: the second charge is refunded."
+     ],
+     "acceptedVariants": [
+      "to summarise: the second charge is refunded."
+     ],
+     "hints": [
+      "to summarise"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "To summarise: the second charge is refunded.."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.structure"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "retrieval2",
+   "title": "استرجاع نشط",
+   "intro": "اكتب اللي هتقوله.",
+   "activities": [
+    {
+     "activityId": "cc15.s6.a1",
+     "activityType": "type_sentence",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.structure",
+     "prompt": "اكتب بالإنجليزي: بيوصل الكارت في تلات أيام عمل.",
+     "correctAnswers": [
+      "It reaches your card in three working days."
+     ],
+     "acceptedVariants": [
+      "it reaches your card in three working days."
+     ],
+     "hints": [
+      "reaches"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "It reaches your card in three working days.."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.structure"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "independent",
+   "title": "استخدم لوحدك",
+   "prompt": "اكتب 50-80 كلمة: ملخص إقفال — اللي اتعمل، اللي جاي، المدة، واللي يعمله لو موصلش.",
+   "model": "To summarise: I have refunded the second charge, reference 8821, and it reaches your card in three working days. If it is not there by Friday, call us and quote 8821. Is there anything else I can check today?",
+   "rubric": {
+    "objectiveId": "obj.cc.structure",
+    "minWords": 50,
+    "maxWords": 80,
+    "requiredPhrases": [
+     "to summarise"
+    ],
+    "linkers": [
+     "and",
+     "so",
+     "then",
+     "but"
+    ],
+    "structures": [
+     {
+      "re": "\\b(to summarise|working days|by friday)\\b",
+      "label": "إقفال"
+     }
+    ]
+   },
+   "checklist": [
+    "اللي اتعمل",
+    "اللي جاي ومتى",
+    "خطة لو موصلش"
+   ],
+   "minWords": 50,
+   "timeWords": []
+  },
+  {
+   "stage": "mastery",
+   "title": "اختبار الإتقان",
+   "passMark": 4,
+   "intro": "نفس الشغل، جمل جديدة. النجاح من 4 من 5.",
+   "activities": [
+    {
+     "activityId": "cc15.s8.a1",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.structure",
+     "prompt": "العميل قال «مش فاهم». تعمل إيه؟",
+     "options": [
+      "I summarise again in two lines, slower, and check with one question.",
+      "I repeat the same words.",
+      "I send an email."
+     ],
+     "correctAnswers": [
+      "I summarise again in two lines, slower, and check with one question."
+     ],
+     "hints": [
+      "إعادة أقصر"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "الإجابة التانية مش بتوصل نفس المعنى."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cc.structure"
+     ]
+    },
+    {
+     "activityId": "cc15.s8.a2",
+     "activityType": "type_sentence",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.structure",
+     "prompt": "اكتب بالإنجليزي: لو مش موجود الجمعة، اتصل بينا.",
+     "correctAnswers": [
+      "If it is not there by Friday, call us."
+     ],
+     "acceptedVariants": [
+      "if it is not there by Friday, call us."
+     ],
+     "hints": [
+      "by friday"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "If it is not there by Friday, call us.."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.structure"
+     ]
+    },
+    {
+     "activityId": "cc15.s8.a3",
+     "activityType": "build",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.structure",
+     "prompt": "رتّب",
+     "tiles": [
+      "is",
+      "there",
+      "anything",
+      "else"
+     ],
+     "correctAnswers": [
+      "is there anything else"
+     ],
+     "hints": [
+      "سؤال الإقفال"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "is there anything else."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.structure"
+     ]
+    },
+    {
+     "activityId": "cc15.s8.a4",
+     "activityType": "transform",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.structure",
+     "prompt": "اختصر الملخص لجملتين: The charge is refunded. It takes three days. Call if not there.",
+     "correctAnswers": [
+      "The charge is refunded and reaches your card in three working days; call us if it is not there by Friday."
+     ],
+     "acceptedVariants": [
+      "The charge is refunded and reaches your card in three working days; call us if it is not there by Friday."
+     ],
+     "hints": [
+      "اختصار"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "صح."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cc.structure"
+     ]
+    },
+    {
+     "activityId": "cc15.s8.a5",
+     "activityType": "type_sentence",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.structure",
+     "prompt": "اكتب بالإنجليزي: خلاصة الكلام، بيوصل الكارت في تلات أيام عمل.",
+     "correctAnswers": [
+      "To summarise, it reaches your card in three working days."
+     ],
+     "acceptedVariants": [
+      "to summarise, it reaches your card in three working days."
+     ],
+     "hints": [
+      "من الملاحظة"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "To summarise, it reaches your card in three working days.."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.structure"
+     ]
+    }
+   ]
+  }
+ ],
+ "review": {
+  "wordIds": [
+   "to summarise",
+   "reaches",
+   "by friday"
+  ],
+  "objectiveOffsets": {
+   "obj.cc.structure": [
+    1,
+    3,
+    7
+   ]
+  }
+ }
+}

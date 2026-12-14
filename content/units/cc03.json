@@ -1,0 +1,469 @@
+{
+ "unitId": "cc03",
+ "contentVersion": 1,
+ "reviewStatus": "needs-human-review",
+ "level": "B1",
+ "week": 1,
+ "day": 3,
+ "career": {
+  "track": "interviews",
+  "family": "numbers",
+  "outcome": "تتهجّى اسم وتقرا إيميل صح، وتستخدم @ وdot بالطريقة اللي الناس بتفهمها"
+ },
+ "title": "الاسم والإيميل بصوت عالي",
+ "communicativeObjective": "تتهجّى اسم وتقرا إيميل صح، وتستخدم @ وdot بالطريقة اللي الناس بتفهمها",
+ "learningObjectives": [
+  {
+   "id": "obj.cc.stress",
+   "ar": "النبر في الأرقام والأسماء",
+   "skill": "speaking"
+  }
+ ],
+ "prerequisiteIds": [],
+ "targetVocabularyIds": [
+  "as in",
+  "dot",
+  "spell"
+ ],
+ "targetGrammarIds": [],
+ "skillTargets": {
+  "speaking": 2,
+  "listening": 2,
+  "writing": 1,
+  "vocab": 3
+ },
+ "estimatedMinutes": 11,
+ "stages": [
+  {
+   "stage": "situation",
+   "title": "الموقف",
+   "scene": "عميل اسمه صعب وإيميله أطول",
+   "lines": [
+    {
+     "en": "Can I take your name, please?",
+     "ar": "ممكن اسم حضرتك؟"
+    },
+    {
+     "en": "It is Ngozi.",
+     "ar": "إنها نجوزي."
+    },
+    {
+     "en": "N as in November, G, O, Z, I. Is that right?",
+     "ar": "N زي نوفمبر، G، O، Z، I. صح كده؟"
+    }
+   ],
+   "activities": [
+    {
+     "activityId": "cc03.s2.a1",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.stress",
+     "prompt": "اسم العميل غريب عليك. تتعامل إزاي؟",
+     "options": [
+      "I spell it back letter by letter with a word for the hard ones.",
+      "I guess the spelling and move on.",
+      "I ask him to type it."
+     ],
+     "correctAnswers": [
+      "I spell it back letter by letter with a word for the hard ones."
+     ],
+     "hints": [
+      "تهجّي بكلمة مساعدة"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "كلمة مساعدة للحرف الصعب بتقلل الغلط، والعميل بيصحح من غير إحراج."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cc.stress"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "input",
+   "title": "المدخل",
+   "intro": "تلات جمل من المكالمة.",
+   "items": [
+    {
+     "en": "N as in November, G, O, Z, I.",
+     "ar": "N زي نوفمبر، G، O، Z، I.",
+     "word": "as in"
+    },
+    {
+     "en": "The email is abdo dot hassan at delta dot com.",
+     "ar": "الإيميل عبده dot حسن at دلتا dot كوم.",
+     "word": "dot"
+    },
+    {
+     "en": "Can you spell that for me?",
+     "ar": "ممكن تتهجّاها لي؟",
+     "word": "spell"
+    }
+   ],
+   "extra": []
+  },
+  {
+   "stage": "noticing",
+   "title": "لاحظ",
+   "notes": [
+    {
+     "id": "note.cc03",
+     "title": "التهجّي: حرف + كلمة، وبعدها تأكيد",
+     "rule": "الحروف اللي بتتلخبط (B/P, M/N, S/F) بتتحل بكلمة مساعدة. والإيميل بيتقري at وdot مش رمز.",
+     "pair": [
+      {
+       "en": "N as in November, G, O, Z, I.",
+       "ar": "N زي نوفمبر، G، O، Z، I."
+      },
+      {
+       "en": "B as in Bravo.",
+       "ar": "B زي برافو."
+      }
+     ],
+     "arabic": "كلمة مساعدة للحرف الصعب.",
+     "error": "الغلط الشائع: تهجّي الحروف لوحدها بسرعة."
+    }
+   ]
+  },
+  {
+   "stage": "guided",
+   "title": "تمرين موجّه",
+   "activities": [
+    {
+     "activityId": "cc03.s5.a1",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.stress",
+     "prompt": "اسم العميل غريب عليك. تتعامل إزاي؟",
+     "options": [
+      "I spell it back letter by letter with a word for the hard ones.",
+      "I guess the spelling and move on.",
+      "I ask him to type it."
+     ],
+     "correctAnswers": [
+      "I spell it back letter by letter with a word for the hard ones."
+     ],
+     "hints": [
+      "تهجّي بكلمة مساعدة"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "كلمة مساعدة للحرف الصعب بتقلل الغلط، والعميل بيصحح من غير إحراج."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cc.stress"
+     ]
+    },
+    {
+     "activityId": "cc03.s5.a2",
+     "activityType": "build",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.stress",
+     "prompt": "رتّب التهجّي",
+     "tiles": [
+      "can",
+      "you",
+      "spell",
+      "that",
+      "for",
+      "me"
+     ],
+     "correctAnswers": [
+      "can you spell that for me"
+     ],
+     "hints": [
+      "طلب التهجّي"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "can you spell that for me."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.stress"
+     ]
+    },
+    {
+     "activityId": "cc03.s5.a3",
+     "activityType": "type_sentence",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.stress",
+     "prompt": "اكتب بالإنجليزي: N زي نوفمبر، G، O، Z، I.",
+     "correctAnswers": [
+      "N as in November, G, O, Z, I."
+     ],
+     "acceptedVariants": [
+      "n as in November, G, O, Z, I."
+     ],
+     "hints": [
+      "as in"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "N as in November, G, O, Z, I.."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.stress"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "retrieval2",
+   "title": "استرجاع نشط",
+   "intro": "اكتب اللي هتقوله.",
+   "activities": [
+    {
+     "activityId": "cc03.s6.a1",
+     "activityType": "type_sentence",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.stress",
+     "prompt": "اكتب بالإنجليزي: الإيميل عبده dot حسن at دلتا dot كوم.",
+     "correctAnswers": [
+      "The email is abdo dot hassan at delta dot com."
+     ],
+     "acceptedVariants": [
+      "the email is abdo dot hassan at delta dot com."
+     ],
+     "hints": [
+      "dot"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "The email is abdo dot hassan at delta dot com.."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.stress"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "independent",
+   "title": "استخدم لوحدك",
+   "prompt": "اكتب 40-70 كلمة: بتاخد اسم وإيميل، بتتهجّى، وبتأكد الإيميل بصيغة at وdot.",
+   "model": "Can I take your name and email? Ngozi, N as in November, G, O, Z, I. Thank you. And the email is ngozi dot hassan at delta dot com. Let me read it back: ngozi dot hassan at delta dot com.",
+   "rubric": {
+    "objectiveId": "obj.cc.stress",
+    "minWords": 40,
+    "maxWords": 70,
+    "requiredPhrases": [
+     "dot"
+    ],
+    "linkers": [
+     "and",
+     "so",
+     "then",
+     "but"
+    ],
+    "structures": [
+     {
+      "re": "\\b(as in|dot|at)\\b",
+      "label": "اسم وإيميل مؤكدين"
+     }
+    ]
+   },
+   "checklist": [
+    "كلمة مساعدة للحرف",
+    "at وdot",
+    "قراءة عكسية للإيميل"
+   ],
+   "minWords": 40,
+   "timeWords": []
+  },
+  {
+   "stage": "mastery",
+   "title": "اختبار الإتقان",
+   "passMark": 4,
+   "intro": "نفس الشغل، جمل جديدة. النجاح من 4 من 5.",
+   "activities": [
+    {
+     "activityId": "cc03.s8.a1",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.stress",
+     "prompt": "الإيميل فيه شرطة سفلية. تقولها إزاي؟",
+     "options": [
+      "Underscore.",
+      "Low line.",
+      "Dash."
+     ],
+     "correctAnswers": [
+      "Underscore."
+     ],
+     "hints": [
+      "المصطلح الصح"
+     ],
+     "feedback": {
+      "correct": "صح. underscore هي اللي الناس في الشغل بتفهمها.",
+      "wrongCategory": {
+       "meaning": "الإجابة التانية مش بتوصل نفس المعنى."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cc.stress"
+     ]
+    },
+    {
+     "activityId": "cc03.s8.a2",
+     "activityType": "type_sentence",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.stress",
+     "prompt": "اكتب بالإنجليزي: ممكن تتهجّاها لي؟",
+     "correctAnswers": [
+      "Can you spell that for me?"
+     ],
+     "acceptedVariants": [
+      "can you spell that for me?"
+     ],
+     "hints": [
+      "spell"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Can you spell that for me?."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.stress"
+     ]
+    },
+    {
+     "activityId": "cc03.s8.a3",
+     "activityType": "build",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.stress",
+     "prompt": "رتّب التأكيد",
+     "tiles": [
+      "let",
+      "me",
+      "read",
+      "the",
+      "email",
+      "back"
+     ],
+     "correctAnswers": [
+      "let me read the email back"
+     ],
+     "hints": [
+      "تأكيد"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "let me read the email back."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.stress"
+     ]
+    },
+    {
+     "activityId": "cc03.s8.a4",
+     "activityType": "transform",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.stress",
+     "prompt": "حوّل الإيميل لصيغة مسموعة: abdo_hassan@delta.com",
+     "correctAnswers": [
+      "abdo underscore hassan at delta dot com"
+     ],
+     "acceptedVariants": [
+      "abdo underscore hassan at delta dot com"
+     ],
+     "hints": [
+      "صيغة مسموعة"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "صح."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cc.stress"
+     ]
+    },
+    {
+     "activityId": "cc03.s8.a5",
+     "activityType": "type_sentence",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.stress",
+     "prompt": "اكتب بالإنجليزي: B زي برافو.",
+     "correctAnswers": [
+      "B as in Bravo."
+     ],
+     "acceptedVariants": [
+      "b as in Bravo."
+     ],
+     "hints": [
+      "من الملاحظة"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "B as in Bravo.."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.stress"
+     ]
+    }
+   ]
+  }
+ ],
+ "review": {
+  "wordIds": [
+   "as in",
+   "dot",
+   "spell"
+  ],
+  "objectiveOffsets": {
+   "obj.cc.stress": [
+    1,
+    3,
+    7
+   ]
+  }
+ }
+}

@@ -1,0 +1,467 @@
+{
+ "unitId": "cc18",
+ "contentVersion": 1,
+ "reviewStatus": "needs-human-review",
+ "level": "B1",
+ "week": 3,
+ "day": 6,
+ "career": {
+  "track": "interviews",
+  "family": "close",
+  "outcome": "تدير مكالمة كاملة: افتتاح، تحقق، تشخيص، حل، اعتراض، ملخص، وملاحظة"
+ },
+ "title": "مكالمة 12 دقيقة من الأول للآخر",
+ "communicativeObjective": "تدير مكالمة كاملة: افتتاح، تحقق، تشخيص، حل، اعتراض، ملخص، وملاحظة",
+ "learningObjectives": [
+  {
+   "id": "obj.cc.curve",
+   "ar": "الكيرفات: أربع مفاجآت في مكالمة",
+   "skill": "speaking"
+  }
+ ],
+ "prerequisiteIds": [],
+ "targetVocabularyIds": [
+  "let me check",
+  "refunded",
+  "call again"
+ ],
+ "targetGrammarIds": [],
+ "skillTargets": {
+  "speaking": 2,
+  "listening": 2,
+  "writing": 1,
+  "vocab": 3
+ },
+ "estimatedMinutes": 14,
+ "stages": [
+  {
+   "stage": "situation",
+   "title": "الموقف",
+   "scene": "امتحان المسار: مكالمة كاملة ورا بعضها",
+   "lines": [
+    {
+     "en": "Good morning, this is Abdo at Delta Support.",
+     "ar": "صباح الخير، أنا عبده من دعم دلتا."
+    },
+    {
+     "en": "I was charged twice and nobody answers my emails.",
+     "ar": "اتخصمت مرتين ومحدش بيرد على إيميلاتي."
+    },
+    {
+     "en": "I can hear that, and I am sorry. Let me check the two charges now.",
+     "ar": "سامعك، وأنا آسف. خليني أشوف الخصمين دلوقتي."
+    }
+   ],
+   "activities": [
+    {
+     "activityId": "cc18.s2.a1",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.curve",
+     "prompt": "مكالمة كاملة: متصل غضبان، خصمين، ومحتاج تحقق. أول حاجة؟",
+     "options": [
+      "Open, then verify identity, then diagnose before promising anything.",
+      "Promise the refund first to calm him.",
+      "Ask him to email again."
+     ],
+     "correctAnswers": [
+      "Open, then verify identity, then diagnose before promising anything."
+     ],
+     "hints": [
+      "ترتيب المكالمة"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "الإجابة التانية مش بتحل الموقف."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cc.curve"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "input",
+   "title": "المدخل",
+   "intro": "تلات جمل من المكالمة.",
+   "items": [
+    {
+     "en": "Let me check the two charges now.",
+     "ar": "خليني أشوف الخصمين دلوقتي.",
+     "word": "let me check"
+    },
+    {
+     "en": "I have refunded the second one, ref 8821.",
+     "ar": "ارتجعت التاني، مرجع 8821.",
+     "word": "refunded"
+    },
+    {
+     "en": "You will not need to call again.",
+     "ar": "مش هتحتاج تتصل تاني.",
+     "word": "call again"
+    }
+   ],
+   "extra": []
+  },
+  {
+   "stage": "noticing",
+   "title": "لاحظ",
+   "notes": [
+    {
+     "id": "note.cc18",
+     "title": "المكالمة الكاملة: ترتيب مش سرعة",
+     "rule": "افتتاح، تحقق، تشخيص، حل، ملخص. السرعة بتيجي من الترتيب، مش من الكلام السريع.",
+     "pair": [
+      {
+       "en": "Let me check the two charges now.",
+       "ar": "خليني أشوف الخصمين دلوقتي."
+      },
+      {
+       "en": "Open, verify, diagnose, solve, summarise.",
+       "ar": "افتتاح، تحقق، تشخيص، حل، ملخص."
+      }
+     ],
+     "arabic": "خمس مراحل بالترتيب.",
+     "error": "الغلط الشائع: الوعد قبل التحقق والتشخيص."
+    }
+   ]
+  },
+  {
+   "stage": "guided",
+   "title": "تمرين موجّه",
+   "activities": [
+    {
+     "activityId": "cc18.s5.a1",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.curve",
+     "prompt": "مكالمة كاملة: متصل غضبان، خصمين، ومحتاج تحقق. أول حاجة؟",
+     "options": [
+      "Open, then verify identity, then diagnose before promising anything.",
+      "Promise the refund first to calm him.",
+      "Ask him to email again."
+     ],
+     "correctAnswers": [
+      "Open, then verify identity, then diagnose before promising anything."
+     ],
+     "hints": [
+      "ترتيب المكالمة"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "الإجابة التانية مش بتحل الموقف."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cc.curve"
+     ]
+    },
+    {
+     "activityId": "cc18.s5.a2",
+     "activityType": "build",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.curve",
+     "prompt": "رتّب المكالمة",
+     "tiles": [
+      "open",
+      "verify",
+      "diagnose",
+      "solve",
+      "summarise"
+     ],
+     "correctAnswers": [
+      "open verify diagnose solve summarise"
+     ],
+     "hints": [
+      "خمس مراحل"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "open verify diagnose solve summarise."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.curve"
+     ]
+    },
+    {
+     "activityId": "cc18.s5.a3",
+     "activityType": "type_sentence",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.curve",
+     "prompt": "اكتب بالإنجليزي: خليني أشوف الخصمين دلوقتي.",
+     "correctAnswers": [
+      "Let me check the two charges now."
+     ],
+     "acceptedVariants": [
+      "let me check the two charges now."
+     ],
+     "hints": [
+      "let me check"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Let me check the two charges now.."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.curve"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "retrieval2",
+   "title": "استرجاع نشط",
+   "intro": "اكتب اللي هتقوله.",
+   "activities": [
+    {
+     "activityId": "cc18.s6.a1",
+     "activityType": "type_sentence",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.curve",
+     "prompt": "اكتب بالإنجليزي: ارتجعت التاني، مرجع 8821.",
+     "correctAnswers": [
+      "I have refunded the second one, ref 8821."
+     ],
+     "acceptedVariants": [
+      "i have refunded the second one, ref 8821."
+     ],
+     "hints": [
+      "refunded"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "I have refunded the second one, ref 8821.."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.curve"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "independent",
+   "title": "استخدم لوحدك",
+   "prompt": "اكتب 80-120 كلمة: نص مكالمة كاملة — افتتاح، تحقق، تشخيص، حل، اعتراض، ملخص.",
+   "model": "Good morning, this is Abdo at Delta Support. Am I speaking with Mrs Hassan? Before I open the account I need two checks. Thank you. I can see two charges, and the second was a system error. I have refunded it, ref 8821, and it reaches your card in three working days. If it is not there by Friday, call us and quote 8821. You will not need to call again.",
+   "rubric": {
+    "objectiveId": "obj.cc.curve",
+    "minWords": 80,
+    "maxWords": 120,
+    "requiredPhrases": [
+     "this is"
+    ],
+    "linkers": [
+     "and",
+     "so",
+     "then",
+     "but"
+    ],
+    "structures": [
+     {
+      "re": "\\b(two checks|refunded|working days|not need)\\b",
+      "label": "مكالمة كاملة"
+     }
+    ]
+   },
+   "checklist": [
+    "افتتاح",
+    "تحقق",
+    "حل بمرجع",
+    "ملخص وموعد"
+   ],
+   "minWords": 80,
+   "timeWords": []
+  },
+  {
+   "stage": "mastery",
+   "title": "اختبار الإتقان",
+   "passMark": 4,
+   "intro": "نفس الشغل، جمل جديدة. النجاح من 4 من 5.",
+   "activities": [
+    {
+     "activityId": "cc18.s8.a1",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.curve",
+     "prompt": "المتصل قاطعك في وسط التحقق. تعمل إيه؟",
+     "options": [
+      "I let him finish, acknowledge, then continue the check.",
+      "I insist on the check first.",
+      "I skip the check."
+     ],
+     "correctAnswers": [
+      "I let him finish, acknowledge, then continue the check."
+     ],
+     "hints": [
+      "سماع ثم استكمال"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "الإجابة التانية مش بتوصل نفس المعنى."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cc.curve"
+     ]
+    },
+    {
+     "activityId": "cc18.s8.a2",
+     "activityType": "type_sentence",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.curve",
+     "prompt": "اكتب بالإنجليزي: مش هتحتاج تتصل تاني.",
+     "correctAnswers": [
+      "You will not need to call again."
+     ],
+     "acceptedVariants": [
+      "you will not need to call again."
+     ],
+     "hints": [
+      "call again"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "You will not need to call again.."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.curve"
+     ]
+    },
+    {
+     "activityId": "cc18.s8.a3",
+     "activityType": "build",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.curve",
+     "prompt": "رتّب المراحل",
+     "tiles": [
+      "verify",
+      "before",
+      "you",
+      "promise"
+     ],
+     "correctAnswers": [
+      "verify before you promise"
+     ],
+     "hints": [
+      "الترتيب"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "verify before you promise."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.curve"
+     ]
+    },
+    {
+     "activityId": "cc18.s8.a4",
+     "activityType": "transform",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.curve",
+     "prompt": "حوّل الوعد لصيغة فيها تاريخ: I will fix it.",
+     "correctAnswers": [
+      "I have refunded it today, ref 8821, and it reaches your card by Friday."
+     ],
+     "acceptedVariants": [
+      "I have refunded it today, ref 8821, and it reaches your card by Friday."
+     ],
+     "hints": [
+      "وعد بتاريخ"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "صح."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cc.curve"
+     ]
+    },
+    {
+     "activityId": "cc18.s8.a5",
+     "activityType": "type_sentence",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.curve",
+     "prompt": "اكتب بالإنجليزي: افتتاح، تحقق، تشخيص، حل، ملخص.",
+     "correctAnswers": [
+      "Open, verify, diagnose, solve, summarise."
+     ],
+     "acceptedVariants": [
+      "open, verify, diagnose, solve, summarise."
+     ],
+     "hints": [
+      "من الملاحظة"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Open, verify, diagnose, solve, summarise.."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.curve"
+     ]
+    }
+   ]
+  }
+ ],
+ "review": {
+  "wordIds": [
+   "let me check",
+   "refunded",
+   "call again"
+  ],
+  "objectiveOffsets": {
+   "obj.cc.curve": [
+    1,
+    3,
+    7
+   ]
+  }
+ }
+}

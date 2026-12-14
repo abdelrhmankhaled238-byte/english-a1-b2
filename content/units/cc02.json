@@ -1,0 +1,467 @@
+{
+ "unitId": "cc02",
+ "contentVersion": 1,
+ "reviewStatus": "needs-human-review",
+ "level": "B1",
+ "week": 1,
+ "day": 2,
+ "career": {
+  "track": "interviews",
+  "family": "numbers",
+  "outcome": "تقول وتسمع أرقام وكودات في التليفون من غير غلطة، وبتأكيد"
+ },
+ "title": "الأرقام في التليفون: واحد واحد مش رقم كبير",
+ "communicativeObjective": "تقول وتسمع أرقام وكودات في التليفون من غير غلطة، وبتأكيد",
+ "learningObjectives": [
+  {
+   "id": "obj.cc.read",
+   "ar": "قراءة الأرقام والإيميلات بصوت عالي بسرعة",
+   "skill": "speaking"
+  }
+ ],
+ "prerequisiteIds": [],
+ "targetVocabularyIds": [
+  "read that back",
+  "oh two",
+  "sixteen"
+ ],
+ "targetGrammarIds": [],
+ "skillTargets": {
+  "speaking": 2,
+  "listening": 2,
+  "writing": 1,
+  "vocab": 3
+ },
+ "estimatedMinutes": 12,
+ "stages": [
+  {
+   "stage": "situation",
+   "title": "الموقف",
+   "scene": "عميل بيديك رقم طلب وكود",
+   "lines": [
+    {
+     "en": "The reference is four oh two, seven one nine.",
+     "ar": "المرجع أربعة صفر اتنين، سبعة واحد تسعة."
+    },
+    {
+     "en": "Let me read that back: four oh two, seven one nine.",
+     "ar": "خليني أقراه تاني: أربعة صفر اتنين، سبعة واحد تسعة."
+    },
+    {
+     "en": "Yes, that is right.",
+     "ar": "أيوه، صح."
+    }
+   ],
+   "activities": [
+    {
+     "activityId": "cc02.s2.a1",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.read",
+     "prompt": "العميل قال رقم بسرعة. تعمل إيه قبل ما تكتبه؟",
+     "options": [
+      "I read it back to him, digit by digit.",
+      "I write it and check later.",
+      "I ask him to repeat the whole thing three times."
+     ],
+     "correctAnswers": [
+      "I read it back to him, digit by digit."
+     ],
+     "hints": [
+      "قراءة عكسية"
+     ],
+     "feedback": {
+      "correct": "صح. القراءة العكسية بتكشف الغلطة في نفس الثانية.",
+      "wrongCategory": {
+       "meaning": "الكتابة من غير تأكيد بتطلع غلط، والتكرار التلاتة بيحرج العميل."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cc.read"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "input",
+   "title": "المدخل",
+   "intro": "تلات جمل من المكالمة.",
+   "items": [
+    {
+     "en": "Let me read that back.",
+     "ar": "خليني أقراه تاني.",
+     "word": "read that back"
+    },
+    {
+     "en": "Four oh two, seven one nine.",
+     "ar": "أربعة صفر اتنين، سبعة واحد تسعة.",
+     "word": "oh two"
+    },
+    {
+     "en": "Sixteen or sixty?",
+     "ar": "ستة عشر ولا ستين؟",
+     "word": "sixteen"
+    }
+   ],
+   "extra": []
+  },
+  {
+   "stage": "noticing",
+   "title": "لاحظ",
+   "notes": [
+    {
+     "id": "note.cc02",
+     "title": "رقم واحد في المرة، وبعدها تأكيد",
+     "rule": "الأرقام في التليفون بتتقال رقم رقم. صفر = oh. والفرق بين sixteen وsixty هو طول الحركة، مش الصوت.",
+     "pair": [
+      {
+       "en": "Let me read that back.",
+       "ar": "خليني أقراه تاني."
+      },
+      {
+       "en": "Sixteen.",
+       "ar": "ستة عشر."
+      }
+     ],
+     "arabic": "رقم رقم، وبعدها قراءة عكسية.",
+     "error": "الغلط الشائع: قراءة الرقم كله مرة واحدة."
+    }
+   ]
+  },
+  {
+   "stage": "guided",
+   "title": "تمرين موجّه",
+   "activities": [
+    {
+     "activityId": "cc02.s5.a1",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.read",
+     "prompt": "العميل قال رقم بسرعة. تعمل إيه قبل ما تكتبه؟",
+     "options": [
+      "I read it back to him, digit by digit.",
+      "I write it and check later.",
+      "I ask him to repeat the whole thing three times."
+     ],
+     "correctAnswers": [
+      "I read it back to him, digit by digit."
+     ],
+     "hints": [
+      "قراءة عكسية"
+     ],
+     "feedback": {
+      "correct": "صح. القراءة العكسية بتكشف الغلطة في نفس الثانية.",
+      "wrongCategory": {
+       "meaning": "الكتابة من غير تأكيد بتطلع غلط، والتكرار التلاتة بيحرج العميل."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cc.read"
+     ]
+    },
+    {
+     "activityId": "cc02.s5.a2",
+     "activityType": "build",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.read",
+     "prompt": "رتّب القراءة العكسية",
+     "tiles": [
+      "let",
+      "me",
+      "read",
+      "that",
+      "back"
+     ],
+     "correctAnswers": [
+      "let me read that back"
+     ],
+     "hints": [
+      "طلب التأكيد"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "let me read that back."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.read"
+     ]
+    },
+    {
+     "activityId": "cc02.s5.a3",
+     "activityType": "type_sentence",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.read",
+     "prompt": "اكتب بالإنجليزي: خليني أقراه تاني.",
+     "correctAnswers": [
+      "Let me read that back."
+     ],
+     "acceptedVariants": [
+      "let me read that back."
+     ],
+     "hints": [
+      "read that back"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Let me read that back.."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.read"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "retrieval2",
+   "title": "استرجاع نشط",
+   "intro": "اكتب اللي هتقوله.",
+   "activities": [
+    {
+     "activityId": "cc02.s6.a1",
+     "activityType": "type_sentence",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.read",
+     "prompt": "اكتب بالإنجليزي: أربعة صفر اتنين، سبعة واحد تسعة.",
+     "correctAnswers": [
+      "Four oh two, seven one nine."
+     ],
+     "acceptedVariants": [
+      "four oh two, seven one nine."
+     ],
+     "hints": [
+      "oh two"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Four oh two, seven one nine.."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.read"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "independent",
+   "title": "استخدم لوحدك",
+   "prompt": "اكتب 40-70 كلمة: مكالمة بتاخد رقم طلب وكود من العميل، بتأكيد رقم رقم، وبسؤال عن sixteen وsixty.",
+   "model": "Can I take the order reference? Four oh two, seven one nine. Let me read that back: four oh two, seven one nine. Thank you. And the code is sixteen or sixty? Sixteen. Got it.",
+   "rubric": {
+    "objectiveId": "obj.cc.read",
+    "minWords": 40,
+    "maxWords": 70,
+    "requiredPhrases": [
+     "read that back"
+    ],
+    "linkers": [
+     "and",
+     "so",
+     "then",
+     "but"
+    ],
+    "structures": [
+     {
+      "re": "\\b(read that back|four|sixteen|sixty)\\b",
+      "label": "أرقام مؤكدة"
+     }
+    ]
+   },
+   "checklist": [
+    "تأكيد رقم رقم",
+    "سؤال عن الفرق",
+    "شكر بعد التأكيد"
+   ],
+   "minWords": 40,
+   "timeWords": []
+  },
+  {
+   "stage": "mastery",
+   "title": "اختبار الإتقان",
+   "passMark": 4,
+   "intro": "نفس الشغل، جمل جديدة. النجاح من 4 من 5.",
+   "activities": [
+    {
+     "activityId": "cc02.s8.a1",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.read",
+     "prompt": "العميل قال «fifty» وانت مش متأكد. تسأل إزاي؟",
+     "options": [
+      "Sorry, was that fifteen or fifty?",
+      "Fifty, right?",
+      "I did not understand."
+     ],
+     "correctAnswers": [
+      "Sorry, was that fifteen or fifty?"
+     ],
+     "hints": [
+      "سؤال محدد بين رقمين"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "السؤال المحدد بيحل في ثانية؛ «مش فاهم» بيخلي العميل يعيد كل حاجة."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cc.read"
+     ]
+    },
+    {
+     "activityId": "cc02.s8.a2",
+     "activityType": "type_sentence",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.read",
+     "prompt": "اكتب بالإنجليزي: ستة عشر ولا ستين؟",
+     "correctAnswers": [
+      "Sixteen or sixty?"
+     ],
+     "acceptedVariants": [
+      "sixteen or sixty?"
+     ],
+     "hints": [
+      "sixteen"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Sixteen or sixty?."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.read"
+     ]
+    },
+    {
+     "activityId": "cc02.s8.a3",
+     "activityType": "build",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.read",
+     "prompt": "رتّب السؤال",
+     "tiles": [
+      "was",
+      "that",
+      "fifteen",
+      "or",
+      "fifty"
+     ],
+     "correctAnswers": [
+      "was that fifteen or fifty"
+     ],
+     "hints": [
+      "بين رقمين"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "was that fifteen or fifty."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.read"
+     ]
+    },
+    {
+     "activityId": "cc02.s8.a4",
+     "activityType": "transform",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.read",
+     "prompt": "حوّلها لصيغة تأكيد: The reference is 402719.",
+     "correctAnswers": [
+      "Let me read that back: four oh two, seven one nine."
+     ],
+     "acceptedVariants": [
+      "Let me read that back: four oh two, seven one nine."
+     ],
+     "hints": [
+      "تأكيد"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "صح."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cc.read"
+     ]
+    },
+    {
+     "activityId": "cc02.s8.a5",
+     "activityType": "type_sentence",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.read",
+     "prompt": "اكتب بالإنجليزي: ستة عشر.",
+     "correctAnswers": [
+      "Sixteen."
+     ],
+     "acceptedVariants": [
+      "sixteen."
+     ],
+     "hints": [
+      "من الملاحظة"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Sixteen.."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.read"
+     ]
+    }
+   ]
+  }
+ ],
+ "review": {
+  "wordIds": [
+   "read that back",
+   "oh two",
+   "sixteen"
+  ],
+  "objectiveOffsets": {
+   "obj.cc.read": [
+    1,
+    3,
+    7
+   ]
+  }
+ }
+}

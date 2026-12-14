@@ -1,0 +1,467 @@
+{
+ "unitId": "cc12",
+ "contentVersion": 1,
+ "reviewStatus": "needs-human-review",
+ "level": "B1",
+ "week": 2,
+ "day": 6,
+ "career": {
+  "track": "interviews",
+  "family": "voice",
+  "outcome": "تنطق الكلمات اللي بتتلخبط في المكالمة بوضوح، وتنبر على المقطع الصح"
+ },
+ "title": "النبر والوضوح: الكلمة اللي بتتفهم غلط",
+ "communicativeObjective": "تنطق الكلمات اللي بتتلخبط في المكالمة بوضوح، وتنبر على المقطع الصح",
+ "learningObjectives": [
+  {
+   "id": "obj.cc.stress",
+   "ar": "النبر في الأرقام والأسماء",
+   "skill": "speaking"
+  }
+ ],
+ "prerequisiteIds": [],
+ "targetVocabularyIds": [
+  "thirteen",
+  "fifteen",
+  "more slowly"
+ ],
+ "targetGrammarIds": [],
+ "skillTargets": {
+  "speaking": 2,
+  "listening": 2,
+  "writing": 1,
+  "vocab": 3
+ },
+ "estimatedMinutes": 12,
+ "stages": [
+  {
+   "stage": "situation",
+   "title": "الموقف",
+   "scene": "عميل بيسأل «قول تاني؟» كل شوية",
+   "lines": [
+    {
+     "en": "Can you say that again?",
+     "ar": "ممكن تقول تاني؟"
+    },
+    {
+     "en": "The THIRteen-week plan, not thirty.",
+     "ar": "خطة التلاتاشر أسبوع، مش تلاتين."
+    },
+    {
+     "en": "Ah, thirteen. Got it.",
+     "ar": "آه، تلاتاشر. فهمت."
+    }
+   ],
+   "activities": [
+    {
+     "activityId": "cc12.s2.a1",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.stress",
+     "prompt": "العميل بيسأل «قول تاني؟» للمرة التانية في نفس المكالمة. تعمل إيه؟",
+     "options": [
+      "I slow down and say the one word that matters, then the sentence again.",
+      "I repeat the same sentence at the same speed.",
+      "I spell it."
+     ],
+     "correctAnswers": [
+      "I slow down and say the one word that matters, then the sentence again."
+     ],
+     "hints": [
+      "بطّأ الكلمة المفتاحية"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "الإجابة التانية مش بتحل الموقف."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cc.stress"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "input",
+   "title": "المدخل",
+   "intro": "تلات جمل من المكالمة.",
+   "items": [
+    {
+     "en": "Thirteen, not thirty.",
+     "ar": "تلاتاشر، مش تلاتين.",
+     "word": "thirteen"
+    },
+    {
+     "en": "I said fifteen, not fifty.",
+     "ar": "قلت خمستاشر، مش خمسين.",
+     "word": "fifteen"
+    },
+    {
+     "en": "Let me say that again more slowly.",
+     "ar": "خليني أقولها تاني أبطأ.",
+     "word": "more slowly"
+    }
+   ],
+   "extra": []
+  },
+  {
+   "stage": "noticing",
+   "title": "لاحظ",
+   "notes": [
+    {
+     "id": "note.cc12",
+     "title": "النبر بيفرق الأرقام",
+     "rule": "thirTEEN النبر في الآخر، THIRty النبر في الأول. نفس الحكاية في fifTEEN وFIFty.",
+     "pair": [
+      {
+       "en": "Thirteen, not thirty.",
+       "ar": "تلاتاشر، مش تلاتين."
+      },
+      {
+       "en": "Thirteen, not thirty.",
+       "ar": "تلاتاشر، مش تلاتين."
+      }
+     ],
+     "arabic": "النبر هو اللي بيفرق.",
+     "error": "الغلط الشائع: تكرار نفس السرعة."
+    }
+   ]
+  },
+  {
+   "stage": "guided",
+   "title": "تمرين موجّه",
+   "activities": [
+    {
+     "activityId": "cc12.s5.a1",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.stress",
+     "prompt": "العميل بيسأل «قول تاني؟» للمرة التانية في نفس المكالمة. تعمل إيه؟",
+     "options": [
+      "I slow down and say the one word that matters, then the sentence again.",
+      "I repeat the same sentence at the same speed.",
+      "I spell it."
+     ],
+     "correctAnswers": [
+      "I slow down and say the one word that matters, then the sentence again."
+     ],
+     "hints": [
+      "بطّأ الكلمة المفتاحية"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "الإجابة التانية مش بتحل الموقف."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cc.stress"
+     ]
+    },
+    {
+     "activityId": "cc12.s5.a2",
+     "activityType": "build",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.stress",
+     "prompt": "رتّب",
+     "tiles": [
+      "let",
+      "me",
+      "say",
+      "that",
+      "again",
+      "more",
+      "slowly"
+     ],
+     "correctAnswers": [
+      "let me say that again more slowly"
+     ],
+     "hints": [
+      "طلب التبطيء"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "let me say that again more slowly."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.stress"
+     ]
+    },
+    {
+     "activityId": "cc12.s5.a3",
+     "activityType": "type_sentence",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.stress",
+     "prompt": "اكتب بالإنجليزي: تلاتاشر، مش تلاتين.",
+     "correctAnswers": [
+      "Thirteen, not thirty."
+     ],
+     "acceptedVariants": [
+      "thirteen, not thirty."
+     ],
+     "hints": [
+      "thirteen"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Thirteen, not thirty.."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.stress"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "retrieval2",
+   "title": "استرجاع نشط",
+   "intro": "اكتب اللي هتقوله.",
+   "activities": [
+    {
+     "activityId": "cc12.s6.a1",
+     "activityType": "type_sentence",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.stress",
+     "prompt": "اكتب بالإنجليزي: قلت خمستاشر، مش خمسين.",
+     "correctAnswers": [
+      "I said fifteen, not fifty."
+     ],
+     "acceptedVariants": [
+      "i said fifteen, not fifty."
+     ],
+     "hints": [
+      "fifteen"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "I said fifteen, not fifty.."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.stress"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "independent",
+   "title": "استخدم لوحدك",
+   "prompt": "اكتب 40-60 كلمة: نفس الجملة مرتين، وانت بتنبر على الكلمة اللي بتفرق (thirteen/thirty, fifteen/fifty).",
+   "model": "The plan is thirteen weeks, not thirty. Thirteen. And the payment is fifteen pounds, not fifty. Fifteen. Let me say that again more slowly: thirteen weeks, fifteen pounds.",
+   "rubric": {
+    "objectiveId": "obj.cc.stress",
+    "minWords": 40,
+    "maxWords": 60,
+    "requiredPhrases": [
+     "thirteen"
+    ],
+    "linkers": [
+     "and",
+     "so",
+     "then",
+     "but"
+    ],
+    "structures": [
+     {
+      "re": "\\b(thirteen|thirty|fifteen|fifty|slowly)\\b",
+      "label": "وضوح"
+     }
+    ]
+   },
+   "checklist": [
+    "الكلمة المفتاحية معزولة",
+    "النبر على المقطع الصح",
+    "إعادة أبطأ"
+   ],
+   "minWords": 40,
+   "timeWords": []
+  },
+  {
+   "stage": "mastery",
+   "title": "اختبار الإتقان",
+   "passMark": 4,
+   "intro": "نفس الشغل، جمل جديدة. النجاح من 4 من 5.",
+   "activities": [
+    {
+     "activityId": "cc12.s8.a1",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.stress",
+     "prompt": "الكلمتين اللي بتتلخبط عندك أكتر؟",
+     "options": [
+      "Thirteen and thirty, fifteen and fifty, and sixty and sixteen.",
+      "I do not know.",
+      "All words."
+     ],
+     "correctAnswers": [
+      "Thirteen and thirty, fifteen and fifty, and sixty and sixteen."
+     ],
+     "hints": [
+      "أرقام بتتلخبط"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "الإجابة التانية مش بتوصل نفس المعنى."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cc.stress"
+     ]
+    },
+    {
+     "activityId": "cc12.s8.a2",
+     "activityType": "type_sentence",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.stress",
+     "prompt": "اكتب بالإنجليزي: خليني أقولها تاني أبطأ.",
+     "correctAnswers": [
+      "Let me say that again more slowly."
+     ],
+     "acceptedVariants": [
+      "let me say that again more slowly."
+     ],
+     "hints": [
+      "more slowly"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Let me say that again more slowly.."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.stress"
+     ]
+    },
+    {
+     "activityId": "cc12.s8.a3",
+     "activityType": "build",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.stress",
+     "prompt": "رتّب",
+     "tiles": [
+      "thirteen",
+      "not",
+      "thirty"
+     ],
+     "correctAnswers": [
+      "thirteen not thirty"
+     ],
+     "hints": [
+      "الفصل بين الرقمين"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "thirteen not thirty."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.stress"
+     ]
+    },
+    {
+     "activityId": "cc12.s8.a4",
+     "activityType": "transform",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.stress",
+     "prompt": "اكتب الفرق في جملة: 13 و30.",
+     "correctAnswers": [
+      "Thirteen has the stress on the second part, thirty on the first."
+     ],
+     "acceptedVariants": [
+      "Thirteen has the stress on the second part, thirty on the first."
+     ],
+     "hints": [
+      "النبر"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "صح."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cc.stress"
+     ]
+    },
+    {
+     "activityId": "cc12.s8.a5",
+     "activityType": "type_sentence",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.stress",
+     "prompt": "اكتب بالإنجليزي: تلاتاشر، مش تلاتين.",
+     "correctAnswers": [
+      "Thirteen, not thirty."
+     ],
+     "acceptedVariants": [
+      "thirteen, not thirty."
+     ],
+     "hints": [
+      "من الملاحظة"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Thirteen, not thirty.."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.stress"
+     ]
+    }
+   ]
+  }
+ ],
+ "review": {
+  "wordIds": [
+   "thirteen",
+   "fifteen",
+   "more slowly"
+  ],
+  "objectiveOffsets": {
+   "obj.cc.stress": [
+    1,
+    3,
+    7
+   ]
+  }
+ }
+}

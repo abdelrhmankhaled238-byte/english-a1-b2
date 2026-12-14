@@ -1,0 +1,471 @@
+{
+ "unitId": "cc01",
+ "contentVersion": 1,
+ "reviewStatus": "needs-human-review",
+ "level": "B1",
+ "week": 1,
+ "day": 1,
+ "career": {
+  "track": "interviews",
+  "family": "voice",
+  "outcome": "تفتح المكالمة باسمك وقسمك وسؤال واحد، في أقل من 20 ثانية"
+ },
+ "title": "أول 20 ثانية: افتتاح بيفتح المكالمة",
+ "communicativeObjective": "تفتح المكالمة باسمك وقسمك وسؤال واحد، في أقل من 20 ثانية",
+ "learningObjectives": [
+  {
+   "id": "obj.cc.structure",
+   "ar": "مكالمة 12 دقيقة من الأول للآخر",
+   "skill": "speaking"
+  }
+ ],
+ "prerequisiteIds": [],
+ "targetVocabularyIds": [
+  "this is",
+  "speaking with",
+  "calling about"
+ ],
+ "targetGrammarIds": [],
+ "skillTargets": {
+  "speaking": 2,
+  "listening": 2,
+  "writing": 1,
+  "vocab": 3
+ },
+ "estimatedMinutes": 10,
+ "stages": [
+  {
+   "stage": "situation",
+   "title": "الموقف",
+   "scene": "مكالمة داخلة والعدّاد شغال",
+   "lines": [
+    {
+     "en": "Good morning, this is Abdo at Delta Support. Am I speaking with Mrs Hassan?",
+     "ar": "صباح الخير، أنا عبده من دعم دلتا. معايا مدام حسن؟"
+    },
+    {
+     "en": "Yes, speaking.",
+     "ar": "أيوه، أنا."
+    },
+    {
+     "en": "Thank you. I am calling about the payment on order 402.",
+     "ar": "شكراً. بكلّمك بخصوص الدفع على طلب 402."
+    }
+   ],
+   "activities": [
+    {
+     "activityId": "cc01.s2.a1",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.structure",
+     "prompt": "أول 20 ثانية في مكالمة داخلة. تبدأ إزاي؟",
+     "options": [
+      "Good morning, this is Abdo at Delta Support. Am I speaking with Mrs Hassan?",
+      "Hello hello? Who is this?",
+      "Dear customer, thank you for calling our support centre. How may I assist you today?"
+     ],
+     "correctAnswers": [
+      "Good morning, this is Abdo at Delta Support. Am I speaking with Mrs Hassan?"
+     ],
+     "hints": [
+      "اسمك + القسم + سؤال"
+     ],
+     "feedback": {
+      "correct": "صح. الاسم والقسم والسؤال في سطر واحد، والعميل عارف هو بيكلم مين.",
+      "wrongCategory": {
+       "meaning": "الرسمي الطويل بيضيّع أول 10 ثواني، والغامض بيخلي العميل يسأل انت مين."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cc.structure"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "input",
+   "title": "المدخل",
+   "intro": "تلات جمل من المكالمة.",
+   "items": [
+    {
+     "en": "Good morning, this is Abdo at Delta Support.",
+     "ar": "صباح الخير، أنا عبده من دعم دلتا.",
+     "word": "this is"
+    },
+    {
+     "en": "Am I speaking with Mrs Hassan?",
+     "ar": "معايا مدام حسن؟",
+     "word": "speaking with"
+    },
+    {
+     "en": "I am calling about the payment on order 402.",
+     "ar": "بكلّمك بخصوص الدفع على طلب 402.",
+     "word": "calling about"
+    }
+   ],
+   "extra": []
+  },
+  {
+   "stage": "noticing",
+   "title": "لاحظ",
+   "notes": [
+    {
+     "id": "note.cc01",
+     "title": "الافتتاحية: تلات حاجات وبس",
+     "rule": "اسمك، قسمك، وسؤال واحد. مش «كيف أقدر أساعدك» قبل ما تعرف هو مين. والوقت اللي بتقوله في الآخر بيهدّي العميل.",
+     "pair": [
+      {
+       "en": "Good morning, this is Abdo at Delta Support.",
+       "ar": "صباح الخير، أنا عبده من دعم دلتا."
+      },
+      {
+       "en": "Am I speaking with Mrs Hassan?",
+       "ar": "معايا مدام حسن؟"
+      }
+     ],
+     "arabic": "20 ثانية وبس.",
+     "error": "الغلط الشائع: افتتاحية طويلة أو سؤال مفتوح من غير سياق."
+    }
+   ]
+  },
+  {
+   "stage": "guided",
+   "title": "تمرين موجّه",
+   "activities": [
+    {
+     "activityId": "cc01.s5.a1",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.structure",
+     "prompt": "أول 20 ثانية في مكالمة داخلة. تبدأ إزاي؟",
+     "options": [
+      "Good morning, this is Abdo at Delta Support. Am I speaking with Mrs Hassan?",
+      "Hello hello? Who is this?",
+      "Dear customer, thank you for calling our support centre. How may I assist you today?"
+     ],
+     "correctAnswers": [
+      "Good morning, this is Abdo at Delta Support. Am I speaking with Mrs Hassan?"
+     ],
+     "hints": [
+      "اسمك + القسم + سؤال"
+     ],
+     "feedback": {
+      "correct": "صح. الاسم والقسم والسؤال في سطر واحد، والعميل عارف هو بيكلم مين.",
+      "wrongCategory": {
+       "meaning": "الرسمي الطويل بيضيّع أول 10 ثواني، والغامض بيخلي العميل يسأل انت مين."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cc.structure"
+     ]
+    },
+    {
+     "activityId": "cc01.s5.a2",
+     "activityType": "build",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.structure",
+     "prompt": "رتّب الافتتاح",
+     "tiles": [
+      "this",
+      "is",
+      "Abdo",
+      "at",
+      "Delta",
+      "Support"
+     ],
+     "correctAnswers": [
+      "this is Abdo at Delta Support"
+     ],
+     "hints": [
+      "اسمك وقسمك"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "this is Abdo at Delta Support."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.structure"
+     ]
+    },
+    {
+     "activityId": "cc01.s5.a3",
+     "activityType": "type_sentence",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.structure",
+     "prompt": "اكتب بالإنجليزي: صباح الخير، أنا عبده من دعم دلتا.",
+     "correctAnswers": [
+      "Good morning, this is Abdo at Delta Support."
+     ],
+     "acceptedVariants": [
+      "good morning, this is Abdo at Delta Support."
+     ],
+     "hints": [
+      "this is"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Good morning, this is Abdo at Delta Support.."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.structure"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "retrieval2",
+   "title": "استرجاع نشط",
+   "intro": "اكتب اللي هتقوله.",
+   "activities": [
+    {
+     "activityId": "cc01.s6.a1",
+     "activityType": "type_sentence",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.structure",
+     "prompt": "اكتب بالإنجليزي: معايا مدام حسن؟",
+     "correctAnswers": [
+      "Am I speaking with Mrs Hassan?"
+     ],
+     "acceptedVariants": [
+      "am I speaking with Mrs Hassan?"
+     ],
+     "hints": [
+      "speaking with"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Am I speaking with Mrs Hassan?."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.structure"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "independent",
+   "title": "استخدم لوحدك",
+   "prompt": "اكتب 40-60 كلمة: افتتاحية مكالمة كاملة — اسمك، قسمك، تأكيد اسم العميل، وسبب المكالمة في سطر.",
+   "model": "Good morning, this is Abdo at Delta Support. Am I speaking with Mrs Hassan? Thank you. I am calling about the payment on order 402, and I need two minutes of your time.",
+   "rubric": {
+    "objectiveId": "obj.cc.structure",
+    "minWords": 40,
+    "maxWords": 60,
+    "requiredPhrases": [
+     "this is",
+     "calling about"
+    ],
+    "linkers": [
+     "and",
+     "so",
+     "then",
+     "but"
+    ],
+    "structures": [
+     {
+      "re": "\\b(this is|calling about|speaking with)\\b",
+      "label": "افتتاحية كاملة"
+     }
+    ]
+   },
+   "checklist": [
+    "اسم وقسم",
+    "تأكيد الاسم",
+    "سبب المكالمة",
+    "وقت محدد"
+   ],
+   "minWords": 40,
+   "timeWords": []
+  },
+  {
+   "stage": "mastery",
+   "title": "اختبار الإتقان",
+   "passMark": 4,
+   "intro": "نفس الشغل، جمل جديدة. النجاح من 4 من 5.",
+   "activities": [
+    {
+     "activityId": "cc01.s8.a1",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.structure",
+     "prompt": "العميل رد: «مين معايا؟». ترد إزاي؟",
+     "options": [
+      "This is Abdo from Delta Support, I am calling about your order.",
+      "Abdo.",
+      "You received a call from our centre."
+     ],
+     "correctAnswers": [
+      "This is Abdo from Delta Support, I am calling about your order."
+     ],
+     "hints": [
+      "اسم + قسم + سبب"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "الاسم لوحده مش كفاية، والجملة الغامضة بتخلي العميل يقفل."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cc.structure"
+     ]
+    },
+    {
+     "activityId": "cc01.s8.a2",
+     "activityType": "type_sentence",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.structure",
+     "prompt": "اكتب بالإنجليزي: بكلّمك بخصوص الدفع على طلب 402.",
+     "correctAnswers": [
+      "I am calling about the payment on order 402."
+     ],
+     "acceptedVariants": [
+      "i am calling about the payment on order 402."
+     ],
+     "hints": [
+      "calling about"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "I am calling about the payment on order 402.."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.structure"
+     ]
+    },
+    {
+     "activityId": "cc01.s8.a3",
+     "activityType": "build",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.structure",
+     "prompt": "رتّب سؤال التأكيد",
+     "tiles": [
+      "Am",
+      "I",
+      "speaking",
+      "with",
+      "Mrs",
+      "Hassan"
+     ],
+     "correctAnswers": [
+      "Am I speaking with Mrs Hassan"
+     ],
+     "hints": [
+      "سؤال التأكيد"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Am I speaking with Mrs Hassan."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.structure"
+     ]
+    },
+    {
+     "activityId": "cc01.s8.a4",
+     "activityType": "transform",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.structure",
+     "prompt": "حوّلها لسؤال تأكيد: You are Mrs Hassan.",
+     "correctAnswers": [
+      "Am I speaking with Mrs Hassan?"
+     ],
+     "acceptedVariants": [
+      "Am I speaking with Mrs Hassan?"
+     ],
+     "hints": [
+      "سؤال"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "صح. السؤال بيتحول لـ Am I speaking with...؟"
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cc.structure"
+     ]
+    },
+    {
+     "activityId": "cc01.s8.a5",
+     "activityType": "type_sentence",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.structure",
+     "prompt": "اكتب بالإنجليزي: معايا مدام حسن؟",
+     "correctAnswers": [
+      "Am I speaking with Mrs Hassan?"
+     ],
+     "acceptedVariants": [
+      "am I speaking with Mrs Hassan?"
+     ],
+     "hints": [
+      "من الملاحظة"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Am I speaking with Mrs Hassan?."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.structure"
+     ]
+    }
+   ]
+  }
+ ],
+ "review": {
+  "wordIds": [
+   "this is",
+   "speaking with",
+   "calling about"
+  ],
+  "objectiveOffsets": {
+   "obj.cc.structure": [
+    1,
+    3,
+    7
+   ]
+  }
+ }
+}

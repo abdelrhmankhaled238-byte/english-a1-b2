@@ -1,0 +1,470 @@
+{
+ "unitId": "cc06",
+ "contentVersion": 1,
+ "reviewStatus": "needs-human-review",
+ "level": "B1",
+ "week": 1,
+ "day": 6,
+ "career": {
+  "track": "interviews",
+  "family": "voice",
+  "outcome": "تقول سكربت الشركة بكلماتك من غير ما تغيّر أي التزام فيه"
+ },
+ "title": "السكربت بكلماتك: نفس الالتزام، صوت طبيعي",
+ "communicativeObjective": "تقول سكربت الشركة بكلماتك من غير ما تغيّر أي التزام فيه",
+ "learningObjectives": [
+  {
+   "id": "obj.cc.empathy",
+   "ar": "تعاطف بصوت مسموع مش سكربت",
+   "skill": "speaking"
+  }
+ ],
+ "prerequisiteIds": [],
+ "targetVocabularyIds": [
+  "working days",
+  "same card",
+  "own words"
+ ],
+ "targetGrammarIds": [],
+ "skillTargets": {
+  "speaking": 2,
+  "listening": 2,
+  "writing": 1,
+  "vocab": 3
+ },
+ "estimatedMinutes": 12,
+ "stages": [
+  {
+   "stage": "situation",
+   "title": "الموقف",
+   "scene": "سكربت إجباري على الشاشة",
+   "lines": [
+    {
+     "en": "You must read the disclaimer.",
+     "ar": "لازم تقرا التنبيه."
+    },
+    {
+     "en": "I can say it in my own words: the refund takes three working days, and it goes back to the same card.",
+     "ar": "أقدر أقولها بكلماتي: الاسترداد بياخد تلات أيام عمل، وبيرجع على نفس الكارت."
+    },
+    {
+     "en": "Fine, as long as the number is there.",
+     "ar": "ماشي، المهم الرقم موجود."
+    }
+   ],
+   "activities": [
+    {
+     "activityId": "cc06.s2.a1",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.empathy",
+     "prompt": "سكربت طويل ومكتوب برسمي. تعمل إيه؟",
+     "options": [
+      "I keep the numbers and the promise, and say the rest in my own words.",
+      "I read it word for word.",
+      "I skip it and say nothing."
+     ],
+     "correctAnswers": [
+      "I keep the numbers and the promise, and say the rest in my own words."
+     ],
+     "hints": [
+      "نفس الالتزام"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "الأرقام والوعود مش بتتغير؛ الصياغة بس."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cc.empathy"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "input",
+   "title": "المدخل",
+   "intro": "تلات جمل من المكالمة.",
+   "items": [
+    {
+     "en": "The refund takes three working days.",
+     "ar": "الاسترداد بياخد تلات أيام عمل.",
+     "word": "working days"
+    },
+    {
+     "en": "It goes back to the same card.",
+     "ar": "بيرجع على نفس الكارت.",
+     "word": "same card"
+    },
+    {
+     "en": "I can say it in my own words.",
+     "ar": "أقدر أقولها بكلماتي.",
+     "word": "own words"
+    }
+   ],
+   "extra": []
+  },
+  {
+   "stage": "noticing",
+   "title": "لاحظ",
+   "notes": [
+    {
+     "id": "note.cc06",
+     "title": "الصياغة حرة، الأرقام لأ",
+     "rule": "السكربت بيحمي الشركة في الوعود والأرقام. الباقي بيتقال بكلماتك، والعميل بيحس بالفرق.",
+     "pair": [
+      {
+       "en": "The refund takes three working days.",
+       "ar": "الاسترداد بياخد تلات أيام عمل."
+      },
+      {
+       "en": "It takes three working days.",
+       "ar": "بياخد تلات أيام عمل."
+      }
+     ],
+     "arabic": "رقم ثابت، صياغة حرة.",
+     "error": "الغلط الشائع: قراءة السكربت حرفياً بصوت ميت."
+    }
+   ]
+  },
+  {
+   "stage": "guided",
+   "title": "تمرين موجّه",
+   "activities": [
+    {
+     "activityId": "cc06.s5.a1",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.empathy",
+     "prompt": "سكربت طويل ومكتوب برسمي. تعمل إيه؟",
+     "options": [
+      "I keep the numbers and the promise, and say the rest in my own words.",
+      "I read it word for word.",
+      "I skip it and say nothing."
+     ],
+     "correctAnswers": [
+      "I keep the numbers and the promise, and say the rest in my own words."
+     ],
+     "hints": [
+      "نفس الالتزام"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "الأرقام والوعود مش بتتغير؛ الصياغة بس."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cc.empathy"
+     ]
+    },
+    {
+     "activityId": "cc06.s5.a2",
+     "activityType": "build",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.empathy",
+     "prompt": "رتّب الجملة",
+     "tiles": [
+      "the",
+      "refund",
+      "takes",
+      "three",
+      "working",
+      "days"
+     ],
+     "correctAnswers": [
+      "the refund takes three working days"
+     ],
+     "hints": [
+      "الرقم والالتزام"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "the refund takes three working days."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.empathy"
+     ]
+    },
+    {
+     "activityId": "cc06.s5.a3",
+     "activityType": "type_sentence",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.empathy",
+     "prompt": "اكتب بالإنجليزي: الاسترداد بياخد تلات أيام عمل.",
+     "correctAnswers": [
+      "The refund takes three working days."
+     ],
+     "acceptedVariants": [
+      "the refund takes three working days."
+     ],
+     "hints": [
+      "working days"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "The refund takes three working days.."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.empathy"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "retrieval2",
+   "title": "استرجاع نشط",
+   "intro": "اكتب اللي هتقوله.",
+   "activities": [
+    {
+     "activityId": "cc06.s6.a1",
+     "activityType": "type_sentence",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.empathy",
+     "prompt": "اكتب بالإنجليزي: بيرجع على نفس الكارت.",
+     "correctAnswers": [
+      "It goes back to the same card."
+     ],
+     "acceptedVariants": [
+      "it goes back to the same card."
+     ],
+     "hints": [
+      "same card"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "It goes back to the same card.."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.empathy"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "independent",
+   "title": "استخدم لوحدك",
+   "prompt": "اكتب 50-80 كلمة: نفس السكربت الرسمي بكلماتك، مع نفس الأرقام والالتزام.",
+   "model": "Here is what will happen. I have sent the refund today, and it takes three working days to reach the same card. If it is not there by Friday, call us back and we will chase it.",
+   "rubric": {
+    "objectiveId": "obj.cc.empathy",
+    "minWords": 50,
+    "maxWords": 80,
+    "requiredPhrases": [
+     "working days"
+    ],
+    "linkers": [
+     "and",
+     "so",
+     "then",
+     "but"
+    ],
+    "structures": [
+     {
+      "re": "\\b(three working days|same card|by friday)\\b",
+      "label": "التزام محفوظ"
+     }
+    ]
+   },
+   "checklist": [
+    "نفس الأرقام",
+    "نفس الوعد",
+    "لغة طبيعية"
+   ],
+   "minWords": 50,
+   "timeWords": []
+  },
+  {
+   "stage": "mastery",
+   "title": "اختبار الإتقان",
+   "passMark": 4,
+   "intro": "نفس الشغل، جمل جديدة. النجاح من 4 من 5.",
+   "activities": [
+    {
+     "activityId": "cc06.s8.a1",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.empathy",
+     "prompt": "السكربت بيقول «within 3-5 business days». تقول إيه؟",
+     "options": [
+      "Three to five working days.",
+      "Soon.",
+      "A few days."
+     ],
+     "correctAnswers": [
+      "Three to five working days."
+     ],
+     "hints": [
+      "الرقم محفوظ"
+     ],
+     "feedback": {
+      "correct": "صح. «Soon» بتكسر الوعد.",
+      "wrongCategory": {
+       "meaning": "الإجابة التانية مش بتوصل نفس المعنى."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cc.empathy"
+     ]
+    },
+    {
+     "activityId": "cc06.s8.a2",
+     "activityType": "type_sentence",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.empathy",
+     "prompt": "اكتب بالإنجليزي: أقدر أقولها بكلماتي.",
+     "correctAnswers": [
+      "I can say it in my own words."
+     ],
+     "acceptedVariants": [
+      "i can say it in my own words."
+     ],
+     "hints": [
+      "own words"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "I can say it in my own words.."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.empathy"
+     ]
+    },
+    {
+     "activityId": "cc06.s8.a3",
+     "activityType": "build",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.empathy",
+     "prompt": "رتّب الوعد",
+     "tiles": [
+      "it",
+      "goes",
+      "back",
+      "to",
+      "the",
+      "same",
+      "card"
+     ],
+     "correctAnswers": [
+      "it goes back to the same card"
+     ],
+     "hints": [
+      "الوعد"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "it goes back to the same card."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.empathy"
+     ]
+    },
+    {
+     "activityId": "cc06.s8.a4",
+     "activityType": "transform",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.empathy",
+     "prompt": "بسّط من غير ما تغيّر الرقم: The refund will be processed within three working days.",
+     "correctAnswers": [
+      "The refund takes three working days."
+     ],
+     "acceptedVariants": [
+      "The refund takes three working days."
+     ],
+     "hints": [
+      "نفس الرقم"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "صح."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cc.empathy"
+     ]
+    },
+    {
+     "activityId": "cc06.s8.a5",
+     "activityType": "type_sentence",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.empathy",
+     "prompt": "اكتب بالإنجليزي: بياخد تلات أيام عمل.",
+     "correctAnswers": [
+      "It takes three working days."
+     ],
+     "acceptedVariants": [
+      "it takes three working days."
+     ],
+     "hints": [
+      "من الملاحظة"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "It takes three working days.."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.empathy"
+     ]
+    }
+   ]
+  }
+ ],
+ "review": {
+  "wordIds": [
+   "working days",
+   "same card",
+   "own words"
+  ],
+  "objectiveOffsets": {
+   "obj.cc.empathy": [
+    1,
+    3,
+    7
+   ]
+  }
+ }
+}

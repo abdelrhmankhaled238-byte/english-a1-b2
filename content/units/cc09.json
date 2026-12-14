@@ -1,0 +1,471 @@
+{
+ "unitId": "cc09",
+ "contentVersion": 1,
+ "reviewStatus": "needs-human-review",
+ "level": "B1",
+ "week": 2,
+ "day": 3,
+ "career": {
+  "track": "interviews",
+  "family": "calm",
+  "outcome": "تقول لأ في التليفون بحد واضح وسبب وبديل، من غير ما تنزل نبرتك"
+ },
+ "title": "«لأ» بالصوت: حد واضح وبديل",
+ "communicativeObjective": "تقول لأ في التليفون بحد واضح وسبب وبديل، من غير ما تنزل نبرتك",
+ "learningObjectives": [
+  {
+   "id": "obj.cc.objection",
+   "ar": "اعتراض وبيع إضافي من غير سكربت",
+   "skill": "speaking"
+  }
+ ],
+ "prerequisiteIds": [],
+ "targetVocabularyIds": [
+  "cannot refund",
+  "what i can do",
+  "how long"
+ ],
+ "targetGrammarIds": [],
+ "skillTargets": {
+  "speaking": 2,
+  "listening": 2,
+  "writing": 1,
+  "vocab": 3
+ },
+ "estimatedMinutes": 11,
+ "stages": [
+  {
+   "stage": "situation",
+   "title": "الموقف",
+   "scene": "متصل عايز حاجة ممنوعة",
+   "lines": [
+    {
+     "en": "I want a full refund after five months.",
+     "ar": "عايز استرداد كامل بعد 5 شهور."
+    },
+    {
+     "en": "I cannot refund after thirty days. What I can do is repair it under warranty.",
+     "ar": "مش أقدر أرد بعد تلاتين يوم. اللي أقدر أعمله إني أصلحها في الضمان."
+    },
+    {
+     "en": "How long is the repair?",
+     "ar": "التصليح بياخد قد إيه؟"
+    }
+   ],
+   "activities": [
+    {
+     "activityId": "cc09.s2.a1",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.objection",
+     "prompt": "متصل طالب استرداد بره المدة. تقولها إزاي؟",
+     "options": [
+      "I cannot refund after thirty days. What I can do is repair it under warranty.",
+      "Unfortunately that is not possible.",
+      "No, the system will not let me."
+     ],
+     "correctAnswers": [
+      "I cannot refund after thirty days. What I can do is repair it under warranty."
+     ],
+     "hints": [
+      "حد + بديل"
+     ],
+     "feedback": {
+      "correct": "صح. الحد والبديل في نفس النفس بيخلّوا الرفض مفهوم.",
+      "wrongCategory": {
+       "meaning": "«Not possible» بلا سبب و«the system» بلا مسؤولية بيسيبوا العميل واقف."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cc.objection"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "input",
+   "title": "المدخل",
+   "intro": "تلات جمل من المكالمة.",
+   "items": [
+    {
+     "en": "I cannot refund after thirty days.",
+     "ar": "مش أقدر أرد بعد تلاتين يوم.",
+     "word": "cannot refund"
+    },
+    {
+     "en": "What I can do is repair it under warranty.",
+     "ar": "اللي أقدر أعمله إني أصلحها في الضمان.",
+     "word": "what i can do"
+    },
+    {
+     "en": "How long is the repair?",
+     "ar": "التصليح بياخد قد إيه؟",
+     "word": "how long"
+    }
+   ],
+   "extra": []
+  },
+  {
+   "stage": "noticing",
+   "title": "لاحظ",
+   "notes": [
+    {
+     "id": "note.cc09",
+     "title": "الرفض: حد، سبب، بديل، سؤال",
+     "rule": "الرفض اللي فيه بديل بيتسمع كخدمة. الرفض اللي فيه «النظام» بيتسمع كعذر.",
+     "pair": [
+      {
+       "en": "I cannot refund after thirty days.",
+       "ar": "مش أقدر أرد بعد تلاتين يوم."
+      },
+      {
+       "en": "What I can do is repair it.",
+       "ar": "اللي أقدر أعمله إني أصلحها."
+      }
+     ],
+     "arabic": "بديل في نفس الجملة.",
+     "error": "الغلط الشائع: «Not possible» بلا بديل."
+    }
+   ]
+  },
+  {
+   "stage": "guided",
+   "title": "تمرين موجّه",
+   "activities": [
+    {
+     "activityId": "cc09.s5.a1",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.objection",
+     "prompt": "متصل طالب استرداد بره المدة. تقولها إزاي؟",
+     "options": [
+      "I cannot refund after thirty days. What I can do is repair it under warranty.",
+      "Unfortunately that is not possible.",
+      "No, the system will not let me."
+     ],
+     "correctAnswers": [
+      "I cannot refund after thirty days. What I can do is repair it under warranty."
+     ],
+     "hints": [
+      "حد + بديل"
+     ],
+     "feedback": {
+      "correct": "صح. الحد والبديل في نفس النفس بيخلّوا الرفض مفهوم.",
+      "wrongCategory": {
+       "meaning": "«Not possible» بلا سبب و«the system» بلا مسؤولية بيسيبوا العميل واقف."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cc.objection"
+     ]
+    },
+    {
+     "activityId": "cc09.s5.a2",
+     "activityType": "build",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.objection",
+     "prompt": "رتّب البديل",
+     "tiles": [
+      "what",
+      "i",
+      "can",
+      "do",
+      "is",
+      "repair",
+      "it"
+     ],
+     "correctAnswers": [
+      "what i can do is repair it"
+     ],
+     "hints": [
+      "البديل"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "what i can do is repair it."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.objection"
+     ]
+    },
+    {
+     "activityId": "cc09.s5.a3",
+     "activityType": "type_sentence",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.objection",
+     "prompt": "اكتب بالإنجليزي: مش أقدر أرد بعد تلاتين يوم.",
+     "correctAnswers": [
+      "I cannot refund after thirty days."
+     ],
+     "acceptedVariants": [
+      "i cannot refund after thirty days."
+     ],
+     "hints": [
+      "cannot refund"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "I cannot refund after thirty days.."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.objection"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "retrieval2",
+   "title": "استرجاع نشط",
+   "intro": "اكتب اللي هتقوله.",
+   "activities": [
+    {
+     "activityId": "cc09.s6.a1",
+     "activityType": "type_sentence",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.objection",
+     "prompt": "اكتب بالإنجليزي: اللي أقدر أعمله إني أصلحها في الضمان.",
+     "correctAnswers": [
+      "What I can do is repair it under warranty."
+     ],
+     "acceptedVariants": [
+      "what I can do is repair it under warranty."
+     ],
+     "hints": [
+      "what i can do"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "What I can do is repair it under warranty.."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.objection"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "independent",
+   "title": "استخدم لوحدك",
+   "prompt": "اكتب 40-70 كلمة: رفض مؤدب بحد وسبب وبديل وسؤال.",
+   "model": "I cannot refund this after thirty days, because the refund window closes at thirty. What I can do is repair it under warranty at no cost. Would that work for you?",
+   "rubric": {
+    "objectiveId": "obj.cc.objection",
+    "minWords": 40,
+    "maxWords": 70,
+    "requiredPhrases": [
+     "what i can do"
+    ],
+    "linkers": [
+     "and",
+     "so",
+     "then",
+     "but"
+    ],
+    "structures": [
+     {
+      "re": "\\b(cannot|because|what i can do|would that)\\b",
+      "label": "رفض ببديل"
+     }
+    ]
+   },
+   "checklist": [
+    "حد واضح",
+    "سبب",
+    "بديل",
+    "سؤال"
+   ],
+   "minWords": 40,
+   "timeWords": []
+  },
+  {
+   "stage": "mastery",
+   "title": "اختبار الإتقان",
+   "passMark": 4,
+   "intro": "نفس الشغل، جمل جديدة. النجاح من 4 من 5.",
+   "activities": [
+    {
+     "activityId": "cc09.s8.a1",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.objection",
+     "prompt": "العميل قال «عايز مدير». تعمل إيه؟",
+     "options": [
+      "I confirm what I can do, and offer to escalate if that is still not enough.",
+      "I transfer immediately.",
+      "I say the manager is busy."
+     ],
+     "correctAnswers": [
+      "I confirm what I can do, and offer to escalate if that is still not enough."
+     ],
+     "hints": [
+      "تثبيت ثم تصعيد"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "الإجابة التانية مش بتوصل نفس المعنى."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cc.objection"
+     ]
+    },
+    {
+     "activityId": "cc09.s8.a2",
+     "activityType": "type_sentence",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.objection",
+     "prompt": "اكتب بالإنجليزي: التصليح بياخد قد إيه؟",
+     "correctAnswers": [
+      "How long is the repair?"
+     ],
+     "acceptedVariants": [
+      "how long is the repair?"
+     ],
+     "hints": [
+      "how long"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "How long is the repair?."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.objection"
+     ]
+    },
+    {
+     "activityId": "cc09.s8.a3",
+     "activityType": "build",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.objection",
+     "prompt": "رتّب الرفض",
+     "tiles": [
+      "i",
+      "cannot",
+      "refund",
+      "after",
+      "thirty",
+      "days"
+     ],
+     "correctAnswers": [
+      "i cannot refund after thirty days"
+     ],
+     "hints": [
+      "الحد"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "i cannot refund after thirty days."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.objection"
+     ]
+    },
+    {
+     "activityId": "cc09.s8.a4",
+     "activityType": "transform",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.objection",
+     "prompt": "شيل «the system»: The system does not allow it.",
+     "correctAnswers": [
+      "I cannot do that, but here is what I can do."
+     ],
+     "acceptedVariants": [
+      "I cannot do that, but here is what I can do."
+     ],
+     "hints": [
+      "مسؤولية"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "صح."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cc.objection"
+     ]
+    },
+    {
+     "activityId": "cc09.s8.a5",
+     "activityType": "type_sentence",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.objection",
+     "prompt": "اكتب بالإنجليزي: اللي أقدر أعمله إني أصلحها.",
+     "correctAnswers": [
+      "What I can do is repair it."
+     ],
+     "acceptedVariants": [
+      "what I can do is repair it."
+     ],
+     "hints": [
+      "من الملاحظة"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "What I can do is repair it.."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.objection"
+     ]
+    }
+   ]
+  }
+ ],
+ "review": {
+  "wordIds": [
+   "cannot refund",
+   "what i can do",
+   "how long"
+  ],
+  "objectiveOffsets": {
+   "obj.cc.objection": [
+    1,
+    3,
+    7
+   ]
+  }
+ }
+}

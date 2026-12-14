@@ -1,6 +1,6 @@
 /* Offline support. The shell and the whole course are precached on install; audio is cached
    the first time it is played, so a lesson he has heard keeps working with no network. */
-const VERSION = 'b90-202612141740';
+const VERSION = 'b90-202612141805';
 const SHELL = 'shell-' + VERSION;
 const AUDIO = 'audio-v1';
 const ASSETS = [
@@ -24,6 +24,24 @@ const ASSETS = [
   'src/screens/career.js',
   'content/immersion.json',
   'src/main.js',
+  'content/units/cc01.json',
+  'content/units/cc02.json',
+  'content/units/cc03.json',
+  'content/units/cc04.json',
+  'content/units/cc05.json',
+  'content/units/cc06.json',
+  'content/units/cc07.json',
+  'content/units/cc08.json',
+  'content/units/cc09.json',
+  'content/units/cc10.json',
+  'content/units/cc11.json',
+  'content/units/cc12.json',
+  'content/units/cc13.json',
+  'content/units/cc14.json',
+  'content/units/cc15.json',
+  'content/units/cc16.json',
+  'content/units/cc17.json',
+  'content/units/cc18.json',
   'content/units/cs01.json',
   'content/units/cs02.json',
   'content/units/cs03.json',

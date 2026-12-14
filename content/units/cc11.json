@@ -1,0 +1,470 @@
+{
+ "unitId": "cc11",
+ "contentVersion": 1,
+ "reviewStatus": "needs-human-review",
+ "level": "B1",
+ "week": 2,
+ "day": 5,
+ "career": {
+  "track": "interviews",
+  "family": "calm",
+  "outcome": "تسلّم المتصل لفريق تاني بملخص قصير واسم ووعد، من غير ما تعيد كل حاجة"
+ },
+ "title": "التصعيد: تسليم المتصل لفريق تاني",
+ "communicativeObjective": "تسلّم المتصل لفريق تاني بملخص قصير واسم ووعد، من غير ما تعيد كل حاجة",
+ "learningObjectives": [
+  {
+   "id": "obj.cc.empathy",
+   "ar": "تعاطف بصوت مسموع مش سكربت",
+   "skill": "speaking"
+  }
+ ],
+ "prerequisiteIds": [],
+ "targetVocabularyIds": [
+  "pass this",
+  "summary",
+  "not need"
+ ],
+ "targetGrammarIds": [],
+ "skillTargets": {
+  "speaking": 2,
+  "listening": 2,
+  "writing": 1,
+  "vocab": 3
+ },
+ "estimatedMinutes": 11,
+ "stages": [
+  {
+   "stage": "situation",
+   "title": "الموقف",
+   "scene": "المشكلة أكبر من صلاحيتك",
+   "lines": [
+    {
+     "en": "I need to pass this to our payments team.",
+     "ar": "لازم أحوّل ده لفريق المدفوعات."
+    },
+    {
+     "en": "Do I have to explain everything again?",
+     "ar": "لازم أشرح كل حاجة تاني؟"
+    },
+    {
+     "en": "No. I am sending them the summary now: two charges, ref 402719, refund promised today.",
+     "ar": "لأ. ببعتلهم الملخص دلوقتي: خصمين، مرجع 402719، استرداد موعود النهارده."
+    }
+   ],
+   "activities": [
+    {
+     "activityId": "cc11.s2.a1",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.empathy",
+     "prompt": "المشكلة محتاجة فريق تاني. تقول إيه للعميل؟",
+     "options": [
+      "I will pass this to payments with a summary, and you will not need to explain again.",
+      "I will transfer you, please hold.",
+      "Someone will call you."
+     ],
+     "correctAnswers": [
+      "I will pass this to payments with a summary, and you will not need to explain again."
+     ],
+     "hints": [
+      "ملخص + وعد"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "«Someone will call you» بلا اسم ولا وقت بيخلي العميل يعيد الشرح."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cc.empathy"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "input",
+   "title": "المدخل",
+   "intro": "تلات جمل من المكالمة.",
+   "items": [
+    {
+     "en": "I need to pass this to our payments team.",
+     "ar": "لازم أحوّل ده لفريق المدفوعات.",
+     "word": "pass this"
+    },
+    {
+     "en": "I am sending them the summary now.",
+     "ar": "ببعتلهم الملخص دلوقتي.",
+     "word": "summary"
+    },
+    {
+     "en": "You will not need to explain again.",
+     "ar": "مش هتحتاج تشرح تاني.",
+     "word": "not need"
+    }
+   ],
+   "extra": []
+  },
+  {
+   "stage": "noticing",
+   "title": "لاحظ",
+   "notes": [
+    {
+     "id": "note.cc11",
+     "title": "التسليم: خمس حقائق واسم",
+     "rule": "العميل بيكره إعادة الشرح. التسليم الجيد فيه الحقائق، واسمك، ووعد إنه مش هيعيد.",
+     "pair": [
+      {
+       "en": "I need to pass this to our payments team.",
+       "ar": "لازم أحوّل ده لفريق المدفوعات."
+      },
+      {
+       "en": "I am sending them the summary.",
+       "ar": "ببعتلهم الملخص."
+      }
+     ],
+     "arabic": "حقائق + اسم.",
+     "error": "الغلط الشائع: تحويل بلا ملخص."
+    }
+   ]
+  },
+  {
+   "stage": "guided",
+   "title": "تمرين موجّه",
+   "activities": [
+    {
+     "activityId": "cc11.s5.a1",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.empathy",
+     "prompt": "المشكلة محتاجة فريق تاني. تقول إيه للعميل؟",
+     "options": [
+      "I will pass this to payments with a summary, and you will not need to explain again.",
+      "I will transfer you, please hold.",
+      "Someone will call you."
+     ],
+     "correctAnswers": [
+      "I will pass this to payments with a summary, and you will not need to explain again."
+     ],
+     "hints": [
+      "ملخص + وعد"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "«Someone will call you» بلا اسم ولا وقت بيخلي العميل يعيد الشرح."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cc.empathy"
+     ]
+    },
+    {
+     "activityId": "cc11.s5.a2",
+     "activityType": "build",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.empathy",
+     "prompt": "رتّب",
+     "tiles": [
+      "i",
+      "am",
+      "sending",
+      "them",
+      "the",
+      "summary"
+     ],
+     "correctAnswers": [
+      "i am sending them the summary"
+     ],
+     "hints": [
+      "التسليم"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "i am sending them the summary."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.empathy"
+     ]
+    },
+    {
+     "activityId": "cc11.s5.a3",
+     "activityType": "type_sentence",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.empathy",
+     "prompt": "اكتب بالإنجليزي: لازم أحوّل ده لفريق المدفوعات.",
+     "correctAnswers": [
+      "I need to pass this to our payments team."
+     ],
+     "acceptedVariants": [
+      "i need to pass this to our payments team."
+     ],
+     "hints": [
+      "pass this"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "I need to pass this to our payments team.."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.empathy"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "retrieval2",
+   "title": "استرجاع نشط",
+   "intro": "اكتب اللي هتقوله.",
+   "activities": [
+    {
+     "activityId": "cc11.s6.a1",
+     "activityType": "type_sentence",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.empathy",
+     "prompt": "اكتب بالإنجليزي: ببعتلهم الملخص دلوقتي.",
+     "correctAnswers": [
+      "I am sending them the summary now."
+     ],
+     "acceptedVariants": [
+      "i am sending them the summary now."
+     ],
+     "hints": [
+      "summary"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "I am sending them the summary now.."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.empathy"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "independent",
+   "title": "استخدم لوحدك",
+   "prompt": "اكتب 50-80 كلمة: تسليم لفريق تاني — الملخص، اسمك، والوعد للعميل.",
+   "model": "I am passing this to our payments team now. The summary says: two charges on order 402719, the second was a system error, refund promised today. My name is Abdo and the case number is 7712. You will not need to explain again.",
+   "rubric": {
+    "objectiveId": "obj.cc.empathy",
+    "minWords": 50,
+    "maxWords": 80,
+    "requiredPhrases": [
+     "summary"
+    ],
+    "linkers": [
+     "and",
+     "so",
+     "then",
+     "but"
+    ],
+    "structures": [
+     {
+      "re": "\\b(summary|case number|not need)\\b",
+      "label": "تسليم كامل"
+     }
+    ]
+   },
+   "checklist": [
+    "ملخص بالحقائق",
+    "اسم ورقم حالة",
+    "وعد بعدم الإعادة"
+   ],
+   "minWords": 50,
+   "timeWords": []
+  },
+  {
+   "stage": "mastery",
+   "title": "اختبار الإتقان",
+   "passMark": 4,
+   "intro": "نفس الشغل، جمل جديدة. النجاح من 4 من 5.",
+   "activities": [
+    {
+     "activityId": "cc11.s8.a1",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.empathy",
+     "prompt": "العميل سأل «هكلم مين بعد كده؟». ترد إزاي؟",
+     "options": [
+      "You will get an SMS with the case number and the team name.",
+      "Someone from the team.",
+      "The same number."
+     ],
+     "correctAnswers": [
+      "You will get an SMS with the case number and the team name."
+     ],
+     "hints": [
+      "طريق واضح"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "الإجابة التانية مش بتوصل نفس المعنى."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cc.empathy"
+     ]
+    },
+    {
+     "activityId": "cc11.s8.a2",
+     "activityType": "type_sentence",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.empathy",
+     "prompt": "اكتب بالإنجليزي: مش هتحتاج تشرح تاني.",
+     "correctAnswers": [
+      "You will not need to explain again."
+     ],
+     "acceptedVariants": [
+      "you will not need to explain again."
+     ],
+     "hints": [
+      "not need"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "You will not need to explain again.."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.empathy"
+     ]
+    },
+    {
+     "activityId": "cc11.s8.a3",
+     "activityType": "build",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.empathy",
+     "prompt": "رتّب",
+     "tiles": [
+      "you",
+      "will",
+      "not",
+      "need",
+      "to",
+      "explain",
+      "again"
+     ],
+     "correctAnswers": [
+      "you will not need to explain again"
+     ],
+     "hints": [
+      "الوعد"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "you will not need to explain again."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.empathy"
+     ]
+    },
+    {
+     "activityId": "cc11.s8.a4",
+     "activityType": "transform",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.empathy",
+     "prompt": "حوّلها لتسليم فيه اسم: I will transfer you.",
+     "correctAnswers": [
+      "I am passing this to payments with a summary, and my name is Abdo."
+     ],
+     "acceptedVariants": [
+      "I am passing this to payments with a summary, and my name is Abdo."
+     ],
+     "hints": [
+      "تسليم"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "صح."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cc.empathy"
+     ]
+    },
+    {
+     "activityId": "cc11.s8.a5",
+     "activityType": "type_sentence",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.empathy",
+     "prompt": "اكتب بالإنجليزي: ببعتلهم الملخص.",
+     "correctAnswers": [
+      "I am sending them the summary."
+     ],
+     "acceptedVariants": [
+      "i am sending them the summary."
+     ],
+     "hints": [
+      "من الملاحظة"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "I am sending them the summary.."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.empathy"
+     ]
+    }
+   ]
+  }
+ ],
+ "review": {
+  "wordIds": [
+   "pass this",
+   "summary",
+   "not need"
+  ],
+  "objectiveOffsets": {
+   "obj.cc.empathy": [
+    1,
+    3,
+    7
+   ]
+  }
+ }
+}

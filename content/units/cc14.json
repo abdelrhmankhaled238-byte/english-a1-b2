@@ -1,0 +1,466 @@
+{
+ "unitId": "cc14",
+ "contentVersion": 1,
+ "reviewStatus": "needs-human-review",
+ "level": "B1",
+ "week": 3,
+ "day": 2,
+ "career": {
+  "track": "interviews",
+  "family": "metrics",
+  "outcome": "تفهم المقاييس اللي بتتحاسب عليها في الكول سنتر، وتشوف المكالمة من ناحيتها"
+ },
+ "title": "المقاييس: AHT وFCR وجودة التسجيل",
+ "communicativeObjective": "تفهم المقاييس اللي بتتحاسب عليها في الكول سنتر، وتشوف المكالمة من ناحيتها",
+ "learningObjectives": [
+  {
+   "id": "obj.cc.metrics",
+   "ar": "المقاييس: AHT وFCR وجودة التسجيل",
+   "skill": "listening"
+  }
+ ],
+ "prerequisiteIds": [],
+ "targetVocabularyIds": [
+  "aht",
+  "resolution",
+  "target"
+ ],
+ "targetGrammarIds": [],
+ "skillTargets": {
+  "speaking": 2,
+  "listening": 2,
+  "writing": 1,
+  "vocab": 3
+ },
+ "estimatedMinutes": 11,
+ "stages": [
+  {
+   "stage": "situation",
+   "title": "الموقف",
+   "scene": "شاشة فيها أرقامك الأسبوعية",
+   "lines": [
+    {
+     "en": "Your AHT is 640 seconds.",
+     "ar": "متوسط مكالمتك 640 ثانية."
+    },
+    {
+     "en": "And my first-call resolution?",
+     "ar": "ونسبة الحل من أول مرة؟"
+    },
+    {
+     "en": "Sixty-eight percent. The target is eighty.",
+     "ar": "68٪. المستهدف 80٪."
+    }
+   ],
+   "activities": [
+    {
+     "activityId": "cc14.s2.a1",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.metrics",
+     "prompt": "AHT عالي وFCR واطي. أنهي واحد تصلحه الأول؟",
+     "options": [
+      "FCR: solving it first time brings the average down anyway.",
+      "AHT: hang up faster.",
+      "Neither, they are not my problem."
+     ],
+     "correctAnswers": [
+      "FCR: solving it first time brings the average down anyway."
+     ],
+     "hints": [
+      "الحل قبل السرعة"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "قص المكالمة بلا حل بيرفع المكالمات المتكررة، ومتوسط الوقت بيرجع يعلى."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cc.metrics"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "input",
+   "title": "المدخل",
+   "intro": "تلات جمل من المكالمة.",
+   "items": [
+    {
+     "en": "Your AHT is 640 seconds.",
+     "ar": "متوسط مكالمتك 640 ثانية.",
+     "word": "aht"
+    },
+    {
+     "en": "First-call resolution is sixty-eight percent.",
+     "ar": "الحل من أول مرة 68٪.",
+     "word": "resolution"
+    },
+    {
+     "en": "The target is eighty percent.",
+     "ar": "المستهدف 80٪.",
+     "word": "target"
+    }
+   ],
+   "extra": []
+  },
+  {
+   "stage": "noticing",
+   "title": "لاحظ",
+   "notes": [
+    {
+     "id": "note.cc14",
+     "title": "AHT مش هدف في حد ذاته",
+     "rule": "المتوسط بيقيس الوقت، وFCR بيقيس الحل. لو قصرت المكالمة وخليت العميل يتصل تاني، الاتنين بيخسروا.",
+     "pair": [
+      {
+       "en": "Your AHT is 640 seconds.",
+       "ar": "متوسط مكالمتك 640 ثانية."
+      },
+      {
+       "en": "First-call resolution is sixty-eight percent.",
+       "ar": "الحل من أول مرة 68٪."
+      }
+     ],
+     "arabic": "الحل قبل السرعة.",
+     "error": "الغلط الشائع: قصر المكالمة على حساب الحل."
+    }
+   ]
+  },
+  {
+   "stage": "guided",
+   "title": "تمرين موجّه",
+   "activities": [
+    {
+     "activityId": "cc14.s5.a1",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.metrics",
+     "prompt": "AHT عالي وFCR واطي. أنهي واحد تصلحه الأول؟",
+     "options": [
+      "FCR: solving it first time brings the average down anyway.",
+      "AHT: hang up faster.",
+      "Neither, they are not my problem."
+     ],
+     "correctAnswers": [
+      "FCR: solving it first time brings the average down anyway."
+     ],
+     "hints": [
+      "الحل قبل السرعة"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "قص المكالمة بلا حل بيرفع المكالمات المتكررة، ومتوسط الوقت بيرجع يعلى."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cc.metrics"
+     ]
+    },
+    {
+     "activityId": "cc14.s5.a2",
+     "activityType": "build",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.metrics",
+     "prompt": "رتّب التعريف",
+     "tiles": [
+      "first",
+      "call",
+      "resolution"
+     ],
+     "correctAnswers": [
+      "first call resolution"
+     ],
+     "hints": [
+      "FCR"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "first call resolution."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.metrics"
+     ]
+    },
+    {
+     "activityId": "cc14.s5.a3",
+     "activityType": "type_sentence",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.metrics",
+     "prompt": "اكتب بالإنجليزي: متوسط مكالمتك 640 ثانية.",
+     "correctAnswers": [
+      "Your AHT is 640 seconds."
+     ],
+     "acceptedVariants": [
+      "your AHT is 640 seconds."
+     ],
+     "hints": [
+      "aht"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Your AHT is 640 seconds.."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.metrics"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "retrieval2",
+   "title": "استرجاع نشط",
+   "intro": "اكتب اللي هتقوله.",
+   "activities": [
+    {
+     "activityId": "cc14.s6.a1",
+     "activityType": "type_sentence",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.metrics",
+     "prompt": "اكتب بالإنجليزي: الحل من أول مرة 68٪.",
+     "correctAnswers": [
+      "First-call resolution is sixty-eight percent."
+     ],
+     "acceptedVariants": [
+      "first-call resolution is sixty-eight percent."
+     ],
+     "hints": [
+      "resolution"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "First-call resolution is sixty-eight percent.."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.metrics"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "independent",
+   "title": "استخدم لوحدك",
+   "prompt": "اكتب 50-80 كلمة: اشرح لمشرفك خطة تخفيض AHT من غير ما FCR ينزل.",
+   "model": "My average is 640 seconds and my first-call resolution is sixty-eight percent. The fix is not talking faster, it is checking the account before I promise anything. If I solve it on the first call, the repeat calls drop and the average drops with them.",
+   "rubric": {
+    "objectiveId": "obj.cc.metrics",
+    "minWords": 50,
+    "maxWords": 80,
+    "requiredPhrases": [
+     "resolution"
+    ],
+    "linkers": [
+     "and",
+     "so",
+     "then",
+     "but"
+    ],
+    "structures": [
+     {
+      "re": "\\b(first call|average|repeat)\\b",
+      "label": "خطة مقاييس"
+     }
+    ]
+   },
+   "checklist": [
+    "رقمين من الشاشة",
+    "سبب ونتيجة",
+    "مفيش وعود من غير شيك"
+   ],
+   "minWords": 50,
+   "timeWords": []
+  },
+  {
+   "stage": "mastery",
+   "title": "اختبار الإتقان",
+   "passMark": 4,
+   "intro": "نفس الشغل، جمل جديدة. النجاح من 4 من 5.",
+   "activities": [
+    {
+     "activityId": "cc14.s8.a1",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.metrics",
+     "prompt": "زميلك بيقفل المكالمات بسرعة عشان AHT. تقول إيه؟",
+     "options": [
+      "That works until the customer calls back, and then the average goes up.",
+      "Good idea.",
+      "Nothing, it is his account."
+     ],
+     "correctAnswers": [
+      "That works until the customer calls back, and then the average goes up."
+     ],
+     "hints": [
+      "الحل قبل السرعة"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "الإجابة التانية مش بتوصل نفس المعنى."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cc.metrics"
+     ]
+    },
+    {
+     "activityId": "cc14.s8.a2",
+     "activityType": "type_sentence",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.metrics",
+     "prompt": "اكتب بالإنجليزي: المستهدف 80٪.",
+     "correctAnswers": [
+      "The target is eighty percent."
+     ],
+     "acceptedVariants": [
+      "the target is eighty percent."
+     ],
+     "hints": [
+      "target"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "The target is eighty percent.."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.metrics"
+     ]
+    },
+    {
+     "activityId": "cc14.s8.a3",
+     "activityType": "build",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.metrics",
+     "prompt": "رتّب",
+     "tiles": [
+      "solve",
+      "it",
+      "on",
+      "the",
+      "first",
+      "call"
+     ],
+     "correctAnswers": [
+      "solve it on the first call"
+     ],
+     "hints": [
+      "FCR"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "solve it on the first call."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.metrics"
+     ]
+    },
+    {
+     "activityId": "cc14.s8.a4",
+     "activityType": "transform",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.metrics",
+     "prompt": "حوّل الرقم لكلام: FCR 68%, target 80%.",
+     "correctAnswers": [
+      "First-call resolution is sixty-eight percent, and the target is eighty."
+     ],
+     "acceptedVariants": [
+      "First-call resolution is sixty-eight percent, and the target is eighty."
+     ],
+     "hints": [
+      "أرقام في كلام"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "صح."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cc.metrics"
+     ]
+    },
+    {
+     "activityId": "cc14.s8.a5",
+     "activityType": "type_sentence",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.metrics",
+     "prompt": "اكتب بالإنجليزي: الحل من أول مرة 68٪.",
+     "correctAnswers": [
+      "First-call resolution is sixty-eight percent."
+     ],
+     "acceptedVariants": [
+      "first-call resolution is sixty-eight percent."
+     ],
+     "hints": [
+      "من الملاحظة"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "First-call resolution is sixty-eight percent.."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.metrics"
+     ]
+    }
+   ]
+  }
+ ],
+ "review": {
+  "wordIds": [
+   "aht",
+   "resolution",
+   "target"
+  ],
+  "objectiveOffsets": {
+   "obj.cc.metrics": [
+    1,
+    3,
+    7
+   ]
+  }
+ }
+}

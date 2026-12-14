@@ -818,6 +818,343 @@
    "title": "الطابور التجريبي",
    "cta": "ابدأ الطابور",
    "short": "طابور تجريبي"
+  },
+  {
+   "id": "diag-calls",
+   "track": "calls",
+   "kind": "diag",
+   "ar": "اختبار البداية · 12 دقيقة",
+   "minutes": 12,
+   "passMark": 70,
+   "title": "اختبار البداية الصوتي",
+   "short": "اختبار البداية",
+   "cta": "ابدأ الاختبار",
+   "intro": "أربع مواقف مكالمة مكتوبة. بتجاوب باللي هتقوله على التليفون، والتصحيح على الشكل والترتيب، مش على الصوت.",
+   "verdicts": {
+    "advance": "جاهز للمكالمة من أول أسبوع: بتفتح، بتتحقق، وبتقفل بموعد.",
+    "hold": "الشكل موجود وناقص جزء واحد: يا التحقق، يا التشخيص، يا الإقفال بموعد.",
+    "no": "الأساس لسه مش مبني. ابدأ من الأساس المشترك (12 درس) وبعدها ارجع."
+   },
+   "dimensions": [
+    {
+     "id": "structure",
+     "ar": "شكل الرد",
+     "hint": "اعتراف، تشخيص، فعل، إقفال."
+    },
+    {
+     "id": "evidence",
+     "ar": "المرجع",
+     "hint": "رقم أو مرجع في الرد."
+    },
+    {
+     "id": "length",
+     "ar": "الطول",
+     "hint": "مكالمة مش خطبة."
+    },
+    {
+     "id": "range",
+     "ar": "التراكيب",
+     "hint": "مضارع تام ومستقبل."
+    },
+    {
+     "id": "accuracy",
+     "ar": "الدقة",
+     "hint": "the والجمع."
+    },
+    {
+     "id": "questions",
+     "ar": "سؤال للعميل",
+     "hint": "سؤال واحد على الأقل."
+    }
+   ],
+   "blocks": [
+    {
+     "id": "b1",
+     "ar": "افتتاح",
+     "them": {
+      "en": "Call comes in: the customer says nothing.",
+      "ar": "مكالمة داخلة والعميل ساكت."
+     },
+     "ask": "اكتب أول 20 ثانية: اسمك، قسمك، وسؤال.",
+     "minWords": 15,
+     "maxWords": 60,
+     "checks": [
+      {
+       "id": "ack",
+       "ar": "اعتراف",
+       "re": "\\b(i can hear|i understand|i am sorry|we are sorry|thank you)\\b"
+      },
+      {
+       "id": "open",
+       "ar": "افتتاح",
+       "re": "\\b(this is|speaking with|am i speaking)\\b"
+      }
+     ],
+     "model": "Good morning, this is Abdo at Delta Support. Am I speaking with Mrs Hassan?"
+    },
+    {
+     "id": "b2",
+     "ar": "تحقق",
+     "them": {
+      "en": "Customer asks for the balance on the account.",
+      "ar": "العميل طلب رصيد الحساب."
+     },
+     "ask": "اكتب الرد: تحقق قبل أي معلومة.",
+     "minWords": 15,
+     "maxWords": 70,
+     "checks": [
+      {
+       "id": "verify",
+       "ar": "تحقق",
+       "re": "\\b(two checks|date of birth|last four|verify|confirm your)\\b"
+      },
+      {
+       "id": "close",
+       "ar": "إقفال بموعد",
+       "re": "\\b(working days|by friday|by six|today|you will see|anything else)\\b"
+      }
+     ],
+     "model": "Before I open the account I need two checks: your date of birth and the last four digits of the card. This is to protect the account. Once they are done I can tell you the balance."
+    },
+    {
+     "id": "b3",
+     "ar": "تشخيص",
+     "them": {
+      "en": "Customer: the app closes when I press pay, it started this morning.",
+      "ar": "العميل: التطبيق بيقفل لما أدوس دفع، بدأ الصبح."
+     },
+     "ask": "اكتب الرد: إعادة صياغة وسؤال.",
+     "minWords": 15,
+     "maxWords": 70,
+     "checks": [
+      {
+       "id": "diag",
+       "ar": "تشخيص",
+       "re": "\\b(so the|so there|is that right|when you press|what happens|let me check)\\b"
+      },
+      {
+       "id": "ask",
+       "ar": "سؤال",
+       "re": "\\?"
+      }
+     ],
+     "model": "So the app closes when you press pay, and it started this morning. Is that right? Does it happen on the card payment or on the wallet too?"
+    },
+    {
+     "id": "b4",
+     "ar": "إقفال",
+     "them": {
+      "en": "Customer: so what happens now?",
+      "ar": "العميل: وبعدين؟"
+     },
+     "ask": "اكتب الإقفال: اللي اتعمل، اللي جاي، ومتى.",
+     "minWords": 15,
+     "maxWords": 80,
+     "checks": [
+      {
+       "id": "solve",
+       "ar": "حل بمرجع",
+       "re": "\\b(i have|i can|ref|reference|\\d{3,})\\b"
+      },
+      {
+       "id": "close",
+       "ar": "إقفال بموعد",
+       "re": "\\b(working days|by friday|by six|today|you will see|anything else)\\b"
+      }
+     ],
+     "model": "I have refunded the second charge, reference 8821, and it reaches your card in three working days. If it is not there by Friday, call us and quote 8821. Is there anything else I can check?"
+    }
+   ]
+  },
+  {
+   "id": "exam-calls",
+   "track": "calls",
+   "kind": "exam",
+   "ar": "مكالمة 12 دقيقة · امتحان المسار",
+   "minutes": 12,
+   "passMark": 70,
+   "title": "المكالمة التجريبية",
+   "short": "مكالمة تجريبية",
+   "cta": "ابدأ المكالمة",
+   "intro": "ست مراحل من مكالمة واحدة، والساعة شغالة. بتكتب اللي هتقوله في كل مرحلة، والتصحيح على الترتيب والالتزام، مش على الصوت.",
+   "verdicts": {
+    "advance": "عدّي: المكالمة ماشية بالترتيب، والالتزامات فيها أرقام ومواعيد. ده اللي لجنة الجودة بتقيسه.",
+    "hold": "معلّق: الترتيب موجود وناقص جزء واحد في أكتر من مرحلة. شوف الأجزاء اللي تحت.",
+    "no": "لأ: المكالمة مش كاملة بعد. ابدأ بالأساس المشترك، وبعدها دروس الصوت."
+   },
+   "dimensions": [
+    {
+     "id": "structure",
+     "ar": "شكل الرد",
+     "hint": "اعتراف، تشخيص، فعل، إقفال."
+    },
+    {
+     "id": "evidence",
+     "ar": "المرجع",
+     "hint": "رقم أو مرجع في الرد."
+    },
+    {
+     "id": "length",
+     "ar": "الطول",
+     "hint": "مكالمة مش خطبة."
+    },
+    {
+     "id": "range",
+     "ar": "التراكيب",
+     "hint": "مضارع تام ومستقبل."
+    },
+    {
+     "id": "accuracy",
+     "ar": "الدقة",
+     "hint": "the والجمع."
+    },
+    {
+     "id": "questions",
+     "ar": "سؤال للعميل",
+     "hint": "سؤال واحد على الأقل."
+    }
+   ],
+   "blocks": [
+    {
+     "id": "b1",
+     "ar": "مرحلة 1 · الافتتاح",
+     "them": {
+      "en": "Call connects. The customer is silent.",
+      "ar": "المكالمة اتصلت والعميل ساكت."
+     },
+     "ask": "اكتب الافتتاح كامل.",
+     "minWords": 15,
+     "maxWords": 60,
+     "checks": [
+      {
+       "id": "open",
+       "ar": "افتتاح",
+       "re": "\\b(this is|am i speaking)\\b"
+      }
+     ],
+     "model": "Good morning, this is Abdo at Delta Support. Am I speaking with Mrs Hassan?"
+    },
+    {
+     "id": "b2",
+     "ar": "مرحلة 2 · التحقق",
+     "them": {
+      "en": "Customer: yes, speaking. I want the balance.",
+      "ar": "العميل: أيوه، أنا. عايز الرصيد."
+     },
+     "ask": "اكتب التحقق قبل أي معلومة.",
+     "minWords": 15,
+     "maxWords": 70,
+     "checks": [
+      {
+       "id": "verify",
+       "ar": "تحقق",
+       "re": "\\b(two checks|date of birth|last four|verify|confirm your)\\b"
+      },
+      {
+       "id": "ack",
+       "ar": "اعتراف",
+       "re": "\\b(i can hear|i understand|i am sorry|we are sorry|thank you)\\b"
+      }
+     ],
+     "model": "Thank you. Before I open the account I need two checks: your date of birth and the last four digits of the card."
+    },
+    {
+     "id": "b3",
+     "ar": "مرحلة 3 · الغضب",
+     "them": {
+      "en": "Customer: this is the third time I am calling and nobody helps!",
+      "ar": "العميل: دي تالت مرة ومحدش بيساعد!"
+     },
+     "ask": "اكتب الرد: سكوت، اعتراف، وفعل.",
+     "minWords": 15,
+     "maxWords": 70,
+     "checks": [
+      {
+       "id": "ack",
+       "ar": "اعتراف",
+       "re": "\\b(i can hear|i understand|i am sorry|we are sorry|thank you)\\b"
+      },
+      {
+       "id": "do",
+       "ar": "فعل",
+       "re": "\\b(i have|i am|i will|i opened)\\b"
+      }
+     ],
+     "model": "I can hear this has happened three times, and I am sorry. I have opened a priority case now and I am checking it."
+    },
+    {
+     "id": "b4",
+     "ar": "مرحلة 4 · التشخيص",
+     "them": {
+      "en": "Customer: I was charged twice for the same order.",
+      "ar": "العميل: اتخصمت مرتين لنفس الطلب."
+     },
+     "ask": "اكتب التشخيص: إعادة صياغة وسؤال.",
+     "minWords": 15,
+     "maxWords": 70,
+     "checks": [
+      {
+       "id": "diag",
+       "ar": "تشخيص",
+       "re": "\\b(so the|so there|is that right|when you press|what happens|let me check)\\b"
+      },
+      {
+       "id": "ask",
+       "ar": "سؤال",
+       "re": "\\?"
+      }
+     ],
+     "model": "So there are two charges on the same order, and the second one was not expected. Is that right? Which card was used?"
+    },
+    {
+     "id": "b5",
+     "ar": "مرحلة 5 · الحل والاعتراض",
+     "them": {
+      "en": "Customer: and I want compensation.",
+      "ar": "العميل: وعايز تعويض."
+     },
+     "ask": "اكتب الحل، ورد على الاعتراض بحد وبديل.",
+     "minWords": 20,
+     "maxWords": 80,
+     "checks": [
+      {
+       "id": "solve",
+       "ar": "حل بمرجع",
+       "re": "\\b(i have|i can|ref|reference|\\d{3,})\\b"
+      },
+      {
+       "id": "alt",
+       "ar": "بديل",
+       "re": "\\b(what i can do|i can|credit note|instead)\\b"
+      }
+     ],
+     "model": "I have refunded the second charge, reference 8821, and it reaches your card in three working days. I cannot add compensation on this case, but I can send a credit note for the delivery. Would that work?"
+    },
+    {
+     "id": "b6",
+     "ar": "مرحلة 6 · الملخص والإغلاق",
+     "them": {
+      "en": "Customer: okay. So what do I do next?",
+      "ar": "العميل: ماشي. أعمل إيه بعد كده؟"
+     },
+     "ask": "اكتب الملخص والخطوة الجاية والموعد.",
+     "minWords": 15,
+     "maxWords": 80,
+     "checks": [
+      {
+       "id": "close",
+       "ar": "إقفال بموعد",
+       "re": "\\b(working days|by friday|by six|today|you will see|anything else)\\b"
+      },
+      {
+       "id": "next",
+       "ar": "خطوة جاية",
+       "re": "\\b(if it is not|call us|quote|anything else)\\b"
+      }
+     ],
+     "model": "To summarise: the second charge is refunded, reference 8821, and it reaches your card in three working days. If it is not there by Friday, call us and quote 8821. You will not need to explain again. Is there anything else I can check today?"
+    }
+   ]
   }
  ]
 }

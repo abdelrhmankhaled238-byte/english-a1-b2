@@ -1,0 +1,471 @@
+{
+ "unitId": "cc08",
+ "contentVersion": 1,
+ "reviewStatus": "needs-human-review",
+ "level": "B1",
+ "week": 2,
+ "day": 2,
+ "career": {
+  "track": "interviews",
+  "family": "calm",
+  "outcome": "تهدي متصل غضبان بالصوت الهادي والسرعة الأقل وسكوت قصير قبل الرد"
+ },
+ "title": "متصل غضبان: الصوت والسرعة والسكوت",
+ "communicativeObjective": "تهدي متصل غضبان بالصوت الهادي والسرعة الأقل وسكوت قصير قبل الرد",
+ "learningObjectives": [
+  {
+   "id": "obj.cc.calm",
+   "ar": "تهدئة متصل غضبان بالصوت والسرعة والسكوت",
+   "skill": "speaking"
+  }
+ ],
+ "prerequisiteIds": [],
+ "targetVocabularyIds": [
+  "i can hear",
+  "i am sorry",
+  "on it"
+ ],
+ "targetGrammarIds": [],
+ "skillTargets": {
+  "speaking": 2,
+  "listening": 2,
+  "writing": 1,
+  "vocab": 3
+ },
+ "estimatedMinutes": 12,
+ "stages": [
+  {
+   "stage": "situation",
+   "title": "الموقف",
+   "scene": "متصل بيصرخ على الخط",
+   "lines": [
+    {
+     "en": "This is the third time I am calling and nobody helps!",
+     "ar": "دي تالت مرة أتصل ومحدش بيساعد!"
+    },
+    {
+     "en": "I can hear this has happened three times. I am sorry. I am on it now.",
+     "ar": "سامع إن ده حصل تلات مرات. أنا آسف. أنا شغال عليها دلوقتي."
+    },
+    {
+     "en": "Okay. Okay.",
+     "ar": "ماشي. ماشي."
+    }
+   ],
+   "activities": [
+    {
+     "activityId": "cc08.s2.a1",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.calm",
+     "prompt": "متصل بيصرخ. أول 5 ثواني تعمل إيه؟",
+     "options": [
+      "I stay quiet for two seconds, lower my voice, and name what happened.",
+      "I match his volume so he knows I am serious.",
+      "I explain the policy immediately."
+     ],
+     "correctAnswers": [
+      "I stay quiet for two seconds, lower my voice, and name what happened."
+     ],
+     "hints": [
+      "سكوت وصوت أقل"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "الصوت الأقل بيسحب نبرة العميل لتحت، والشرح المبكر بيزوّد الغضب."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cc.calm"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "input",
+   "title": "المدخل",
+   "intro": "تلات جمل من المكالمة.",
+   "items": [
+    {
+     "en": "I can hear this has happened three times.",
+     "ar": "سامع إن ده حصل تلات مرات.",
+     "word": "i can hear"
+    },
+    {
+     "en": "I am sorry.",
+     "ar": "أنا آسف.",
+     "word": "i am sorry"
+    },
+    {
+     "en": "I am on it now.",
+     "ar": "أنا شغال عليها دلوقتي.",
+     "word": "on it"
+    }
+   ],
+   "extra": []
+  },
+  {
+   "stage": "noticing",
+   "title": "لاحظ",
+   "notes": [
+    {
+     "id": "note.cc08",
+     "title": "الغضب: اسمع، اعترف، وبعدها اشرح",
+     "rule": "الشرح قبل الاعتراف بيتسمع كأنه تبرير. اسم، واعترف بالواقع، وبعدها اشتغل.",
+     "pair": [
+      {
+       "en": "I can hear this has happened three times.",
+       "ar": "سامع إن ده حصل تلات مرات."
+      },
+      {
+       "en": "I can hear this has happened three times.",
+       "ar": "سامع إن ده حصل تلات مرات."
+      }
+     ],
+     "arabic": "اعتراف أولاً.",
+     "error": "الغلط الشائع: الشرح أو الدفاع في أول 10 ثواني."
+    }
+   ]
+  },
+  {
+   "stage": "guided",
+   "title": "تمرين موجّه",
+   "activities": [
+    {
+     "activityId": "cc08.s5.a1",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.calm",
+     "prompt": "متصل بيصرخ. أول 5 ثواني تعمل إيه؟",
+     "options": [
+      "I stay quiet for two seconds, lower my voice, and name what happened.",
+      "I match his volume so he knows I am serious.",
+      "I explain the policy immediately."
+     ],
+     "correctAnswers": [
+      "I stay quiet for two seconds, lower my voice, and name what happened."
+     ],
+     "hints": [
+      "سكوت وصوت أقل"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "الصوت الأقل بيسحب نبرة العميل لتحت، والشرح المبكر بيزوّد الغضب."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cc.calm"
+     ]
+    },
+    {
+     "activityId": "cc08.s5.a2",
+     "activityType": "build",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.calm",
+     "prompt": "رتّب الاعتراف",
+     "tiles": [
+      "i",
+      "can",
+      "hear",
+      "this",
+      "has",
+      "happened",
+      "three",
+      "times"
+     ],
+     "correctAnswers": [
+      "i can hear this has happened three times"
+     ],
+     "hints": [
+      "الاعتراف بالواقع"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "i can hear this has happened three times."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.calm"
+     ]
+    },
+    {
+     "activityId": "cc08.s5.a3",
+     "activityType": "type_sentence",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.calm",
+     "prompt": "اكتب بالإنجليزي: سامع إن ده حصل تلات مرات.",
+     "correctAnswers": [
+      "I can hear this has happened three times."
+     ],
+     "acceptedVariants": [
+      "i can hear this has happened three times."
+     ],
+     "hints": [
+      "i can hear"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "I can hear this has happened three times.."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.calm"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "retrieval2",
+   "title": "استرجاع نشط",
+   "intro": "اكتب اللي هتقوله.",
+   "activities": [
+    {
+     "activityId": "cc08.s6.a1",
+     "activityType": "type_sentence",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.calm",
+     "prompt": "اكتب بالإنجليزي: أنا آسف.",
+     "correctAnswers": [
+      "I am sorry."
+     ],
+     "acceptedVariants": [
+      "i am sorry."
+     ],
+     "hints": [
+      "i am sorry"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "I am sorry.."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.calm"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "independent",
+   "title": "استخدم لوحدك",
+   "prompt": "اكتب 50-80 كلمة: رد على متصل غضبان — اعتراف، اعتذار قصير، فعل، ووقت.",
+   "model": "I can hear this has happened three times, and I am sorry. I have opened a priority case now. I will call you back today before six with an answer, and you will not need to call again.",
+   "rubric": {
+    "objectiveId": "obj.cc.calm",
+    "minWords": 50,
+    "maxWords": 80,
+    "requiredPhrases": [
+     "i can hear"
+    ],
+    "linkers": [
+     "and",
+     "so",
+     "then",
+     "but"
+    ],
+    "structures": [
+     {
+      "re": "\\b(i can hear|i am sorry|before six|priority)\\b",
+      "label": "تهدئة"
+     }
+    ]
+   },
+   "checklist": [
+    "اعتراف باللي حصل",
+    "اعتذار قصير",
+    "فعل",
+    "موعد"
+   ],
+   "minWords": 50,
+   "timeWords": []
+  },
+  {
+   "stage": "mastery",
+   "title": "اختبار الإتقان",
+   "passMark": 4,
+   "intro": "نفس الشغل، جمل جديدة. النجاح من 4 من 5.",
+   "activities": [
+    {
+     "activityId": "cc08.s8.a1",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.calm",
+     "prompt": "العميل بيصرخ وانت مش فاهم المشكلة. تعمل إيه؟",
+     "options": [
+      "I let him finish, then ask one specific question about the problem.",
+      "I ask him to calm down first.",
+      "I transfer him."
+     ],
+     "correctAnswers": [
+      "I let him finish, then ask one specific question about the problem."
+     ],
+     "hints": [
+      "سؤال بعد السماع"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "الإجابة التانية مش بتوصل نفس المعنى."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cc.calm"
+     ]
+    },
+    {
+     "activityId": "cc08.s8.a2",
+     "activityType": "type_sentence",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.calm",
+     "prompt": "اكتب بالإنجليزي: أنا شغال عليها دلوقتي.",
+     "correctAnswers": [
+      "I am on it now."
+     ],
+     "acceptedVariants": [
+      "i am on it now."
+     ],
+     "hints": [
+      "on it"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "I am on it now.."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.calm"
+     ]
+    },
+    {
+     "activityId": "cc08.s8.a3",
+     "activityType": "build",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.calm",
+     "prompt": "رتّب",
+     "tiles": [
+      "i",
+      "am",
+      "on",
+      "it",
+      "now"
+     ],
+     "correctAnswers": [
+      "i am on it now"
+     ],
+     "hints": [
+      "فعل"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "i am on it now."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.calm"
+     ]
+    },
+    {
+     "activityId": "cc08.s8.a4",
+     "activityType": "transform",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.calm",
+     "prompt": "شيل اللوم: You did not read the email.",
+     "correctAnswers": [
+      "It looks like the email did not reach you."
+     ],
+     "acceptedVariants": [
+      "It looks like the email did not reach you."
+     ],
+     "hints": [
+      "بلا لوم"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "صح."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cc.calm"
+     ]
+    },
+    {
+     "activityId": "cc08.s8.a5",
+     "activityType": "type_sentence",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.calm",
+     "prompt": "اكتب بالإنجليزي: سامع إن ده حصل تلات مرات.",
+     "correctAnswers": [
+      "I can hear this has happened three times."
+     ],
+     "acceptedVariants": [
+      "i can hear this has happened three times."
+     ],
+     "hints": [
+      "من الملاحظة"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "I can hear this has happened three times.."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.calm"
+     ]
+    }
+   ]
+  }
+ ],
+ "review": {
+  "wordIds": [
+   "i can hear",
+   "i am sorry",
+   "on it"
+  ],
+  "objectiveOffsets": {
+   "obj.cc.calm": [
+    1,
+    3,
+    7
+   ]
+  }
+ }
+}

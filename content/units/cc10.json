@@ -1,0 +1,467 @@
+{
+ "unitId": "cc10",
+ "contentVersion": 1,
+ "reviewStatus": "needs-human-review",
+ "level": "B1",
+ "week": 2,
+ "day": 4,
+ "career": {
+  "track": "interviews",
+  "family": "calm",
+  "outcome": "تطلب من العميل ينتظر، تقول له المدة، وترجعله في الوقت اللي قلت عليه"
+ },
+ "title": "الانتظار والرجوع: مكالمة مش معلّقة",
+ "communicativeObjective": "تطلب من العميل ينتظر، تقول له المدة، وترجعله في الوقت اللي قلت عليه",
+ "learningObjectives": [
+  {
+   "id": "obj.cc.structure",
+   "ar": "مكالمة 12 دقيقة من الأول للآخر",
+   "skill": "speaking"
+  }
+ ],
+ "prerequisiteIds": [],
+ "targetVocabularyIds": [
+  "on hold",
+  "waiting",
+  "answer now"
+ ],
+ "targetGrammarIds": [],
+ "skillTargets": {
+  "speaking": 2,
+  "listening": 2,
+  "writing": 1,
+  "vocab": 3
+ },
+ "estimatedMinutes": 12,
+ "stages": [
+  {
+   "stage": "situation",
+   "title": "الموقف",
+   "scene": "محتاج تشوف النظام والعميل على الخط",
+   "lines": [
+    {
+     "en": "Can I put you on hold for about one minute?",
+     "ar": "ممكن أستأذنك دقيقة على الانتظار؟"
+    },
+    {
+     "en": "Fine.",
+     "ar": "ماشي."
+    },
+    {
+     "en": "Thank you for waiting. I have the answer now.",
+     "ar": "شكراً على الانتظار. معايا الإجابة دلوقتي."
+    }
+   ],
+   "activities": [
+    {
+     "activityId": "cc10.s2.a1",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.structure",
+     "prompt": "محتاج دقيقة تشوف النظام. تقول إيه؟",
+     "options": [
+      "Can I put you on hold for about one minute? I will come back either way.",
+      "Hold on.",
+      "I go quiet and check."
+     ],
+     "correctAnswers": [
+      "Can I put you on hold for about one minute? I will come back either way."
+     ],
+     "hints": [
+      "مدة + وعد بالرجوع"
+     ],
+     "feedback": {
+      "correct": "صح. المدة والوعد بيمنعوا الإحساس إن المكالمة اتقطعت.",
+      "wrongCategory": {
+       "meaning": "«Hold on» بلا مدة وبلا رجوع بيخلي العميل يقفل."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cc.structure"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "input",
+   "title": "المدخل",
+   "intro": "تلات جمل من المكالمة.",
+   "items": [
+    {
+     "en": "Can I put you on hold for about one minute?",
+     "ar": "ممكن أستأذنك دقيقة على الانتظار؟",
+     "word": "on hold"
+    },
+    {
+     "en": "Thank you for waiting.",
+     "ar": "شكراً على الانتظار.",
+     "word": "waiting"
+    },
+    {
+     "en": "I have the answer now.",
+     "ar": "معايا الإجابة دلوقتي.",
+     "word": "answer now"
+    }
+   ],
+   "extra": []
+  },
+  {
+   "stage": "noticing",
+   "title": "لاحظ",
+   "notes": [
+    {
+     "id": "note.cc10",
+     "title": "الانتظار: مدة، سبب، وعد",
+     "rule": "«دقيقة» لازم تبقى دقيقة. ولو طالت، ارجع قول إنها طالت بدل ما تسيب الخط ساكت.",
+     "pair": [
+      {
+       "en": "Can I put you on hold for about one minute?",
+       "ar": "ممكن أستأذنك دقيقة على الانتظار؟"
+      },
+      {
+       "en": "I will come back in one minute.",
+       "ar": "هرجعلك في دقيقة."
+      }
+     ],
+     "arabic": "مدة ووعد.",
+     "error": "الغلط الشائع: انتظار بلا مدة ولا رجوع."
+    }
+   ]
+  },
+  {
+   "stage": "guided",
+   "title": "تمرين موجّه",
+   "activities": [
+    {
+     "activityId": "cc10.s5.a1",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.structure",
+     "prompt": "محتاج دقيقة تشوف النظام. تقول إيه؟",
+     "options": [
+      "Can I put you on hold for about one minute? I will come back either way.",
+      "Hold on.",
+      "I go quiet and check."
+     ],
+     "correctAnswers": [
+      "Can I put you on hold for about one minute? I will come back either way."
+     ],
+     "hints": [
+      "مدة + وعد بالرجوع"
+     ],
+     "feedback": {
+      "correct": "صح. المدة والوعد بيمنعوا الإحساس إن المكالمة اتقطعت.",
+      "wrongCategory": {
+       "meaning": "«Hold on» بلا مدة وبلا رجوع بيخلي العميل يقفل."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cc.structure"
+     ]
+    },
+    {
+     "activityId": "cc10.s5.a2",
+     "activityType": "build",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.structure",
+     "prompt": "رتّب الطلب",
+     "tiles": [
+      "can",
+      "i",
+      "put",
+      "you",
+      "on",
+      "hold"
+     ],
+     "correctAnswers": [
+      "can i put you on hold"
+     ],
+     "hints": [
+      "طلب الانتظار"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "can i put you on hold."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.structure"
+     ]
+    },
+    {
+     "activityId": "cc10.s5.a3",
+     "activityType": "type_sentence",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.structure",
+     "prompt": "اكتب بالإنجليزي: ممكن أستأذنك دقيقة على الانتظار؟",
+     "correctAnswers": [
+      "Can I put you on hold for about one minute?"
+     ],
+     "acceptedVariants": [
+      "can I put you on hold for about one minute?"
+     ],
+     "hints": [
+      "on hold"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Can I put you on hold for about one minute?."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.structure"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "retrieval2",
+   "title": "استرجاع نشط",
+   "intro": "اكتب اللي هتقوله.",
+   "activities": [
+    {
+     "activityId": "cc10.s6.a1",
+     "activityType": "type_sentence",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.structure",
+     "prompt": "اكتب بالإنجليزي: شكراً على الانتظار.",
+     "correctAnswers": [
+      "Thank you for waiting."
+     ],
+     "acceptedVariants": [
+      "thank you for waiting."
+     ],
+     "hints": [
+      "waiting"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Thank you for waiting.."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.structure"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "independent",
+   "title": "استخدم لوحدك",
+   "prompt": "اكتب 40-70 كلمة: طلب انتظار بمدة، رجوع بالشكر، والإجابة.",
+   "model": "Can I put you on hold for about one minute? I need to check the payment log. Thank you for waiting. The payment went through twice, and I have refunded the second one. You will see it in three working days.",
+   "rubric": {
+    "objectiveId": "obj.cc.structure",
+    "minWords": 40,
+    "maxWords": 70,
+    "requiredPhrases": [
+     "on hold"
+    ],
+    "linkers": [
+     "and",
+     "so",
+     "then",
+     "but"
+    ],
+    "structures": [
+     {
+      "re": "\\b(on hold|thank you for waiting|working days)\\b",
+      "label": "انتظار منظم"
+     }
+    ]
+   },
+   "checklist": [
+    "مدة محددة",
+    "وعد بالرجوع",
+    "شكر عند الرجوع"
+   ],
+   "minWords": 40,
+   "timeWords": []
+  },
+  {
+   "stage": "mastery",
+   "title": "اختبار الإتقان",
+   "passMark": 4,
+   "intro": "نفس الشغل، جمل جديدة. النجاح من 4 من 5.",
+   "activities": [
+    {
+     "activityId": "cc10.s8.a1",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.structure",
+     "prompt": "الدقيقة بقت تلاتة. تعمل إيه؟",
+     "options": [
+      "I come back and say it is taking longer, and give a new time.",
+      "I stay quiet until it is done.",
+      "I hang up and call back."
+     ],
+     "correctAnswers": [
+      "I come back and say it is taking longer, and give a new time."
+     ],
+     "hints": [
+      "تحديث الوقت"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "الإجابة التانية مش بتوصل نفس المعنى."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cc.structure"
+     ]
+    },
+    {
+     "activityId": "cc10.s8.a2",
+     "activityType": "type_sentence",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.structure",
+     "prompt": "اكتب بالإنجليزي: معايا الإجابة دلوقتي.",
+     "correctAnswers": [
+      "I have the answer now."
+     ],
+     "acceptedVariants": [
+      "i have the answer now."
+     ],
+     "hints": [
+      "answer now"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "I have the answer now.."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.structure"
+     ]
+    },
+    {
+     "activityId": "cc10.s8.a3",
+     "activityType": "build",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.structure",
+     "prompt": "رتّب",
+     "tiles": [
+      "thank",
+      "you",
+      "for",
+      "waiting"
+     ],
+     "correctAnswers": [
+      "thank you for waiting"
+     ],
+     "hints": [
+      "شكر الرجوع"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "thank you for waiting."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.structure"
+     ]
+    },
+    {
+     "activityId": "cc10.s8.a4",
+     "activityType": "transform",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.structure",
+     "prompt": "ضيف المدة والوعد: Hold on.",
+     "correctAnswers": [
+      "Can I put you on hold for one minute? I will come back."
+     ],
+     "acceptedVariants": [
+      "Can I put you on hold for one minute? I will come back."
+     ],
+     "hints": [
+      "مدة ووعد"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "صح."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.cc.structure"
+     ]
+    },
+    {
+     "activityId": "cc10.s8.a5",
+     "activityType": "type_sentence",
+     "skill": "speaking",
+     "objectiveId": "obj.cc.structure",
+     "prompt": "اكتب بالإنجليزي: هرجعلك في دقيقة.",
+     "correctAnswers": [
+      "I will come back in one minute."
+     ],
+     "acceptedVariants": [
+      "i will come back in one minute."
+     ],
+     "hints": [
+      "من الملاحظة"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "I will come back in one minute.."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.cc.structure"
+     ]
+    }
+   ]
+  }
+ ],
+ "review": {
+  "wordIds": [
+   "on hold",
+   "waiting",
+   "answer now"
+  ],
+  "objectiveOffsets": {
+   "obj.cc.structure": [
+    1,
+    3,
+    7
+   ]
+  }
+ }
+}
