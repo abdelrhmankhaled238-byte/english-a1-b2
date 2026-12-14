@@ -111,6 +111,23 @@ Deployed at https://abdelrhmankhaled238-byte.github.io/english-a1-b2/ (`a10fb23`
   It bit this test (the new block ran from a cached `speech-practice.js` until the entry expired).
   Once the worker controls the page, `networkFirst` bypasses it. Not fixed; a module-wide stamp
   would need the import graph rewritten by a build step.
+## Incident: the lesson player broke and was reverted — integrating agent, 14 Dec 2026
+
+Read this before touching the stage.
+
+- **What broke.** After the floor-standing props commit (`0c5342a`) every lesson showed «الدرس مش عارف
+  يفتح» on the deployed build. The lesson JSON, `content/videos/index.json` and the audio index all
+  returned 200, so it was the player throwing while it built the scene, caught by the fetch chain.
+- **What fixed it.** `src/screens/video.js` reverted to `c058bbe` (the state verified at 12:19, props
+  hung on the wall) in `c4044dd`, build b87. Verified after the revert: `v-w3u1` opens, «A1 · محادثة
+  في الشارع», narration on screen, «محطة 1 من 24», console empty.
+- **Second mistake in the same stretch:** during a rebase I resolved `index.html`, `src/main.js` and
+  `sw.js` with the incoming side, which in a rebase is *my* commit, so the sibling's career wiring was
+  reverted. Restored from `e6fe474` in `1d0b729`. **Never resolve those three files by side.** Rebuild
+  them with `node tools/make-videos.mjs` and check `grep -c career src/main.js` is non-zero.
+- **Rule for the next run:** load one lesson on the deployed build before and after any stage change.
+  The revert was needed because that check came after the push, not before it.
+
 ## Places moved to the template their narration names — integrating agent, 14 Dec 2026
 
 Item 2 of main's order: the narration wins over the template. 63 scenes in 10 lessons now declare a
