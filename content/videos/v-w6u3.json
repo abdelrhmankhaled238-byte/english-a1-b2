@@ -335,7 +335,12 @@
           "masteryTargets": [
             "obj.w6.g1"
           ],
-          "evidence": "production"
+          "evidence": "production",
+          "speak": {
+            "model": "My English has improved since last year",
+            "voice": "f",
+            "speaker": "hana"
+          }
         },
         {
           "type": "checkpoint",
@@ -487,7 +492,12 @@
             "obj.w6.g2"
           ],
           "evidence": "production",
-          "transfer": true
+          "transfer": true,
+          "speak": {
+            "model": "He will travel next year",
+            "voice": "f",
+            "speaker": "nadia"
+          }
         },
         {
           "type": "text",

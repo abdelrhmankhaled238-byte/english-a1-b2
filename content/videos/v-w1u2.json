@@ -148,7 +148,12 @@
           "masteryTargets": [
             "obj.a1.my"
           ],
-          "evidence": "production"
+          "evidence": "production",
+          "speak": {
+            "model": "This is my father",
+            "voice": "f",
+            "speaker": "hana"
+          }
         }
       ]
     },
@@ -434,7 +439,12 @@
             "obj.a1.family"
           ],
           "evidence": "production",
-          "transfer": true
+          "transfer": true,
+          "speak": {
+            "model": "This is my sister",
+            "voice": "m",
+            "speaker": "omar"
+          }
         },
         {
           "type": "text",

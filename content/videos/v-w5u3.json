@@ -357,7 +357,12 @@
           "masteryTargets": [
             "obj.w5.g1"
           ],
-          "evidence": "production"
+          "evidence": "production",
+          "speak": {
+            "model": "Chicken is cheaper here than meat",
+            "voice": "f",
+            "speaker": "nadia"
+          }
         },
         {
           "type": "checkpoint",
@@ -497,7 +502,12 @@
             "obj.w5.g2"
           ],
           "evidence": "production",
-          "transfer": true
+          "transfer": true,
+          "speak": {
+            "model": "He has a few apples",
+            "voice": "f",
+            "speaker": "hana"
+          }
         },
         {
           "type": "text",

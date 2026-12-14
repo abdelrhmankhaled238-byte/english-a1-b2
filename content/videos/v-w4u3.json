@@ -368,7 +368,12 @@
           "masteryTargets": [
             "obj.w4.g1"
           ],
-          "evidence": "production"
+          "evidence": "production",
+          "speak": {
+            "model": "This shirt was cheap",
+            "voice": "m",
+            "speaker": "omar"
+          }
         },
         {
           "type": "checkpoint",
@@ -503,7 +508,12 @@
             "obj.w4.g2"
           ],
           "evidence": "production",
-          "transfer": true
+          "transfer": true,
+          "speak": {
+            "model": "I am staying in a hotel",
+            "voice": "m",
+            "speaker": "omar"
+          }
         },
         {
           "type": "text",

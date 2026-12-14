@@ -162,7 +162,12 @@
           "masteryTargets": [
             "obj.w2.g2"
           ],
-          "evidence": "production"
+          "evidence": "production",
+          "speak": {
+            "model": "Does your brother work on Friday?",
+            "voice": "m",
+            "speaker": "omar"
+          }
         },
         {
           "type": "text",
@@ -408,7 +413,12 @@
             "obj.w2.g2"
           ],
           "evidence": "production",
-          "transfer": true
+          "transfer": true,
+          "speak": {
+            "model": "He does not drink coffee",
+            "voice": "f",
+            "speaker": "hana"
+          }
         },
         {
           "type": "text",

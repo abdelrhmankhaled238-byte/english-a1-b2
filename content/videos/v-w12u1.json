@@ -366,7 +366,12 @@
           "masteryTargets": [
             "obj.b2.inversion"
           ],
-          "evidence": "production"
+          "evidence": "production",
+          "speak": {
+            "model": "Never have I seen such a beautiful place",
+            "voice": "m",
+            "speaker": "omar"
+          }
         },
         {
           "type": "checkpoint",
@@ -482,7 +487,12 @@
             "obj.b2.cleft"
           ],
           "evidence": "production",
-          "transfer": true
+          "transfer": true,
+          "speak": {
+            "model": "What I learned was patience",
+            "voice": "m",
+            "speaker": "omar"
+          }
         },
         {
           "type": "text",

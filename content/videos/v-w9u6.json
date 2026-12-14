@@ -383,7 +383,12 @@
           "masteryTargets": [
             "obj.w9.words6"
           ],
-          "evidence": "production"
+          "evidence": "production",
+          "speak": {
+            "model": "He came up with a simple solution",
+            "voice": "m",
+            "speaker": "omar"
+          }
         }
       ]
     },
@@ -475,7 +480,12 @@
             "obj.w9.g2"
           ],
           "evidence": "production",
-          "transfer": true
+          "transfer": true,
+          "speak": {
+            "model": "The solution which your colleague came up with was simple",
+            "voice": "f",
+            "speaker": "hana"
+          }
         }
       ]
     }

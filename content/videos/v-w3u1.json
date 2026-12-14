@@ -179,7 +179,12 @@
           "masteryTargets": [
             "obj.w3.g2"
           ],
-          "evidence": "production"
+          "evidence": "production",
+          "speak": {
+            "model": "Where is the bank, please?",
+            "voice": "f",
+            "speaker": "hana"
+          }
         }
       ]
     },
@@ -425,7 +430,12 @@
             "obj.w3.g1"
           ],
           "evidence": "production",
-          "transfer": true
+          "transfer": true,
+          "speak": {
+            "model": "There is a bank next to the market",
+            "voice": "f",
+            "speaker": "hana"
+          }
         }
       ]
     }

@@ -132,7 +132,12 @@
           "masteryTargets": [
             "obj.w3.g2"
           ],
-          "evidence": "production"
+          "evidence": "production",
+          "speak": {
+            "model": "Where is the nearest pharmacy?",
+            "voice": "f",
+            "speaker": "hana"
+          }
         },
         {
           "type": "text",
@@ -412,7 +417,12 @@
             "obj.w3.g2"
           ],
           "evidence": "production",
-          "transfer": true
+          "transfer": true,
+          "speak": {
+            "model": "Where is the nearest post office",
+            "voice": "m",
+            "speaker": "omar"
+          }
         },
         {
           "type": "text",

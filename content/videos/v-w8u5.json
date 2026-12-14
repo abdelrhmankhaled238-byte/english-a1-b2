@@ -365,7 +365,12 @@
           "masteryTargets": [
             "obj.w8.g1"
           ],
-          "evidence": "production"
+          "evidence": "production",
+          "speak": {
+            "model": "The new road was opened last month",
+            "voice": "m",
+            "speaker": "omar"
+          }
         },
         {
           "type": "checkpoint",
@@ -490,7 +495,12 @@
             "obj.w8.g2"
           ],
           "evidence": "production",
-          "transfer": true
+          "transfer": true,
+          "speak": {
+            "model": "If I were you, I would use the bus",
+            "voice": "f",
+            "speaker": "hana"
+          }
         }
       ]
     }

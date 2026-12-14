@@ -11,7 +11,7 @@ const units = Object.fromEntries(fs.readdirSync('content/units').map(f=>[f.repla
 let fail=0; const lineUse={};
 for(const file of fs.readdirSync('content/videos').filter(f=>f.endsWith('.json') && f !== 'index.json')){
   const v=JSON.parse(fs.readFileSync('content/videos/'+file,'utf8'));
-  const probs=[]; let lines=0, clip=0, cps=0, texts=0, spoken=0; const scenes=v.scenes.length;
+  const probs=[]; let lines=0, clip=0, cps=0, texts=0, spoken=0, speaks=0; const scenes=v.scenes.length;
   const unit=units[v.unitId];
   if(!unit) probs.push('unit not found '+v.unitId);
   else {
@@ -59,6 +59,26 @@ for(const file of fs.readdirSync('content/videos').filter(f=>f.endsWith('.json')
         if(!b.feedback||!b.feedback.correct) probs.push(`${at}: no correct feedback`);
         if(!b.hints||!b.hints.length) probs.push(`${at}: no hint`);
         if(b.audioPrompt && !F.has(fnv(norm(b.audioPrompt)))) probs.push(`${at}: audioPrompt has no clip`);
+        /* Speaking practice. A `speak` block is the model line the learner records over, so it has to
+           be the sentence this checkpoint already asks for, spoken by the person he is answering, in
+           a voice that actually has the clip on disk. Without this a rollout ships silent models:
+           the block falls back to the device voice and nothing says so. */
+        if(b.speak){
+          speaks++;
+          const sp=b.speak;
+          if(b.evidence!=='production') probs.push(`${at}: speak on a ${b.evidence} item (only production)`);
+          if(!sp.model) probs.push(`${at}: speak without a model`);
+          if(!['f','m'].includes(sp.voice)) probs.push(`${at}: speak voice must be f or m, not ${sp.voice}`);
+          const who=(v.cast||[]).find(x=>x.id===sp.speaker);
+          if(!who) probs.push(`${at}: speak speaker ${sp.speaker} is not in the lesson cast`);
+          else if(!(s.cast||[]).includes(sp.speaker)) probs.push(`${at}: speak speaker ${sp.speaker} is not on stage in ${s.sceneId}`);
+          else if((who.voice||'f')!==sp.voice) probs.push(`${at}: speak voice ${sp.voice} is not ${sp.speaker}'s voice ${who.voice||'f'}`);
+          if(sp.model!==(b.correctAnswers||[])[0]) probs.push(`${at}: speak model is not the checkpoint answer -> ${sp.model}`);
+          const sh=fnv(norm(sp.model));
+          const set=sp.voice==='m'?M:F;
+          if(!set.has(sh)) probs.push(`${at}: speak model has NO clip in voice ${sp.voice} -> ${sp.model}`);
+          else if(!fs.existsSync(`assets/a/${sp.voice}/${sh}.mp3`)) probs.push(`${at}: speak clip listed in the index but missing on disk -> assets/a/${sp.voice}/${sh}.mp3`);
+        }
         if(Array.isArray(b.options)&&b.options.length){ if(!b.options.includes(b.correctAnswers[0])) probs.push(`${at}: correct answer not among options`); }
         else { if(!b.acceptedVariants||!b.acceptedVariants.length) probs.push(`${at}: typed item without accepted variants`); }
       }
@@ -85,6 +105,9 @@ for(const file of fs.readdirSync('content/videos').filter(f=>f.endsWith('.json')
   const prod = all.filter(b=>b.type==='checkpoint'&&b.evidence==='production').length;
   if(rec>1) probs.push(`too many recognition checkpoints: ${rec}`);
   if(prod<1) probs.push('no production checkpoint');
+  /* two per lesson at most: the first production item and the transfer one. A third would nag him
+     in every scene and push the card past the fold on a phone. */
+  if(speaks>2) probs.push(`too many speak blocks: ${speaks} (max two)`);
   /* warnings, not failures: a sentence reused across many lessons, and a sentence that is both a
      spoken line and a checkpoint answer inside the same lesson */
   const warnLocal=[];
@@ -98,7 +121,7 @@ for(const file of fs.readdirSync('content/videos').filter(f=>f.endsWith('.json')
   const size = fs.statSync('content/videos/'+file).size;
   if(size > 24576) probs.push(`file too big: ${size} bytes`);
   [1,3,4,5,6,7].forEach(n=>{ if(!stages.has(n)) probs.push('missing stage '+n); });
-  console.log(`${v.videoId} ${v.level} scenes=${scenes} lines=${lines} clips=${clip}/${lines} text=${texts} cps=${cps} (prod ${prod}, rec ${rec}) size=${size}B spoken=${spokenS}s est=${v.estimatedSeconds}s`);
+  console.log(`${v.videoId} ${v.level} scenes=${scenes} lines=${lines} clips=${clip}/${lines} text=${texts} cps=${cps} (prod ${prod}, rec ${rec}) speak=${speaks} size=${size}B spoken=${spokenS}s est=${v.estimatedSeconds}s`);
   if(probs.length){ fail++; probs.forEach(p=>console.log('   ! '+p)); } else console.log('   ok');
   warnLocal.forEach(w=>console.log('   ~ '+w));
 }

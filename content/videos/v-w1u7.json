@@ -168,7 +168,12 @@
           "masteryTargets": [
             "obj.a1.feelings"
           ],
-          "evidence": "production"
+          "evidence": "production",
+          "speak": {
+            "model": "My friend is happy today",
+            "voice": "m",
+            "speaker": "omar"
+          }
         }
       ]
     },
@@ -412,7 +417,12 @@
             "obj.a1.feelings"
           ],
           "evidence": "production",
-          "transfer": true
+          "transfer": true,
+          "speak": {
+            "model": "I am happy today",
+            "voice": "m",
+            "speaker": "omar"
+          }
         }
       ]
     }

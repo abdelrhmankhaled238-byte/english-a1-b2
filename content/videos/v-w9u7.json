@@ -396,7 +396,12 @@
           "masteryTargets": [
             "obj.w9.g2"
           ],
-          "evidence": "production"
+          "evidence": "production",
+          "speak": {
+            "model": "The manager who interviewed me chose me",
+            "voice": "m",
+            "speaker": "omar"
+          }
         }
       ]
     },
@@ -488,7 +493,12 @@
             "obj.w9.g2"
           ],
           "evidence": "production",
-          "transfer": true
+          "transfer": true,
+          "speak": {
+            "model": "You are the person who works well under pressure",
+            "voice": "f",
+            "speaker": "mona"
+          }
         },
         {
           "type": "text",

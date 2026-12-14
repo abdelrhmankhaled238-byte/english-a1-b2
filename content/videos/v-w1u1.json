@@ -388,7 +388,12 @@
           "masteryTargets": [
             "obj.a1.polite"
           ],
-          "evidence": "production"
+          "evidence": "production",
+          "speak": {
+            "model": "Welcome to my home",
+            "voice": "f",
+            "speaker": "hana"
+          }
         }
       ]
     },
@@ -436,7 +441,12 @@
             "obj.a1.polite"
           ],
           "evidence": "production",
-          "transfer": true
+          "transfer": true,
+          "speak": {
+            "model": "I am sorry I am late",
+            "voice": "f",
+            "speaker": "hana"
+          }
         }
       ]
     }

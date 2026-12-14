@@ -396,7 +396,12 @@
           "masteryTargets": [
             "obj.w9.g2"
           ],
-          "evidence": "production"
+          "evidence": "production",
+          "speak": {
+            "model": "The reporter who wrote the story has more figures",
+            "voice": "f",
+            "speaker": "nadia"
+          }
         }
       ]
     },
@@ -489,7 +494,12 @@
             "obj.w9.g1"
           ],
           "evidence": "production",
-          "transfer": true
+          "transfer": true,
+          "speak": {
+            "model": "He said that the storm had damaged many houses",
+            "voice": "f",
+            "speaker": "hana"
+          }
         }
       ]
     }

@@ -368,7 +368,12 @@
           "masteryTargets": [
             "obj.w4.g1"
           ],
-          "evidence": "production"
+          "evidence": "production",
+          "speak": {
+            "model": "I paid in cash",
+            "voice": "m",
+            "speaker": "omar"
+          }
         },
         {
           "type": "checkpoint",
@@ -500,7 +505,12 @@
             "obj.w4.g2"
           ],
           "evidence": "production",
-          "transfer": true
+          "transfer": true,
+          "speak": {
+            "model": "He is looking for a job",
+            "voice": "f",
+            "speaker": "hana"
+          }
         },
         {
           "type": "text",

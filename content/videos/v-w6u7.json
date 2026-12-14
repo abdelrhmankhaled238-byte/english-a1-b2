@@ -335,7 +335,12 @@
           "masteryTargets": [
             "obj.w6.g1"
           ],
-          "evidence": "production"
+          "evidence": "production",
+          "speak": {
+            "model": "I have worked here for five years",
+            "voice": "f",
+            "speaker": "nadia"
+          }
         },
         {
           "type": "checkpoint",
@@ -487,7 +492,12 @@
             "obj.w6.g2"
           ],
           "evidence": "production",
-          "transfer": true
+          "transfer": true,
+          "speak": {
+            "model": "He is going to study English every day",
+            "voice": "f",
+            "speaker": "mona"
+          }
         },
         {
           "type": "text",

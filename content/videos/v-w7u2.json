@@ -406,7 +406,12 @@
           "masteryTargets": [
             "obj.w7.g1"
           ],
-          "evidence": "production"
+          "evidence": "production",
+          "speak": {
+            "model": "He mustn't share his password, but he can send the file",
+            "voice": "f",
+            "speaker": "mona"
+          }
         }
       ]
     },
@@ -492,7 +497,12 @@
             "obj.w7.g2"
           ],
           "evidence": "production",
-          "transfer": true
+          "transfer": true,
+          "speak": {
+            "model": "I mustn't give you my password, but I can do it for you",
+            "voice": "m",
+            "speaker": "omar"
+          }
         }
       ]
     }

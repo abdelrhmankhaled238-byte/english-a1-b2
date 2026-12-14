@@ -366,7 +366,12 @@
           "masteryTargets": [
             "obj.w8.g2"
           ],
-          "evidence": "production"
+          "evidence": "production",
+          "speak": {
+            "model": "If I were you, I would talk to the government",
+            "voice": "m",
+            "speaker": "omar"
+          }
         },
         {
           "type": "checkpoint",
@@ -491,7 +496,12 @@
             "obj.w8.g2"
           ],
           "evidence": "production",
-          "transfer": true
+          "transfer": true,
+          "speak": {
+            "model": "If I were you, I would talk to the neighbours",
+            "voice": "f",
+            "speaker": "hana"
+          }
         }
       ]
     }

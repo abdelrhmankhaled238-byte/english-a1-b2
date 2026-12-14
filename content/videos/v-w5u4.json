@@ -351,7 +351,12 @@
           "masteryTargets": [
             "obj.w5.g1"
           ],
-          "evidence": "production"
+          "evidence": "production",
+          "speak": {
+            "model": "This is the best restaurant in town",
+            "voice": "f",
+            "speaker": "hana"
+          }
         },
         {
           "type": "checkpoint",
@@ -482,7 +487,12 @@
             "obj.w5.g2"
           ],
           "evidence": "production",
-          "transfer": true
+          "transfer": true,
+          "speak": {
+            "model": "He should eat less sugar",
+            "voice": "f",
+            "speaker": "hana"
+          }
         },
         {
           "type": "text",

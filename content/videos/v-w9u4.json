@@ -394,7 +394,12 @@
           "masteryTargets": [
             "obj.w9.g2"
           ],
-          "evidence": "production"
+          "evidence": "production",
+          "speak": {
+            "model": "The employee who answered the phone works at reception",
+            "voice": "m",
+            "speaker": "omar"
+          }
         }
       ]
     },
@@ -486,7 +491,12 @@
             "obj.w9.g2"
           ],
           "evidence": "production",
-          "transfer": true
+          "transfer": true,
+          "speak": {
+            "model": "The man who lives next door helps his mother",
+            "voice": "f",
+            "speaker": "hana"
+          }
         }
       ]
     }

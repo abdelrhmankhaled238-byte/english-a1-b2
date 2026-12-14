@@ -395,7 +395,12 @@
           "masteryTargets": [
             "obj.w7.g1"
           ],
-          "evidence": "production"
+          "evidence": "production",
+          "speak": {
+            "model": "He might not come, so you should start",
+            "voice": "f",
+            "speaker": "mona"
+          }
         }
       ]
     },
@@ -481,7 +486,12 @@
             "obj.w7.g2"
           ],
           "evidence": "production",
-          "transfer": true
+          "transfer": true,
+          "speak": {
+            "model": "She has to start without her",
+            "voice": "m",
+            "speaker": "omar"
+          }
         },
         {
           "type": "text",

@@ -394,7 +394,12 @@
           "masteryTargets": [
             "obj.w7.g2"
           ],
-          "evidence": "production"
+          "evidence": "production",
+          "speak": {
+            "model": "She has to stay at home until her son feels better",
+            "voice": "m",
+            "speaker": "omar"
+          }
         }
       ]
     },
@@ -480,7 +485,12 @@
             "obj.w7.g1"
           ],
           "evidence": "production",
-          "transfer": true
+          "transfer": true,
+          "speak": {
+            "model": "She has to move the party until her roommate finishes",
+            "voice": "m",
+            "speaker": "omar"
+          }
         }
       ]
     }

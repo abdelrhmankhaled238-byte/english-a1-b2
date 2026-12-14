@@ -351,7 +351,12 @@
           "masteryTargets": [
             "obj.w4.g1"
           ],
-          "evidence": "production"
+          "evidence": "production",
+          "speak": {
+            "model": "We stayed in a small hotel",
+            "voice": "f",
+            "speaker": "nadia"
+          }
         },
         {
           "type": "checkpoint",
@@ -482,7 +487,12 @@
             "obj.w4.g2"
           ],
           "evidence": "production",
-          "transfer": true
+          "transfer": true,
+          "speak": {
+            "model": "He is staying in a hotel",
+            "voice": "f",
+            "speaker": "nadia"
+          }
         },
         {
           "type": "text",

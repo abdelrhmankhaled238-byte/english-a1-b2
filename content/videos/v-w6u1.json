@@ -346,7 +346,12 @@
           "masteryTargets": [
             "obj.w6.g1"
           ],
-          "evidence": "production"
+          "evidence": "production",
+          "speak": {
+            "model": "I have worked here for ten years",
+            "voice": "m",
+            "speaker": "omar"
+          }
         },
         {
           "type": "checkpoint",
@@ -490,7 +495,12 @@
             "obj.w6.g2"
           ],
           "evidence": "production",
-          "transfer": true
+          "transfer": true,
+          "speak": {
+            "model": "He is looking for a new job",
+            "voice": "f",
+            "speaker": "mona"
+          }
         },
         {
           "type": "text",

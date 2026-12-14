@@ -368,7 +368,12 @@
           "masteryTargets": [
             "obj.w5.g2"
           ],
-          "evidence": "production"
+          "evidence": "production",
+          "speak": {
+            "model": "I have a few questions about food",
+            "voice": "f",
+            "speaker": "hana"
+          }
         },
         {
           "type": "checkpoint",
@@ -501,7 +506,12 @@
             "obj.w5.g2"
           ],
           "evidence": "production",
-          "transfer": true
+          "transfer": true,
+          "speak": {
+            "model": "He eats too much",
+            "voice": "f",
+            "speaker": "mona"
+          }
         },
         {
           "type": "text",

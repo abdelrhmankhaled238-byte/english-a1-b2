@@ -335,7 +335,12 @@
           "masteryTargets": [
             "obj.w6.g1"
           ],
-          "evidence": "production"
+          "evidence": "production",
+          "speak": {
+            "model": "I have decided to study English every day",
+            "voice": "m",
+            "speaker": "omar"
+          }
         },
         {
           "type": "checkpoint",
@@ -487,7 +492,12 @@
             "obj.w6.g1"
           ],
           "evidence": "production",
-          "transfer": true
+          "transfer": true,
+          "speak": {
+            "model": "He has already finished his homework",
+            "voice": "m",
+            "speaker": "omar"
+          }
         },
         {
           "type": "text",

@@ -172,7 +172,12 @@
           "masteryTargets": [
             "obj.a1.plural2"
           ],
-          "evidence": "production"
+          "evidence": "production",
+          "speak": {
+            "model": "I have one sister",
+            "voice": "f",
+            "speaker": "hana"
+          }
         },
         {
           "type": "text",
@@ -423,7 +428,12 @@
             "obj.a1.howmany"
           ],
           "evidence": "production",
-          "transfer": true
+          "transfer": true,
+          "speak": {
+            "model": "How many people are in your family",
+            "voice": "m",
+            "speaker": "omar"
+          }
         },
         {
           "type": "text",

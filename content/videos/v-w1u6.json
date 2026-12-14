@@ -168,7 +168,12 @@
           "masteryTargets": [
             "obj.a1.livestudy"
           ],
-          "evidence": "production"
+          "evidence": "production",
+          "speak": {
+            "model": "My brother studies English every day",
+            "voice": "m",
+            "speaker": "omar"
+          }
         }
       ]
     },
@@ -407,7 +412,12 @@
             "obj.a1.places"
           ],
           "evidence": "production",
-          "transfer": true
+          "transfer": true,
+          "speak": {
+            "model": "We live in Alexandria",
+            "voice": "f",
+            "speaker": "hana"
+          }
         }
       ]
     }

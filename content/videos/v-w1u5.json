@@ -148,7 +148,12 @@
           "masteryTargets": [
             "obj.a1.present"
           ],
-          "evidence": "production"
+          "evidence": "production",
+          "speak": {
+            "model": "My brother drinks tea in the morning",
+            "voice": "f",
+            "speaker": "hana"
+          }
         }
       ]
     },
@@ -420,7 +425,12 @@
             "obj.a1.present"
           ],
           "evidence": "production",
-          "transfer": true
+          "transfer": true,
+          "speak": {
+            "model": "I go to work by bus",
+            "voice": "m",
+            "speaker": "omar"
+          }
         }
       ]
     }

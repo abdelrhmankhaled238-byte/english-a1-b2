@@ -407,7 +407,12 @@
           "masteryTargets": [
             "obj.w7.g1"
           ],
-          "evidence": "production"
+          "evidence": "production",
+          "speak": {
+            "model": "She has to take the bus before eight",
+            "voice": "f",
+            "speaker": "mona"
+          }
         }
       ]
     },
@@ -494,7 +499,12 @@
             "obj.w7.g2"
           ],
           "evidence": "production",
-          "transfer": true
+          "transfer": true,
+          "speak": {
+            "model": "She has to ask him to stop before nine",
+            "voice": "m",
+            "speaker": "omar"
+          }
         }
       ]
     }

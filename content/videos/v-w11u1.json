@@ -367,7 +367,12 @@
           "masteryTargets": [
             "obj.b2.speculation"
           ],
-          "evidence": "production"
+          "evidence": "production",
+          "speak": {
+            "model": "can't have been",
+            "voice": "m",
+            "speaker": "omar"
+          }
         },
         {
           "type": "checkpoint",
@@ -484,7 +489,12 @@
             "obj.b2.evaluate"
           ],
           "evidence": "production",
-          "transfer": true
+          "transfer": true,
+          "speak": {
+            "model": "There is no evidence for this claim",
+            "voice": "m",
+            "speaker": "omar"
+          }
         },
         {
           "type": "text",

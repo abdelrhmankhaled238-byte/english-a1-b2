@@ -335,7 +335,12 @@
           "masteryTargets": [
             "obj.w6.g1"
           ],
-          "evidence": "production"
+          "evidence": "production",
+          "speak": {
+            "model": "My English has improved a little",
+            "voice": "m",
+            "speaker": "omar"
+          }
         },
         {
           "type": "checkpoint",
@@ -490,7 +495,12 @@
             "obj.w6.g2"
           ],
           "evidence": "production",
-          "transfer": true
+          "transfer": true,
+          "speak": {
+            "model": "He will practice tonight",
+            "voice": "f",
+            "speaker": "hana"
+          }
         },
         {
           "type": "text",

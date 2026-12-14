@@ -396,7 +396,12 @@
           "masteryTargets": [
             "obj.w9.words5"
           ],
-          "evidence": "production"
+          "evidence": "production",
+          "speak": {
+            "model": "They put off the trip until Friday",
+            "voice": "m",
+            "speaker": "omar"
+          }
         }
       ]
     },
@@ -488,7 +493,12 @@
             "obj.w9.g2"
           ],
           "evidence": "production",
-          "transfer": true
+          "transfer": true,
+          "speak": {
+            "model": "The manager who set up the team is new",
+            "voice": "f",
+            "speaker": "hana"
+          }
         }
       ]
     }

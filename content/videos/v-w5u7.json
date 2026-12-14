@@ -369,7 +369,12 @@
           "masteryTargets": [
             "obj.w5.g1"
           ],
-          "evidence": "production"
+          "evidence": "production",
+          "speak": {
+            "model": "Exercise makes you stronger",
+            "voice": "m",
+            "speaker": "omar"
+          }
         },
         {
           "type": "checkpoint",
@@ -501,7 +506,12 @@
             "obj.w5.g2"
           ],
           "evidence": "production",
-          "transfer": true
+          "transfer": true,
+          "speak": {
+            "model": "He should drink a lot of water",
+            "voice": "f",
+            "speaker": "mona"
+          }
         },
         {
           "type": "text",

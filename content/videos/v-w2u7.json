@@ -163,7 +163,12 @@
           "masteryTargets": [
             "obj.w2.g2"
           ],
-          "evidence": "production"
+          "evidence": "production",
+          "speak": {
+            "model": "What time does your sister have breakfast?",
+            "voice": "m",
+            "speaker": "omar"
+          }
         },
         {
           "type": "text",
@@ -414,7 +419,12 @@
             "obj.w2.g1"
           ],
           "evidence": "production",
-          "transfer": true
+          "transfer": true,
+          "speak": {
+            "model": "She has lunch at school",
+            "voice": "f",
+            "speaker": "hana"
+          }
         },
         {
           "type": "text",

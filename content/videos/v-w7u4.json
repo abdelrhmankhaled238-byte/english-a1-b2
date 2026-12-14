@@ -406,7 +406,12 @@
           "masteryTargets": [
             "obj.w7.g1"
           ],
-          "evidence": "production"
+          "evidence": "production",
+          "speak": {
+            "model": "I suggest buying a used car",
+            "voice": "m",
+            "speaker": "omar"
+          }
         }
       ]
     },
@@ -492,7 +497,12 @@
             "obj.w7.g2"
           ],
           "evidence": "production",
-          "transfer": true
+          "transfer": true,
+          "speak": {
+            "model": "She has to pay more or start late",
+            "voice": "m",
+            "speaker": "omar"
+          }
         }
       ]
     }

@@ -365,7 +365,12 @@
           "masteryTargets": [
             "obj.w8.g1"
           ],
-          "evidence": "production"
+          "evidence": "production",
+          "speak": {
+            "model": "The charity was started by a doctor",
+            "voice": "m",
+            "speaker": "omar"
+          }
         },
         {
           "type": "checkpoint",
@@ -490,7 +495,12 @@
             "obj.w8.g2"
           ],
           "evidence": "production",
-          "transfer": true
+          "transfer": true,
+          "speak": {
+            "model": "If I were you, I would volunteer at the hospital",
+            "voice": "f",
+            "speaker": "mona"
+          }
         }
       ]
     }

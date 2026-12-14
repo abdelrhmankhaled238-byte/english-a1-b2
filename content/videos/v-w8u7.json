@@ -365,7 +365,12 @@
           "masteryTargets": [
             "obj.w8.g1"
           ],
-          "evidence": "production"
+          "evidence": "production",
+          "speak": {
+            "model": "The planet was discovered by scientists",
+            "voice": "m",
+            "speaker": "omar"
+          }
         },
         {
           "type": "checkpoint",
@@ -489,7 +494,12 @@
             "obj.w8.g1"
           ],
           "evidence": "production",
-          "transfer": true
+          "transfer": true,
+          "speak": {
+            "model": "The book was published last year",
+            "voice": "f",
+            "speaker": "hana"
+          }
         },
         {
           "type": "text",

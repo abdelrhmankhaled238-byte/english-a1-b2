@@ -387,7 +387,12 @@
           "masteryTargets": [
             "obj.b2.wish-past"
           ],
-          "evidence": "production"
+          "evidence": "production",
+          "speak": {
+            "model": "I wish I had asked before I agreed",
+            "voice": "f",
+            "speaker": "nadia"
+          }
         }
       ]
     },
@@ -477,7 +482,12 @@
             "obj.b2.third-conditional"
           ],
           "evidence": "production",
-          "transfer": true
+          "transfer": true,
+          "speak": {
+            "model": "would not have accepted",
+            "voice": "f",
+            "speaker": "nadia"
+          }
         },
         {
           "type": "text",

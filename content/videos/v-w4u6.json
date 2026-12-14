@@ -368,7 +368,12 @@
           "masteryTargets": [
             "obj.w4.g1"
           ],
-          "evidence": "production"
+          "evidence": "production",
+          "speak": {
+            "model": "We were on holiday last week",
+            "voice": "f",
+            "speaker": "nadia"
+          }
         },
         {
           "type": "checkpoint",
@@ -499,7 +504,12 @@
             "obj.w4.g2"
           ],
           "evidence": "production",
-          "transfer": true
+          "transfer": true,
+          "speak": {
+            "model": "He is swimming",
+            "voice": "f",
+            "speaker": "hana"
+          }
         },
         {
           "type": "text",

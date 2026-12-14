@@ -141,7 +141,12 @@
           "masteryTargets": [
             "obj.w2.g1"
           ],
-          "evidence": "production"
+          "evidence": "production",
+          "speak": {
+            "model": "He writes in his notebook daily",
+            "voice": "f",
+            "speaker": "hana"
+          }
         },
         {
           "type": "text",
@@ -418,7 +423,12 @@
             "obj.w2.g2"
           ],
           "evidence": "production",
-          "transfer": true
+          "transfer": true,
+          "speak": {
+            "model": "We watch TV in the evening",
+            "voice": "m",
+            "speaker": "omar"
+          }
         },
         {
           "type": "text",

@@ -406,7 +406,12 @@
           "masteryTargets": [
             "obj.w7.g1"
           ],
-          "evidence": "production"
+          "evidence": "production",
+          "speak": {
+            "model": "She has to check the price before she sends it",
+            "voice": "f",
+            "speaker": "mona"
+          }
         }
       ]
     },
@@ -492,7 +497,12 @@
             "obj.w7.g2"
           ],
           "evidence": "production",
-          "transfer": true
+          "transfer": true,
+          "speak": {
+            "model": "She has to check it before she sends it",
+            "voice": "m",
+            "speaker": "omar"
+          }
         }
       ]
     }
