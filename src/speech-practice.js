@@ -41,6 +41,12 @@ export function mountSpeaking(host, opts) {
   let timerId = null;
   let destroyed = false;
 
+  /* The intro sheet is the one state that needs more room than the checkpoint card has: it carries a
+     heading, a line of copy and two buttons on top of the prompt and the answer. The frame grows for
+     it and shrinks back the moment the sheet closes, so the ordinary card keeps its measured 380. */
+  const frameEl = host.closest ? host.closest('.vid-frame') : null;
+  const closeSheet = () => { if (frameEl) frameEl.classList.remove('is-sheet-open'); };
+
   const wrap = el('div', { class: 'speak-block' });
   const head = el('p', { class: 'speak-head', text: 'اتكلم بصوتك' });
   const note = el('p', { class: 'speak-note', text: 'التسجيل بيفضل على جهازك، ومش بيتبعت لأي حاجة.' });
@@ -155,6 +161,7 @@ export function mountSpeaking(host, opts) {
        is open instead of stacking a second copy into a card that has to fit a phone screen. */
     head.classList.add('is-hidden');
     note.classList.add('is-hidden');
+    if (frameEl) frameEl.classList.add('is-sheet-open');
     const sheet = el('div', { class: 'speak-sheet' });
     /* One short line, not a paragraph: the sheet opens inside the checkpoint card, and the card has
        to keep «تمام، سجّل» and «مش دلوقتي» inside a 380 px frame on a 390x844 phone. The long form
@@ -165,6 +172,7 @@ export function mountSpeaking(host, opts) {
     sheetRow.appendChild(el('button', { class: 'btn btn-primary btn-block', onclick: () => {
       if (opts.onIntroSeen) opts.onIntroSeen();
       sheet.remove();
+      closeSheet();
       head.classList.remove('is-hidden');
       note.classList.remove('is-hidden');
       row.classList.remove('is-hidden');
@@ -172,6 +180,7 @@ export function mountSpeaking(host, opts) {
     } }, ['تمام، سجّل']));
     sheetRow.appendChild(el('button', { class: 'btn btn-ghost btn-block', onclick: () => {
       sheet.remove();
+      closeSheet();
       head.classList.remove('is-hidden');
       note.classList.remove('is-hidden');
       renderRow();
@@ -186,6 +195,8 @@ export function mountSpeaking(host, opts) {
     node: wrap,
     destroy() {
       destroyed = true;
+      /* The frame is taller while the intro sheet is open; a beat change must not leave it that way. */
+      if (frameEl) frameEl.classList.remove('is-sheet-open');
       if (timerId) clearTimeout(timerId);
       recording = false;
       stopTracks();

@@ -331,6 +331,10 @@ bdi.num { white-space: nowrap; }
    answer: the card gets a tighter gap and the frame grows, so «كمّل» stays on screen without a
    scroll. Measured at 390x844: card content 346 inside a 380 frame. */
 .vid-frame.is-checkpoint { min-height: 380px; }
+/* The speaking intro sheet needs more room than the card's measured 380: heading, copy and two
+   buttons on top of the prompt and the answer. Measured at 390x844: content 410 in a 356 box, so
+   the frame grows to 440 while the sheet is open and returns the moment it closes. */
+.vid-frame.is-checkpoint.is-sheet-open { min-height: 440px; }
 .vid-cp.has-speak { gap: var(--s2); }
 .vid-cp.has-speak .vid-cp-feedback .pill { font-size: var(--fs-micro); }
 .vid-cp { overflow-x: hidden; }
