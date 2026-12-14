@@ -81,19 +81,17 @@ export function reviewScreen(ctx) {
     const body = el('div', { class: 'card stack' });
     host.appendChild(body);
     if (!meta) {
-      /* A unit-checkpoint objective with no lesson behind it: nothing to re-ask here, so it is
-         retired rather than left to sit in the queue forever. */
-      delete state.objectives[entry.id];
-      ctx.save();
-      render();
+      /* No lesson behind this objective (a unit checkpoint). The record stays: a due skill is his,
+         and this screen never quietly drops one it cannot re-ask. */
+      body.appendChild(el('p', { class: 'card-sub', text: 'المهارة دي من الوحدة مش من درس فيديو، فمراجعتها من الوحدة نفسها.' }));
+      body.appendChild(el('button', { class: 'btn btn-block', onclick: () => ctx.go('#/learn') }, ['افتح الخطة']));
       return;
     }
-    loadLesson(meta.videoId).then((lesson) => {
+    loadLesson(meta.id).then((lesson) => {
       const found = itemFor(lesson, entry.id);
       if (!found) {
-        delete state.objectives[entry.id];
-        ctx.save();
-        render();
+        body.appendChild(el('p', { class: 'card-sub', text: 'مش لاقي السؤال بتاع المهارة دي في الدرس. المهارة سايبها في مكانها لحد ما الدرس يفتح.' }));
+        body.appendChild(el('button', { class: 'btn btn-block', onclick: () => ctx.go('#/video/' + meta.id) }, ['افتح الدرس']));
         return;
       }
       const cp = found.beat;
