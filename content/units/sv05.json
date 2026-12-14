@@ -1,0 +1,549 @@
+{
+ "unitId": "sv05",
+ "contentVersion": 1,
+ "reviewStatus": "needs-human-review",
+ "level": "B1",
+ "week": 1,
+ "day": 5,
+ "career": {
+  "track": "interviews",
+  "family": "refuse",
+  "outcome": "ترفض طلب مرفوض بالسياسة، وتفضل محتفظ بالعميل، وتعرض بديل مشروع"
+ },
+ "title": "رفض سياسة: طريقتين تقول لأ",
+ "communicativeObjective": "ترفض بحد واضح وبديل، من غير «لأ» جافة",
+ "learningObjectives": [
+  {
+   "id": "obj.sv.refuse",
+   "ar": "رفض سياسة بطريقتين، من غير ما تخسر العميل",
+   "skill": "speaking"
+  }
+ ],
+ "prerequisiteIds": [],
+ "targetVocabularyIds": [
+  "the refund window",
+  "i cannot",
+  "what i can do",
+  "credit note",
+  "which of the two"
+ ],
+ "targetGrammarIds": [],
+ "skillTargets": {
+  "speaking": 2,
+  "listening": 2,
+  "writing": 1,
+  "vocab": 3
+ },
+ "estimatedMinutes": 11,
+ "stages": [
+  {
+   "stage": "situation",
+   "title": "الموقف",
+   "scene": "مكالمة، العميل عايز استرداد بعد المدة",
+   "lines": [
+    {
+     "en": "I want my money back. I bought it five months ago.",
+     "ar": "عايز فلوسي ترجع. اشتريته من 5 شهور."
+    },
+    {
+     "en": "I can see the order. The refund window is thirty days, so I cannot refund it now.",
+     "ar": "شايف الطلب. مدة الاسترداد 30 يوم، فمش بقدر أرجّع الفلوس دلوقتي."
+    },
+    {
+     "en": "So you are saying no.",
+     "ar": "يعني بتقول لأ."
+    },
+    {
+     "en": "Yes, for the refund. What I can do is a repair under warranty, or a credit note.",
+     "ar": "أيوه، للاسترداد. اللي أقدر أعمله إصلاح تحت الضمان، أو رصيد."
+    },
+    {
+     "en": "The repair is better.",
+     "ar": "الإصلاح أحسن."
+    }
+   ],
+   "activities": [
+    {
+     "activityId": "sv05.s2.a1",
+     "activityType": "pick",
+     "skill": "listening",
+     "objectiveId": "obj.sv.refuse",
+     "prompt": "لازم ترفض الاسترداد. أي رد أحسن؟",
+     "options": [
+      "I cannot refund it now. What I can do is a repair under warranty, or a credit note.",
+      "No, that is not possible.",
+      "I will ask my manager, maybe he says yes."
+     ],
+     "correctAnswers": [
+      "I cannot refund it now. What I can do is a repair under warranty, or a credit note."
+     ],
+     "hints": [
+      "حد + بديل"
+     ],
+     "feedback": {
+      "correct": "صح. الرفض اللي معاه بديل بيتقرأ خدمة، مش رفض.",
+      "wrongCategory": {
+       "meaning": "«لأ» لوحدها بتقفل، و«هسأل المدير» بتوعد بحاجة مش مضمونة."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.sv.refuse"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "input",
+   "title": "المدخل",
+   "intro": "خمس جمل من رفض محترم.",
+   "items": [
+    {
+     "en": "The refund window is thirty days.",
+     "ar": "مدة الاسترداد 30 يوم.",
+     "word": "the refund window"
+    },
+    {
+     "en": "I cannot refund it now.",
+     "ar": "مش بقدر أرجّع الفلوس دلوقتي.",
+     "word": "i cannot"
+    },
+    {
+     "en": "What I can do is a repair under warranty.",
+     "ar": "اللي أقدر أعمله إصلاح تحت الضمان.",
+     "word": "what i can do"
+    },
+    {
+     "en": "I can offer a credit note instead.",
+     "ar": "أقدر أعرض رصيد بدل كده.",
+     "word": "credit note"
+    },
+    {
+     "en": "Which of the two works better for you?",
+     "ar": "أنهي واحد يناسبك أكتر؟",
+     "word": "which of the two"
+    }
+   ],
+   "extra": []
+  },
+  {
+   "stage": "noticing",
+   "title": "لاحظ",
+   "notes": [
+    {
+     "id": "note.sv.refuse",
+     "title": "رفض بحد + بديل + اختيار",
+     "rule": "الرفض تلات حاجات: الحد («the window is thirty days»)، البديل («what I can do is…»)، والاختيار («which works better?»). الاختيار بيرجّع للعميل إحساس إنه ماسك حاجة.",
+     "pair": [
+      {
+       "en": "I cannot refund it now. What I can do is a repair under warranty.",
+       "ar": "مش بقدر أرجّع الفلوس دلوقتي. اللي أقدر أعمله إصلاح تحت الضمان."
+      },
+      {
+       "en": "No, that is not possible.",
+       "ar": "لأ، ده مش ممكن."
+      }
+     ],
+     "arabic": "حد + بديل + اختيار.",
+     "error": "الغلط الشائع: «لأ» من غير بديل، أو وعد بموافقة المدير."
+    },
+    {
+     "id": "note.sv.cannot",
+     "title": "cannot أحسن من «we do not»",
+     "rule": "«I cannot refund it» عن إجراء، و«we do not refund» عن سياسة قاسية. الأول بيخليك انت اللي بتحاول، والتاني بيخلي الشركة هي الحاجز.",
+     "pair": [
+      {
+       "en": "I cannot refund it now.",
+       "ar": "مش بقدر أرجّع الفلوس دلوقتي."
+      },
+      {
+       "en": "We do not refund anything.",
+       "ar": "إحنا مش بنرجّع فلوس."
+      }
+     ],
+     "arabic": "«مش بقدر» ألطف من «إحنا مش بنعمل».",
+     "error": "الغلط الشائع: صيغة الشركة الجافة."
+    }
+   ]
+  },
+  {
+   "stage": "guided",
+   "title": "تمرين موجّه",
+   "activities": [
+    {
+     "activityId": "sv05.s5.a1",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.sv.refuse",
+     "prompt": "اكتب بالإنجليزي: اللي أقدر أعمله إصلاح تحت الضمان.",
+     "correctAnswers": [
+      "What I can do is a repair under warranty"
+     ],
+     "acceptedVariants": [
+      "What I can do is a repair under warranty.",
+      "what i can do is repair it under warranty"
+     ],
+     "hints": [
+      "What I can do is…"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "What I can do is a repair under warranty."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.sv.refuse"
+     ]
+    },
+    {
+     "activityId": "sv05.s5.a2",
+     "activityType": "build",
+     "skill": "speaking",
+     "objectiveId": "obj.sv.refuse",
+     "prompt": "رتّب الحد",
+     "tiles": [
+      "the",
+      "refund",
+      "window",
+      "is",
+      "thirty",
+      "days"
+     ],
+     "correctAnswers": [
+      "the refund window is thirty days"
+     ],
+     "hints": [
+      "the window is…"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "the refund window is thirty days."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.sv.refuse"
+     ]
+    },
+    {
+     "activityId": "sv05.s5.a3",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.sv.refuse",
+     "prompt": "أي جملة بتقفل الرفض صح؟",
+     "options": [
+      "I cannot refund it, but I can offer a repair or a credit note. Which works better?",
+      "We do not refund anything.",
+      "I will see what I can do, call us next week."
+     ],
+     "correctAnswers": [
+      "I cannot refund it, but I can offer a repair or a credit note. Which works better?"
+     ],
+     "hints": [
+      "حد + بديل + اختيار"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "التانية جافة، والتالتة بتسيب العميل معلّق."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.sv.refuse"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "retrieval2",
+   "title": "استرجاع نشط",
+   "intro": "اكتب انت.",
+   "activities": [
+    {
+     "activityId": "sv05.s6.a1",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.sv.refuse",
+     "prompt": "اكتب بالإنجليزي: مش بقدر أرجّع الفلوس دلوقتي.",
+     "correctAnswers": [
+      "I cannot refund it now"
+     ],
+     "acceptedVariants": [
+      "I cannot refund it now.",
+      "i can not refund it now"
+     ],
+     "hints": [
+      "cannot … now"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "verb-form": "cannot refund."
+      }
+     },
+     "errorCategories": [
+      "verb-form"
+     ],
+     "masteryTargets": [
+      "obj.sv.refuse"
+     ]
+    },
+    {
+     "activityId": "sv05.s6.a2",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.sv.refuse",
+     "prompt": "اكتب بالإنجليزي: أنهي واحد يناسبك أكتر؟",
+     "correctAnswers": [
+      "Which of the two works better for you"
+     ],
+     "acceptedVariants": [
+      "Which of the two works better for you?",
+      "which one works better for you"
+     ],
+     "hints": [
+      "Which works better?"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Which of the two works better for you?"
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.sv.refuse"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "independent",
+   "title": "استخدم لوحدك",
+   "prompt": "اكتب 40-70 كلمة: عميل طالب استرداد بعد المدة. ارفض بحد، اده بديلين، واطلب منه يختار.",
+   "model": "I can see the order. The refund window is thirty days, so I cannot refund it now. What I can do is a repair under warranty, or a credit note for the same amount. Which of the two works better for you?",
+   "rubric": {
+    "objectiveId": "obj.sv.refuse",
+    "minWords": 40,
+    "maxWords": 70,
+    "requiredPhrases": [
+     "?"
+    ],
+    "linkers": [
+     "so",
+     "or",
+     "but",
+     "and"
+    ],
+    "structures": [
+     {
+      "re": "\\b(i cannot|cannot refund|window)\\b",
+      "label": "حد"
+     },
+     {
+      "re": "\\b(what i can do|i can offer|instead)\\b",
+      "label": "بديل"
+     }
+    ]
+   },
+   "checklist": [
+    "حد واضح",
+    "بديلين",
+    "طلب اختيار",
+    "من غير «لأ» جافة"
+   ],
+   "minWords": 40,
+   "timeWords": []
+  },
+  {
+   "stage": "mastery",
+   "title": "اختبار الإتقان",
+   "passMark": 4,
+   "intro": "نفس الشغل، جمل جديدة. النجاح من 4 من 5.",
+   "activities": [
+    {
+     "activityId": "sv05.s8.a1",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.sv.refuse",
+     "prompt": "أي رفض بيحافظ على العميل؟",
+     "options": [
+      "I cannot refund it, but I can offer a repair. Which works better?",
+      "We do not refund.",
+      "I will ask my manager and call you."
+     ],
+     "correctAnswers": [
+      "I cannot refund it, but I can offer a repair. Which works better?"
+     ],
+     "hints": [
+      "حد + بديل + اختيار"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "التانية جافة، والتالتة وعد مش مضمون."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.sv.refuse"
+     ]
+    },
+    {
+     "activityId": "sv05.s8.a2",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.sv.refuse",
+     "prompt": "اكتب بالإنجليزي: أقدر أعرض رصيد بدل كده.",
+     "correctAnswers": [
+      "I can offer a credit note instead"
+     ],
+     "acceptedVariants": [
+      "I can offer a credit note instead.",
+      "i can offer a credit instead"
+     ],
+     "hints": [
+      "instead"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "I can offer a credit note instead."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.sv.refuse"
+     ]
+    },
+    {
+     "activityId": "sv05.s8.a3",
+     "activityType": "transform",
+     "skill": "writing",
+     "objectiveId": "obj.sv.refuse",
+     "prompt": "حوّل للصيغة اللي فيها بديل: No refund.",
+     "correctAnswers": [
+      "I cannot refund it, but I can repair it"
+     ],
+     "acceptedVariants": [
+      "I cannot refund it, but I can repair it.",
+      "i cannot refund it but i can offer a repair"
+     ],
+     "hints": [
+      "cannot … but I can…"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "الرفض لازم معاه بديل."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.sv.refuse"
+     ]
+    },
+    {
+     "activityId": "sv05.s8.a4",
+     "activityType": "build",
+     "skill": "speaking",
+     "objectiveId": "obj.sv.refuse",
+     "prompt": "رتّب البديل",
+     "tiles": [
+      "what",
+      "I",
+      "can",
+      "do",
+      "is",
+      "a",
+      "repair"
+     ],
+     "correctAnswers": [
+      "what I can do is a repair"
+     ],
+     "hints": [
+      "What I can do is…"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "What I can do is a repair."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.sv.refuse"
+     ]
+    },
+    {
+     "activityId": "sv05.s8.a5",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.sv.refuse",
+     "prompt": "العميل قال «عايز أكلم مديرك». أي رد؟",
+     "options": [
+      "Of course. I will ask my team lead to review it, and I will call you today with the answer.",
+      "My manager will say the same.",
+      "There is no manager."
+     ],
+     "correctAnswers": [
+      "Of course. I will ask my team lead to review it, and I will call you today with the answer."
+     ],
+     "hints": [
+      "قبول + خطوة بوقت"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "الرفض والتقليل بيصعّبوا الموقف."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.sv.refuse"
+     ]
+    }
+   ]
+  }
+ ],
+ "review": {
+  "wordIds": [
+   "the refund window",
+   "i cannot",
+   "what i can do",
+   "credit note",
+   "which of the two"
+  ],
+  "objectiveOffsets": {
+   "obj.sv.refuse": [
+    1,
+    3,
+    7
+   ]
+  }
+ }
+}

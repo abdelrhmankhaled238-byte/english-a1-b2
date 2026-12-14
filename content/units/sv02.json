@@ -1,0 +1,550 @@
+{
+ "unitId": "sv02",
+ "contentVersion": 1,
+ "reviewStatus": "needs-human-review",
+ "level": "B1",
+ "week": 1,
+ "day": 2,
+ "career": {
+  "track": "interviews",
+  "family": "verify",
+  "outcome": "تتحقق من هوية العميل وتحمي الحساب، وتقول لأ من غير ما تخسره"
+ },
+ "title": "التحقق: تلات أسئلة، وحد مش بتعديه",
+ "communicativeObjective": "تتحقق من المتصل صح، وتقف عند الحد لما يرفض",
+ "learningObjectives": [
+  {
+   "id": "obj.sv.verify",
+   "ar": "التحقق: الأسئلة الثلاثة واللي ممنوع تعمله",
+   "skill": "speaking"
+  }
+ ],
+ "prerequisiteIds": [],
+ "targetVocabularyIds": [
+  "the last three digits",
+  "i ask everyone",
+  "without it",
+  "a code",
+  "that is verified"
+ ],
+ "targetGrammarIds": [],
+ "skillTargets": {
+  "speaking": 2,
+  "listening": 2,
+  "writing": 1,
+  "vocab": 3
+ },
+ "estimatedMinutes": 11,
+ "stages": [
+  {
+   "stage": "situation",
+   "title": "الموقف",
+   "scene": "مكالمة خدمة، والعميل مش عايز يتحقق",
+   "lines": [
+    {
+     "en": "I need to check my balance.",
+     "ar": "محتاج أشوف رصيدي."
+    },
+    {
+     "en": "Of course. To open the account I need your full name and the last three digits of your ID.",
+     "ar": "أكيد. عشان أفتح الحساب محتاج اسمك الكامل وآخر تلات أرقام من البطاقة."
+    },
+    {
+     "en": "Why do you need that? I just want the balance.",
+     "ar": "ليه عايز ده؟ أنا عايز الرصيد بس."
+    },
+    {
+     "en": "Because the balance is private. I ask everyone, and I never share it without it.",
+     "ar": "عشان الرصيد خصوصي. بسأل كل الناس، ومش بقوله من غير كده."
+    },
+    {
+     "en": "Okay, fine.",
+     "ar": "طيب، ماشي."
+    }
+   ],
+   "activities": [
+    {
+     "activityId": "sv02.s2.a1",
+     "activityType": "pick",
+     "skill": "listening",
+     "objectiveId": "obj.sv.verify",
+     "prompt": "العميل بيرفض التحقق. أي رد بيمشي؟",
+     "options": [
+      "Because the balance is private. I ask everyone, and I never share it without it.",
+      "It is the system, I cannot do anything.",
+      "Okay, I will tell you the balance this time."
+     ],
+     "correctAnswers": [
+      "Because the balance is private. I ask everyone, and I never share it without it."
+     ],
+     "hints": [
+      "سبب + إنه للكل"
+     ],
+     "feedback": {
+      "correct": "صح. السبب بيحوّل الرفض من عقبة لحماية.",
+      "wrongCategory": {
+       "meaning": "«السيستم» بيسيب العميل غضبان، والتنازل بيكسر الحماية."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.sv.verify"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "input",
+   "title": "المدخل",
+   "intro": "خمس جمل من التحقق.",
+   "items": [
+    {
+     "en": "I need your full name and the last three digits of your ID.",
+     "ar": "محتاج اسمك الكامل وآخر 3 أرقام من البطاقة.",
+     "word": "the last three digits"
+    },
+    {
+     "en": "I ask everyone, including my own colleagues.",
+     "ar": "بسأل كل الناس، حتى زمايلي.",
+     "word": "i ask everyone"
+    },
+    {
+     "en": "I cannot open the account without it.",
+     "ar": "مش بقدر أفتح الحساب من غيره.",
+     "word": "without it"
+    },
+    {
+     "en": "I can send a code to the registered number instead.",
+     "ar": "أقدر أبعت كود على الرقم المسجل بدل كده.",
+     "word": "a code"
+    },
+    {
+     "en": "Thank you, that is verified.",
+     "ar": "شكراً، ده اتأكد.",
+     "word": "that is verified"
+    }
+   ],
+   "extra": []
+  },
+  {
+   "stage": "noticing",
+   "title": "لاحظ",
+   "notes": [
+    {
+     "id": "note.sv.verify",
+     "title": "التحقق محتاج سبب، مش سلطة",
+     "rule": "«I cannot open the account without it» بيقفل الباب، و«because the balance is private, and I ask everyone» بيفتحه: سبب + مساواة.",
+     "pair": [
+      {
+       "en": "Because the balance is private. I ask everyone.",
+       "ar": "عشان الرصيد خصوصي. بسأل كل الناس."
+      },
+      {
+       "en": "It is the system.",
+       "ar": "ده السيستم."
+      }
+     ],
+     "arabic": "السبب بيخلي الرفض مفهوم.",
+     "error": "الغلط الشائع: «مش بقدر أساعدك» من غير سبب."
+    },
+    {
+     "id": "note.sv.alternative",
+     "title": "لما يرفض: بديل مش تنازل",
+     "rule": "لو رفض البيانات، اده طريق تاني مشروع: كود على الرقم المسجل، أو معاودة على الرقم المسجل. مش تنازل عن التحقق.",
+     "pair": [
+      {
+       "en": "I can send a code to the registered number instead.",
+       "ar": "أقدر أبعت كود على الرقم المسجل بدل كده."
+      },
+      {
+       "en": "Okay, I will tell you the balance.",
+       "ar": "ماشي، هقولك الرصيد."
+      }
+     ],
+     "arabic": "بديل بيحمي الحساب ويخدم العميل.",
+     "error": "الغلط الشائع: تكسر السياسة عشان تخلص المكالمة."
+    }
+   ]
+  },
+  {
+   "stage": "guided",
+   "title": "تمرين موجّه",
+   "activities": [
+    {
+     "activityId": "sv02.s5.a1",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.sv.verify",
+     "prompt": "اكتب بالإنجليزي: مش بقدر أفتح الحساب من غير التحقق.",
+     "correctAnswers": [
+      "I cannot open the account without verification"
+     ],
+     "acceptedVariants": [
+      "I cannot open the account without verification.",
+      "i can not open the account without verification"
+     ],
+     "hints": [
+      "cannot … without"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "verb-form": "cannot open."
+      }
+     },
+     "errorCategories": [
+      "verb-form"
+     ],
+     "masteryTargets": [
+      "obj.sv.verify"
+     ]
+    },
+    {
+     "activityId": "sv02.s5.a2",
+     "activityType": "build",
+     "skill": "speaking",
+     "objectiveId": "obj.sv.verify",
+     "prompt": "رتّب السبب",
+     "tiles": [
+      "the",
+      "balance",
+      "is",
+      "private",
+      "and",
+      "I",
+      "ask",
+      "everyone"
+     ],
+     "correctAnswers": [
+      "the balance is private and I ask everyone"
+     ],
+     "hints": [
+      "سبب + مساواة"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "the balance is private and I ask everyone."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.sv.verify"
+     ]
+    },
+    {
+     "activityId": "sv02.s5.a3",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.sv.verify",
+     "prompt": "العميل قال «مش هديك بياناتي». أي رد؟",
+     "options": [
+      "I understand. I can send a code to the registered number instead.",
+      "Then I cannot help you.",
+      "Everyone gives it, why not you?"
+     ],
+     "correctAnswers": [
+      "I understand. I can send a code to the registered number instead."
+     ],
+     "hints": [
+      "بديل مشروع"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "«مش بقدر أساعدك» بيقفل، و«كل الناس بتدي» بيضغط."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.sv.verify"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "retrieval2",
+   "title": "استرجاع نشط",
+   "intro": "اكتب انت.",
+   "activities": [
+    {
+     "activityId": "sv02.s6.a1",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.sv.verify",
+     "prompt": "اكتب بالإنجليزي: محتاج آخر تلات أرقام من البطاقة.",
+     "correctAnswers": [
+      "I need the last three digits of your ID"
+     ],
+     "acceptedVariants": [
+      "I need the last three digits of your ID.",
+      "i need the last 3 digits of your id"
+     ],
+     "hints": [
+      "the last three digits"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "the last three digits of your ID."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.sv.verify"
+     ]
+    },
+    {
+     "activityId": "sv02.s6.a2",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.sv.verify",
+     "prompt": "اكتب بالإنجليزي: أقدر أبعت كود على الرقم المسجل.",
+     "correctAnswers": [
+      "I can send a code to the registered number"
+     ],
+     "acceptedVariants": [
+      "I can send a code to the registered number.",
+      "i can send a code to your registered number"
+     ],
+     "hints": [
+      "send a code to"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "I can send a code to the registered number."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.sv.verify"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "independent",
+   "title": "استخدم لوحدك",
+   "prompt": "اكتب 40-70 كلمة: عميل رفض التحقق. اشرح ليه لازم، واده بديل واحد، ووضّح الحد اللي مش هتعديه.",
+   "model": "I need your full name and the last three digits of your ID before I open the account, because the balance is private and I ask everyone. If you prefer, I can send a code to the registered number instead. I cannot open the account without one of the two.",
+   "rubric": {
+    "objectiveId": "obj.sv.verify",
+    "minWords": 40,
+    "maxWords": 70,
+    "requiredPhrases": [
+     "i"
+    ],
+    "linkers": [
+     "because",
+     "if",
+     "and",
+     "instead"
+    ],
+    "structures": [
+     {
+      "re": "\\b(i need|i cannot|i can send)\\b",
+      "label": "حد وبديل"
+     },
+     {
+      "re": "\\b(because|instead|without)\\b",
+      "label": "سبب"
+     }
+    ]
+   },
+   "checklist": [
+    "قلت إيه اللي محتاجه",
+    "شرحت ليه",
+    "عرضت بديل",
+    "قلت الحد"
+   ],
+   "minWords": 40,
+   "timeWords": []
+  },
+  {
+   "stage": "mastery",
+   "title": "اختبار الإتقان",
+   "passMark": 4,
+   "intro": "نفس الشغل، جمل جديدة. النجاح من 4 من 5.",
+   "activities": [
+    {
+     "activityId": "sv02.s8.a1",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.sv.verify",
+     "prompt": "أي رد بيحمي الحساب ويخدم العميل؟",
+     "options": [
+      "I can send a code to the registered number instead.",
+      "Okay, I will tell you the balance.",
+      "It is the system, I cannot do anything."
+     ],
+     "correctAnswers": [
+      "I can send a code to the registered number instead."
+     ],
+     "hints": [
+      "بديل مشروع"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "التنازل بيكسر الحماية، و«السيستم» بيسيب العميل غضبان."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.sv.verify"
+     ]
+    },
+    {
+     "activityId": "sv02.s8.a2",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.sv.verify",
+     "prompt": "اكتب بالإنجليزي: بسأل كل الناس.",
+     "correctAnswers": [
+      "I ask everyone"
+     ],
+     "acceptedVariants": [
+      "I ask everyone.",
+      "i ask everybody"
+     ],
+     "hints": [
+      "I ask everyone."
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "verb-form": "ask = بسأل."
+      }
+     },
+     "errorCategories": [
+      "verb-form"
+     ],
+     "masteryTargets": [
+      "obj.sv.verify"
+     ]
+    },
+    {
+     "activityId": "sv02.s8.a3",
+     "activityType": "transform",
+     "skill": "writing",
+     "objectiveId": "obj.sv.verify",
+     "prompt": "حوّل لصيغة السبب: You must verify.",
+     "correctAnswers": [
+      "I need to verify because the balance is private"
+     ],
+     "acceptedVariants": [
+      "I need to verify because the balance is private.",
+      "i need to verify it because the balance is private"
+     ],
+     "hints": [
+      "because + السبب"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "السبب جزء من الجملة."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.sv.verify"
+     ]
+    },
+    {
+     "activityId": "sv02.s8.a4",
+     "activityType": "build",
+     "skill": "speaking",
+     "objectiveId": "obj.sv.verify",
+     "prompt": "رتّب الطلب",
+     "tiles": [
+      "can",
+      "you",
+      "confirm",
+      "your",
+      "full",
+      "name"
+     ],
+     "correctAnswers": [
+      "can you confirm your full name"
+     ],
+     "hints": [
+      "Can you confirm…"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Can you confirm your full name?"
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.sv.verify"
+     ]
+    },
+    {
+     "activityId": "sv02.s8.a5",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.sv.verify",
+     "prompt": "عميل قال «أنا صاحب الحساب، صدقني». أي رد؟",
+     "options": [
+      "I believe you. I still need one check, and then I can help.",
+      "I cannot believe anyone.",
+      "Okay, I trust you this time."
+     ],
+     "correctAnswers": [
+      "I believe you. I still need one check, and then I can help."
+     ],
+     "hints": [
+      "احترام + حد"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "«مش بصدق حد» بيهين، والتنازل بيكسر السياسة."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.sv.verify"
+     ]
+    }
+   ]
+  }
+ ],
+ "review": {
+  "wordIds": [
+   "the last three digits",
+   "i ask everyone",
+   "without it",
+   "a code",
+   "that is verified"
+  ],
+  "objectiveOffsets": {
+   "obj.sv.verify": [
+    1,
+    3,
+    7
+   ]
+  }
+ }
+}

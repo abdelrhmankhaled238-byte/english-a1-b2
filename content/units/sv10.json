@@ -1,0 +1,537 @@
+{
+ "unitId": "sv10",
+ "contentVersion": 1,
+ "reviewStatus": "needs-human-review",
+ "level": "B1",
+ "week": 2,
+ "day": 5,
+ "career": {
+  "track": "interviews",
+  "family": "log",
+  "outcome": "تكتب ملاحظة إغلاق فيها المشكلة، اللي اتعمل، النتيجة، والخطوة الجاية"
+ },
+ "title": "ملاحظة الإغلاق: خمس سطور تكفي اللي بعدك",
+ "communicativeObjective": "تكتب ملاحظة تمنع إعادة الشغل",
+ "learningObjectives": [
+  {
+   "id": "obj.sv.log",
+   "ar": "ملاحظة الإغلاق: خمس سطور بتكفي اللي بعدك",
+   "skill": "writing"
+  }
+ ],
+ "prerequisiteIds": [],
+ "targetVocabularyIds": [
+  "the card was charged twice",
+  "refunded",
+  "reference",
+  "working days"
+ ],
+ "targetGrammarIds": [],
+ "skillTargets": {
+  "speaking": 2,
+  "listening": 2,
+  "writing": 1,
+  "vocab": 3
+ },
+ "estimatedMinutes": 10,
+ "stages": [
+  {
+   "stage": "situation",
+   "title": "الموقف",
+   "scene": "آخر خطوة قبل ما تقفل التيكت",
+   "lines": [
+    {
+     "en": "You can close it now. Write the note first.",
+     "ar": "تقدر تقفلها دلوقتي. اكتب الملاحظة الأول."
+    },
+    {
+     "en": "Caller said the card was charged twice. I found two charges and refunded the second.",
+     "ar": "المتصل قال البطاقة اتخصمت مرتين. لقيت خصمين وارتجعت التاني."
+    },
+    {
+     "en": "Refund reference and date?",
+     "ar": "رقم الاسترداد والتاريخ؟"
+    },
+    {
+     "en": "REF-8821, today. He will see it in three working days.",
+     "ar": "REF-8821، النهارده. هيشوفه في 3 أيام عمل."
+    }
+   ],
+   "activities": [
+    {
+     "activityId": "sv10.s2.a1",
+     "activityType": "pick",
+     "skill": "writing",
+     "objectiveId": "obj.sv.log",
+     "prompt": "أي ملاحظة بتكفي اللي بعدك؟",
+     "options": [
+      "Double charge found; refunded the second (REF-8821); customer sees it in three working days.",
+      "Customer called about a problem, fixed.",
+      "Angry customer, handled."
+     ],
+     "correctAnswers": [
+      "Double charge found; refunded the second (REF-8821); customer sees it in three working days."
+     ],
+     "hints": [
+      "المشكلة + الفعل + المرجع + المدة"
+     ],
+     "feedback": {
+      "correct": "صح. أربع معلومات في سطرين.",
+      "wrongCategory": {
+       "meaning": "«اتحلت» و«اتعاملت معاه» مش معلومات، واللي بعدك هيعيد الشغل."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.sv.log"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "input",
+   "title": "المدخل",
+   "intro": "أربع جمل من ملاحظة إغلاق.",
+   "items": [
+    {
+     "en": "Caller said the card was charged twice.",
+     "ar": "المتصل قال البطاقة اتخصمت مرتين.",
+     "word": "the card was charged twice"
+    },
+    {
+     "en": "I found two charges and refunded the second.",
+     "ar": "لقيت خصمين وارتجعت التاني.",
+     "word": "refunded"
+    },
+    {
+     "en": "Reference REF-8821.",
+     "ar": "المرجع REF-8821.",
+     "word": "reference"
+    },
+    {
+     "en": "He will see it in three working days.",
+     "ar": "هيشوفه في 3 أيام عمل.",
+     "word": "working days"
+    }
+   ],
+   "extra": []
+  },
+  {
+   "stage": "noticing",
+   "title": "لاحظ",
+   "notes": [
+    {
+     "id": "note.sv.log",
+     "title": "الملاحظة: مشكلة، فعل، مرجع، مدة",
+     "rule": "أربع حاجات: المشكلة بكلمات العميل، اللي عملته، المرجع، والمدة. من غير الأربعة، الحالة هتترجعلك تاني.",
+     "pair": [
+      {
+       "en": "Double charge found; refunded the second (REF-8821); visible in three working days.",
+       "ar": "خصم مكرر؛ ارتجعت التاني (REF-8821)؛ يبان في 3 أيام عمل."
+      },
+      {
+       "en": "Problem solved.",
+       "ar": "المشكلة اتحلت."
+      }
+     ],
+     "arabic": "الملاحظة بتتكلم للي بعدك، مش ليك.",
+     "error": "الغلط الشائع: ملاحظة من غير مرجع ولا مدة."
+    },
+    {
+     "id": "note.sv.workingdays",
+     "title": "working days مش days",
+     "rule": "«Three working days» بتفصل أيام الشغل عن الويكند. الفرق ده بيمنع مكالمة تانية يوم الجمعة.",
+     "pair": [
+      {
+       "en": "You will see it in three working days.",
+       "ar": "هتشوفه في 3 أيام عمل."
+      },
+      {
+       "en": "In three days.",
+       "ar": "في 3 أيام."
+      }
+     ],
+     "arabic": "أيام العمل غير الأيام.",
+     "error": "الغلط الشائع: «three days» فتوقع غلط."
+    }
+   ]
+  },
+  {
+   "stage": "guided",
+   "title": "تمرين موجّه",
+   "activities": [
+    {
+     "activityId": "sv10.s5.a1",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.sv.log",
+     "prompt": "اكتب بالإنجليزي: لقيت خصمين وارتجعت التاني.",
+     "correctAnswers": [
+      "I found two charges and refunded the second"
+     ],
+     "acceptedVariants": [
+      "I found two charges and refunded the second.",
+      "i found 2 charges and refunded the second"
+     ],
+     "hints": [
+      "found + refunded"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "verb-form": "الماضي في الملاحظة."
+      }
+     },
+     "errorCategories": [
+      "verb-form"
+     ],
+     "masteryTargets": [
+      "obj.sv.log"
+     ]
+    },
+    {
+     "activityId": "sv10.s5.a2",
+     "activityType": "build",
+     "skill": "writing",
+     "objectiveId": "obj.sv.log",
+     "prompt": "رتّب المدة",
+     "tiles": [
+      "he",
+      "will",
+      "see",
+      "it",
+      "in",
+      "three",
+      "working",
+      "days"
+     ],
+     "correctAnswers": [
+      "he will see it in three working days"
+     ],
+     "hints": [
+      "in + مدة"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "He will see it in three working days."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.sv.log"
+     ]
+    },
+    {
+     "activityId": "sv10.s5.a3",
+     "activityType": "pick",
+     "skill": "writing",
+     "objectiveId": "obj.sv.log",
+     "prompt": "أي ملاحظة تمنع إعادة الشغل؟",
+     "options": [
+      "Refunded the second charge, REF-8821, visible in three working days.",
+      "Fixed for the customer.",
+      "Called back, all good."
+     ],
+     "correctAnswers": [
+      "Refunded the second charge, REF-8821, visible in three working days."
+     ],
+     "hints": [
+      "فعل + مرجع + مدة"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "التانية والتالتة مش فيهم مرجع."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.sv.log"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "retrieval2",
+   "title": "استرجاع نشط",
+   "intro": "اكتب انت.",
+   "activities": [
+    {
+     "activityId": "sv10.s6.a1",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.sv.log",
+     "prompt": "اكتب بالإنجليزي: المرجع REF-8821.",
+     "correctAnswers": [
+      "The reference is REF-8821"
+     ],
+     "acceptedVariants": [
+      "The reference is REF-8821.",
+      "reference ref-8821"
+     ],
+     "hints": [
+      "reference"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "The reference is REF-8821."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.sv.log"
+     ]
+    },
+    {
+     "activityId": "sv10.s6.a2",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.sv.log",
+     "prompt": "اكتب بالإنجليزي: في تلات أيام عمل.",
+     "correctAnswers": [
+      "In three working days"
+     ],
+     "acceptedVariants": [
+      "In three working days.",
+      "in 3 working days"
+     ],
+     "hints": [
+      "working days"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "vocabulary": "working days."
+      }
+     },
+     "errorCategories": [
+      "vocabulary"
+     ],
+     "masteryTargets": [
+      "obj.sv.log"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "independent",
+   "title": "استخدم لوحدك",
+   "prompt": "اكتب 40-70 كلمة: ملاحظة إغلاق لتيكت خصم مكرر. المشكلة، اللي عملته، المرجع، والمدة.",
+   "model": "Caller said the card was charged twice for order 402-719. I found two charges on the account and refunded the second one. Reference REF-8821. The customer will see it in three working days, and I told him to call back if it does not appear.",
+   "rubric": {
+    "objectiveId": "obj.sv.log",
+    "minWords": 40,
+    "maxWords": 70,
+    "requiredPhrases": [
+     "reference"
+    ],
+    "linkers": [
+     "and",
+     "if",
+     "so"
+    ],
+    "structures": [
+     {
+      "re": "\\b(found|refunded|applied|checked)\\b",
+      "label": "فعل"
+     },
+     {
+      "re": "\\b(working days|reference|ref-)\\b",
+      "label": "مرجع ومدة"
+     }
+    ]
+   },
+   "checklist": [
+    "المشكلة بكلمات العميل",
+    "اللي عملته",
+    "مرجع",
+    "مدة بأيام العمل"
+   ],
+   "minWords": 40,
+   "timeWords": []
+  },
+  {
+   "stage": "mastery",
+   "title": "اختبار الإتقان",
+   "passMark": 4,
+   "intro": "نفس الشغل، جمل جديدة. النجاح من 4 من 5.",
+   "activities": [
+    {
+     "activityId": "sv10.s8.a1",
+     "activityType": "pick",
+     "skill": "writing",
+     "objectiveId": "obj.sv.log",
+     "prompt": "أي ملاحظة كاملة؟",
+     "options": [
+      "Charged twice; refunded the second; REF-8821; three working days.",
+      "Customer happy now.",
+      "Handled the issue."
+     ],
+     "correctAnswers": [
+      "Charged twice; refunded the second; REF-8821; three working days."
+     ],
+     "hints": [
+      "أربع معلومات"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "التانية والتالتة مش معلومات."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.sv.log"
+     ]
+    },
+    {
+     "activityId": "sv10.s8.a2",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.sv.log",
+     "prompt": "اكتب بالإنجليزي: ارتجعت الخصم التاني.",
+     "correctAnswers": [
+      "I refunded the second charge"
+     ],
+     "acceptedVariants": [
+      "I refunded the second charge.",
+      "i refunded the second one"
+     ],
+     "hints": [
+      "refunded"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "verb-form": "refunded."
+      }
+     },
+     "errorCategories": [
+      "verb-form"
+     ],
+     "masteryTargets": [
+      "obj.sv.log"
+     ]
+    },
+    {
+     "activityId": "sv10.s8.a3",
+     "activityType": "transform",
+     "skill": "writing",
+     "objectiveId": "obj.sv.log",
+     "prompt": "حوّل لملاحظة كاملة: It is fixed.",
+     "correctAnswers": [
+      "It is fixed, reference REF-8821, visible in three working days"
+     ],
+     "acceptedVariants": [
+      "It is fixed, reference REF-8821, visible in three working days.",
+      "fixed ref-8821 three working days"
+     ],
+     "hints": [
+      "مرجع + مدة"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "«اتحلت» لوحدها ناقصة."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.sv.log"
+     ]
+    },
+    {
+     "activityId": "sv10.s8.a4",
+     "activityType": "build",
+     "skill": "writing",
+     "objectiveId": "obj.sv.log",
+     "prompt": "رتّب الملاحظة",
+     "tiles": [
+      "refunded",
+      "the",
+      "second",
+      "charge",
+      "today"
+     ],
+     "correctAnswers": [
+      "refunded the second charge today"
+     ],
+     "hints": [
+      "فعل + وقت"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Refunded the second charge today."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.sv.log"
+     ]
+    },
+    {
+     "activityId": "sv10.s8.a5",
+     "activityType": "pick",
+     "skill": "writing",
+     "objectiveId": "obj.sv.log",
+     "prompt": "العميل هيتصل تاني بعد يومين. أي ملاحظة تفيد اللي بعده؟",
+     "options": [
+      "Told the customer to call back if the refund does not appear by Thursday; he may call early.",
+      "Customer may call again.",
+      "Nothing to add."
+     ],
+     "correctAnswers": [
+      "Told the customer to call back if the refund does not appear by Thursday; he may call early."
+     ],
+     "hints": [
+      "سياق + تاريخ"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "«قد يتصل تاني» مش معلومة."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.sv.log"
+     ]
+    }
+   ]
+  }
+ ],
+ "review": {
+  "wordIds": [
+   "the card was charged twice",
+   "refunded",
+   "reference",
+   "working days"
+  ],
+  "objectiveOffsets": {
+   "obj.sv.log": [
+    1,
+    3,
+    7
+   ]
+  }
+ }
+}

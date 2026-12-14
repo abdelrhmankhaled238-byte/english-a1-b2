@@ -1,0 +1,539 @@
+{
+ "unitId": "sv07",
+ "contentVersion": 1,
+ "reviewStatus": "needs-human-review",
+ "level": "B1",
+ "week": 2,
+ "day": 2,
+ "career": {
+  "track": "interviews",
+  "family": "close",
+  "outcome": "تقفل المحادثة بتأكيد اللي اتفق عليه، والخطوة الجاية، وإيه اللي يحصل لو ما حصلش"
+ },
+ "title": "الإقفال: تأكيد، خطوة جاية، واحتياطي",
+ "communicativeObjective": "تقفل بثلاث حاجات: اللي اتفقنا عليه، الخطوة الجاية، والاحتياطي",
+ "learningObjectives": [
+  {
+   "id": "obj.sv.close",
+   "ar": "إقفال: تأكيد، الخطوة الجاية، والاحتياطي",
+   "skill": "speaking"
+  }
+ ],
+ "prerequisiteIds": [],
+ "targetVocabularyIds": [
+  "i applied",
+  "the balance is correct",
+  "if it does not show",
+  "ask for me"
+ ],
+ "targetGrammarIds": [],
+ "skillTargets": {
+  "speaking": 2,
+  "listening": 2,
+  "writing": 1,
+  "vocab": 3
+ },
+ "estimatedMinutes": 10,
+ "stages": [
+  {
+   "stage": "situation",
+   "title": "الموقف",
+   "scene": "آخر 30 ثانية في المكالمة",
+   "lines": [
+    {
+     "en": "So it is fixed?",
+     "ar": "يعني اتحلت؟"
+    },
+    {
+     "en": "Yes. I applied the credit, and it shows on the account now.",
+     "ar": "أيوه. طبّقت الرصيد، وباين على الحساب دلوقتي."
+    },
+    {
+     "en": "And if it does not show tomorrow?",
+     "ar": "ولو مبانش بكرة؟"
+    },
+    {
+     "en": "Then call us and ask for me, Hana, with this reference: 402-719.",
+     "ar": "يبقى اتصل بينا واطلب هناء، بالرقم ده: 402-719."
+    },
+    {
+     "en": "Good. Thank you.",
+     "ar": "تمام. شكراً."
+    }
+   ],
+   "activities": [
+    {
+     "activityId": "sv07.s2.a1",
+     "activityType": "pick",
+     "skill": "listening",
+     "objectiveId": "obj.sv.close",
+     "prompt": "العميل سأل «ولو مبانش؟». أي رد بيسدّ؟",
+     "options": [
+      "Then call us and ask for me with this reference: 402-719.",
+      "It will show.",
+      "I do not know."
+     ],
+     "correctAnswers": [
+      "Then call us and ask for me with this reference: 402-719."
+     ],
+     "hints": [
+      "احتياطي برقم واسم"
+     ],
+     "feedback": {
+      "correct": "صح. الاحتياطي هو اللي بيخلي العميل مطمّن.",
+      "wrongCategory": {
+       "meaning": "«هيظهر» وعد من غير خطة، و«معرفش» بتسيب المكالمة معلّقة."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.sv.close"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "input",
+   "title": "المدخل",
+   "intro": "أربع جمل من إقفال محترف.",
+   "items": [
+    {
+     "en": "I applied the credit and it shows now.",
+     "ar": "طبّقت الرصيد وباين دلوقتي.",
+     "word": "i applied"
+    },
+    {
+     "en": "So the balance is correct now.",
+     "ar": "يعني الرصيد صح دلوقتي.",
+     "word": "the balance is correct"
+    },
+    {
+     "en": "If it does not show by tomorrow, call us.",
+     "ar": "لو مبانش بكرة، اتصل بينا.",
+     "word": "if it does not show"
+    },
+    {
+     "en": "Ask for me with this reference.",
+     "ar": "اطلبني بالرقم ده.",
+     "word": "ask for me"
+    }
+   ],
+   "extra": []
+  },
+  {
+   "stage": "noticing",
+   "title": "لاحظ",
+   "notes": [
+    {
+     "id": "note.sv.close",
+     "title": "الإقفال: تأكيد + خطوة + احتياطي",
+     "rule": "التأكيد («the balance is correct now»)، الخطوة الجاية («the email arrives today»)، والاحتياطي («if it does not arrive, call us with this reference»). التلاتة مع بعض بيقفلوا المكالمة.",
+     "pair": [
+      {
+       "en": "If it does not show by tomorrow, call us and ask for me.",
+       "ar": "لو مبانش بكرة، اتصل بينا واطلبني."
+      },
+      {
+       "en": "It should be fine.",
+       "ar": "المفروض يبقى تمام."
+      }
+     ],
+     "arabic": "الاحتياطي بيحوّل الثقة لخطة.",
+     "error": "الغلط الشائع: تقفل بـ«أي حاجة تانية؟» من غير تأكيد."
+    },
+    {
+     "id": "note.sv.anything",
+     "title": "«أي حاجة تانية؟» آخر سؤال، مش الأول",
+     "rule": "السؤال ده بيتسأل بعد التأكيد والخطوة. لو اتسأل بدري، العميل بيرد «لأ» وبعدها يفتكر حاجة.",
+     "pair": [
+      {
+       "en": "So the balance is correct now. Anything else I can check?",
+       "ar": "يعني الرصيد صح دلوقتي. فيه حاجة تانية أشوفها؟"
+      },
+      {
+       "en": "Anything else?",
+       "ar": "حاجة تانية؟"
+      }
+     ],
+     "arabic": "التأكيد الأول، وبعدها السؤال.",
+     "error": "الغلط الشائع: «أي حاجة تانية؟» وانت لسه مش قافل الأساسي."
+    }
+   ]
+  },
+  {
+   "stage": "guided",
+   "title": "تمرين موجّه",
+   "activities": [
+    {
+     "activityId": "sv07.s5.a1",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.sv.close",
+     "prompt": "اكتب بالإنجليزي: لو مبانش بكرة، اتصل بينا.",
+     "correctAnswers": [
+      "If it does not show by tomorrow, call us"
+     ],
+     "acceptedVariants": [
+      "If it does not show by tomorrow, call us.",
+      "if it does not appear by tomorrow call us"
+     ],
+     "hints": [
+      "If + حاضر، الأمر"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "If it does not show by tomorrow, call us."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.sv.close"
+     ]
+    },
+    {
+     "activityId": "sv07.s5.a2",
+     "activityType": "build",
+     "skill": "speaking",
+     "objectiveId": "obj.sv.close",
+     "prompt": "رتّب التأكيد",
+     "tiles": [
+      "so",
+      "the",
+      "balance",
+      "is",
+      "correct",
+      "now"
+     ],
+     "correctAnswers": [
+      "so the balance is correct now"
+     ],
+     "hints": [
+      "So + التأكيد"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "So the balance is correct now."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.sv.close"
+     ]
+    },
+    {
+     "activityId": "sv07.s5.a3",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.sv.close",
+     "prompt": "أي إقفال كامل؟",
+     "options": [
+      "The credit shows now. If it does not show by tomorrow, call us with this reference.",
+      "It is fixed. Anything else?",
+      "I think it works now."
+     ],
+     "correctAnswers": [
+      "The credit shows now. If it does not show by tomorrow, call us with this reference."
+     ],
+     "hints": [
+      "تأكيد + احتياطي"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "«أظن» و«اتحلت» من غير تأكيد بيخلّوا العميل مش متأكد."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.sv.close"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "retrieval2",
+   "title": "استرجاع نشط",
+   "intro": "اكتب انت.",
+   "activities": [
+    {
+     "activityId": "sv07.s6.a1",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.sv.close",
+     "prompt": "اكتب بالإنجليزي: طبّقت الرصيد.",
+     "correctAnswers": [
+      "I applied the credit"
+     ],
+     "acceptedVariants": [
+      "I applied the credit.",
+      "i have applied the credit"
+     ],
+     "hints": [
+      "applied"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "verb-form": "applied."
+      }
+     },
+     "errorCategories": [
+      "verb-form"
+     ],
+     "masteryTargets": [
+      "obj.sv.close"
+     ]
+    },
+    {
+     "activityId": "sv07.s6.a2",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.sv.close",
+     "prompt": "اكتب بالإنجليزي: اطلبني بالرقم ده.",
+     "correctAnswers": [
+      "Ask for me with this reference"
+     ],
+     "acceptedVariants": [
+      "Ask for me with this reference.",
+      "ask for me and give this reference"
+     ],
+     "hints": [
+      "ask for me"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Ask for me with this reference."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.sv.close"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "independent",
+   "title": "استخدم لوحدك",
+   "prompt": "اكتب 40-70 كلمة: إقفال مكالمة. أكد اللي اتعمل، قول الخطوة الجاية، والاحتياطي لو ما حصلش.",
+   "model": "So the credit is on the account now and the balance is correct. The confirmation email arrives today. If it does not show by tomorrow, call us and ask for me, Hana, with this reference: 402-719. Anything else I can check for you?",
+   "rubric": {
+    "objectiveId": "obj.sv.close",
+    "minWords": 40,
+    "maxWords": 70,
+    "requiredPhrases": [
+     "if"
+    ],
+    "linkers": [
+     "so",
+     "if",
+     "and",
+     "then"
+    ],
+    "structures": [
+     {
+      "re": "\\b(is correct|applied|shows now)\\b",
+      "label": "تأكيد"
+     },
+     {
+      "re": "\\b(if it does not|reference|call us)\\b",
+      "label": "احتياطي"
+     }
+    ]
+   },
+   "checklist": [
+    "تأكيد",
+    "خطوة جاية",
+    "احتياطي",
+    "سؤال أخير في مكانه"
+   ],
+   "minWords": 40,
+   "timeWords": []
+  },
+  {
+   "stage": "mastery",
+   "title": "اختبار الإتقان",
+   "passMark": 4,
+   "intro": "نفس الشغل، جمل جديدة. النجاح من 4 من 5.",
+   "activities": [
+    {
+     "activityId": "sv07.s8.a1",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.sv.close",
+     "prompt": "أي إقفال بيطمّن؟",
+     "options": [
+      "It shows now. If it does not appear by tomorrow, call us with this reference.",
+      "I think it is fixed.",
+      "Anything else? Bye."
+     ],
+     "correctAnswers": [
+      "It shows now. If it does not appear by tomorrow, call us with this reference."
+     ],
+     "hints": [
+      "تأكيد + احتياطي"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "«أظن» مش تأكيد، و«حاجة تانية» من غير تأكيد بتقفل ناقص."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.sv.close"
+     ]
+    },
+    {
+     "activityId": "sv07.s8.a2",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.sv.close",
+     "prompt": "اكتب بالإنجليزي: الرصيد صح دلوقتي.",
+     "correctAnswers": [
+      "The balance is correct now"
+     ],
+     "acceptedVariants": [
+      "The balance is correct now.",
+      "the balance is right now"
+     ],
+     "hints": [
+      "is correct"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "verb-form": "is correct."
+      }
+     },
+     "errorCategories": [
+      "verb-form"
+     ],
+     "masteryTargets": [
+      "obj.sv.close"
+     ]
+    },
+    {
+     "activityId": "sv07.s8.a3",
+     "activityType": "transform",
+     "skill": "writing",
+     "objectiveId": "obj.sv.close",
+     "prompt": "حوّل لاحتياطي: The email will arrive.",
+     "correctAnswers": [
+      "If the email does not arrive by tomorrow, call us"
+     ],
+     "acceptedVariants": [
+      "If the email does not arrive by tomorrow, call us.",
+      "if the email does not arrive tomorrow call us"
+     ],
+     "hints": [
+      "If + does not…"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "If the email does not arrive by tomorrow, call us."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.sv.close"
+     ]
+    },
+    {
+     "activityId": "sv07.s8.a4",
+     "activityType": "build",
+     "skill": "speaking",
+     "objectiveId": "obj.sv.close",
+     "prompt": "رتّب الخطوة الجاية",
+     "tiles": [
+      "the",
+      "email",
+      "arrives",
+      "today"
+     ],
+     "correctAnswers": [
+      "the email arrives today"
+     ],
+     "hints": [
+      "خطوة بوقت"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "The email arrives today."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.sv.close"
+     ]
+    },
+    {
+     "activityId": "sv07.s8.a5",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.sv.close",
+     "prompt": "العميل قال «أنا مش مطمّن». أي رد؟",
+     "options": [
+      "That is fair. Let me read the credit back to you, and here is what to do if it does not show.",
+      "It will be fine.",
+      "You can trust us."
+     ],
+     "correctAnswers": [
+      "That is fair. Let me read the credit back to you, and here is what to do if it does not show."
+     ],
+     "hints": [
+      "تأكيد + احتياطي"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "طمأنة بالكلام مش طمأنة."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.sv.close"
+     ]
+    }
+   ]
+  }
+ ],
+ "review": {
+  "wordIds": [
+   "i applied",
+   "the balance is correct",
+   "if it does not show",
+   "ask for me"
+  ],
+  "objectiveOffsets": {
+   "obj.sv.close": [
+    1,
+    3,
+    7
+   ]
+  }
+ }
+}

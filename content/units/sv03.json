@@ -1,0 +1,552 @@
+{
+ "unitId": "sv03",
+ "contentVersion": 1,
+ "reviewStatus": "needs-human-review",
+ "level": "B1",
+ "week": 1,
+ "day": 3,
+ "career": {
+  "track": "interviews",
+  "family": "clarify",
+  "outcome": "تحوّل شكوى عامة لمشكلة محددة بأسئلة قصيرة، وتتأكد من اللي فهمته"
+ },
+ "title": "مشكلة مش واضحة: أسئلة بتضيّق",
+ "communicativeObjective": "تضيّق مشكلة مبهمة بأسئلة محددة وتأكيد",
+ "learningObjectives": [
+  {
+   "id": "obj.sv.clarify",
+   "ar": "توضيح مشكلة مش واضحة بأسئلة بتضيّق",
+   "skill": "speaking"
+  }
+ ],
+ "prerequisiteIds": [],
+ "targetVocabularyIds": [
+  "or",
+  "every time",
+  "so",
+  "since when",
+  "make sure"
+ ],
+ "targetGrammarIds": [],
+ "skillTargets": {
+  "speaking": 2,
+  "listening": 2,
+  "writing": 1,
+  "vocab": 3
+ },
+ "estimatedMinutes": 11,
+ "stages": [
+  {
+   "stage": "situation",
+   "title": "الموقف",
+   "scene": "مكالمة، والعميل بيوصف مشكلة مبهمة",
+   "lines": [
+    {
+     "en": "The app is not working.",
+     "ar": "التطبيق مش شغال."
+    },
+    {
+     "en": "I can help with that. Does it open and stop, or does it open and something specific fails?",
+     "ar": "أقدر أساعد. بيفتح ويقف، ولا بيفتح وحاجة معينة بتبوظ؟"
+    },
+    {
+     "en": "It opens. Then the payment page is white.",
+     "ar": "بيفتح. وبعدها صفحة الدفع بتبقى بيضا."
+    },
+    {
+     "en": "So the app opens and the payment page is blank. Does that happen every time?",
+     "ar": "يعني التطبيق بيفتح وصفحة الدفع فاضية. ده بيحصل كل مرة؟"
+    },
+    {
+     "en": "Yes, since yesterday.",
+     "ar": "أيوه، من امبارح."
+    }
+   ],
+   "activities": [
+    {
+     "activityId": "sv03.s2.a1",
+     "activityType": "pick",
+     "skill": "listening",
+     "objectiveId": "obj.sv.clarify",
+     "prompt": "«التطبيق مش شغال» — أي سؤال بيضيّق؟",
+     "options": [
+      "Does it open and stop, or does it open and something specific fails?",
+      "What exactly is the problem?",
+      "Try reinstalling the app."
+     ],
+     "correctAnswers": [
+      "Does it open and stop, or does it open and something specific fails?"
+     ],
+     "hints": [
+      "سؤال فيه اختيارين"
+     ],
+     "feedback": {
+      "correct": "صح. السؤال اللي فيه اختيارين بيخلي العميل يختار بدل ما يوصف من الأول.",
+      "wrongCategory": {
+       "meaning": "«إيه المشكلة بالظبط» بترجّع نفس الكلام، والحل قبل التشخيص بيضيّع وقت."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.sv.clarify"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "input",
+   "title": "المدخل",
+   "intro": "خمس جمل بتضيّق المشكلة.",
+   "items": [
+    {
+     "en": "Does it open and stop, or does it open and something fails?",
+     "ar": "بيفتح ويقف، ولا بيفتح وحاجة بتبوظ؟",
+     "word": "or"
+    },
+    {
+     "en": "Does that happen every time?",
+     "ar": "ده بيحصل كل مرة؟",
+     "word": "every time"
+    },
+    {
+     "en": "So the app opens and the payment page is blank.",
+     "ar": "يعني التطبيق بيفتح وصفحة الدفع فاضية.",
+     "word": "so"
+    },
+    {
+     "en": "Since when?",
+     "ar": "من امتى؟",
+     "word": "since when"
+    },
+    {
+     "en": "Let me make sure I have this right.",
+     "ar": "خليني أتأكد إني فاهم صح.",
+     "word": "make sure"
+    }
+   ],
+   "extra": []
+  },
+  {
+   "stage": "noticing",
+   "title": "لاحظ",
+   "notes": [
+    {
+     "id": "note.sv.clarify",
+     "title": "سؤال باختيارين أسرع من سؤال مفتوح",
+     "rule": "«Is it A or B?» بتخلي العميل يختار، وده أسرع من «وصفلي». السؤال المفتوح بيجيب نفس الشكوى بصيغة تانية.",
+     "pair": [
+      {
+       "en": "Does it open and stop, or does it open and something fails?",
+       "ar": "بيفتح ويقف، ولا بيفتح وحاجة بتبوظ؟"
+      },
+      {
+       "en": "What exactly is the problem?",
+       "ar": "إيه المشكلة بالظبط؟"
+      }
+     ],
+     "arabic": "اختيارين بيضيّقوا أسرع من سؤال مفتوح.",
+     "error": "الغلط الشائع: تسأل «وصفلي المشكلة» تاني، فيعيد نفس الجملة."
+    },
+    {
+     "id": "note.sv.confirm",
+     "title": "قول اللي فهمته بصوتك",
+     "rule": "«So the app opens and the payment page is blank» بتتأكد من الفهم قبل أي حل. لو غلط، العميل بيصحح قبل ما تضيّع وقت في حل مش مشكلته.",
+     "pair": [
+      {
+       "en": "So the app opens and the payment page is blank.",
+       "ar": "يعني التطبيق بيفتح وصفحة الدفع فاضية."
+      },
+      {
+       "en": "Okay, I understand.",
+       "ar": "طيب، فهمت."
+      }
+     ],
+     "arabic": "إعادة الصياغة بتأكد الفهم.",
+     "error": "الغلط الشائع: تقول «فهمت» وتشتغل على مشكلة تانية."
+    }
+   ]
+  },
+  {
+   "stage": "guided",
+   "title": "تمرين موجّه",
+   "activities": [
+    {
+     "activityId": "sv03.s5.a1",
+     "activityType": "build",
+     "skill": "speaking",
+     "objectiveId": "obj.sv.clarify",
+     "prompt": "رتّب السؤال اللي بضيّق",
+     "tiles": [
+      "does",
+      "it",
+      "open",
+      "and",
+      "stop",
+      "or",
+      "something",
+      "fails"
+     ],
+     "correctAnswers": [
+      "does it open and stop or something fails"
+     ],
+     "hints": [
+      "اختيارين + or"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Does it open and stop, or does something fail?"
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.sv.clarify"
+     ]
+    },
+    {
+     "activityId": "sv03.s5.a2",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.sv.clarify",
+     "prompt": "اكتب بالإنجليزي: ده بيحصل كل مرة؟",
+     "correctAnswers": [
+      "Does that happen every time"
+     ],
+     "acceptedVariants": [
+      "Does that happen every time?",
+      "does it happen every time"
+     ],
+     "hints": [
+      "every time"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Does that happen every time?"
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.sv.clarify"
+     ]
+    },
+    {
+     "activityId": "sv03.s5.a3",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.sv.clarify",
+     "prompt": "بعد ما فهمت، أي جملة بتأكد؟",
+     "options": [
+      "So the app opens and the payment page is blank. Is that right?",
+      "Okay, I will fix it.",
+      "That is a known problem."
+     ],
+     "correctAnswers": [
+      "So the app opens and the payment page is blank. Is that right?"
+     ],
+     "hints": [
+      "إعادة صياغة + تأكيد"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "الحل قبل التأكيد بيشتغل على مشكلة مش مؤكدة."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.sv.clarify"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "retrieval2",
+   "title": "استرجاع نشط",
+   "intro": "اكتب انت.",
+   "activities": [
+    {
+     "activityId": "sv03.s6.a1",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.sv.clarify",
+     "prompt": "اكتب بالإنجليزي: من امتى ده بيحصل؟",
+     "correctAnswers": [
+      "Since when does that happen"
+     ],
+     "acceptedVariants": [
+      "Since when does that happen?",
+      "since when has this happened"
+     ],
+     "hints": [
+      "Since when…"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Since when does that happen?"
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.sv.clarify"
+     ]
+    },
+    {
+     "activityId": "sv03.s6.a2",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.sv.clarify",
+     "prompt": "اكتب بالإنجليزي: خليني أتأكد إني فاهم صح.",
+     "correctAnswers": [
+      "Let me make sure I have this right"
+     ],
+     "acceptedVariants": [
+      "Let me make sure I have this right.",
+      "let me check i understand"
+     ],
+     "hints": [
+      "make sure"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Let me make sure I have this right."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.sv.clarify"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "independent",
+   "title": "استخدم لوحدك",
+   "prompt": "اكتب 40-70 كلمة: شكوى مبهمة. اسأل سؤالين يضيّقوا، وأعد صياغة اللي فهمته، واسأل «صح؟».",
+   "model": "I can help with that. Does the app open and stop, or does it open and something specific fails? So the app opens and the payment page is blank, and it started yesterday. Does that happen every time, or only on one card? Let me make sure I have this right before I check the account.",
+   "rubric": {
+    "objectiveId": "obj.sv.clarify",
+    "minWords": 40,
+    "maxWords": 70,
+    "requiredPhrases": [
+     "?"
+    ],
+    "linkers": [
+     "or",
+     "so",
+     "and",
+     "before"
+    ],
+    "structures": [
+     {
+      "re": "\\b(does|is it|or)\\b",
+      "label": "سؤال باختيارين"
+     },
+     {
+      "re": "\\b(so |let me make sure|is that right)\\b",
+      "label": "تأكيد"
+     }
+    ]
+   },
+   "checklist": [
+    "سؤالين بيضيّقوا",
+    "إعادة صياغة",
+    "سؤال تأكيد",
+    "من غير حل قبل الفهم"
+   ],
+   "minWords": 40,
+   "timeWords": []
+  },
+  {
+   "stage": "mastery",
+   "title": "اختبار الإتقان",
+   "passMark": 4,
+   "intro": "نفس الشغل، جمل جديدة. النجاح من 4 من 5.",
+   "activities": [
+    {
+     "activityId": "sv03.s8.a1",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.sv.clarify",
+     "prompt": "أي سؤال أسرع في التشخيص؟",
+     "options": [
+      "Does it fail on the payment page or on the login page?",
+      "Describe the problem please.",
+      "Is the app updated?"
+     ],
+     "correctAnswers": [
+      "Does it fail on the payment page or on the login page?"
+     ],
+     "hints": [
+      "اختيارين"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "السؤال المفتوح بيعيد نفس الشكوى، وسؤال الحل بدري."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.sv.clarify"
+     ]
+    },
+    {
+     "activityId": "sv03.s8.a2",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.sv.clarify",
+     "prompt": "اكتب بالإنجليزي: ده بيحصل كل مرة ولا مرة واحدة؟",
+     "correctAnswers": [
+      "Does that happen every time or once"
+     ],
+     "acceptedVariants": [
+      "Does that happen every time or once?",
+      "does it happen every time or just once"
+     ],
+     "hints": [
+      "every time or once"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Does that happen every time or once?"
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.sv.clarify"
+     ]
+    },
+    {
+     "activityId": "sv03.s8.a3",
+     "activityType": "transform",
+     "skill": "writing",
+     "objectiveId": "obj.sv.clarify",
+     "prompt": "حوّل لإعادة الصياغة: The payment page is blank.",
+     "correctAnswers": [
+      "So the payment page is blank"
+     ],
+     "acceptedVariants": [
+      "So the payment page is blank.",
+      "so the payment page is blank is that right"
+     ],
+     "hints": [
+      "So + إعادة الصياغة"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "«So» بتعلن إنك بتعيد اللي فهمته."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.sv.clarify"
+     ]
+    },
+    {
+     "activityId": "sv03.s8.a4",
+     "activityType": "build",
+     "skill": "speaking",
+     "objectiveId": "obj.sv.clarify",
+     "prompt": "رتّب التأكيد",
+     "tiles": [
+      "let",
+      "me",
+      "make",
+      "sure",
+      "I",
+      "have",
+      "this",
+      "right"
+     ],
+     "correctAnswers": [
+      "let me make sure I have this right"
+     ],
+     "hints": [
+      "make sure"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Let me make sure I have this right."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.sv.clarify"
+     ]
+    },
+    {
+     "activityId": "sv03.s8.a5",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.sv.clarify",
+     "prompt": "العميل قال «إنت مش فاهم». أي رد؟",
+     "options": [
+      "You are right, let me start again. When did it stop working?",
+      "I understand very well.",
+      "I will transfer you."
+     ],
+     "correctAnswers": [
+      "You are right, let me start again. When did it stop working?"
+     ],
+     "hints": [
+      "قبول + سؤال جديد"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "الدفاع أو التحويل بيخسروا العميل."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.sv.clarify"
+     ]
+    }
+   ]
+  }
+ ],
+ "review": {
+  "wordIds": [
+   "or",
+   "every time",
+   "so",
+   "since when",
+   "make sure"
+  ],
+  "objectiveOffsets": {
+   "obj.sv.clarify": [
+    1,
+    3,
+    7
+   ]
+  }
+ }
+}

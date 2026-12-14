@@ -1,0 +1,545 @@
+{
+ "unitId": "sv06",
+ "contentVersion": 1,
+ "reviewStatus": "needs-human-review",
+ "level": "B1",
+ "week": 2,
+ "day": 1,
+ "career": {
+  "track": "interviews",
+  "family": "escalate",
+  "outcome": "تصعّد حالة لمستوى تاني بتسليم خمس سطور: المشكلة، اللي اتعمل، اللي محتاج، والموعد"
+ },
+ "title": "تصعيد بتسليم بيوصل كامل",
+ "communicativeObjective": "تكتب تسليم تصعيد كامل عشان اللي بعدك يكمّل من غير ما يبدأ من الأول",
+ "learningObjectives": [
+  {
+   "id": "obj.sv.escalate",
+   "ar": "تصعيد بتسليم بيوصل كامل",
+   "skill": "writing"
+  }
+ ],
+ "prerequisiteIds": [],
+ "targetVocabularyIds": [
+  "the customer wants",
+  "i checked",
+  "l2 needs to",
+  "by tomorrow noon",
+  "in the notes"
+ ],
+ "targetGrammarIds": [],
+ "skillTargets": {
+  "speaking": 2,
+  "listening": 2,
+  "writing": 1,
+  "vocab": 3
+ },
+ "estimatedMinutes": 11,
+ "stages": [
+  {
+   "stage": "situation",
+   "title": "الموقف",
+   "scene": "شاشة تيكت، وبتحوّله لفريق تاني",
+   "lines": [
+    {
+     "en": "This needs L2. Can you pass it?",
+     "ar": "دي محتاجة فريق تاني. تقدر تحوّلها؟"
+    },
+    {
+     "en": "Yes. I will write the handover now: what the customer wants, what I checked, and what L2 needs to do.",
+     "ar": "أيوه. هكتب التسليم دلوقتي: العميل عايز إيه، أنا شيكت على إيه، والفريق التاني يعمل إيه."
+    },
+    {
+     "en": "Include the reference and the deadline.",
+     "ar": "حط الرقم المرجعي والموعد."
+    },
+    {
+     "en": "Done: reference 402-719, and the customer needs an answer by tomorrow noon.",
+     "ar": "تمام: المرجع 402-719، والعميل محتاج رد بكرة الضهر."
+    }
+   ],
+   "activities": [
+    {
+     "activityId": "sv06.s2.a1",
+     "activityType": "pick",
+     "skill": "listening",
+     "objectiveId": "obj.sv.escalate",
+     "prompt": "أي تسليم بيمنع اللي بعده من إنه يبدأ من الأول؟",
+     "options": [
+      "The customer wants X, I checked Y and Z, L2 needs to do W by tomorrow noon.",
+      "Please help this customer, he is angry.",
+      "See previous notes."
+     ],
+     "correctAnswers": [
+      "The customer wants X, I checked Y and Z, L2 needs to do W by tomorrow noon."
+     ],
+     "hints": [
+      "المطلوب + اللي اتعمل + المطلوب من اللي بعده + الموعد"
+     ],
+     "feedback": {
+      "correct": "صح. ده التسليم اللي بيوصل كامل.",
+      "wrongCategory": {
+       "meaning": "«ساعده» و«شوف الملاحظات» بيخلّوا اللي بعده يعيد كل الشغل."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.sv.escalate"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "input",
+   "title": "المدخل",
+   "intro": "خمس جمل من تسليم تصعيد.",
+   "items": [
+    {
+     "en": "The customer wants a refund for order 402.",
+     "ar": "العميل عايز استرداد لطلب 402.",
+     "word": "the customer wants"
+    },
+    {
+     "en": "I checked the payment and the delivery date.",
+     "ar": "شيكت على الدفع وتاريخ التسليم.",
+     "word": "i checked"
+    },
+    {
+     "en": "L2 needs to approve the refund manually.",
+     "ar": "الفريق التاني محتاج يوافق على الاسترداد يدوي.",
+     "word": "l2 needs to"
+    },
+    {
+     "en": "The customer needs an answer by tomorrow noon.",
+     "ar": "العميل محتاج رد بكرة الضهر.",
+     "word": "by tomorrow noon"
+    },
+    {
+     "en": "Everything is in the notes below.",
+     "ar": "كل حاجة في الملاحظات تحت.",
+     "word": "in the notes"
+    }
+   ],
+   "extra": []
+  },
+  {
+   "stage": "noticing",
+   "title": "لاحظ",
+   "notes": [
+    {
+     "id": "note.sv.handover",
+     "title": "التسليم خمس سطور",
+     "rule": "العميل عايز إيه، اللي عملته، اللي لقيته، اللي محتاج من الفريق التاني، والموعد. أي سطر ناقص بيرجّع الشغل خطوة.",
+     "pair": [
+      {
+       "en": "The customer wants a refund for order 402. I checked the payment and the delivery date. L2 needs to approve it manually by tomorrow noon.",
+       "ar": "العميل عايز استرداد لطلب 402. شيكت على الدفع والتسليم. الفريق التاني يوافق يدوي بكرة الضهر."
+      },
+      {
+       "en": "Please help, customer is angry.",
+       "ar": "ساعد لو سمحت، العميل غضبان."
+      }
+     ],
+     "arabic": "خمس سطور بتوفر نص ساعة على اللي بعدك.",
+     "error": "الغلط الشائع: تسليم فيه الإحساس من غير المعلومات."
+    },
+    {
+     "id": "note.sv.reference",
+     "title": "الرقم المرجعي والموعد",
+     "rule": "أي تصعيد بيحتاج رقم مرجعي وموعد. من غيرهم الحالة بتدخل الطابور وتتنسى.",
+     "pair": [
+      {
+       "en": "Reference 402-719, answer needed by tomorrow noon.",
+       "ar": "المرجع 402-719، الرد مطلوب بكرة الضهر."
+      },
+      {
+       "en": "As soon as possible.",
+       "ar": "في أقرب وقت."
+      }
+     ],
+     "arabic": "رقم + وقت = حالة مش هتتنسى.",
+     "error": "الغلط الشائع: «ASAP» من غير تاريخ."
+    }
+   ]
+  },
+  {
+   "stage": "guided",
+   "title": "تمرين موجّه",
+   "activities": [
+    {
+     "activityId": "sv06.s5.a1",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.sv.escalate",
+     "prompt": "اكتب بالإنجليزي: الفريق التاني محتاج يوافق على الاسترداد.",
+     "correctAnswers": [
+      "L2 needs to approve the refund"
+     ],
+     "acceptedVariants": [
+      "L2 needs to approve the refund.",
+      "the team needs to approve the refund"
+     ],
+     "hints": [
+      "needs to + الفعل"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "L2 needs to approve the refund."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.sv.escalate"
+     ]
+    },
+    {
+     "activityId": "sv06.s5.a2",
+     "activityType": "build",
+     "skill": "writing",
+     "objectiveId": "obj.sv.escalate",
+     "prompt": "رتّب الموعد",
+     "tiles": [
+      "the",
+      "customer",
+      "needs",
+      "an",
+      "answer",
+      "by",
+      "tomorrow",
+      "noon"
+     ],
+     "correctAnswers": [
+      "the customer needs an answer by tomorrow noon"
+     ],
+     "hints": [
+      "by + وقت"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "the customer needs an answer by tomorrow noon."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.sv.escalate"
+     ]
+    },
+    {
+     "activityId": "sv06.s5.a3",
+     "activityType": "pick",
+     "skill": "writing",
+     "objectiveId": "obj.sv.escalate",
+     "prompt": "أي تسليم بيشتغل؟",
+     "options": [
+      "Wants: refund. Checked: payment, delivery. Needed: manual approval. By: tomorrow noon.",
+      "Customer is very angry, please call him.",
+      "Same as before, see notes."
+     ],
+     "correctAnswers": [
+      "Wants: refund. Checked: payment, delivery. Needed: manual approval. By: tomorrow noon."
+     ],
+     "hints": [
+      "أربع معلومات"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "الإحساس من غير معلومات بيضيّع وقت."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.sv.escalate"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "retrieval2",
+   "title": "استرجاع نشط",
+   "intro": "اكتب انت.",
+   "activities": [
+    {
+     "activityId": "sv06.s6.a1",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.sv.escalate",
+     "prompt": "اكتب بالإنجليزي: شيكت على الدفع وتاريخ التسليم.",
+     "correctAnswers": [
+      "I checked the payment and the delivery date"
+     ],
+     "acceptedVariants": [
+      "I checked the payment and the delivery date.",
+      "i checked the payment and delivery date"
+     ],
+     "hints": [
+      "I checked…"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "verb-form": "checked."
+      }
+     },
+     "errorCategories": [
+      "verb-form"
+     ],
+     "masteryTargets": [
+      "obj.sv.escalate"
+     ]
+    },
+    {
+     "activityId": "sv06.s6.a2",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.sv.escalate",
+     "prompt": "اكتب بالإنجليزي: كل حاجة في الملاحظات.",
+     "correctAnswers": [
+      "Everything is in the notes"
+     ],
+     "acceptedVariants": [
+      "Everything is in the notes.",
+      "everything is in the notes below"
+     ],
+     "hints": [
+      "Everything is in…"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Everything is in the notes."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.sv.escalate"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "independent",
+   "title": "استخدم لوحدك",
+   "prompt": "اكتب 40-70 كلمة: تسليم تصعيد لطلب استرداد. خمس سطور: المطلوب، اللي شيكت عليه، اللي محتاجه، الرقم المرجعي، والموعد.",
+   "model": "The customer wants a refund for order 402-719. I checked the payment and the delivery date, and both are correct. L2 needs to approve the refund manually. The customer needs an answer by tomorrow noon, and he asked to be called, not emailed.",
+   "rubric": {
+    "objectiveId": "obj.sv.escalate",
+    "minWords": 40,
+    "maxWords": 70,
+    "requiredPhrases": [
+     "i checked"
+    ],
+    "linkers": [
+     "and",
+     "but",
+     "so"
+    ],
+    "structures": [
+     {
+      "re": "\\b(needs to|i checked|wants)\\b",
+      "label": "معلومات"
+     },
+     {
+      "re": "\\b(\\d{2,}|by tomorrow|noon|monday)\\b",
+      "label": "مرجع وموعد"
+     }
+    ]
+   },
+   "checklist": [
+    "المطلوب",
+    "اللي شيكت عليه",
+    "المطلوب من الفريق التاني",
+    "رقم مرجعي وموعد"
+   ],
+   "minWords": 40,
+   "timeWords": []
+  },
+  {
+   "stage": "mastery",
+   "title": "اختبار الإتقان",
+   "passMark": 4,
+   "intro": "نفس الشغل، جمل جديدة. النجاح من 4 من 5.",
+   "activities": [
+    {
+     "activityId": "sv06.s8.a1",
+     "activityType": "pick",
+     "skill": "writing",
+     "objectiveId": "obj.sv.escalate",
+     "prompt": "أي تسليم بيمنع إعادة الشغل؟",
+     "options": [
+      "Checked: payment ok, delivery late. Needed: manual refund. By: tomorrow noon.",
+      "Please handle this customer.",
+      "Customer angry, urgent."
+     ],
+     "correctAnswers": [
+      "Checked: payment ok, delivery late. Needed: manual refund. By: tomorrow noon."
+     ],
+     "hints": [
+      "معلومات + موعد"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "التاني والتالت إحساس من غير معلومات."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.sv.escalate"
+     ]
+    },
+    {
+     "activityId": "sv06.s8.a2",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.sv.escalate",
+     "prompt": "اكتب بالإنجليزي: محتاج رد بكرة الضهر.",
+     "correctAnswers": [
+      "I need an answer by tomorrow noon"
+     ],
+     "acceptedVariants": [
+      "I need an answer by tomorrow noon.",
+      "i need the answer by tomorrow noon"
+     ],
+     "hints": [
+      "by + وقت"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "I need an answer by tomorrow noon."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.sv.escalate"
+     ]
+    },
+    {
+     "activityId": "sv06.s8.a3",
+     "activityType": "transform",
+     "skill": "writing",
+     "objectiveId": "obj.sv.escalate",
+     "prompt": "حوّل لصيغة التسليم: The customer is angry.",
+     "correctAnswers": [
+      "The customer is angry and needs a refund decision by tomorrow"
+     ],
+     "acceptedVariants": [
+      "The customer is angry and needs a refund decision by tomorrow.",
+      "the customer is angry and wants a refund by tomorrow"
+     ],
+     "hints": [
+      "الحالة + المطلوب + الوقت"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "الإحساس لوحده مش تسليم."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.sv.escalate"
+     ]
+    },
+    {
+     "activityId": "sv06.s8.a4",
+     "activityType": "build",
+     "skill": "writing",
+     "objectiveId": "obj.sv.escalate",
+     "prompt": "رتّب التسليم",
+     "tiles": [
+      "L2",
+      "needs",
+      "to",
+      "approve",
+      "the",
+      "refund"
+     ],
+     "correctAnswers": [
+      "L2 needs to approve the refund"
+     ],
+     "hints": [
+      "needs to"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "L2 needs to approve the refund."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.sv.escalate"
+     ]
+    },
+    {
+     "activityId": "sv06.s8.a5",
+     "activityType": "pick",
+     "skill": "writing",
+     "objectiveId": "obj.sv.escalate",
+     "prompt": "الحالة اتأخرت والعميل بيتصل تاني. أي تسليم صح؟",
+     "options": [
+      "Re-opened: same order, second call today. Checked again, still waiting for L2. Promised a call at 5.",
+      "Customer called again, angry.",
+      "No new information."
+     ],
+     "correctAnswers": [
+      "Re-opened: same order, second call today. Checked again, still waiting for L2. Promised a call at 5."
+     ],
+     "hints": [
+      "جديد + موعد"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "«مفيش جديد» مش تسليم، والغضب مش معلومة."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.sv.escalate"
+     ]
+    }
+   ]
+  }
+ ],
+ "review": {
+  "wordIds": [
+   "the customer wants",
+   "i checked",
+   "l2 needs to",
+   "by tomorrow noon",
+   "in the notes"
+  ],
+  "objectiveOffsets": {
+   "obj.sv.escalate": [
+    1,
+    3,
+    7
+   ]
+  }
+ }
+}

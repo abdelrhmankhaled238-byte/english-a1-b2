@@ -1,0 +1,547 @@
+{
+ "unitId": "sv12",
+ "contentVersion": 1,
+ "reviewStatus": "needs-human-review",
+ "level": "B1",
+ "week": 3,
+ "day": 2,
+ "career": {
+  "track": "interviews",
+  "family": "selfcheck",
+  "outcome": "تقيّم مكالمة أو تيكت بنفسك على معايير الجودة، وتلاقي حاجتين تصلحهم"
+ },
+ "title": "قيّم نفسك على فورم الجودة",
+ "communicativeObjective": "تستخدم فورم الجودة كأداة تحسين، مش كدرجة",
+ "learningObjectives": [
+  {
+   "id": "obj.sv.selfcheck",
+   "ar": "تقييم نفسك على فورم الجودة",
+   "skill": "writing"
+  }
+ ],
+ "prerequisiteIds": [],
+ "targetVocabularyIds": [
+  "i asked for the id",
+  "i said sorry once",
+  "no reference",
+  "fix next call"
+ ],
+ "targetGrammarIds": [],
+ "skillTargets": {
+  "speaking": 2,
+  "listening": 2,
+  "writing": 1,
+  "vocab": 3
+ },
+ "estimatedMinutes": 10,
+ "stages": [
+  {
+   "stage": "situation",
+   "title": "الموقف",
+   "scene": "بعد المكالمة، وفورم الجودة قدامك",
+   "lines": [
+    {
+     "en": "Score your last call.",
+     "ar": "قيّم آخر مكالمة."
+    },
+    {
+     "en": "Opening: name and reason, yes. Verification: I asked for the ID. Empathy: I said sorry once.",
+     "ar": "الفتح: الاسم والسبب، أيوه. التحقق: طلبت البطاقة. التعاطف: اعتذرت مرة."
+    },
+    {
+     "en": "Resolution and notes?",
+     "ar": "الحل والملاحظات؟"
+    },
+    {
+     "en": "I resolved it, but my note has no reference. That is the one I would fix.",
+     "ar": "حلّيتها، بس الملاحظة مفيهاش مرجع. دي الحاجة اللي هصلحها."
+    },
+    {
+     "en": "Good. Fix one thing per call.",
+     "ar": "تمام. صلّح حاجة واحدة في كل مكالمة."
+    }
+   ],
+   "activities": [
+    {
+     "activityId": "sv12.s2.a1",
+     "activityType": "pick",
+     "skill": "writing",
+     "objectiveId": "obj.sv.selfcheck",
+     "prompt": "قيّمت مكالمتك ولقيت حاجتين ناقصين. تعمل إيه؟",
+     "options": [
+      "I pick the one that costs the customer most, and I fix it in the next call.",
+      "I write them down and move on.",
+      "I score myself full marks and forget it."
+     ],
+     "correctAnswers": [
+      "I pick the one that costs the customer most, and I fix it in the next call."
+     ],
+     "hints": [
+      "حاجة واحدة، اللي بتكلّف أكتر"
+     ],
+     "feedback": {
+      "correct": "صح. الإصلاح حاجة واحدة كل مرة بيثبت، وكل حاجة مرة واحدة بتبلخبط.",
+      "wrongCategory": {
+       "meaning": "الكتابة من غير تطبيق مش تحسين، والتقييم الكامل بيوقف التعلم."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.sv.selfcheck"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "input",
+   "title": "المدخل",
+   "intro": "أربع جمل من تقييم جودة.",
+   "items": [
+    {
+     "en": "I asked for the ID before I opened the account.",
+     "ar": "طلبت البطاقة قبل ما أفتح الحساب.",
+     "word": "i asked for the id"
+    },
+    {
+     "en": "I said sorry once, and then I acted.",
+     "ar": "اعتذرت مرة، وبعدها عملت حاجة.",
+     "word": "i said sorry once"
+    },
+    {
+     "en": "My note has no reference.",
+     "ar": "ملاحظتي مفيهاش مرجع.",
+     "word": "no reference"
+    },
+    {
+     "en": "That is the one I would fix next call.",
+     "ar": "دي اللي هصلحها في المكالمة الجاية.",
+     "word": "fix next call"
+    }
+   ],
+   "extra": []
+  },
+  {
+   "stage": "noticing",
+   "title": "لاحظ",
+   "notes": [
+    {
+     "id": "note.sv.form",
+     "title": "فورم الجودة: ستة معايير",
+     "rule": "الفتح، التحقق، التعاطف، الحل، الامتثال، والملاحظة. كل واحد بيتقيّم لوحده، والنتيجة مش بتقول حاجة عن العميل، بتقول عن المكالمة.",
+     "pair": [
+      {
+       "en": "Opening, verification, empathy, resolution, compliance, notes.",
+       "ar": "الفتح، التحقق، التعاطف، الحل، الامتثال، الملاحظة."
+      },
+      {
+       "en": "The call was good.",
+       "ar": "المكالمة كانت كويسة."
+      }
+     ],
+     "arabic": "معيار معيار، مش إحساس عام.",
+     "error": "الغلط الشائع: تقييم عام من غير معايير."
+    },
+    {
+     "id": "note.sv.one",
+     "title": "حاجة واحدة كل مكالمة",
+     "rule": "اختيار حاجة واحدة تصلحها بيثبتها. محاولة إصلاح كل حاجة مرة واحدة بتخلي ولا حاجة تتحسن.",
+     "pair": [
+      {
+       "en": "I will add the reference to every note this week.",
+       "ar": "هحط المرجع في كل ملاحظة الأسبوع ده."
+      },
+      {
+       "en": "I will improve everything.",
+       "ar": "هحسّن كل حاجة."
+      }
+     ],
+     "arabic": "حاجة واحدة، أسبوع كامل.",
+     "error": "الغلط الشائع: خطة إصلاح لكل حاجة."
+    }
+   ]
+  },
+  {
+   "stage": "guided",
+   "title": "تمرين موجّه",
+   "activities": [
+    {
+     "activityId": "sv12.s5.a1",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.sv.selfcheck",
+     "prompt": "اكتب بالإنجليزي: ملاحظتي مفيهاش مرجع.",
+     "correctAnswers": [
+      "My note has no reference"
+     ],
+     "acceptedVariants": [
+      "My note has no reference.",
+      "my notes have no reference"
+     ],
+     "hints": [
+      "has no + اسم"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "My note has no reference."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.sv.selfcheck"
+     ]
+    },
+    {
+     "activityId": "sv12.s5.a2",
+     "activityType": "build",
+     "skill": "writing",
+     "objectiveId": "obj.sv.selfcheck",
+     "prompt": "رتّب خطة الإصلاح",
+     "tiles": [
+      "I",
+      "will",
+      "add",
+      "the",
+      "reference",
+      "to",
+      "every",
+      "note"
+     ],
+     "correctAnswers": [
+      "I will add the reference to every note"
+     ],
+     "hints": [
+      "خطة محددة"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "I will add the reference to every note."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.sv.selfcheck"
+     ]
+    },
+    {
+     "activityId": "sv12.s5.a3",
+     "activityType": "pick",
+     "skill": "writing",
+     "objectiveId": "obj.sv.selfcheck",
+     "prompt": "أي تقييم مفيد؟",
+     "options": [
+      "Resolution ok, empathy once, notes missing a reference.",
+      "Good call overall.",
+      "I was excellent today."
+     ],
+     "correctAnswers": [
+      "Resolution ok, empathy once, notes missing a reference."
+     ],
+     "hints": [
+      "معيار معيار"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "التقييم العام مش بيفيد المكالمة اللي بعدها."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.sv.selfcheck"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "retrieval2",
+   "title": "استرجاع نشط",
+   "intro": "اكتب انت.",
+   "activities": [
+    {
+     "activityId": "sv12.s6.a1",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.sv.selfcheck",
+     "prompt": "اكتب بالإنجليزي: طلبت البطاقة قبل ما أفتح الحساب.",
+     "correctAnswers": [
+      "I asked for the ID before I opened the account"
+     ],
+     "acceptedVariants": [
+      "I asked for the ID before I opened the account.",
+      "i asked for the id before opening the account"
+     ],
+     "hints": [
+      "before + جملة"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "I asked for the ID before I opened the account."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.sv.selfcheck"
+     ]
+    },
+    {
+     "activityId": "sv12.s6.a2",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.sv.selfcheck",
+     "prompt": "اكتب بالإنجليزي: هصلح حاجة واحدة.",
+     "correctAnswers": [
+      "I will fix one thing"
+     ],
+     "acceptedVariants": [
+      "I will fix one thing.",
+      "i am going to fix one thing"
+     ],
+     "hints": [
+      "one thing"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "I will fix one thing."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.sv.selfcheck"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "independent",
+   "title": "استخدم لوحدك",
+   "prompt": "اكتب 40-70 كلمة: قيّم آخر مكالمة عملتها على ستة معايير، واختار حاجة واحدة تصلحها، وقول إزاي.",
+   "model": "Opening was clear: name, company, reason. I verified the ID before opening the account. I said sorry once and then acted. The resolution worked, and the customer stayed. My note has no reference, and that is the one thing I will fix: from tomorrow every note carries the reference and the date.",
+   "rubric": {
+    "objectiveId": "obj.sv.selfcheck",
+    "minWords": 40,
+    "maxWords": 70,
+    "requiredPhrases": [
+     "i"
+    ],
+    "linkers": [
+     "and",
+     "but",
+     "then",
+     "because"
+    ],
+    "structures": [
+     {
+      "re": "\\b(verified|opening|resolution|notes)\\b",
+      "label": "معيار"
+     },
+     {
+      "re": "\\b(i will fix|from tomorrow|one thing)\\b",
+      "label": "إصلاح واحد"
+     }
+    ]
+   },
+   "checklist": [
+    "قيّمت بمعايير",
+    "حاجة واحدة ناقصة",
+    "خطة محددة",
+    "من غير تقييم عام"
+   ],
+   "minWords": 40,
+   "timeWords": []
+  },
+  {
+   "stage": "mastery",
+   "title": "اختبار الإتقان",
+   "passMark": 4,
+   "intro": "نفس الشغل، جمل جديدة. النجاح من 4 من 5.",
+   "activities": [
+    {
+     "activityId": "sv12.s8.a1",
+     "activityType": "pick",
+     "skill": "writing",
+     "objectiveId": "obj.sv.selfcheck",
+     "prompt": "أي تقييم بيبني مهارة؟",
+     "options": [
+      "Verification ok, empathy ok, notes missing a reference. I will fix that this week.",
+      "It was a good call.",
+      "I did everything right."
+     ],
+     "correctAnswers": [
+      "Verification ok, empathy ok, notes missing a reference. I will fix that this week."
+     ],
+     "hints": [
+      "معيار + إصلاح"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "التقييم العام والتقييم الكامل بيوقفوا التعلم."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.sv.selfcheck"
+     ]
+    },
+    {
+     "activityId": "sv12.s8.a2",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.sv.selfcheck",
+     "prompt": "اكتب بالإنجليزي: هحط المرجع في كل ملاحظة.",
+     "correctAnswers": [
+      "I will add the reference to every note"
+     ],
+     "acceptedVariants": [
+      "I will add the reference to every note.",
+      "i will put the reference in every note"
+     ],
+     "hints": [
+      "every note"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "I will add the reference to every note."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.sv.selfcheck"
+     ]
+    },
+    {
+     "activityId": "sv12.s8.a3",
+     "activityType": "transform",
+     "skill": "writing",
+     "objectiveId": "obj.sv.selfcheck",
+     "prompt": "حوّل للتقييم بمعيار: The call was fine.",
+     "correctAnswers": [
+      "Verification was fine, but the notes had no reference"
+     ],
+     "acceptedVariants": [
+      "Verification was fine, but the notes had no reference.",
+      "the verification was fine but my notes had no reference"
+     ],
+     "hints": [
+      "معيار + ملاحظة"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "التقييم محتاج معيار."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.sv.selfcheck"
+     ]
+    },
+    {
+     "activityId": "sv12.s8.a4",
+     "activityType": "build",
+     "skill": "writing",
+     "objectiveId": "obj.sv.selfcheck",
+     "prompt": "رتّب المعيار",
+     "tiles": [
+      "I",
+      "asked",
+      "for",
+      "the",
+      "ID",
+      "before",
+      "I",
+      "opened",
+      "the",
+      "account"
+     ],
+     "correctAnswers": [
+      "I asked for the ID before I opened the account"
+     ],
+     "hints": [
+      "before + جملة"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "I asked for the ID before I opened the account."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.sv.selfcheck"
+     ]
+    },
+    {
+     "activityId": "sv12.s8.a5",
+     "activityType": "pick",
+     "skill": "writing",
+     "objectiveId": "obj.sv.selfcheck",
+     "prompt": "المشرف قال «ملاحظاتك ضعيفة». أي رد؟",
+     "options": [
+      "That is fair. Can I see one good note as an example?",
+      "My notes are fine.",
+      "Nobody reads them."
+     ],
+     "correctAnswers": [
+      "That is fair. Can I see one good note as an example?"
+     ],
+     "hints": [
+      "قبول + طلب مثال"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "الدفاع والاستهانة بيقفلوا التطوير."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.sv.selfcheck"
+     ]
+    }
+   ]
+  }
+ ],
+ "review": {
+  "wordIds": [
+   "i asked for the id",
+   "i said sorry once",
+   "no reference",
+   "fix next call"
+  ],
+  "objectiveOffsets": {
+   "obj.sv.selfcheck": [
+    1,
+    3,
+    7
+   ]
+  }
+ }
+}

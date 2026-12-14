@@ -1,0 +1,551 @@
+{
+ "unitId": "sv04",
+ "contentVersion": 1,
+ "reviewStatus": "needs-human-review",
+ "level": "B1",
+ "week": 1,
+ "day": 4,
+ "career": {
+  "track": "interviews",
+  "family": "empathy",
+  "outcome": "تعترف بمشكلة العميل وإحساسه، وتوعد بحاجة تقدر تعملها، من غير «آسف» خمس مرات"
+ },
+ "title": "التعاطف من غير اعتذار زيادة",
+ "communicativeObjective": "تعبّر عن التعاطف بجملة واحدة وبوعد محدد",
+ "learningObjectives": [
+  {
+   "id": "obj.sv.empathy",
+   "ar": "التعاطف من غير اعتذار زيادة",
+   "skill": "speaking"
+  }
+ ],
+ "prerequisiteIds": [],
+ "targetVocabularyIds": [
+  "i can see that",
+  "i am sorry",
+  "i understand why",
+  "priority case",
+  "call you back"
+ ],
+ "targetGrammarIds": [],
+ "skillTargets": {
+  "speaking": 2,
+  "listening": 2,
+  "writing": 1,
+  "vocab": 3
+ },
+ "estimatedMinutes": 10,
+ "stages": [
+  {
+   "stage": "situation",
+   "title": "الموقف",
+   "scene": "مكالمة، عميل متضايق من تأخير",
+   "lines": [
+    {
+     "en": "This is the third time I call. Nobody fixed it.",
+     "ar": "دي تالت مرة أتصل. محدش صلّح حاجة."
+    },
+    {
+     "en": "I can see that, and I am sorry you had to call three times.",
+     "ar": "شايف ده، وآسف إنك اتصلت تلات مرات."
+    },
+    {
+     "en": "So what are you going to do?",
+     "ar": "طيب هتعمل إيه؟"
+    },
+    {
+     "en": "I will open a priority case now and call you back today before six.",
+     "ar": "هفتح حالة بأولوية دلوقتي، وهتصل بيك النهارده قبل 6."
+    },
+    {
+     "en": "Okay. That is the first clear answer.",
+     "ar": "تمام. ده أول رد واضح."
+    }
+   ],
+   "activities": [
+    {
+     "activityId": "sv04.s2.a1",
+     "activityType": "pick",
+     "skill": "listening",
+     "objectiveId": "obj.sv.empathy",
+     "prompt": "العميل قال «دي تالت مرة». أي رد؟",
+     "options": [
+      "I can see that, and I am sorry you had to call three times.",
+      "I am so sorry, I am really very sorry about this, sorry.",
+      "That is not my department."
+     ],
+     "correctAnswers": [
+      "I can see that, and I am sorry you had to call three times."
+     ],
+     "hints": [
+      "اعتراف + اعتذار واحد"
+     ],
+     "feedback": {
+      "correct": "صح. الاعتراف بيقول إنك شفت السجل، والاعتذار مرة واحدة بيفضل معتبر.",
+      "wrongCategory": {
+       "meaning": "الاعتذار المتكرر بيبان شكلي، والتحويل بيسيب العميل في نفس المكان."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.sv.empathy"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "input",
+   "title": "المدخل",
+   "intro": "خمس جمل تعاطف بتشتغل.",
+   "items": [
+    {
+     "en": "I can see that you called three times.",
+     "ar": "شايف إنك اتصلت تلات مرات.",
+     "word": "i can see that"
+    },
+    {
+     "en": "I am sorry you had to call again.",
+     "ar": "آسف إنك اضطريت تتصل تاني.",
+     "word": "i am sorry"
+    },
+    {
+     "en": "I understand why that is frustrating.",
+     "ar": "فاهم ليه ده بيضايق.",
+     "word": "i understand why"
+    },
+    {
+     "en": "I will open a priority case now.",
+     "ar": "هفتح حالة بأولوية دلوقتي.",
+     "word": "priority case"
+    },
+    {
+     "en": "I will call you back today before six.",
+     "ar": "هتصل بيك النهارده قبل 6.",
+     "word": "call you back"
+    }
+   ],
+   "extra": []
+  },
+  {
+   "stage": "noticing",
+   "title": "لاحظ",
+   "notes": [
+    {
+     "id": "note.sv.empathy",
+     "title": "اعتراف + اعتذار واحد + وعد",
+     "rule": "التعاطف تلات حاجات: قول إنك شفت اللي حصل، اعتذر مرة، ووعد بحاجة تقدر تعملها. «آسف» من غير وعد بتقرأ فراغ.",
+     "pair": [
+      {
+       "en": "I can see that, and I am sorry you had to call three times. I will open a priority case now.",
+       "ar": "شايف ده، وآسف إنك اتصلت تلات مرات. هفتح حالة بأولوية دلوقتي."
+      },
+      {
+       "en": "I am very sorry, sorry about that.",
+       "ar": "آسف جداً، آسف على ده."
+      }
+     ],
+     "arabic": "الوعد هو اللي بيحوّل الاعتذار لفعل.",
+     "error": "الغلط الشائع: اعتذار متكرر من غير خطوة."
+    },
+    {
+     "id": "note.sv.promise",
+     "title": "وعد محدد بوقت، مش «هنحلها»",
+     "rule": "«I will call you back today before six» وعد قابل للتحقق. «We will look into it» مش وعد، ومش بيطمّن.",
+     "pair": [
+      {
+       "en": "I will call you back today before six.",
+       "ar": "هتصل بيك النهارده قبل 6."
+      },
+      {
+       "en": "We will look into it.",
+       "ar": "هنبص فيها."
+      }
+     ],
+     "arabic": "الوقت بيفرق بين وعد وكلام.",
+     "error": "الغلط الشائع: وعد من غير وقت، فالعميل بيفضل معلّق."
+    }
+   ]
+  },
+  {
+   "stage": "guided",
+   "title": "تمرين موجّه",
+   "activities": [
+    {
+     "activityId": "sv04.s5.a1",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.sv.empathy",
+     "prompt": "اكتب بالإنجليزي: فاهم ليه ده بيضايق.",
+     "correctAnswers": [
+      "I understand why that is frustrating"
+     ],
+     "acceptedVariants": [
+      "I understand why that is frustrating.",
+      "i understand why this is frustrating"
+     ],
+     "hints": [
+      "I understand why…"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "I understand why that is frustrating."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.sv.empathy"
+     ]
+    },
+    {
+     "activityId": "sv04.s5.a2",
+     "activityType": "build",
+     "skill": "speaking",
+     "objectiveId": "obj.sv.empathy",
+     "prompt": "رتّب الوعد",
+     "tiles": [
+      "I",
+      "will",
+      "call",
+      "you",
+      "back",
+      "today",
+      "before",
+      "six"
+     ],
+     "correctAnswers": [
+      "I will call you back today before six"
+     ],
+     "hints": [
+      "will + وقت"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "I will call you back today before six."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.sv.empathy"
+     ]
+    },
+    {
+     "activityId": "sv04.s5.a3",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.sv.empathy",
+     "prompt": "أي جملة تعاطف بتعدّي؟",
+     "options": [
+      "I am sorry you had to call again. I will open a priority case now.",
+      "Sorry, sorry, really sorry.",
+      "That is not my department."
+     ],
+     "correctAnswers": [
+      "I am sorry you had to call again. I will open a priority case now."
+     ],
+     "hints": [
+      "اعتذار + فعل"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "التكرار بيسيب الفراغ، والتحويل بيسيب العميل."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.sv.empathy"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "retrieval2",
+   "title": "استرجاع نشط",
+   "intro": "اكتب انت.",
+   "activities": [
+    {
+     "activityId": "sv04.s6.a1",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.sv.empathy",
+     "prompt": "اكتب بالإنجليزي: هفتح حالة بأولوية.",
+     "correctAnswers": [
+      "I will open a priority case"
+     ],
+     "acceptedVariants": [
+      "I will open a priority case.",
+      "i am opening a priority case"
+     ],
+     "hints": [
+      "priority case"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "I will open a priority case."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.sv.empathy"
+     ]
+    },
+    {
+     "activityId": "sv04.s6.a2",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.sv.empathy",
+     "prompt": "اكتب بالإنجليزي: شايف إنك اتصلت تلات مرات.",
+     "correctAnswers": [
+      "I can see that you called three times"
+     ],
+     "acceptedVariants": [
+      "I can see that you called three times.",
+      "i see you called 3 times"
+     ],
+     "hints": [
+      "I can see that…"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "I can see that you called three times."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.sv.empathy"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "independent",
+   "title": "استخدم لوحدك",
+   "prompt": "اكتب 40-70 كلمة: عميل اتصل تالت مرة. اعترف، اعتذر مرة، ووعد بخطوة بوقت، وقول إيه اللي هيحصل بعد كده.",
+   "model": "I can see that you called three times, and I am sorry you had to. I understand why that is frustrating. I will open a priority case now and call you back today before six. If I cannot reach you, I will write to the email on the account.",
+   "rubric": {
+    "objectiveId": "obj.sv.empathy",
+    "minWords": 40,
+    "maxWords": 70,
+    "requiredPhrases": [
+     "i"
+    ],
+    "linkers": [
+     "and",
+     "if",
+     "so"
+    ],
+    "structures": [
+     {
+      "re": "\\b(i am sorry|i understand|i can see)\\b",
+      "label": "تعاطف"
+     },
+     {
+      "re": "\\b(i will|today|before|by)\\b",
+      "label": "وعد بوقت"
+     }
+    ]
+   },
+   "checklist": [
+    "اعترفت باللي حصل",
+    "اعتذار مرة واحدة",
+    "وعد بوقت",
+    "خطة لو مقدرتش"
+   ],
+   "minWords": 40,
+   "timeWords": []
+  },
+  {
+   "stage": "mastery",
+   "title": "اختبار الإتقان",
+   "passMark": 4,
+   "intro": "نفس الشغل، جمل جديدة. النجاح من 4 من 5.",
+   "activities": [
+    {
+     "activityId": "sv04.s8.a1",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.sv.empathy",
+     "prompt": "أي رد بيهدّي عميل غضبان؟",
+     "options": [
+      "I can see that you called three times, and I will open a priority case now.",
+      "Calm down please.",
+      "I am sorry, sorry, sorry."
+     ],
+     "correctAnswers": [
+      "I can see that you called three times, and I will open a priority case now."
+     ],
+     "hints": [
+      "اعتراف + فعل"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "«اهدى» بترفع الغضب، والتكرار بيسيب فراغ."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.sv.empathy"
+     ]
+    },
+    {
+     "activityId": "sv04.s8.a2",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.sv.empathy",
+     "prompt": "اكتب بالإنجليزي: آسف إنك اضطريت تتصل تاني.",
+     "correctAnswers": [
+      "I am sorry you had to call again"
+     ],
+     "acceptedVariants": [
+      "I am sorry you had to call again.",
+      "i am sorry that you had to call again"
+     ],
+     "hints": [
+      "sorry you had to"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "I am sorry you had to call again."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.sv.empathy"
+     ]
+    },
+    {
+     "activityId": "sv04.s8.a3",
+     "activityType": "transform",
+     "skill": "writing",
+     "objectiveId": "obj.sv.empathy",
+     "prompt": "حوّل لوعد بوقت: We will look into it.",
+     "correctAnswers": [
+      "I will check it and call you back before six"
+     ],
+     "acceptedVariants": [
+      "I will check it and call you back before six.",
+      "i will check it today and call you back"
+     ],
+     "hints": [
+      "فعل + وقت"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "الوعد محتاج وقت."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.sv.empathy"
+     ]
+    },
+    {
+     "activityId": "sv04.s8.a4",
+     "activityType": "build",
+     "skill": "speaking",
+     "objectiveId": "obj.sv.empathy",
+     "prompt": "رتّب الاعتراف",
+     "tiles": [
+      "I",
+      "can",
+      "see",
+      "that",
+      "you",
+      "called",
+      "three",
+      "times"
+     ],
+     "correctAnswers": [
+      "I can see that you called three times"
+     ],
+     "hints": [
+      "I can see that…"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "I can see that you called three times."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.sv.empathy"
+     ]
+    },
+    {
+     "activityId": "sv04.s8.a5",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.sv.empathy",
+     "prompt": "العميل قال «كلامك مش مقنع». أي رد؟",
+     "options": [
+      "That is fair. Here is exactly what I will do, and when.",
+      "I promise it will be fixed.",
+      "You have to understand our process."
+     ],
+     "correctAnswers": [
+      "That is fair. Here is exactly what I will do, and when."
+     ],
+     "hints": [
+      "قبول + تفاصيل"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "الوعود العامة و«افهم إجراءاتنا» بيزيدوا الغضب."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.sv.empathy"
+     ]
+    }
+   ]
+  }
+ ],
+ "review": {
+  "wordIds": [
+   "i can see that",
+   "i am sorry",
+   "i understand why",
+   "priority case",
+   "call you back"
+  ],
+  "objectiveOffsets": {
+   "obj.sv.empathy": [
+    1,
+    3,
+    7
+   ]
+  }
+ }
+}

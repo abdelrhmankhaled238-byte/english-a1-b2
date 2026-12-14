@@ -117,6 +117,29 @@ export function careerHub(ctx) {
       body.appendChild(card);
     });
 
+    if (career.core) {
+      const core = career.core;
+      const coreGate = gateFor(core, level);
+      const coreProg = trackProgress(ctx.state, core);
+      body.appendChild(el('div', { class: 'card stack' }, [
+        el('div', { class: 'row-between' }, [
+          el('p', { class: 'card-title', text: core.ar }),
+          el('span', { class: 'pill' + (coreGate.mode === 'open' ? ' good' : ''), text: `من ${core.entry}` })
+        ]),
+        el('p', { class: 'card-sub', text: core.target }),
+        el('p', { class: 'card-sub', text: core.hint || '' }),
+        el('div', { class: 'row-between' }, [
+          el('p', { class: 'card-sub', text: `دروس خلّصتها: ${fmt.n(coreProg.unitsDone)} من ${fmt.n(coreProg.units.length)}` }),
+          el('span', { class: 'pill', text: `${fmt.n(coreProg.readiness)}٪` })
+        ]),
+        meter(coreProg.readiness),
+        el('button', {
+          class: 'btn btn-block',
+          onclick: () => (coreGate.mode === 'locked' ? toast(`بيتفتح عند ${coreGate.need}`) : ctx.go('#/career/core'))
+        }, [coreGate.mode === 'open' ? 'افتح الأساس المشترك' : `بيتفتح عند ${coreGate.need}`])
+      ]));
+    }
+
     const honesty = el('div', { class: 'card stack' }, [
       el('p', { class: 'card-title', text: 'بصراحة' }),
       ...(career.honesty || []).map((line) => el('p', { class: 'card-sub', text: line })),
@@ -225,7 +248,7 @@ export function careerTrack(ctx, trackId) {
         ])
       ]));
     });
-    body.appendChild(el('div', { class: 'card stack' }, [
+    if ((track.scenes || []).length) body.appendChild(el('div', { class: 'card stack' }, [
       el('p', { class: 'card-title', text: 'مشاهد شغل' }),
       el('p', { class: 'card-sub', text: 'مشاهدة مقابلة حقيقية باختيارات، وكل اختيار وسببه. مكتوبة عشان تتقطع كليب بعدين من غير تصوير تاني.' }),
       sceneRows,
@@ -233,9 +256,9 @@ export function careerTrack(ctx, trackId) {
     ]));
 
     /* the final assessment */
-    const exam = examById(career, track.exam);
+    const exam = track.exam ? examById(career, track.exam) : null;
     const best = prog.exam && Number.isFinite(prog.exam.best) ? prog.exam.best : null;
-    body.appendChild(el('div', { class: 'card stack' }, [
+    if (exam) body.appendChild(el('div', { class: 'card stack' }, [
       el('div', { class: 'row-between' }, [
         el('p', { class: 'card-title', text: 'المقابلة التجريبية' }),
         el('span', { class: 'pill' + (best !== null && best >= (exam ? exam.passMark : 70) ? ' good' : ''), text: best !== null ? `${fmt.n(best)}٪` : `${fmt.n(exam ? exam.minutes : 25)} دقيقة` })
@@ -251,7 +274,7 @@ export function careerTrack(ctx, trackId) {
     ]));
 
     const cert = certificateOf(ctx.state, track.id);
-    body.appendChild(el('div', { class: 'card stack' }, [
+    if (track.exam) body.appendChild(el('div', { class: 'card stack' }, [
       el('div', { class: 'row-between' }, [
         el('p', { class: 'card-title', text: 'الشهادة' }),
         el('span', { class: 'pill' + (cert ? ' good' : ''), text: cert ? 'صادرة' : 'بعد الاختبار' })

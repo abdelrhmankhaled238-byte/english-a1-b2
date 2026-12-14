@@ -1,0 +1,546 @@
+{
+ "unitId": "sv11",
+ "contentVersion": 1,
+ "reviewStatus": "needs-human-review",
+ "level": "B1",
+ "week": 3,
+ "day": 1,
+ "career": {
+  "track": "interviews",
+  "family": "queue",
+  "outcome": "تسيطر على المكالمة: تعلّق بسبب ووقت، تحوّل بتسليم، وتعاود بموعد"
+ },
+ "title": "الطابور: hold، تحويل، ومعاودة",
+ "communicativeObjective": "تحافظ على الطابور من غير ما تسيب العميل معلّق",
+ "learningObjectives": [
+  {
+   "id": "obj.sv.queue",
+   "ar": "الطابور: hold، تحويل، ومعاودة",
+   "skill": "speaking"
+  }
+ ],
+ "prerequisiteIds": [],
+ "targetVocabularyIds": [
+  "on hold",
+  "i am back",
+  "the billing team",
+  "call you back at"
+ ],
+ "targetGrammarIds": [],
+ "skillTargets": {
+  "speaking": 2,
+  "listening": 2,
+  "writing": 1,
+  "vocab": 3
+ },
+ "estimatedMinutes": 11,
+ "stages": [
+  {
+   "stage": "situation",
+   "title": "الموقف",
+   "scene": "مكالمة، والعميل عايز حاجة محتاجة وقت",
+   "lines": [
+    {
+     "en": "I need this sorted now.",
+     "ar": "محتاج ده يتحل دلوقتي."
+    },
+    {
+     "en": "I will need about a minute to check the system. Can I put you on hold for one minute?",
+     "ar": "محتاج حوالي دقيقة أشوف السيستم. أقدر أعلّقك دقيقة؟"
+    },
+    {
+     "en": "One minute, okay.",
+     "ar": "دقيقة، ماشي."
+    },
+    {
+     "en": "Thank you. I am back. I need the billing team for this, and they open at nine.",
+     "ar": "شكراً. رجعت. محتاج فريق الفواتير، وبيبدأوا الساعة 9."
+    },
+    {
+     "en": "So what do I do until nine?",
+     "ar": "أعمل إيه لحد 9؟"
+    },
+    {
+     "en": "I will write the case now and call you back at ten with the answer.",
+     "ar": "هكتب الحالة دلوقتي وهتصل بيك الساعة 10 بالرد."
+    }
+   ],
+   "activities": [
+    {
+     "activityId": "sv11.s2.a1",
+     "activityType": "pick",
+     "skill": "listening",
+     "objectiveId": "obj.sv.queue",
+     "prompt": "لازم تسيب الخط دقيقة. أي جملة أحسن؟",
+     "options": [
+      "Can I put you on hold for one minute while I check?",
+      "Hold on.",
+      "Wait a second, wait, wait."
+     ],
+     "correctAnswers": [
+      "Can I put you on hold for one minute while I check?"
+     ],
+     "hints": [
+      "طلب + سبب + وقت"
+     ],
+     "feedback": {
+      "correct": "صح. الموافقة والوقت بيخلّوا الانتظار مقبول.",
+      "wrongCategory": {
+       "meaning": "«استنى» من غير وقت بيخلي العميل يعدّ الثواني ويغضب."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.sv.queue"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "input",
+   "title": "المدخل",
+   "intro": "أربع جمل بتتحكم في الطابور.",
+   "items": [
+    {
+     "en": "Can I put you on hold for one minute?",
+     "ar": "أقدر أعلّقك دقيقة؟",
+     "word": "on hold"
+    },
+    {
+     "en": "I am back, thank you for waiting.",
+     "ar": "رجعت، شكراً على الانتظار.",
+     "word": "i am back"
+    },
+    {
+     "en": "I need the billing team for this.",
+     "ar": "محتاج فريق الفواتير لده.",
+     "word": "the billing team"
+    },
+    {
+     "en": "I will call you back at ten.",
+     "ar": "هتصل بيك الساعة 10.",
+     "word": "call you back at"
+    }
+   ],
+   "extra": []
+  },
+  {
+   "stage": "noticing",
+   "title": "لاحظ",
+   "notes": [
+    {
+     "id": "note.sv.hold",
+     "title": "hold بموافقة ووقت",
+     "rule": "«Can I put you on hold for one minute?» طلب مش أمر. ولما ترجع قول «I am back» قبل أي حاجة.",
+     "pair": [
+      {
+       "en": "Can I put you on hold for one minute while I check?",
+       "ar": "أقدر أعلّقك دقيقة وأنا بشوف؟"
+      },
+      {
+       "en": "Hold on.",
+       "ar": "استنى."
+      }
+     ],
+     "arabic": "الطلب + الوقت = انتظار مقبول.",
+     "error": "الغلط الشائع: تسيب الخط من غير موافقة ولا وقت."
+    },
+    {
+     "id": "note.sv.callback",
+     "title": "المعاودة بموعد، مش «هنكلمك»",
+     "rule": "«I will call you back at ten» التزام. «We will call you» من غير وقت بيسيب العميل يفضل يتصل.",
+     "pair": [
+      {
+       "en": "I will call you back at ten with the answer.",
+       "ar": "هتصل بيك الساعة 10 بالرد."
+      },
+      {
+       "en": "We will call you.",
+       "ar": "هنكلمك."
+      }
+     ],
+     "arabic": "الموعد هو الفرق.",
+     "error": "الغلط الشائع: معاودة بلا وقت."
+    }
+   ]
+  },
+  {
+   "stage": "guided",
+   "title": "تمرين موجّه",
+   "activities": [
+    {
+     "activityId": "sv11.s5.a1",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.sv.queue",
+     "prompt": "اكتب بالإنجليزي: أقدر أعلّقك دقيقة؟",
+     "correctAnswers": [
+      "Can I put you on hold for one minute"
+     ],
+     "acceptedVariants": [
+      "Can I put you on hold for one minute?",
+      "could i put you on hold for a minute"
+     ],
+     "hints": [
+      "put you on hold"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Can I put you on hold for one minute?"
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.sv.queue"
+     ]
+    },
+    {
+     "activityId": "sv11.s5.a2",
+     "activityType": "build",
+     "skill": "speaking",
+     "objectiveId": "obj.sv.queue",
+     "prompt": "رتّب المعاودة",
+     "tiles": [
+      "I",
+      "will",
+      "call",
+      "you",
+      "back",
+      "at",
+      "ten"
+     ],
+     "correctAnswers": [
+      "I will call you back at ten"
+     ],
+     "hints": [
+      "call back at + وقت"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "I will call you back at ten."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.sv.queue"
+     ]
+    },
+    {
+     "activityId": "sv11.s5.a3",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.sv.queue",
+     "prompt": "أي تحويل بيسيب العميل مطمّن؟",
+     "options": [
+      "I will pass this to billing with the reference and the deadline, and call you at ten.",
+      "I will transfer you now.",
+      "Billing will contact you."
+     ],
+     "correctAnswers": [
+      "I will pass this to billing with the reference and the deadline, and call you at ten."
+     ],
+     "hints": [
+      "تحويل + متابعة"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "التحويل من غير متابعة بيسيب العميل يدور."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.sv.queue"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "retrieval2",
+   "title": "استرجاع نشط",
+   "intro": "اكتب انت.",
+   "activities": [
+    {
+     "activityId": "sv11.s6.a1",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.sv.queue",
+     "prompt": "اكتب بالإنجليزي: رجعت، شكراً على الانتظار.",
+     "correctAnswers": [
+      "I am back, thank you for waiting"
+     ],
+     "acceptedVariants": [
+      "I am back, thank you for waiting.",
+      "i am back thanks for waiting"
+     ],
+     "hints": [
+      "I am back"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "I am back, thank you for waiting."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.sv.queue"
+     ]
+    },
+    {
+     "activityId": "sv11.s6.a2",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.sv.queue",
+     "prompt": "اكتب بالإنجليزي: محتاج فريق الفواتير.",
+     "correctAnswers": [
+      "I need the billing team"
+     ],
+     "acceptedVariants": [
+      "I need the billing team.",
+      "i need the billing team for this"
+     ],
+     "hints": [
+      "billing team"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "vocabulary": "billing team."
+      }
+     },
+     "errorCategories": [
+      "vocabulary"
+     ],
+     "masteryTargets": [
+      "obj.sv.queue"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "independent",
+   "title": "استخدم لوحدك",
+   "prompt": "اكتب 40-70 كلمة: مكالمة محتاجة وقت. اطلب hold بوقت، ارجع، حوّل بتسليم، وواعد بمعاودة.",
+   "model": "I will need about a minute to check the system. Can I put you on hold for one minute? Thank you. I am back. I need the billing team for this, and they open at nine. I will write the case now with the reference and call you back at ten with the answer.",
+   "rubric": {
+    "objectiveId": "obj.sv.queue",
+    "minWords": 40,
+    "maxWords": 70,
+    "requiredPhrases": [
+     "?"
+    ],
+    "linkers": [
+     "and",
+     "then",
+     "so"
+    ],
+    "structures": [
+     {
+      "re": "\\b(on hold|call you back|billing team)\\b",
+      "label": "طابور"
+     },
+     {
+      "re": "\\b(\\d|ten|nine|minute)\\b",
+      "label": "وقت"
+     }
+    ]
+   },
+   "checklist": [
+    "طلب hold بوقت",
+    "رجعت وقولت",
+    "تحويل بتسليم",
+    "معاودة بموعد"
+   ],
+   "minWords": 40,
+   "timeWords": []
+  },
+  {
+   "stage": "mastery",
+   "title": "اختبار الإتقان",
+   "passMark": 4,
+   "intro": "نفس الشغل، جمل جديدة. النجاح من 4 من 5.",
+   "activities": [
+    {
+     "activityId": "sv11.s8.a1",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.sv.queue",
+     "prompt": "أي hold محترم؟",
+     "options": [
+      "Can I put you on hold for one minute while I check?",
+      "Hold.",
+      "Please wait, it may take a while."
+     ],
+     "correctAnswers": [
+      "Can I put you on hold for one minute while I check?"
+     ],
+     "hints": [
+      "طلب + وقت"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "«استنى» و«ممكن تطول» بيخلّوا الانتظار أسوأ."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.sv.queue"
+     ]
+    },
+    {
+     "activityId": "sv11.s8.a2",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.sv.queue",
+     "prompt": "اكتب بالإنجليزي: هتصل بيك الساعة 10.",
+     "correctAnswers": [
+      "I will call you back at ten"
+     ],
+     "acceptedVariants": [
+      "I will call you back at ten.",
+      "i will call you back at 10"
+     ],
+     "hints": [
+      "call back at"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "I will call you back at ten."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.sv.queue"
+     ]
+    },
+    {
+     "activityId": "sv11.s8.a3",
+     "activityType": "transform",
+     "skill": "writing",
+     "objectiveId": "obj.sv.queue",
+     "prompt": "حوّل لمعاودة بموعد: We will contact you.",
+     "correctAnswers": [
+      "I will call you back at ten today"
+     ],
+     "acceptedVariants": [
+      "I will call you back at ten today.",
+      "i will call you back today at ten"
+     ],
+     "hints": [
+      "call back + وقت"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "الموعد هو الالتزام."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.sv.queue"
+     ]
+    },
+    {
+     "activityId": "sv11.s8.a4",
+     "activityType": "build",
+     "skill": "speaking",
+     "objectiveId": "obj.sv.queue",
+     "prompt": "رتّب الرجوع",
+     "tiles": [
+      "I",
+      "am",
+      "back",
+      "thank",
+      "you",
+      "for",
+      "waiting"
+     ],
+     "correctAnswers": [
+      "I am back thank you for waiting"
+     ],
+     "hints": [
+      "I am back"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "I am back, thank you for waiting."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.sv.queue"
+     ]
+    },
+    {
+     "activityId": "sv11.s8.a5",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.sv.queue",
+     "prompt": "الطابور طويل والعميل بيستعجل. أي رد؟",
+     "options": [
+      "I can see the queue is long. I will take your number and call you back within twenty minutes.",
+      "You have to wait like everyone.",
+      "Call again later."
+     ],
+     "correctAnswers": [
+      "I can see the queue is long. I will take your number and call you back within twenty minutes."
+     ],
+     "hints": [
+      "اعتراف + بديل"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "الإصرار أو التحويل للعميل بيخسره."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.sv.queue"
+     ]
+    }
+   ]
+  }
+ ],
+ "review": {
+  "wordIds": [
+   "on hold",
+   "i am back",
+   "the billing team",
+   "call you back at"
+  ],
+  "objectiveOffsets": {
+   "obj.sv.queue": [
+    1,
+    3,
+    7
+   ]
+  }
+ }
+}

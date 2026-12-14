@@ -50,6 +50,17 @@ export function learnScreen(ctx, params) {
     el('button', { class: 'btn btn-block', onclick: () => ctx.go('#/career') }, [careerOpen ? 'افتح إنجليزي الشغل' : 'شوف المشهد المجاني'])
   ]));
 
+  /* The shared service core doubles as an optional week here: it is real work practice, and it
+     never counts toward a day, so the 12-week plan is untouched. */
+  host.appendChild(el('div', { class: 'card stack' }, [
+    el('div', { class: 'row-between' }, [
+      el('p', { class: 'card-title', text: 'أسبوع خدمة العملاء (اختياري)' }),
+      el('span', { class: 'pill', text: '12 درس' })
+    ]),
+    el('p', { class: 'card-sub', text: 'نفس الـ 12 درس المشتركة في إنجليزي الشغل: تفتح، تتحقق، توضّح، ترفض، تصعّد، وتقفل. مش جزء من خطة الـ 12 أسبوع، ومش بيمنع أي يوم.' }),
+    el('button', { class: 'btn btn-block', onclick: () => ctx.go('#/career/core') }, ['افتح الأسبوع'])
+  ]));
+
   host.appendChild(el('div', { class: 'card stack' }, [
     el('p', { class: 'card-title', text: 'مش كتاب بس' }),
     el('p', { class: 'card-sub', text: 'محادثات مكتوبة تعرف ترد فيها، ومهام تعملها في حياتك.' }),

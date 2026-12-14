@@ -1,0 +1,542 @@
+{
+ "unitId": "sv08",
+ "contentVersion": 1,
+ "reviewStatus": "needs-human-review",
+ "level": "B1",
+ "week": 2,
+ "day": 3,
+ "career": {
+  "track": "interviews",
+  "family": "numbers",
+  "outcome": "تقرا رقم أو إيميل أو مرجع على العميل صح، وتتهجى بالكلمات، وتتأكد"
+ },
+ "title": "الأرقام والإيميلات: اقرا عليهم واتهجّى",
+ "communicativeObjective": "تنقل رقم أو إيميل بدون غلطة، وتتأكد منه",
+ "learningObjectives": [
+  {
+   "id": "obj.sv.numbers",
+   "ar": "الأرقام والإيميلات: قراءة عليهم وتهجئة",
+   "skill": "speaking"
+  }
+ ],
+ "prerequisiteIds": [],
+ "targetVocabularyIds": [
+  "read that back",
+  "four-oh-two",
+  "is that right",
+  "for alpha"
+ ],
+ "targetGrammarIds": [],
+ "skillTargets": {
+  "speaking": 2,
+  "listening": 2,
+  "writing": 1,
+  "vocab": 3
+ },
+ "estimatedMinutes": 11,
+ "stages": [
+  {
+   "stage": "situation",
+   "title": "الموقف",
+   "scene": "مكالمة، وانت بتاخد بيانات",
+   "lines": [
+    {
+     "en": "The order number is four-oh-two, seven-one-nine.",
+     "ar": "رقم الطلب أربعة-صفر-اتنين، سبعة-واحد-تسعة."
+    },
+    {
+     "en": "Let me read that back: four-oh-two, seven-one-nine. Is that right?",
+     "ar": "خليني أقرا عليك: 402، 719. صح؟"
+    },
+    {
+     "en": "Yes. And the email is adel dot hassan at gmail dot com.",
+     "ar": "أيوه. والإيميل adel.hassan@gmail.com."
+    },
+    {
+     "en": "A for Alpha, D for Delta, E for Echo, L for Lima? Or A-D-E-L?",
+     "ar": "A لـ Alpha، D لـ Delta، E لـ Echo، L لـ Lima؟ ولا A-D-E-L؟"
+    },
+    {
+     "en": "Just A-D-E-L.",
+     "ar": "A-D-E-L بس."
+    }
+   ],
+   "activities": [
+    {
+     "activityId": "sv08.s2.a1",
+     "activityType": "pick",
+     "skill": "listening",
+     "objectiveId": "obj.sv.numbers",
+     "prompt": "خدت رقم على التليفون. أي خطوة بعدها؟",
+     "options": [
+      "I read it back in groups: four-oh-two, seven-one-nine.",
+      "I write it and move on.",
+      "I ask him to repeat it three times."
+     ],
+     "correctAnswers": [
+      "I read it back in groups: four-oh-two, seven-one-nine."
+     ],
+     "hints": [
+      "قراءة عليهم بعد الكتابة"
+     ],
+     "feedback": {
+      "correct": "صح. القراءة في مجموعات بتخلي الغلطة تبان قبل ما تفوت.",
+      "wrongCategory": {
+       "meaning": "الكتابة من غير تأكيد هي أكتر سبب لغلطة بيانات، والتكرار من غير مجموعات بيضايق."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.sv.numbers"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "input",
+   "title": "المدخل",
+   "intro": "أربع جمل لنقل بيانات.",
+   "items": [
+    {
+     "en": "Let me read that back.",
+     "ar": "خليني أقرا عليك.",
+     "word": "read that back"
+    },
+    {
+     "en": "Four-oh-two, seven-one-nine.",
+     "ar": "أربعة-صفر-اتنين، سبعة-واحد-تسعة.",
+     "word": "four-oh-two"
+    },
+    {
+     "en": "Is that right?",
+     "ar": "صح كده؟",
+     "word": "is that right"
+    },
+    {
+     "en": "A for Alpha, D for Delta.",
+     "ar": "A لـ Alpha، D لـ Delta.",
+     "word": "for alpha"
+    }
+   ],
+   "extra": []
+  },
+  {
+   "stage": "noticing",
+   "title": "لاحظ",
+   "notes": [
+    {
+     "id": "note.sv.groups",
+     "title": "الرقم بيتقري مجموعات",
+     "rule": "الرقم الطويل بيتقري تلاتات أو اتنين: four-oh-two، seven-one-nine. الرقم كله في نفس واحد بيتلخبط.",
+     "pair": [
+      {
+       "en": "Four-oh-two, seven-one-nine.",
+       "ar": "أربعة-صفر-اتنين، سبعة-واحد-تسعة."
+      },
+      {
+       "en": "Four hundred and two thousand seven hundred and nineteen.",
+       "ar": "أربعمية واتنين ألف وسبعمية وتسعتاشر."
+      }
+     ],
+     "arabic": "مجموعات صغيرة = اللي بيكتب يلحق.",
+     "error": "الغلط الشائع: قراءة الرقم كرقم كبير."
+    },
+    {
+     "id": "note.sv.spell",
+     "title": "التهجئة بالكلمات، والتأكيد بعدها",
+     "rule": "«A for Alpha» بتفصل الحروف المتشابهة (B/P، M/N). وبعد التهجئة اقرا اللي كتبته للتأكيد.",
+     "pair": [
+      {
+       "en": "B for Bravo, P for Papa.",
+       "ar": "B لـ Bravo، P لـ Papa."
+      },
+      {
+       "en": "B, P.",
+       "ar": "B، P."
+      }
+     ],
+     "arabic": "الحرف لوحده بيتلخبط على الخط.",
+     "error": "الغلط الشائع: تقول الحروف من غير كلمات."
+    }
+   ]
+  },
+  {
+   "stage": "guided",
+   "title": "تمرين موجّه",
+   "activities": [
+    {
+     "activityId": "sv08.s5.a1",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.sv.numbers",
+     "prompt": "اكتب بالإنجليزي: خليني أقرا عليك.",
+     "correctAnswers": [
+      "Let me read that back"
+     ],
+     "acceptedVariants": [
+      "Let me read that back.",
+      "let me read it back to you"
+     ],
+     "hints": [
+      "read back"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Let me read that back."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.sv.numbers"
+     ]
+    },
+    {
+     "activityId": "sv08.s5.a2",
+     "activityType": "build",
+     "skill": "speaking",
+     "objectiveId": "obj.sv.numbers",
+     "prompt": "رتّب التهجئة",
+     "tiles": [
+      "B",
+      "for",
+      "Bravo",
+      "P",
+      "for",
+      "Papa"
+     ],
+     "correctAnswers": [
+      "B for Bravo P for Papa"
+     ],
+     "hints": [
+      "حرف + كلمة"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "B for Bravo, P for Papa."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.sv.numbers"
+     ]
+    },
+    {
+     "activityId": "sv08.s5.a3",
+     "activityType": "pick",
+     "skill": "listening",
+     "objectiveId": "obj.sv.numbers",
+     "prompt": "إزاي تقرا 615 407؟",
+     "options": [
+      "six-one-five, four-oh-seven",
+      "six hundred and fifteen thousand four hundred and seven",
+      "six, one, five, four, oh, seven"
+     ],
+     "correctAnswers": [
+      "six-one-five, four-oh-seven"
+     ],
+     "hints": [
+      "مجموعات"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "المجموعات هي اللي بتتلحق وتتكتب صح."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.sv.numbers"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "retrieval2",
+   "title": "استرجاع نشط",
+   "intro": "اكتب انت.",
+   "activities": [
+    {
+     "activityId": "sv08.s6.a1",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.sv.numbers",
+     "prompt": "اكتب بالإنجليزي: صح كده؟",
+     "correctAnswers": [
+      "Is that right"
+     ],
+     "acceptedVariants": [
+      "Is that right?",
+      "is that correct"
+     ],
+     "hints": [
+      "Is that right?"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Is that right?"
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.sv.numbers"
+     ]
+    },
+    {
+     "activityId": "sv08.s6.a2",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.sv.numbers",
+     "prompt": "اكتب بالإنجليزي: الإيميل adel.hassan@gmail.com.",
+     "correctAnswers": [
+      "adel dot hassan at gmail dot com"
+     ],
+     "acceptedVariants": [
+      "adel dot hassan at gmail dot com.",
+      "adel.hassan at gmail dot com"
+     ],
+     "hints": [
+      "dot / at"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "vocabulary": "dot = نقطة، at = آت."
+      }
+     },
+     "errorCategories": [
+      "vocabulary"
+     ],
+     "masteryTargets": [
+      "obj.sv.numbers"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "independent",
+   "title": "استخدم لوحدك",
+   "prompt": "اكتب 40-70 كلمة: خدت رقم مرجعي وإيميل. اقراهم عليهم بمجموعات، اتهجى الاسم، واسأل «صح؟».",
+   "model": "Let me read that back: the reference is four-oh-two, seven-one-nine. The email is adel dot hassan at gmail dot com. Is that right? And the name is A for Alpha, D for Delta, E for Echo, L for Lima. Thank you, I have it.",
+   "rubric": {
+    "objectiveId": "obj.sv.numbers",
+    "minWords": 40,
+    "maxWords": 70,
+    "requiredPhrases": [
+     "?"
+    ],
+    "linkers": [
+     "and",
+     "so",
+     "then"
+    ],
+    "structures": [
+     {
+      "re": "\\b(read that back|for alpha|for delta|dot|at)\\b",
+      "label": "نقل بيانات"
+     },
+     {
+      "re": "\\b(is that right|correct)\\b",
+      "label": "تأكيد"
+     }
+    ]
+   },
+   "checklist": [
+    "قرأت الرقم بمجموعات",
+    "تهجيت بالكلمات",
+    "قلت الإيميل بالحروف",
+    "سألت صح؟"
+   ],
+   "minWords": 40,
+   "timeWords": []
+  },
+  {
+   "stage": "mastery",
+   "title": "اختبار الإتقان",
+   "passMark": 4,
+   "intro": "نفس الشغل، جمل جديدة. النجاح من 4 من 5.",
+   "activities": [
+    {
+     "activityId": "sv08.s8.a1",
+     "activityType": "pick",
+     "skill": "listening",
+     "objectiveId": "obj.sv.numbers",
+     "prompt": "أي قراءة للرقم 402719 صح؟",
+     "options": [
+      "four-oh-two, seven-one-nine",
+      "four hundred two thousand seven hundred nineteen",
+      "four, zero, two, seven, one, nine"
+     ],
+     "correctAnswers": [
+      "four-oh-two, seven-one-nine"
+     ],
+     "hints": [
+      "مجموعات"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "الرقم الكبير أو الحروف المنفردة بيتلخبطوا على الخط."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.sv.numbers"
+     ]
+    },
+    {
+     "activityId": "sv08.s8.a2",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.sv.numbers",
+     "prompt": "اكتب بالإنجليزي: A لـ Alpha، B لـ Bravo.",
+     "correctAnswers": [
+      "A for Alpha, B for Bravo"
+     ],
+     "acceptedVariants": [
+      "A for Alpha, B for Bravo.",
+      "a for alpha b for bravo"
+     ],
+     "hints": [
+      "for + كلمة"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "A for Alpha, B for Bravo."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.sv.numbers"
+     ]
+    },
+    {
+     "activityId": "sv08.s8.a3",
+     "activityType": "transform",
+     "skill": "writing",
+     "objectiveId": "obj.sv.numbers",
+     "prompt": "حوّل للقراءة الصحيحة: 719",
+     "correctAnswers": [
+      "seven-one-nine"
+     ],
+     "acceptedVariants": [
+      "seven-one-nine.",
+      "seven one nine"
+     ],
+     "hints": [
+      "رقم رقم"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "الرقم بيتقري أرقام."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.sv.numbers"
+     ]
+    },
+    {
+     "activityId": "sv08.s8.a4",
+     "activityType": "build",
+     "skill": "speaking",
+     "objectiveId": "obj.sv.numbers",
+     "prompt": "رتّب التأكيد",
+     "tiles": [
+      "let",
+      "me",
+      "read",
+      "the",
+      "email",
+      "back",
+      "to",
+      "you"
+     ],
+     "correctAnswers": [
+      "let me read the email back to you"
+     ],
+     "hints": [
+      "read back to you"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Let me read the email back to you."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.sv.numbers"
+     ]
+    },
+    {
+     "activityId": "sv08.s8.a5",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.sv.numbers",
+     "prompt": "العميل قال «إنت كتبت غلط». أي رد؟",
+     "options": [
+      "Thank you for checking. Let me read it again slowly, piece by piece.",
+      "No, I wrote it correctly.",
+      "It is the system."
+     ],
+     "correctAnswers": [
+      "Thank you for checking. Let me read it again slowly, piece by piece."
+     ],
+     "hints": [
+      "شكر + إعادة بطيئة"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "الدفاع بيسيب الغلطة، والنظام مش عذر."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.sv.numbers"
+     ]
+    }
+   ]
+  }
+ ],
+ "review": {
+  "wordIds": [
+   "read that back",
+   "four-oh-two",
+   "is that right",
+   "for alpha"
+  ],
+  "objectiveOffsets": {
+   "obj.sv.numbers": [
+    1,
+    3,
+    7
+   ]
+  }
+ }
+}

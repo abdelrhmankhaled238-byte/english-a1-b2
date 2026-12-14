@@ -1,0 +1,546 @@
+{
+ "unitId": "sv09",
+ "contentVersion": 1,
+ "reviewStatus": "needs-human-review",
+ "level": "B1",
+ "week": 2,
+ "day": 4,
+ "career": {
+  "track": "interviews",
+  "family": "register",
+  "outcome": "تكتب نفس الرد بثلاث مستويات: شات قصير، إيميل منظم، ورد عام على تقييم"
+ },
+ "title": "نفس الكلام في تلات قنوات: شات، إيميل، ورد عام",
+ "communicativeObjective": "تغيّر شكل الرد حسب القناة، من غير ما تغيّر المعنى",
+ "learningObjectives": [
+  {
+   "id": "obj.sv.register",
+   "ar": "المستوى حسب القناة: شات قصير، إيميل منظم، رد عام",
+   "skill": "writing"
+  }
+ ],
+ "prerequisiteIds": [],
+ "targetVocabularyIds": [
+  "shipped",
+  "subject",
+  "thank you for your review",
+  "privately"
+ ],
+ "targetGrammarIds": [],
+ "skillTargets": {
+  "speaking": 2,
+  "listening": 2,
+  "writing": 1,
+  "vocab": 3
+ },
+ "estimatedMinutes": 11,
+ "stages": [
+  {
+   "stage": "situation",
+   "title": "الموقف",
+   "scene": "تلات قنوات لنفس الحالة",
+   "lines": [
+    {
+     "en": "Chat: the customer wants to know where the order is.",
+     "ar": "شات: العميل عايز يعرف طلبه فين."
+    },
+    {
+     "en": "Shipped yesterday, arrives Thursday.",
+     "ar": "اتشحن امبارح، بيوصل الخميس."
+    },
+    {
+     "en": "Same thing as an email?",
+     "ar": "نفس الحاجة في إيميل؟"
+    },
+    {
+     "en": "Subject, two sentences, and the tracking reference.",
+     "ar": "عنوان، جملتين، والرقم المرجعي للتتبع."
+    },
+    {
+     "en": "And as a public reply to a review?",
+     "ar": "ورد عام على تقييم؟"
+    },
+    {
+     "en": "Acknowledge, fix, and invite them back. No order details in public.",
+     "ar": "اعترف، صلّح، وادعوهم تاني. مفيش تفاصيل طلب في العلن."
+    }
+   ],
+   "activities": [
+    {
+     "activityId": "sv09.s2.a1",
+     "activityType": "pick",
+     "skill": "listening",
+     "objectiveId": "obj.sv.register",
+     "prompt": "الرد العام على تقييم — إيه اللي ممنوع فيه؟",
+     "options": [
+      "Order numbers and personal details",
+      "A thank you",
+      "An invitation to come back"
+     ],
+     "correctAnswers": [
+      "Order numbers and personal details"
+     ],
+     "hints": [
+      "الرد العام بيتقرأ من الكل"
+     ],
+     "feedback": {
+      "correct": "صح. أي تفصيل شخصي في العلن بيبقى مشكلة أكبر من الشكوى.",
+      "wrongCategory": {
+       "meaning": "الشكر والدعوة جزء من الرد، لكن البيانات لأ."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.sv.register"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "input",
+   "title": "المدخل",
+   "intro": "أربع جمل من قنوات مختلفة.",
+   "items": [
+    {
+     "en": "Your order shipped yesterday and arrives Thursday.",
+     "ar": "طلبك اتشحن امبارح وبيوصل الخميس.",
+     "word": "shipped"
+    },
+    {
+     "en": "Subject: your order 402-719",
+     "ar": "الموضوع: طلبك 402-719",
+     "word": "subject"
+    },
+    {
+     "en": "Thank you for your review.",
+     "ar": "شكراً على تقييمك.",
+     "word": "thank you for your review"
+    },
+    {
+     "en": "Please contact us privately so we can help.",
+     "ar": "كلمنا على الخاص عشان نساعد.",
+     "word": "privately"
+    }
+   ],
+   "extra": []
+  },
+  {
+   "stage": "noticing",
+   "title": "لاحظ",
+   "notes": [
+    {
+     "id": "note.sv.register",
+     "title": "الشات قصير، الإيميل منظم، العام محترم",
+     "rule": "الشات: جملة أو اتنين بلا تحيات. الإيميل: عنوان + جملتين + مرجع. الرد العام: شكر + حل + دعوة، ومن غير تفاصيل. المعنى واحد والشكل بيتغير.",
+     "pair": [
+      {
+       "en": "Shipped yesterday, arrives Thursday.",
+       "ar": "اتشحن امبارح، بيوصل الخميس."
+      },
+      {
+       "en": "Dear customer, we are pleased to inform you that your order has been dispatched.",
+       "ar": "عزيزي العميل، يسعدنا إبلاغك بأن طلبك تم شحنه."
+      }
+     ],
+     "arabic": "نفس المعلومة، شكل على قد القناة.",
+     "error": "الغلط الشائع: إيميل رسمي في الشات، أو تفاصيل في رد عام."
+    },
+    {
+     "id": "note.sv.public",
+     "title": "الرد العام مش للعميل بس",
+     "rule": "الرد العام بيقراه 500 واحد. لازم يقول إنكم بتخدموا، ويسيب التفاصيل للخاص.",
+     "pair": [
+      {
+       "en": "Thank you for your review. Please contact us privately so we can help.",
+       "ar": "شكراً على تقييمك. كلمنا على الخاص عشان نساعد."
+      },
+      {
+       "en": "You ordered on the 3rd and the driver was late.",
+       "ar": "انت طلبت يوم 3 والسواق اتأخر."
+      }
+     ],
+     "arabic": "العلن للشكل، والخاص للتفاصيل.",
+     "error": "الغلط الشائع: الرد بالتفاصيل الشخصية في العلن."
+    }
+   ]
+  },
+  {
+   "stage": "guided",
+   "title": "تمرين موجّه",
+   "activities": [
+    {
+     "activityId": "sv09.s5.a1",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.sv.register",
+     "prompt": "اكتب بالإنجليزي (شات): اتشحن امبارح، بيوصل الخميس.",
+     "correctAnswers": [
+      "Shipped yesterday, arrives Thursday"
+     ],
+     "acceptedVariants": [
+      "Shipped yesterday, arrives Thursday.",
+      "it shipped yesterday and arrives thursday"
+     ],
+     "hints": [
+      "قصير بلا تحيات"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Shipped yesterday, arrives Thursday."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.sv.register"
+     ]
+    },
+    {
+     "activityId": "sv09.s5.a2",
+     "activityType": "build",
+     "skill": "writing",
+     "objectiveId": "obj.sv.register",
+     "prompt": "رتّب جملة الرد العام",
+     "tiles": [
+      "please",
+      "contact",
+      "us",
+      "privately",
+      "so",
+      "we",
+      "can",
+      "help"
+     ],
+     "correctAnswers": [
+      "please contact us privately so we can help"
+     ],
+     "hints": [
+      "خصوصية + مساعدة"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Please contact us privately so we can help."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.sv.register"
+     ]
+    },
+    {
+     "activityId": "sv09.s5.a3",
+     "activityType": "pick",
+     "skill": "writing",
+     "objectiveId": "obj.sv.register",
+     "prompt": "أي رد مناسب لقناة الشات؟",
+     "options": [
+      "Shipped yesterday, arrives Thursday. Reference 402-719.",
+      "Dear Sir, we acknowledge receipt of your enquiry.",
+      "We will look into your request in due course."
+     ],
+     "correctAnswers": [
+      "Shipped yesterday, arrives Thursday. Reference 402-719."
+     ],
+     "hints": [
+      "قصير + مرجع"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "الرسمي الزيادة في الشات بيبطّأ وبيقرأ آلي."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.sv.register"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "retrieval2",
+   "title": "استرجاع نشط",
+   "intro": "اكتب انت.",
+   "activities": [
+    {
+     "activityId": "sv09.s6.a1",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.sv.register",
+     "prompt": "اكتب بالإنجليزي: شكراً على تقييمك.",
+     "correctAnswers": [
+      "Thank you for your review"
+     ],
+     "acceptedVariants": [
+      "Thank you for your review.",
+      "thanks for your review"
+     ],
+     "hints": [
+      "review = تقييم"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "vocabulary": "review."
+      }
+     },
+     "errorCategories": [
+      "vocabulary"
+     ],
+     "masteryTargets": [
+      "obj.sv.register"
+     ]
+    },
+    {
+     "activityId": "sv09.s6.a2",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.sv.register",
+     "prompt": "اكتب بالإنجليزي: كلمنا على الخاص.",
+     "correctAnswers": [
+      "Please contact us privately"
+     ],
+     "acceptedVariants": [
+      "Please contact us privately.",
+      "contact us privately please"
+     ],
+     "hints": [
+      "privately"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Please contact us privately."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.sv.register"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "independent",
+   "title": "استخدم لوحدك",
+   "prompt": "اكتب 50-90 كلمة: نفس الرد على تلات قنوات (شات، إيميل، رد عام) لطلب اتشحن وبيوصل الخميس.",
+   "model": "Chat: Shipped yesterday, arrives Thursday. Reference 402-719. Email: Subject: your order 402-719. Your order shipped yesterday and arrives on Thursday. The tracking reference is 402-719. Public reply: Thank you for your review. We are sorry about the wait. Please contact us privately so we can help you today.",
+   "rubric": {
+    "objectiveId": "obj.sv.register",
+    "minWords": 50,
+    "maxWords": 90,
+    "requiredPhrases": [
+     "reference"
+    ],
+    "linkers": [
+     "and",
+     "so",
+     "because"
+    ],
+    "structures": [
+     {
+      "re": "\\b(chat|email|public|subject)\\b",
+      "label": "تلات قنوات"
+     },
+     {
+      "re": "\\b(privately|thank you for your review)\\b",
+      "label": "الرد العام"
+     }
+    ]
+   },
+   "checklist": [
+    "شات قصير",
+    "إيميل بعنوان ومرجع",
+    "رد عام من غير تفاصيل",
+    "المعنى واحد في التلاتة"
+   ],
+   "minWords": 50,
+   "timeWords": []
+  },
+  {
+   "stage": "mastery",
+   "title": "اختبار الإتقان",
+   "passMark": 4,
+   "intro": "نفس الشغل، جمل جديدة. النجاح من 4 من 5.",
+   "activities": [
+    {
+     "activityId": "sv09.s8.a1",
+     "activityType": "pick",
+     "skill": "writing",
+     "objectiveId": "obj.sv.register",
+     "prompt": "أي رد مناسب للعلن؟",
+     "options": [
+      "Thank you for your review. Please contact us privately so we can help.",
+      "Your order 402-719 was late because the driver forgot it.",
+      "We do not discuss reviews."
+     ],
+     "correctAnswers": [
+      "Thank you for your review. Please contact us privately so we can help."
+     ],
+     "hints": [
+      "شكر + خاص"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "التفاصيل بتضر، والرفض بيضر أكتر."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.sv.register"
+     ]
+    },
+    {
+     "activityId": "sv09.s8.a2",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.sv.register",
+     "prompt": "اكتب بالإنجليزي: طلبك بيوصل الخميس.",
+     "correctAnswers": [
+      "Your order arrives on Thursday"
+     ],
+     "acceptedVariants": [
+      "Your order arrives on Thursday.",
+      "your order will arrive on thursday"
+     ],
+     "hints": [
+      "arrives on + يوم"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Your order arrives on Thursday."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.sv.register"
+     ]
+    },
+    {
+     "activityId": "sv09.s8.a3",
+     "activityType": "transform",
+     "skill": "writing",
+     "objectiveId": "obj.sv.register",
+     "prompt": "حوّل لصيغة الشات القصيرة: We are pleased to inform you that the order has shipped.",
+     "correctAnswers": [
+      "Shipped yesterday, arrives Thursday"
+     ],
+     "acceptedVariants": [
+      "Shipped yesterday, arrives Thursday.",
+      "the order shipped yesterday and arrives thursday"
+     ],
+     "hints": [
+      "قصير"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "الشات مش خطاب."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.sv.register"
+     ]
+    },
+    {
+     "activityId": "sv09.s8.a4",
+     "activityType": "build",
+     "skill": "writing",
+     "objectiveId": "obj.sv.register",
+     "prompt": "رتّب عنوان الإيميل",
+     "tiles": [
+      "subject",
+      "your",
+      "order",
+      "four",
+      "oh",
+      "two"
+     ],
+     "correctAnswers": [
+      "subject your order four oh two"
+     ],
+     "hints": [
+      "Subject:"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Subject: your order 402."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.sv.register"
+     ]
+    },
+    {
+     "activityId": "sv09.s8.a5",
+     "activityType": "pick",
+     "skill": "writing",
+     "objectiveId": "obj.sv.register",
+     "prompt": "العميل كتب تقييم غاضب. أي رد أحسن؟",
+     "options": [
+      "Thank you for telling us. We are sorry, and we would like to fix it. Please message us privately.",
+      "The review is unfair.",
+      "We cannot comment."
+     ],
+     "correctAnswers": [
+      "Thank you for telling us. We are sorry, and we would like to fix it. Please message us privately."
+     ],
+     "hints": [
+      "شكر + اعتذار + دعوة"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "الدفاع والرفض في العلن بيضاعفوا المشكلة."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.sv.register"
+     ]
+    }
+   ]
+  }
+ ],
+ "review": {
+  "wordIds": [
+   "shipped",
+   "subject",
+   "thank you for your review",
+   "privately"
+  ],
+  "objectiveOffsets": {
+   "obj.sv.register": [
+    1,
+    3,
+    7
+   ]
+  }
+ }
+}

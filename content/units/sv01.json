@@ -1,0 +1,554 @@
+{
+ "unitId": "sv01",
+ "contentVersion": 1,
+ "reviewStatus": "needs-human-review",
+ "level": "B1",
+ "week": 1,
+ "day": 1,
+ "career": {
+  "track": "interviews",
+  "family": "open",
+  "outcome": "تفتح أي مكالمة أو تيكت بتعرّف بنفسك، وتوضّح اللي هتعمله، وتاخد موافقة العميل"
+ },
+ "title": "أول 20 ثانية: تعرّف، توضّح، وتاخد موافقة",
+ "communicativeObjective": "تفتح محادثة خدمة بالشكل اللي بيطمّن العميل من أول سطر",
+ "learningObjectives": [
+  {
+   "id": "obj.sv.open",
+   "ar": "فتح المحادثة: تعرّف، توضّح، وتاخد موافقة",
+   "skill": "speaking"
+  }
+ ],
+ "prerequisiteIds": [],
+ "targetVocabularyIds": [
+  "this is",
+  "am i speaking with",
+  "i need about",
+  "is that okay",
+  "thank you for waiting"
+ ],
+ "targetGrammarIds": [],
+ "skillTargets": {
+  "speaking": 2,
+  "listening": 2,
+  "writing": 1,
+  "vocab": 3
+ },
+ "estimatedMinutes": 11,
+ "stages": [
+  {
+   "stage": "situation",
+   "title": "الموقف",
+   "scene": "مكالمة خدمة عملاء، عميل مستعجل",
+   "lines": [
+    {
+     "en": "Yes? Hello?",
+     "ar": "أيوه؟ ألو؟"
+    },
+    {
+     "en": "Good morning, this is Hana from support. Am I speaking with Mr Adel?",
+     "ar": "صباح الخير، أنا هناء من الدعم. معايا أستاذ عادل؟"
+    },
+    {
+     "en": "Yes, quickly please.",
+     "ar": "أيوه، بسرعة لو سمحت."
+    },
+    {
+     "en": "I understand. I will check your account and I need about two minutes. Is that okay?",
+     "ar": "فاهمك. هبص على حسابك ومحتاج دقيقتين. تمام؟"
+    },
+    {
+     "en": "Fine, go ahead.",
+     "ar": "تمام، اتفضل."
+    }
+   ],
+   "activities": [
+    {
+     "activityId": "sv01.s2.a1",
+     "activityType": "pick",
+     "skill": "listening",
+     "objectiveId": "obj.sv.open",
+     "prompt": "أول رد على «ألو؟». أي واحد بيفتح صح؟",
+     "options": [
+      "Good morning, this is Hana from support. Am I speaking with Mr Adel?",
+      "What is your problem?",
+      "Please hold."
+     ],
+     "correctAnswers": [
+      "Good morning, this is Hana from support. Am I speaking with Mr Adel?"
+     ],
+     "hints": [
+      "اسمك + الشركة + تأكيد الشخص"
+     ],
+     "feedback": {
+      "correct": "صح. تلات معلومة في سطر واحد، والعميل عرف هو بيتكلم مع مين.",
+      "wrongCategory": {
+       "meaning": "«إيه مشكلتك» بتبدأ بمواجهة، و«Please hold» من غير سبب بتقرأ قطع."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.sv.open"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "input",
+   "title": "المدخل",
+   "intro": "خمس جمل من فتح محادثة خدمة.",
+   "items": [
+    {
+     "en": "This is Hana from support.",
+     "ar": "أنا هناء من الدعم.",
+     "word": "this is"
+    },
+    {
+     "en": "Am I speaking with Mr Adel?",
+     "ar": "معايا أستاذ عادل؟",
+     "word": "am i speaking with"
+    },
+    {
+     "en": "I need about two minutes to check.",
+     "ar": "محتاج دقيقتين أشوف.",
+     "word": "i need about"
+    },
+    {
+     "en": "Is that okay?",
+     "ar": "تمام كده؟",
+     "word": "is that okay"
+    },
+    {
+     "en": "Thank you for waiting.",
+     "ar": "شكراً على انتظارك.",
+     "word": "thank you for waiting"
+    }
+   ],
+   "extra": []
+  },
+  {
+   "stage": "noticing",
+   "title": "لاحظ",
+   "notes": [
+    {
+     "id": "note.sv.open",
+     "title": "الفتح: اسمك، الشركة، وتأكيد الشخص",
+     "rule": "أول سطر لازم يقول تلات حاجة: اسمك، الشركة، وإنك بتتكلم مع مين. ده بيطمّن العميل وبيقلل «مين معايا» في نص المكالمة.",
+     "pair": [
+      {
+       "en": "This is Hana from support. Am I speaking with Mr Adel?",
+       "ar": "أنا هناء من الدعم. معايا أستاذ عادل؟"
+      },
+      {
+       "en": "Hello, tell me.",
+       "ar": "ألو، قول."
+      }
+     ],
+     "arabic": "زي ما بترد على تليفون شغل.",
+     "error": "الغلط الشائع: تبدأ بـ«إيه مشكلتك» من غير ما تعرّف نفسك."
+    },
+    {
+     "id": "note.sv.expect",
+     "title": "وضّح اللي هتعمله وكم هياخد",
+     "rule": "«I need about two minutes to check. Is that okay?» بتدي العميل توقع، والموافقة بتخليه يستنى من غير ما يتعصب.",
+     "pair": [
+      {
+       "en": "I need about two minutes to check. Is that okay?",
+       "ar": "محتاج دقيقتين أشوف. تمام؟"
+      },
+      {
+       "en": "Wait.",
+       "ar": "استنى."
+      }
+     ],
+     "arabic": "التوقع + الموافقة = انتظار هادي.",
+     "error": "الغلط الشائع: تسيب العميل على الخط من غير وقت ولا سبب."
+    }
+   ]
+  },
+  {
+   "stage": "guided",
+   "title": "تمرين موجّه",
+   "activities": [
+    {
+     "activityId": "sv01.s5.a1",
+     "activityType": "build",
+     "skill": "speaking",
+     "objectiveId": "obj.sv.open",
+     "prompt": "رتّب الفتح",
+     "tiles": [
+      "This",
+      "is",
+      "Hana",
+      "from",
+      "support",
+      "am",
+      "I",
+      "speaking",
+      "with",
+      "Mr",
+      "Adel"
+     ],
+     "correctAnswers": [
+      "This is Hana from support am I speaking with Mr Adel"
+     ],
+     "hints": [
+      "اسمك ثم الشركة ثم تأكيد الشخص"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "This is Hana from support. Am I speaking with Mr Adel?"
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.sv.open"
+     ]
+    },
+    {
+     "activityId": "sv01.s5.a2",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.sv.open",
+     "prompt": "اكتب بالإنجليزي: محتاج دقيقتين أشوف الحساب.",
+     "correctAnswers": [
+      "I need about two minutes to check the account"
+     ],
+     "acceptedVariants": [
+      "I need about two minutes to check the account.",
+      "i need two minutes to check your account"
+     ],
+     "hints": [
+      "I need about … to …"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "I need about two minutes to check the account."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.sv.open"
+     ]
+    },
+    {
+     "activityId": "sv01.s5.a3",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.sv.open",
+     "prompt": "العميل مستعجل وقال «quickly please». أي رد؟",
+     "options": [
+      "I understand. It will take about two minutes, and then I will tell you what I found.",
+      "It takes as long as it takes.",
+      "Why are you in a hurry?"
+     ],
+     "correctAnswers": [
+      "I understand. It will take about two minutes, and then I will tell you what I found."
+     ],
+     "hints": [
+      "قبول + وقت + وعد"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "التاني والتالت بيردوا على الاستعجال بالاستعجال."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.sv.open"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "retrieval2",
+   "title": "استرجاع نشط",
+   "intro": "اكتب انت.",
+   "activities": [
+    {
+     "activityId": "sv01.s6.a1",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.sv.open",
+     "prompt": "اكتب بالإنجليزي: شكراً على انتظارك.",
+     "correctAnswers": [
+      "Thank you for waiting"
+     ],
+     "acceptedVariants": [
+      "Thank you for waiting.",
+      "thanks for waiting"
+     ],
+     "hints": [
+      "Thank you for waiting."
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "vocabulary": "waiting = الانتظار."
+      }
+     },
+     "errorCategories": [
+      "vocabulary"
+     ],
+     "masteryTargets": [
+      "obj.sv.open"
+     ]
+    },
+    {
+     "activityId": "sv01.s6.a2",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.sv.open",
+     "prompt": "اكتب بالإنجليزي: معايا أستاذ عادل؟",
+     "correctAnswers": [
+      "Am I speaking with Mr Adel"
+     ],
+     "acceptedVariants": [
+      "Am I speaking with Mr Adel?",
+      "am i speaking to mr adel"
+     ],
+     "hints": [
+      "Am I speaking with…"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Am I speaking with Mr Adel?"
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.sv.open"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "independent",
+   "title": "استخدم لوحدك",
+   "prompt": "اكتب 40-70 كلمة: افتتاحيتك في مكالمة خدمة. اسمك، الشركة، تأكيد الشخص، اللي هتعمله، وكم هياخد، وموافقة.",
+   "model": "Good morning, this is Hana from support. Am I speaking with Mr Adel? Thank you. I can see your account here, and I need about two minutes to check the last payment. Is that okay? Thank you for waiting, I will tell you what I find.",
+   "rubric": {
+    "objectiveId": "obj.sv.open",
+    "minWords": 40,
+    "maxWords": 70,
+    "requiredPhrases": [
+     "this is",
+     "?"
+    ],
+    "linkers": [
+     "and",
+     "then",
+     "so"
+    ],
+    "structures": [
+     {
+      "re": "\\b(this is|am i speaking)\\b",
+      "label": "تعريف"
+     },
+     {
+      "re": "\\b(two minutes|minutes|check)\\b",
+      "label": "توقع"
+     }
+    ]
+   },
+   "checklist": [
+    "اسمك والشركة",
+    "أكدت الشخص",
+    "قلت هتعمل إيه وكم هياخد",
+    "خدت موافقة"
+   ],
+   "minWords": 40,
+   "timeWords": []
+  },
+  {
+   "stage": "mastery",
+   "title": "اختبار الإتقان",
+   "passMark": 4,
+   "intro": "نفس الشغل، جمل جديدة. النجاح من 4 من 5.",
+   "activities": [
+    {
+     "activityId": "sv01.s8.a1",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.sv.open",
+     "prompt": "أي فتح بيطمّن؟",
+     "options": [
+      "This is Hana from support. Am I speaking with Mr Adel?",
+      "Support here. What is your problem?",
+      "Hello, hold on."
+     ],
+     "correctAnswers": [
+      "This is Hana from support. Am I speaking with Mr Adel?"
+     ],
+     "hints": [
+      "اسم + شركة + تأكيد"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "التاني والتالت من غير تعريف ولا توقع."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.sv.open"
+     ]
+    },
+    {
+     "activityId": "sv01.s8.a2",
+     "activityType": "type_sentence",
+     "skill": "writing",
+     "objectiveId": "obj.sv.open",
+     "prompt": "اكتب بالإنجليزي: تمام كده؟",
+     "correctAnswers": [
+      "Is that okay"
+     ],
+     "acceptedVariants": [
+      "Is that okay?",
+      "is that ok"
+     ],
+     "hints": [
+      "Is that okay?"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "Is that okay?"
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.sv.open"
+     ]
+    },
+    {
+     "activityId": "sv01.s8.a3",
+     "activityType": "transform",
+     "skill": "speaking",
+     "objectiveId": "obj.sv.open",
+     "prompt": "حوّل للفتح المؤدب: I check your account now.",
+     "correctAnswers": [
+      "I will check your account now, is that okay"
+     ],
+     "acceptedVariants": [
+      "I will check your account now, is that okay?",
+      "i can check your account now is that okay"
+     ],
+     "hints": [
+      "I will … + سؤال موافقة"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "I will check your account now, is that okay?"
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.sv.open"
+     ]
+    },
+    {
+     "activityId": "sv01.s8.a4",
+     "activityType": "build",
+     "skill": "speaking",
+     "objectiveId": "obj.sv.open",
+     "prompt": "رتّب التوقع",
+     "tiles": [
+      "I",
+      "need",
+      "about",
+      "two",
+      "minutes",
+      "to",
+      "check"
+     ],
+     "correctAnswers": [
+      "I need about two minutes to check"
+     ],
+     "hints": [
+      "need + about + وقت"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "word-order": "I need about two minutes to check."
+      }
+     },
+     "errorCategories": [
+      "word-order"
+     ],
+     "masteryTargets": [
+      "obj.sv.open"
+     ]
+    },
+    {
+     "activityId": "sv01.s8.a5",
+     "activityType": "pick",
+     "skill": "speaking",
+     "objectiveId": "obj.sv.open",
+     "prompt": "العميل قال «أنا مش فاضي». أي رد؟",
+     "options": [
+      "I understand. I can call you back at six. Which number is better?",
+      "Then call us later.",
+      "It will only take a minute, please."
+     ],
+     "correctAnswers": [
+      "I understand. I can call you back at six. Which number is better?"
+     ],
+     "hints": [
+      "بديل بدل إصرار"
+     ],
+     "feedback": {
+      "correct": "صح.",
+      "wrongCategory": {
+       "meaning": "الإصرار بيخسر العميل، و«اتصل انت بعدين» بيسيب الشغل معلّق."
+      }
+     },
+     "errorCategories": [
+      "meaning"
+     ],
+     "masteryTargets": [
+      "obj.sv.open"
+     ]
+    }
+   ]
+  }
+ ],
+ "review": {
+  "wordIds": [
+   "this is",
+   "am i speaking with",
+   "i need about",
+   "is that okay",
+   "thank you for waiting"
+  ],
+  "objectiveOffsets": {
+   "obj.sv.open": [
+    1,
+    3,
+    7
+   ]
+  }
+ }
+}

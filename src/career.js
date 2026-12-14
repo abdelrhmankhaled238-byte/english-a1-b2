@@ -48,7 +48,11 @@ export async function loadCareer() {
 }
 
 export function trackById(career, id) {
-  return (career.tracks || []).find((t) => t.id === id) || null;
+  const found = (career.tracks || []).find((t) => t.id === id);
+  if (found) return found;
+  /* the shared service core is not a track: it is the twelve lessons both service tracks use */
+  if (career.core && career.core.id === id) return career.core;
+  return null;
 }
 
 export function sceneById(career, id) {
