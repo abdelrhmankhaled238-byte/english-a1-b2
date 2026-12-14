@@ -7,7 +7,7 @@
   "formatLabel": "محادثة في الفصل",
   "captions": "both",
   "contentVersion": 1,
-  "estimatedSeconds": 85,
+  "estimatedSeconds": 90,
   "objectives": [
     "obj.a1.greet",
     "obj.a1.polite"
@@ -152,30 +152,30 @@
       "beats": [
         {
           "type": "line",
-          "speaker": "omar",
-          "en": "Goodbye. See you tomorrow.",
-          "ar": "مع السلامة. أشوفك بكرة.",
-          "mood": "smile",
-          "gesture": "wave",
-          "listenGesture": "smile",
-          "env": "78427999964210015434411767999765421",
-          "envVoice": "m"
+          "speaker": "hana",
+          "en": "You are late.",
+          "ar": "إنت متأخر.",
+          "mood": "think",
+          "gesture": "point",
+          "listenGesture": "think",
+          "env": "0000005899995678885301100000000",
+          "envVoice": "f"
         },
         {
           "type": "branch",
           "branchId": "v-w1u1.b1",
           "kicker": "اختار",
-          "prompt": "عمر قال مع السلامة. ترد بإيه؟",
+          "prompt": "المدرب لاحظ إنك اتأخرت وهو واقف على الباب. تبدأ بإيه؟",
           "options": [
             {
-              "label": "Goodbye. See you tomorrow.",
+              "label": "I am sorry I am late.",
               "goto": "s4a",
-              "why": "رد الوداع بيرجّع نفس الجملة، والمحادثة بتقفل بأدب."
+              "why": "الاعتذار الأول بيعالج اللي حصل، وبعدين بتسلّم وتعرّف نفسك."
             },
             {
-              "label": "Please sit down here.",
+              "label": "Hello, my name is Omar.",
               "goto": "s4b",
-              "why": "الدعوة للقعاد مش رد على وداع، فمش هتفهم إنت بتقول إيه."
+              "why": "التحية ما بتمسحش التأخير، فالمدرب بيرجع لنقطته تاني."
             }
           ]
         }
@@ -193,18 +193,18 @@
       "beats": [
         {
           "type": "text",
-          "ar": "رد مناسب: رجّعت نفس الوداع، فالكلام قفل بشكل طبيعي.",
-          "seconds": 3
+          "ar": "اعتذرت الأول، فالمدرب قبل الاعتذار وخلّاك تقعد وتبدأ معاهم.",
+          "seconds": 4
         },
         {
           "type": "line",
           "speaker": "hana",
-          "en": "Goodbye. See you tomorrow.",
-          "ar": "مع السلامة. أشوفك بكرة.",
+          "en": "Please sit down here.",
+          "ar": "اتفضل اقعد هنا.",
           "mood": "smile",
-          "gesture": "wave",
+          "gesture": "point",
           "listenGesture": "smile",
-          "env": "0000021762998764200467721498875554210000000",
+          "env": "000001699700393018989899466665531000000",
           "envVoice": "f"
         }
       ]
@@ -221,18 +221,18 @@
       "beats": [
         {
           "type": "text",
-          "ar": "الرد مش مناسب: هي ماشية، فمفيش حد هيقعد. هانا هتعيد الوداع.",
+          "ar": "عرّفت نفسك بس ما اعتذرتش، فالمدرب كرر ملاحظته قبل ما تقعد.",
           "seconds": 4
         },
         {
           "type": "line",
           "speaker": "hana",
-          "en": "Goodbye. See you tomorrow.",
-          "ar": "مع السلامة. أشوفك بكرة.",
+          "en": "You are late.",
+          "ar": "إنت متأخر.",
           "mood": "think",
-          "gesture": "wave",
+          "gesture": "point",
           "listenGesture": "think",
-          "env": "0000021762998764200467721498875554210000000",
+          "env": "0000005899995678885301100000000",
           "envVoice": "f"
         }
       ]
@@ -341,30 +341,26 @@
           "type": "checkpoint",
           "checkpointId": "v-w1u1.c4",
           "kicker": "موقف جديد",
-          "prompt": "جارتك جابت لك حاجة من السوق. اشكرها بجملة واحدة.",
+          "prompt": "إنت اتأخرت على ميعاد مع صاحبك، وهو واقف مستنيك. اعتذر بجملة واحدة.",
           "correctAnswers": [
-            "Thanks for your help"
+            "I am sorry I am late"
           ],
           "acceptedVariants": [
-            "thanks for your help",
-            "Thanks for your help.",
-            "Thank you for your help",
-            "Thanks for helping me"
+            "i am sorry i am late",
+            "I am sorry I am late.",
+            "Sorry I am late",
+            "I am sorry I am late, sorry"
           ],
           "hints": [
-            "نفس الشكر اللي قلته لصاحبك، بس المكان اتغير."
+            "الاعتذار = I am sorry، وبعده السبب: I am late."
           ],
           "errorCategories": [
             "word-order",
             "preposition"
           ],
           "feedback": {
-            "correct": "صح: Thanks for your help. — نفس المهارة في موقف جديد.",
-            "wrongCategory": {
-              "word-order": "الترتيب: Thanks + for + your help.",
-              "preposition": "بعد thanks بنستخدم for."
-            },
-            "rule": "الشكر مش مرتبط بمكان: Thanks for + المساعدة."
+            "correct": "صح: I am sorry I am late. — اعتذار واضح عن التأخير.",
+            "rule": "I am sorry + I am late = اعتذار عن التأخير."
           },
           "masteryTargets": [
             "obj.a1.polite"

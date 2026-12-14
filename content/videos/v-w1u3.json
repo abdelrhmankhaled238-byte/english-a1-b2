@@ -197,17 +197,17 @@
           "type": "branch",
           "branchId": "v-w1u3.b1",
           "kicker": "اختار",
-          "prompt": "عايز تسأل صاحبك عن عدد إخواته. تقول إيه؟",
+          "prompt": "عمر قال إنهم خمسة في البيت، وإنت كنت فاكر الرقم مختلف. تعمل إيه؟",
           "options": [
             {
               "label": "How many brothers do you have?",
               "goto": "s4a",
-              "why": "السؤال عن العدد بيبدأ بـ How many + الجمع."
+              "why": "السؤال تاني بيوضّح الرقم، فبتكمّل على معلومة صح."
             },
             {
-              "label": "I have two sisters.",
+              "label": "OK. Five people.",
               "goto": "s4b",
-              "why": "دي إجابة عن نفسك، مش سؤال لصاحبك."
+              "why": "الموافقة من غير تأكيد بتسيب الرقم غلط في دماغك."
             }
           ]
         }
@@ -225,19 +225,19 @@
       "beats": [
         {
           "type": "text",
-          "ar": "رد مناسب: How many + الجمع + do you have؟",
-          "seconds": 3
+          "ar": "سألت تاني، فعمر ردّ بنفس الرقم بوضوح، واللبس اتوضّح.",
+          "seconds": 4
         },
         {
           "type": "line",
-          "speaker": "hana",
-          "en": "How many brothers do you have?",
-          "ar": "عندك كام أخ؟",
-          "mood": "think",
+          "speaker": "omar",
+          "en": "We are five people.",
+          "ar": "إحنا خمس أفراد.",
+          "mood": "smile",
           "gesture": "open",
-          "listenGesture": "think",
-          "env": "000000279997764137961765101445434455421000000000",
-          "envVoice": "f"
+          "listenGesture": "smile",
+          "env": "7879983004999720046711431",
+          "envVoice": "m"
         }
       ]
     },
@@ -253,19 +253,19 @@
       "beats": [
         {
           "type": "text",
-          "ar": "الرد مش سؤال: هي مستنية تسألها، وإنت ردّيت عن نفسك.",
-          "seconds": 4
+          "ar": "كمّلت من غير ما تتأكد، فعمر عدّ تاني وطلع رقم مختلف — وده اللي كان محتاج تسأل عنه.",
+          "seconds": 5
         },
         {
           "type": "line",
-          "speaker": "hana",
-          "en": "How many brothers do you have?",
-          "ar": "عندك كام أخ؟",
+          "speaker": "omar",
+          "en": "My family has six people.",
+          "ar": "عيلتي ست أفراد.",
           "mood": "think",
           "gesture": "open",
           "listenGesture": "think",
-          "env": "000000279997764137961765101445434455421000000000",
-          "envVoice": "f"
+          "env": "49862189885444436410001930100354103321",
+          "envVoice": "m"
         }
       ]
     },

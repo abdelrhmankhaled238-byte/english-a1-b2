@@ -2,7 +2,7 @@
    without hard-coding ids. Generated from content/videos/*.json by tools/make-videos.mjs —
    do not edit by hand; run the generator after adding a lesson. */
 export const VIDEOS = [
-  { id: 'v-w1u1', unitId: 'w1u1', level: 'A1', format: 'conversation', title: "أول لقاء: سلّم وعرّف نفسك", seconds: 85 },
+  { id: 'v-w1u1', unitId: 'w1u1', level: 'A1', format: 'conversation', title: "أول لقاء: سلّم وعرّف نفسك", seconds: 90 },
   { id: 'v-w1u2', unitId: 'w1u2', level: 'A1', format: 'conversation', title: "عيلتي وأصحابي", seconds: 80 },
   { id: 'v-w1u3', unitId: 'w1u3', level: 'A1', format: 'conversation', title: "ناس وأرقام: كام واحد؟", seconds: 80 },
   { id: 'v-w1u4', unitId: 'w1u4', level: 'A1', format: 'conversation', title: "أول يوم في الفصل: عرّف نفسك", seconds: 90 },

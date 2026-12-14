@@ -169,17 +169,17 @@
           "type": "branch",
           "branchId": "v-w1u2.b1",
           "kicker": "اختار",
-          "prompt": "عايز تقول إن أبوك مدرس. تقول إيه؟",
+          "prompt": "هانا سمعت عن أخوك. إنت عايز تعرف عنها حاجة تخص عيلتها، وهي لسه ما تعرفهاش كويس. تسألها إيه؟",
           "options": [
             {
-              "label": "My father is a teacher.",
+              "label": "Are you married?",
               "goto": "s4a",
-              "why": "الفرد المفرد بياخد is، وبعدها a + الوظيفة."
+              "why": "سؤال شخصي بدري، فبيقلب الكلام بدل ما يفتحه."
             },
             {
-              "label": "Your family is big.",
+              "label": "How many people are in your family?",
               "goto": "s4b",
-              "why": "دي جملة عن العيلة كلها، مش عن أبوك."
+              "why": "سؤال عام عن العيلة، فبيفتح كلام من غير إحراج."
             }
           ]
         }
@@ -197,18 +197,18 @@
       "beats": [
         {
           "type": "text",
-          "ar": "رد مناسب: مفرد + is + a + الوظيفة.",
-          "seconds": 3
+          "ar": "السؤال الشخصي جه بدري: جاوبت بجملة واحدة عن أخوها، والكلام وقف.",
+          "seconds": 4
         },
         {
           "type": "line",
           "speaker": "hana",
-          "en": "My father is a teacher.",
-          "ar": "أبويا مدرس.",
-          "mood": "smile",
-          "gesture": "nod",
-          "listenGesture": "smile",
-          "env": "0000002999710589954866413301155111333310000000",
+          "en": "I have one brother.",
+          "ar": "عندي أخ واحد.",
+          "mood": "think",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "000000588634632357799826993554320000000",
           "envVoice": "f"
         }
       ]
@@ -225,7 +225,7 @@
       "beats": [
         {
           "type": "text",
-          "ar": "الرد مش على السؤال: إنت سألت عن أبوك، وهي ردت عن العيلة كلها.",
+          "ar": "السؤال العام فتح الكلام، فحكت عن أبوها وكمّلت معاك.",
           "seconds": 4
         },
         {
@@ -233,9 +233,9 @@
           "speaker": "hana",
           "en": "My father is a teacher.",
           "ar": "أبويا مدرس.",
-          "mood": "think",
-          "gesture": "nod",
-          "listenGesture": "think",
+          "mood": "smile",
+          "gesture": "open",
+          "listenGesture": "smile",
           "env": "0000002999710589954866413301155111333310000000",
           "envVoice": "f"
         }
