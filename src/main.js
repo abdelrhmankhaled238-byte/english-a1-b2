@@ -240,17 +240,78 @@ async function boot() {
 
 boot();
 
+/* Keeping an installed app on the current build.
+   An installed PWA that was left suspended resumes without a navigation, so the browser never runs
+   its own update check and the page keeps the shell it woke up with. Three things keep him current:
+   1. an update check on boot and on every resume (visibilitychange), not only on a cold navigation;
+   2. skipWaiting + clients.claim in the worker, with one reload when the new worker takes over;
+   3. a visible «تحديث» button whenever the running build differs from the deployed sw.js, so a shell
+      the automatic path cannot reach is still one tap from fixed, with no settings navigation. */
+const BUILD = '20261214j';
+const MIDWORK = ['#/video', '#/session', '#/unit', '#/review', '#/chant', '#/weektest'];
+
+function updateButton() {
+  if (document.getElementById('app-update')) return;
+  const b = document.createElement('button');
+  b.id = 'app-update';
+  b.type = 'button';
+  b.textContent = 'تحديث';
+  b.setAttribute('aria-label', 'تحديث التطبيق لآخر نسخة');
+  b.setAttribute('style', [
+    'position:fixed', 'left:50%', 'transform:translateX(-50%)',
+    'bottom:calc(env(safe-area-inset-bottom, 0px) + 74px)',
+    'z-index:9999', 'border:0', 'cursor:pointer',
+    'background:#0f5f52', 'color:#fff', 'font:inherit', 'font-size:15px', 'font-weight:600',
+    'padding:10px 22px', 'border-radius:999px', 'box-shadow:0 6px 18px rgba(0,0,0,.22)'
+  ].join(';'));
+  b.addEventListener('click', () => {
+    b.textContent = 'بيتحدّث…';
+    b.disabled = true;
+    const done = () => location.replace(location.pathname + '?u=' + Date.now() + (location.hash || ''));
+    Promise.all([
+      navigator.serviceWorker.getRegistrations()
+        .then((regs) => Promise.all(regs.map((r) => r.unregister().catch(() => null))))
+        .catch(() => null),
+      (window.caches ? caches.keys().then((keys) => Promise.all(keys.map((k) => caches.delete(k)))).catch(() => null) : Promise.resolve(null))
+    ]).then(done, done);
+  });
+  document.body.appendChild(b);
+}
+
+/* The worker's bytes carry its version, so the deployed file is the authority on what is current. */
+function checkBuild() {
+  fetch('sw.js', { cache: 'no-store' })
+    .then((r) => (r.ok ? r.text() : null))
+    .then((text) => {
+      const m = text && text.match(/const VERSION = '([^']+)'/);
+      if (!m) return;
+      if (!m[1].endsWith(BUILD)) updateButton();
+    })
+    .catch(() => {});
+}
+
 if ('serviceWorker' in navigator) {
+  let reg = null;
   window.addEventListener('load', () => {
     navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' })
-      .then((reg) => { reg.update().catch(() => {}); })
+      .then((r) => { reg = r; r.update().catch(() => {}); })
       .catch(() => {});
+    checkBuild();
   });
-  /* A new worker taking over means new code is live; load the page once so it is used. */
+  /* A suspended app resumes without navigating, which is exactly the case that left him on the old
+     shell: check on every resume instead of waiting for a cold open. */
+  document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState !== 'visible') return;
+    if (reg) reg.update().catch(() => {});
+    checkBuild();
+  });
+  /* A new worker taking over means new code is live. Reload once so it is used, but never in the
+     middle of a lesson or a session: there the button is offered instead of pulling the screen. */
   let reloaded = false;
   navigator.serviceWorker.addEventListener('controllerchange', () => {
     if (reloaded) return;
     reloaded = true;
+    if (MIDWORK.some((h) => location.hash.startsWith(h))) { updateButton(); return; }
     location.reload();
   });
 }

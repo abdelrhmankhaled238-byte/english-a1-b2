@@ -1,6 +1,6 @@
 /* Offline support. The shell and the whole course are precached on install; audio is cached
    the first time it is played, so a lesson he has heard keeps working with no network. */
-const VERSION = 'b22-202612141127';
+const VERSION = 'b23-20261214j';
 const SHELL = 'shell-' + VERSION;
 const AUDIO = 'audio-v1';
 const ASSETS = [
@@ -32,6 +32,7 @@ const ASSETS = [
   'src/feedback.js',
   'src/screens/unit.js',
   'src/screens/video.js',
+  'src/screens/review.js',
   'src/videos.js',
   'content/videos/index.json',
   'content/videos/v-w1u4.json',
@@ -129,9 +130,11 @@ const ASSETS = [
 ];
 
 self.addEventListener('install', (event) => {
+  /* One entry at a time: cache.addAll is all-or-nothing, and a single 404 would fail every future
+     install, which is how an installed app gets stuck on an old shell forever. */
   event.waitUntil(
     caches.open(SHELL)
-      .then((cache) => cache.addAll(ASSETS))
+      .then((cache) => Promise.all(ASSETS.map((path) => cache.add(path).catch(() => null))))
       .then(() => self.skipWaiting())
   );
 });
