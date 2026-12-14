@@ -12,7 +12,7 @@
     "obj.w5.g1",
     "obj.w5.g2"
   ],
-  "estimatedSeconds": 149,
+  "estimatedSeconds": 153,
   "measuredSpokenSeconds": 20.3,
   "captions": "en",
   "cast": [
@@ -123,64 +123,6 @@
           "envVoice": "f"
         },
         {
-          "type": "branch",
-          "branchId": "v-w5u1.b1",
-          "kicker": "اختار",
-          "prompt": "الدكتورة قالتلك ميّة وراحة. إنت مشغول جدًا. تعمل إيه؟",
-          "options": [
-            {
-              "label": "I will rest for two days.",
-              "goto": "s3",
-              "why": "الراحة نص العلاج. أخدت يومين، والصداع خف."
-            },
-            {
-              "label": "My brother is sick today.",
-              "goto": "s2a",
-              "why": "انشغلت بأخوك ونسيت نفسك. الصداع رجع وضهرك وجعك من القعدة."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "sceneId": "s2a",
-      "stage": 3,
-      "background": "office",
-      "alt": "عمر بيمسك ضهره وهو قاعد على الكرسي",
-      "cast": [
-        "nadia",
-        "omar"
-      ],
-      "beats": [
-        {
-          "type": "text",
-          "ar": "شيلت هم أخوك ونسيت الراحة والدوا. الصداع رجع، وضهرك بدأ يوجعك من القعدة.",
-          "seconds": 4
-        },
-        {
-          "type": "line",
-          "speaker": "omar",
-          "en": "I feel pain in my back.",
-          "ar": "حاسس بوجع في ضهري.",
-          "mood": "concern",
-          "gesture": "think",
-          "listenGesture": "concern",
-          "env": "019951177961178543344599992688641000",
-          "envVoice": "m"
-        }
-      ]
-    },
-    {
-      "sceneId": "s3",
-      "stage": 3,
-      "background": "office",
-      "alt": "نادية بتكتب الروشتة وعمر بيسمع",
-      "cast": [
-        "nadia",
-        "omar"
-      ],
-      "beats": [
-        {
           "type": "line",
           "speaker": "nadia",
           "en": "You need to rest for two days.",
@@ -223,11 +165,74 @@
           "listenGesture": "neutral",
           "env": "0199789455520199556458116313885101431",
           "envVoice": "m"
+        },
+        {
+          "type": "branch",
+          "branchId": "v-w5u1.b1",
+          "kicker": "اختار",
+          "prompt": "الدكتورة قالتلك ميّة وراحة. إنت مشغول جدًا. تعمل إيه؟",
+          "options": [
+            {
+              "label": "I will rest for two days.",
+              "goto": "s2b",
+              "why": "الراحة نص العلاج. أخدت يومين، والصداع خف."
+            },
+            {
+              "label": "My brother is sick today.",
+              "goto": "s2a",
+              "why": "انشغلت بأخوك ونسيت نفسك. الصداع رجع وضهرك وجعك من القعدة."
+            }
+          ]
         }
       ]
     },
     {
-      "sceneId": "s4",
+      "sceneId": "s2a",
+      "stage": 3,
+      "background": "office",
+      "alt": "عمر بيمسك ضهره وهو قاعد على الكرسي",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "شيلت هم أخوك ونسيت الراحة والدوا. الصداع رجع، وضهرك بدأ يوجعك من القعدة.",
+          "seconds": 4
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "I feel pain in my back.",
+          "ar": "حاسس بوجع في ضهري.",
+          "mood": "concern",
+          "gesture": "think",
+          "listenGesture": "concern",
+          "env": "019951177961178543344599992688641000",
+          "envVoice": "m"
+        }
+      ]
+    },
+    {
+      "sceneId": "s2b",
+      "stage": 3,
+      "background": "office",
+      "alt": "لحظة ما الاختيار الصح بيفرق",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "اختيار صح: رحت نمت بدري زي ما قالت، والصداع خف من تاني يوم.",
+          "seconds": 4
+        }
+      ]
+    },
+    {
+      "sceneId": "s3",
       "stage": 4,
       "background": "office",
       "alt": "نادية بتشرح وعمر بيسمع",
@@ -275,7 +280,7 @@
       ]
     },
     {
-      "sceneId": "s5",
+      "sceneId": "s4",
       "stage": 5,
       "background": "office",
       "alt": "وقفة أسئلة على اللي سمعناه",
@@ -357,7 +362,7 @@
       ]
     },
     {
-      "sceneId": "s6",
+      "sceneId": "s5",
       "stage": 6,
       "background": "home",
       "alt": "هانا في البيت بتمسك دماغها وعمر جايب كوباية مية",
@@ -402,7 +407,7 @@
       ]
     },
     {
-      "sceneId": "s7",
+      "sceneId": "s6",
       "stage": 7,
       "background": "home",
       "alt": "سؤال في موقف جديد عن حد مشغول",

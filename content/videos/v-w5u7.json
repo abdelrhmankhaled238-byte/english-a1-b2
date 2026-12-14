@@ -12,7 +12,7 @@
     "obj.w5.g1",
     "obj.w5.g2"
   ],
-  "estimatedSeconds": 150,
+  "estimatedSeconds": 154,
   "measuredSpokenSeconds": 20.8,
   "captions": "en",
   "cast": [
@@ -123,64 +123,6 @@
           "envVoice": "f"
         },
         {
-          "type": "branch",
-          "branchId": "v-w5u7.b1",
-          "kicker": "اختار",
-          "prompt": "نادية قالتلك ميّة الأول، وإنت عايز تاكل على طول. تعمل إيه؟",
-          "options": [
-            {
-              "label": "I will drink water first.",
-              "goto": "s3",
-              "why": "شربت ميّة الأول، وبعدها أكلت، ومعدتك ارتاحت."
-            },
-            {
-              "label": "I ate too much yesterday.",
-              "goto": "s2a",
-              "why": "افتكرت أكل امبارح بدل النهارده، وأكلت تقيل وإنت تعبان."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "sceneId": "s2a",
-      "stage": 3,
-      "background": "home",
-      "alt": "عمر نايم على الكنبة ومغطي نفسه",
-      "cast": [
-        "nadia",
-        "omar"
-      ],
-      "beats": [
-        {
-          "type": "text",
-          "ar": "أكلت تقيل وإنت تعبان، والنوم بقى وحش أكتر. الدوا اللي خدته خلّاك نعسان زيادة.",
-          "seconds": 4
-        },
-        {
-          "type": "line",
-          "speaker": "omar",
-          "en": "The medicine makes me sleepy.",
-          "ar": "الدوا بيخليني نعسان.",
-          "mood": "concern",
-          "gesture": "think",
-          "listenGesture": "concern",
-          "env": "0044579774024357983110343100255410221",
-          "envVoice": "m"
-        }
-      ]
-    },
-    {
-      "sceneId": "s3",
-      "stage": 3,
-      "background": "home",
-      "alt": "نادية بتحط كوباية مية وطبق قدام عمر",
-      "cast": [
-        "nadia",
-        "omar"
-      ],
-      "beats": [
-        {
           "type": "line",
           "speaker": "omar",
           "en": "We were thirsty after the match.",
@@ -223,11 +165,74 @@
           "listenGesture": "think",
           "env": "000000005799995145378510101311147736553332100000000000",
           "envVoice": "f"
+        },
+        {
+          "type": "branch",
+          "branchId": "v-w5u7.b1",
+          "kicker": "اختار",
+          "prompt": "نادية قالتلك ميّة الأول، وإنت عايز تاكل على طول. تعمل إيه؟",
+          "options": [
+            {
+              "label": "I will drink water first.",
+              "goto": "s2b",
+              "why": "شربت ميّة الأول، وبعدها أكلت، ومعدتك ارتاحت."
+            },
+            {
+              "label": "I ate too much yesterday.",
+              "goto": "s2a",
+              "why": "افتكرت أكل امبارح بدل النهارده، وأكلت تقيل وإنت تعبان."
+            }
+          ]
         }
       ]
     },
     {
-      "sceneId": "s4",
+      "sceneId": "s2a",
+      "stage": 3,
+      "background": "home",
+      "alt": "عمر نايم على الكنبة ومغطي نفسه",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "أكلت تقيل وإنت تعبان، والنوم بقى وحش أكتر. الدوا اللي خدته خلّاك نعسان زيادة.",
+          "seconds": 4
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "The medicine makes me sleepy.",
+          "ar": "الدوا بيخليني نعسان.",
+          "mood": "concern",
+          "gesture": "think",
+          "listenGesture": "concern",
+          "env": "0044579774024357983110343100255410221",
+          "envVoice": "m"
+        }
+      ]
+    },
+    {
+      "sceneId": "s2b",
+      "stage": 3,
+      "background": "home",
+      "alt": "لحظة ما الاختيار الصح بيفرق",
+      "cast": [
+        "nadia",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "اختيار صح: شربت ميّة الأول، وأكلت بعدها، ومعدتك ارتاحت.",
+          "seconds": 4
+        }
+      ]
+    },
+    {
+      "sceneId": "s3",
       "stage": 4,
       "background": "home",
       "alt": "نادية وعمر قاعدين على السفرة",
@@ -275,7 +280,7 @@
       ]
     },
     {
-      "sceneId": "s5",
+      "sceneId": "s4",
       "stage": 5,
       "background": "home",
       "alt": "وقفة أسئلة على اللي سمعناه",
@@ -356,7 +361,7 @@
       ]
     },
     {
-      "sceneId": "s6",
+      "sceneId": "s5",
       "stage": 6,
       "background": "shop",
       "alt": "منى وعمر في محل بيشتروا أكل",
@@ -401,7 +406,7 @@
       ]
     },
     {
-      "sceneId": "s7",
+      "sceneId": "s6",
       "stage": 7,
       "background": "shop",
       "alt": "سؤال في موقف جديد عن كمية ميّة",

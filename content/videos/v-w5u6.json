@@ -12,7 +12,7 @@
     "obj.w5.g1",
     "obj.w5.g2"
   ],
-  "estimatedSeconds": 150,
+  "estimatedSeconds": 154,
   "measuredSpokenSeconds": 20.8,
   "captions": "en",
   "cast": [
@@ -123,64 +123,6 @@
           "envVoice": "m"
         },
         {
-          "type": "branch",
-          "branchId": "v-w5u6.b1",
-          "kicker": "اختار",
-          "prompt": "هانا بتقول إنها بتاكل سكر كتير. تعمل إيه؟",
-          "options": [
-            {
-              "label": "Eat more vegetables.",
-              "goto": "s3",
-              "why": "نصيحة عملية وسهلة: خضار أكتر بدل السكر، وهي قدرت تعملها."
-            },
-            {
-              "label": "There are a lot of people here.",
-              "goto": "s2a",
-              "why": "غيّرت الموضوع للناس اللي في المكان، وهانا لسه مستنية نصيحة."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "sceneId": "s2a",
-      "stage": 3,
-      "background": "street",
-      "alt": "هانا بتبص بعيد وعمر بيتكلم عن الناس",
-      "cast": [
-        "hana",
-        "omar"
-      ],
-      "beats": [
-        {
-          "type": "text",
-          "ar": "غيّرت الموضوع، وهانا سابت السؤال. بدل ما تسألك عن الأكل، بدأت تشتكي من حاجة تانية.",
-          "seconds": 4
-        },
-        {
-          "type": "line",
-          "speaker": "hana",
-          "en": "I do not sleep enough.",
-          "ar": "أنا مش بنام كفاية.",
-          "mood": "concern",
-          "gesture": "think",
-          "listenGesture": "concern",
-          "env": "0000000147638997773000044303445655200000000000",
-          "envVoice": "f"
-        }
-      ]
-    },
-    {
-      "sceneId": "s3",
-      "stage": 3,
-      "background": "street",
-      "alt": "عمر بيمشي وهانا بتمشي جانبه",
-      "cast": [
-        "hana",
-        "omar"
-      ],
-      "beats": [
-        {
           "type": "line",
           "speaker": "omar",
           "en": "He plays sport to stay fit.",
@@ -223,11 +165,74 @@
           "listenGesture": "smile",
           "env": "00000001887200778528956511334543210000000",
           "envVoice": "f"
+        },
+        {
+          "type": "branch",
+          "branchId": "v-w5u6.b1",
+          "kicker": "اختار",
+          "prompt": "هانا بتقول إنها بتاكل سكر كتير. تعمل إيه؟",
+          "options": [
+            {
+              "label": "Eat more vegetables.",
+              "goto": "s2b",
+              "why": "نصيحة عملية وسهلة: خضار أكتر بدل السكر، وهي قدرت تعملها."
+            },
+            {
+              "label": "There are a lot of people here.",
+              "goto": "s2a",
+              "why": "غيّرت الموضوع للناس اللي في المكان، وهانا لسه مستنية نصيحة."
+            }
+          ]
         }
       ]
     },
     {
-      "sceneId": "s4",
+      "sceneId": "s2a",
+      "stage": 3,
+      "background": "street",
+      "alt": "هانا بتبص بعيد وعمر بيتكلم عن الناس",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "غيّرت الموضوع، وهانا سابت السؤال. بدل ما تسألك عن الأكل، بدأت تشتكي من حاجة تانية.",
+          "seconds": 4
+        },
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "I do not sleep enough.",
+          "ar": "أنا مش بنام كفاية.",
+          "mood": "concern",
+          "gesture": "think",
+          "listenGesture": "concern",
+          "env": "0000000147638997773000044303445655200000000000",
+          "envVoice": "f"
+        }
+      ]
+    },
+    {
+      "sceneId": "s2b",
+      "stage": 3,
+      "background": "street",
+      "alt": "لحظة ما الاختيار الصح بيفرق",
+      "cast": [
+        "hana",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "اختيار صح: النصيحة كانت عملية، وهانا قدرت تبدأ من بكرة.",
+          "seconds": 4
+        }
+      ]
+    },
+    {
+      "sceneId": "s3",
       "stage": 4,
       "background": "street",
       "alt": "هانا وعمر قاعدين على كرسي في الشارع",
@@ -275,7 +280,7 @@
       ]
     },
     {
-      "sceneId": "s5",
+      "sceneId": "s4",
       "stage": 5,
       "background": "street",
       "alt": "وقفة أسئلة على اللي سمعناه",
@@ -356,7 +361,7 @@
       ]
     },
     {
-      "sceneId": "s6",
+      "sceneId": "s5",
       "stage": 6,
       "background": "home",
       "alt": "منى وعمر في البيت بياكلوا",
@@ -401,7 +406,7 @@
       ]
     },
     {
-      "sceneId": "s7",
+      "sceneId": "s6",
       "stage": 7,
       "background": "home",
       "alt": "سؤال في موقف جديد عن كمية زيادة",

@@ -12,7 +12,7 @@
     "obj.w4.g1",
     "obj.w4.g2"
   ],
-  "estimatedSeconds": 149,
+  "estimatedSeconds": 153,
   "measuredSpokenSeconds": 19.5,
   "captions": "en",
   "cast": [
@@ -134,6 +134,39 @@
           "envVoice": "m"
         },
         {
+          "type": "line",
+          "speaker": "omar",
+          "en": "I visited my uncle last week.",
+          "ar": "زرت عمي الأسبوع اللي فات.",
+          "mood": "neutral",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "01799459533442366556975177699995111246421010",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "mona",
+          "en": "I met him two days ago.",
+          "ar": "قابلته من يومين.",
+          "mood": "smile",
+          "gesture": "point",
+          "listenGesture": "smile",
+          "env": "000000003679974227992117636665133145654310000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "The weather was great.",
+          "ar": "الجو كان حلو.",
+          "mood": "smile",
+          "gesture": "raise",
+          "listenGesture": "smile",
+          "env": "01443999388676110477320000",
+          "envVoice": "m"
+        },
+        {
           "type": "branch",
           "branchId": "v-w4u5.b1",
           "kicker": "اختار",
@@ -141,7 +174,7 @@
           "options": [
             {
               "label": "I will take it now.",
-              "goto": "s3",
+              "goto": "s2b",
               "why": "الخصم بيخلص النهارده. خدته وإنت لابسه، والسعر مكانش هيرجع."
             },
             {
@@ -182,52 +215,24 @@
       ]
     },
     {
-      "sceneId": "s3",
+      "sceneId": "s2b",
       "stage": 3,
-      "background": "shop",
-      "alt": "عمر ومنى بيتكلموا وهو ماسك البالطو",
+      "background": "street",
+      "alt": "لحظة ما الاختيار الصح بيفرق",
       "cast": [
         "mona",
         "omar"
       ],
       "beats": [
         {
-          "type": "line",
-          "speaker": "omar",
-          "en": "I visited my uncle last week.",
-          "ar": "زرت عمي الأسبوع اللي فات.",
-          "mood": "neutral",
-          "gesture": "open",
-          "listenGesture": "think",
-          "env": "01799459533442366556975177699995111246421010",
-          "envVoice": "m"
-        },
-        {
-          "type": "line",
-          "speaker": "mona",
-          "en": "I met him two days ago.",
-          "ar": "قابلته من يومين.",
-          "mood": "smile",
-          "gesture": "point",
-          "listenGesture": "smile",
-          "env": "000000003679974227992117636665133145654310000000",
-          "envVoice": "f"
-        },
-        {
-          "type": "line",
-          "speaker": "omar",
-          "en": "The weather was great.",
-          "ar": "الجو كان حلو.",
-          "mood": "smile",
-          "gesture": "raise",
-          "listenGesture": "smile",
-          "env": "01443999388676110477320000",
-          "envVoice": "m"
+          "type": "text",
+          "ar": "اختيار صح: خدت البالطو بالخصم قبل ما يخلص، والجو ما استنّاك.",
+          "seconds": 4
         }
       ]
     },
     {
-      "sceneId": "s4",
+      "sceneId": "s3",
       "stage": 4,
       "background": "shop",
       "alt": "عمر بيربط بين اللي حصل واللي بيحصل دلوقتي",
@@ -275,7 +280,7 @@
       ]
     },
     {
-      "sceneId": "s5",
+      "sceneId": "s4",
       "stage": 5,
       "background": "shop",
       "alt": "وقفة أسئلة على اللي سمعناه",
@@ -356,7 +361,7 @@
       ]
     },
     {
-      "sceneId": "s6",
+      "sceneId": "s5",
       "stage": 6,
       "background": "home",
       "alt": "عمر في البيت بيحكي لهانا عن الرحلة",
@@ -401,7 +406,7 @@
       ]
     },
     {
-      "sceneId": "s7",
+      "sceneId": "s6",
       "stage": 7,
       "background": "home",
       "alt": "سؤال في موقف جديد عن حد لسه قاعد",

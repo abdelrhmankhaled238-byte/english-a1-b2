@@ -12,7 +12,7 @@
     "obj.w4.g1",
     "obj.w4.g2"
   ],
-  "estimatedSeconds": 150,
+  "estimatedSeconds": 154,
   "measuredSpokenSeconds": 21.5,
   "captions": "en",
   "cast": [
@@ -134,6 +134,39 @@
           "envVoice": "f"
         },
         {
+          "type": "line",
+          "speaker": "omar",
+          "en": "We swam at the beach.",
+          "ar": "عومنا على الشاطئ.",
+          "mood": "smile",
+          "gesture": "open",
+          "listenGesture": "smile",
+          "env": "0159611139988742147307417963101110",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "The hotel was clean and cheap.",
+          "ar": "الفندق كان نضيف ورخيص.",
+          "mood": "smile",
+          "gesture": "raise",
+          "listenGesture": "smile",
+          "env": "0000000045793497138999555210128997556412389630010000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "I took a photo of the sea.",
+          "ar": "صورت البحر.",
+          "mood": "smile",
+          "gesture": "point",
+          "listenGesture": "smile",
+          "env": "0158511781492018996797651113100254221",
+          "envVoice": "m"
+        },
+        {
           "type": "branch",
           "branchId": "v-w4u7.b1",
           "kicker": "اختار",
@@ -141,7 +174,7 @@
           "options": [
             {
               "label": "I took a photo of the sea.",
-              "goto": "s3",
+              "goto": "s2b",
               "why": "الصورة بتخلي الحكاية تتحكي، وهانا هتسأل تاني."
             },
             {
@@ -182,52 +215,24 @@
       ]
     },
     {
-      "sceneId": "s3",
+      "sceneId": "s2b",
       "stage": 3,
       "background": "home",
-      "alt": "عمر بيفتح الصور على الموبايل وهانا بتبص",
+      "alt": "لحظة ما الاختيار الصح بيفرق",
       "cast": [
         "hana",
         "omar"
       ],
       "beats": [
         {
-          "type": "line",
-          "speaker": "omar",
-          "en": "We swam at the beach.",
-          "ar": "عومنا على الشاطئ.",
-          "mood": "smile",
-          "gesture": "open",
-          "listenGesture": "smile",
-          "env": "0159611139988742147307417963101110",
-          "envVoice": "m"
-        },
-        {
-          "type": "line",
-          "speaker": "hana",
-          "en": "The hotel was clean and cheap.",
-          "ar": "الفندق كان نضيف ورخيص.",
-          "mood": "smile",
-          "gesture": "raise",
-          "listenGesture": "smile",
-          "env": "0000000045793497138999555210128997556412389630010000000",
-          "envVoice": "f"
-        },
-        {
-          "type": "line",
-          "speaker": "omar",
-          "en": "I took a photo of the sea.",
-          "ar": "صورت البحر.",
-          "mood": "smile",
-          "gesture": "point",
-          "listenGesture": "smile",
-          "env": "0158511781492018996797651113100254221",
-          "envVoice": "m"
+          "type": "text",
+          "ar": "اختيار صح: هانا سمعت الحكاية كلها، وسألتك عن الصور.",
+          "seconds": 4
         }
       ]
     },
     {
-      "sceneId": "s4",
+      "sceneId": "s3",
       "stage": 4,
       "background": "home",
       "alt": "عمر بيقارن بين رحلته وإقامة هانا",
@@ -275,7 +280,7 @@
       ]
     },
     {
-      "sceneId": "s5",
+      "sceneId": "s4",
       "stage": 5,
       "background": "home",
       "alt": "وقفة أسئلة على اللي سمعناه",
@@ -356,7 +361,7 @@
       ]
     },
     {
-      "sceneId": "s6",
+      "sceneId": "s5",
       "stage": 6,
       "background": "office",
       "alt": "نادية وعمر في المكتب بيتكلموا عن رحلة الأقصر",
@@ -401,7 +406,7 @@
       ]
     },
     {
-      "sceneId": "s7",
+      "sceneId": "s6",
       "stage": 7,
       "background": "office",
       "alt": "سؤال في موقف جديد عن حد لسه بيدور على شغل",

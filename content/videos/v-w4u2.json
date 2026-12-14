@@ -12,7 +12,7 @@
     "obj.w4.g1",
     "obj.w4.g2"
   ],
-  "estimatedSeconds": 150,
+  "estimatedSeconds": 154,
   "measuredSpokenSeconds": 21.6,
   "captions": "en",
   "cast": [
@@ -134,6 +134,39 @@
           "envVoice": "m"
         },
         {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "We stayed in a small hotel.",
+          "ar": "قعدنا في فندق صغير.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "think",
+          "env": "0000000059830016656664200187766225511389774210000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "Last year we visited Aswan.",
+          "ar": "السنة اللي فاتت زرنا أسوان.",
+          "mood": "smile",
+          "gesture": "open",
+          "listenGesture": "smile",
+          "env": "003898510049974588626931166245111478643211",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "I looked at the map.",
+          "ar": "بصّيت على الخريطة.",
+          "mood": "neutral",
+          "gesture": "think",
+          "listenGesture": "neutral",
+          "env": "0000000199988894104605656777651010000000",
+          "envVoice": "f"
+        },
+        {
           "type": "branch",
           "branchId": "v-w4u2.b1",
           "kicker": "اختار",
@@ -141,7 +174,7 @@
           "options": [
             {
               "label": "I bought two train tickets.",
-              "goto": "s3",
+              "goto": "s2b",
               "why": "تذكرة الأول: من غيرها مفيش سفر. وبعدها تقرا الخريطة براحتك."
             },
             {
@@ -182,52 +215,24 @@
       ]
     },
     {
-      "sceneId": "s3",
+      "sceneId": "s2b",
       "stage": 3,
       "background": "street",
-      "alt": "نادية وعمر قاعدين على مقعد المحطة",
+      "alt": "لحظة ما الاختيار الصح بيفرق",
       "cast": [
         "nadia",
         "omar"
       ],
       "beats": [
         {
-          "type": "line",
-          "speaker": "nadia",
-          "en": "We stayed in a small hotel.",
-          "ar": "قعدنا في فندق صغير.",
-          "mood": "neutral",
-          "gesture": "raise",
-          "listenGesture": "think",
-          "env": "0000000059830016656664200187766225511389774210000000",
-          "envVoice": "f"
-        },
-        {
-          "type": "line",
-          "speaker": "omar",
-          "en": "Last year we visited Aswan.",
-          "ar": "السنة اللي فاتت زرنا أسوان.",
-          "mood": "smile",
-          "gesture": "open",
-          "listenGesture": "smile",
-          "env": "003898510049974588626931166245111478643211",
-          "envVoice": "m"
-        },
-        {
-          "type": "line",
-          "speaker": "nadia",
-          "en": "I looked at the map.",
-          "ar": "بصّيت على الخريطة.",
-          "mood": "neutral",
-          "gesture": "think",
-          "listenGesture": "neutral",
-          "env": "0000000199988894104605656777651010000000",
-          "envVoice": "f"
+          "type": "text",
+          "ar": "اختيار صح: التذكرة كانت في إيدك قبل الزحمة، والباسبور اتشيك قبل ما تدفع.",
+          "seconds": 4
         }
       ]
     },
     {
-      "sceneId": "s4",
+      "sceneId": "s3",
       "stage": 4,
       "background": "street",
       "alt": "عمر بيحكي ونادية بتسمع، والشمس غايبة",
@@ -275,7 +280,7 @@
       ]
     },
     {
-      "sceneId": "s5",
+      "sceneId": "s4",
       "stage": 5,
       "background": "street",
       "alt": "وقفة أسئلة على اللي سمعناه",
@@ -355,7 +360,7 @@
       ]
     },
     {
-      "sceneId": "s6",
+      "sceneId": "s5",
       "stage": 6,
       "background": "office",
       "alt": "نادية وعمر في المكتب بيتكلموا عن رحلة الأقصر",
@@ -400,7 +405,7 @@
       ]
     },
     {
-      "sceneId": "s7",
+      "sceneId": "s6",
       "stage": 7,
       "background": "office",
       "alt": "سؤال في موقف جديد عن صاحب في فندق",

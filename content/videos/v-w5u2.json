@@ -12,7 +12,7 @@
     "obj.w5.g1",
     "obj.w5.g2"
   ],
-  "estimatedSeconds": 150,
+  "estimatedSeconds": 154,
   "measuredSpokenSeconds": 20.6,
   "captions": "en",
   "cast": [
@@ -123,64 +123,6 @@
           "envVoice": "f"
         },
         {
-          "type": "branch",
-          "branchId": "v-w5u2.b1",
-          "kicker": "اختار",
-          "prompt": "الدكتورة قالت راحة يومين، وإنت بتشتغل كل يوم. تعمل إيه؟",
-          "options": [
-            {
-              "label": "I will rest for two days.",
-              "goto": "s3",
-              "why": "الراحة هنا هي العلاج الأساسي. أخدت يومين، والوجع خف."
-            },
-            {
-              "label": "I exercise three times a week.",
-              "goto": "s2a",
-              "why": "الرياضة مش بديل للراحة وإنت وسط الوجع. ضهرك زاد."
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "sceneId": "s2a",
-      "stage": 3,
-      "background": "office",
-      "alt": "عمر بيمسك ضهره بقوة ومنى بتبصله",
-      "cast": [
-        "mona",
-        "omar"
-      ],
-      "beats": [
-        {
-          "type": "text",
-          "ar": "قولتلها إنك بتتمرن، فسيبت الراحة. ضهرك زاد وجع، والصداع كمان رجع.",
-          "seconds": 4
-        },
-        {
-          "type": "line",
-          "speaker": "omar",
-          "en": "My cough is worse today.",
-          "ar": "الكحة بتاعتي أوحش النهارده.",
-          "mood": "concern",
-          "gesture": "think",
-          "listenGesture": "concern",
-          "env": "015886211499730343115993100538876310",
-          "envVoice": "m"
-        }
-      ]
-    },
-    {
-      "sceneId": "s3",
-      "stage": 3,
-      "background": "office",
-      "alt": "منى بتكتب الروشتة وعمر بيحكي عن أكله",
-      "cast": [
-        "mona",
-        "omar"
-      ],
-      "beats": [
-        {
           "type": "line",
           "speaker": "mona",
           "en": "Take this medicine twice a day.",
@@ -223,11 +165,74 @@
           "listenGesture": "neutral",
           "env": "000000001116982399962599886410100000000",
           "envVoice": "f"
+        },
+        {
+          "type": "branch",
+          "branchId": "v-w5u2.b1",
+          "kicker": "اختار",
+          "prompt": "الدكتورة قالت راحة يومين، وإنت بتشتغل كل يوم. تعمل إيه؟",
+          "options": [
+            {
+              "label": "I will rest for two days.",
+              "goto": "s2b",
+              "why": "الراحة هنا هي العلاج الأساسي. أخدت يومين، والوجع خف."
+            },
+            {
+              "label": "I exercise three times a week.",
+              "goto": "s2a",
+              "why": "الرياضة مش بديل للراحة وإنت وسط الوجع. ضهرك زاد."
+            }
+          ]
         }
       ]
     },
     {
-      "sceneId": "s4",
+      "sceneId": "s2a",
+      "stage": 3,
+      "background": "office",
+      "alt": "عمر بيمسك ضهره بقوة ومنى بتبصله",
+      "cast": [
+        "mona",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "قولتلها إنك بتتمرن، فسيبت الراحة. ضهرك زاد وجع، والصداع كمان رجع.",
+          "seconds": 4
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "My cough is worse today.",
+          "ar": "الكحة بتاعتي أوحش النهارده.",
+          "mood": "concern",
+          "gesture": "think",
+          "listenGesture": "concern",
+          "env": "015886211499730343115993100538876310",
+          "envVoice": "m"
+        }
+      ]
+    },
+    {
+      "sceneId": "s2b",
+      "stage": 3,
+      "background": "office",
+      "alt": "لحظة ما الاختيار الصح بيفرق",
+      "cast": [
+        "mona",
+        "omar"
+      ],
+      "beats": [
+        {
+          "type": "text",
+          "ar": "اختيار صح: أخدت الراحة يومين، والوجع خف والكحة وقفت.",
+          "seconds": 4
+        }
+      ]
+    },
+    {
+      "sceneId": "s3",
       "stage": 4,
       "background": "office",
       "alt": "منى بتشرح وعمر بيسمع",
@@ -275,7 +280,7 @@
       ]
     },
     {
-      "sceneId": "s5",
+      "sceneId": "s4",
       "stage": 5,
       "background": "office",
       "alt": "وقفة أسئلة على اللي سمعناه",
@@ -355,7 +360,7 @@
       ]
     },
     {
-      "sceneId": "s6",
+      "sceneId": "s5",
       "stage": 6,
       "background": "home",
       "alt": "هانا وعمر في البيت بيعملوا شاي",
@@ -400,7 +405,7 @@
       ]
     },
     {
-      "sceneId": "s7",
+      "sceneId": "s6",
       "stage": 7,
       "background": "home",
       "alt": "سؤال في موقف جديد عن نصيحة لحد تاني",

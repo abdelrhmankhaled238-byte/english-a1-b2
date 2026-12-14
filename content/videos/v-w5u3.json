@@ -12,7 +12,7 @@
     "obj.w5.g1",
     "obj.w5.g2"
   ],
-  "estimatedSeconds": 152,
+  "estimatedSeconds": 156,
   "measuredSpokenSeconds": 22.5,
   "captions": "en",
   "cast": [
@@ -123,6 +123,39 @@
           "envVoice": "f"
         },
         {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "Cook the vegetables in a little oil.",
+          "ar": "اطبخ الخضار في شوية زيت.",
+          "mood": "neutral",
+          "gesture": "point",
+          "listenGesture": "think",
+          "env": "000000017921197396020445774157876673776789766531000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "These vegetables are fresh.",
+          "ar": "الخضار دي طازة.",
+          "mood": "smile",
+          "gesture": "raise",
+          "listenGesture": "smile",
+          "env": "0045542159821103325521356311885211110",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "We eat meat on Fridays.",
+          "ar": "إحنا بناكل لحمة يوم الجمعة.",
+          "mood": "neutral",
+          "gesture": "open",
+          "listenGesture": "neutral",
+          "env": "000000017975860176546566102897624332000000000000",
+          "envVoice": "f"
+        },
+        {
           "type": "branch",
           "branchId": "v-w5u3.b1",
           "kicker": "اختار",
@@ -130,7 +163,7 @@
           "options": [
             {
               "label": "Cook the vegetables in a little oil.",
-              "goto": "s3",
+              "goto": "s2b",
               "why": "غيّرت الخطوة بدل الجدال: خضار بشوية زيت وطعم أحسن."
             },
             {
@@ -171,52 +204,24 @@
       ]
     },
     {
-      "sceneId": "s3",
+      "sceneId": "s2b",
       "stage": 3,
       "background": "home",
-      "alt": "نادية بتحط خضار في الحلة وعمر بيغسل الطماطم",
+      "alt": "لحظة ما الاختيار الصح بيفرق",
       "cast": [
         "nadia",
         "omar"
       ],
       "beats": [
         {
-          "type": "line",
-          "speaker": "nadia",
-          "en": "Cook the vegetables in a little oil.",
-          "ar": "اطبخ الخضار في شوية زيت.",
-          "mood": "neutral",
-          "gesture": "point",
-          "listenGesture": "think",
-          "env": "000000017921197396020445774157876673776789766531000000",
-          "envVoice": "f"
-        },
-        {
-          "type": "line",
-          "speaker": "omar",
-          "en": "These vegetables are fresh.",
-          "ar": "الخضار دي طازة.",
-          "mood": "smile",
-          "gesture": "raise",
-          "listenGesture": "smile",
-          "env": "0045542159821103325521356311885211110",
-          "envVoice": "m"
-        },
-        {
-          "type": "line",
-          "speaker": "nadia",
-          "en": "We eat meat on Fridays.",
-          "ar": "إحنا بناكل لحمة يوم الجمعة.",
-          "mood": "neutral",
-          "gesture": "open",
-          "listenGesture": "neutral",
-          "env": "000000017975860176546566102897624332000000000000",
-          "envVoice": "f"
+          "type": "text",
+          "ar": "اختيار صح: غيّرت الخطوة بدل الجدال، والغدا طلع حلو قبل الضيوف.",
+          "seconds": 4
         }
       ]
     },
     {
-      "sceneId": "s4",
+      "sceneId": "s3",
       "stage": 4,
       "background": "home",
       "alt": "نادية وعمر قاعدين على الترابيزة",
@@ -264,7 +269,7 @@
       ]
     },
     {
-      "sceneId": "s5",
+      "sceneId": "s4",
       "stage": 5,
       "background": "home",
       "alt": "وقفة أسئلة على اللي سمعناه",
@@ -344,7 +349,7 @@
       ]
     },
     {
-      "sceneId": "s6",
+      "sceneId": "s5",
       "stage": 6,
       "background": "shop",
       "alt": "هانا وعمر في محل بيشتروا عصير وخضار",
@@ -400,7 +405,7 @@
       ]
     },
     {
-      "sceneId": "s7",
+      "sceneId": "s6",
       "stage": 7,
       "background": "shop",
       "alt": "سؤال في موقف جديد عن كمية قليلة",

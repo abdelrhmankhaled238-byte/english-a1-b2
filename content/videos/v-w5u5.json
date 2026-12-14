@@ -12,7 +12,7 @@
     "obj.w5.g1",
     "obj.w5.g2"
   ],
-  "estimatedSeconds": 147,
+  "estimatedSeconds": 151,
   "measuredSpokenSeconds": 17.6,
   "captions": "en",
   "cast": [
@@ -123,6 +123,39 @@
           "envVoice": "f"
         },
         {
+          "type": "line",
+          "speaker": "omar",
+          "en": "I exercise three times a week.",
+          "ar": "بتتمرن تلات مرات في الأسبوع.",
+          "mood": "neutral",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "029975951132117996100487511379965514426942100",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "She is on a diet.",
+          "ar": "هي عاملة دايت.",
+          "mood": "neutral",
+          "gesture": "raise",
+          "listenGesture": "neutral",
+          "env": "000000001116982399962599886410100000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "I want a light dinner.",
+          "ar": "عايز عشا خفيف.",
+          "mood": "neutral",
+          "gesture": "open",
+          "listenGesture": "think",
+          "env": "016564699515738862005422210",
+          "envVoice": "m"
+        },
+        {
           "type": "branch",
           "branchId": "v-w5u5.b1",
           "kicker": "اختار",
@@ -130,7 +163,7 @@
           "options": [
             {
               "label": "I will eat vegetables every day.",
-              "goto": "s3",
+              "goto": "s2b",
               "why": "بدأت بالخضار كل يوم، والأسبوع الجاي حسيت بفرق حقيقي."
             },
             {
@@ -171,52 +204,24 @@
       ]
     },
     {
-      "sceneId": "s3",
+      "sceneId": "s2b",
       "stage": 3,
       "background": "office",
-      "alt": "عمر بيحكي عن يومه ونادية بتسمع",
+      "alt": "لحظة ما الاختيار الصح بيفرق",
       "cast": [
         "nadia",
         "omar"
       ],
       "beats": [
         {
-          "type": "line",
-          "speaker": "omar",
-          "en": "I exercise three times a week.",
-          "ar": "بتتمرن تلات مرات في الأسبوع.",
-          "mood": "neutral",
-          "gesture": "open",
-          "listenGesture": "think",
-          "env": "029975951132117996100487511379965514426942100",
-          "envVoice": "m"
-        },
-        {
-          "type": "line",
-          "speaker": "nadia",
-          "en": "She is on a diet.",
-          "ar": "هي عاملة دايت.",
-          "mood": "neutral",
-          "gesture": "raise",
-          "listenGesture": "neutral",
-          "env": "000000001116982399962599886410100000000",
-          "envVoice": "f"
-        },
-        {
-          "type": "line",
-          "speaker": "omar",
-          "en": "I want a light dinner.",
-          "ar": "عايز عشا خفيف.",
-          "mood": "neutral",
-          "gesture": "open",
-          "listenGesture": "think",
-          "env": "016564699515738862005422210",
-          "envVoice": "m"
+          "type": "text",
+          "ar": "اختيار صح: زوّدت الخضار من أول أسبوع، والنتيجة ظهرت على الميزان.",
+          "seconds": 4
         }
       ]
     },
     {
-      "sceneId": "s4",
+      "sceneId": "s3",
       "stage": 4,
       "background": "office",
       "alt": "نادية بتشرح وعمر بيسمع",
@@ -264,7 +269,7 @@
       ]
     },
     {
-      "sceneId": "s5",
+      "sceneId": "s4",
       "stage": 5,
       "background": "office",
       "alt": "وقفة أسئلة على اللي سمعناه",
@@ -345,7 +350,7 @@
       ]
     },
     {
-      "sceneId": "s6",
+      "sceneId": "s5",
       "stage": 6,
       "background": "home",
       "alt": "هانا وعمر في البيت على السفرة",
@@ -390,7 +395,7 @@
       ]
     },
     {
-      "sceneId": "s7",
+      "sceneId": "s6",
       "stage": 7,
       "background": "home",
       "alt": "سؤال في موقف جديد عن نصيحة بالكمية",

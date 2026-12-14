@@ -12,7 +12,7 @@
     "obj.w5.g1",
     "obj.w5.g2"
   ],
-  "estimatedSeconds": 149,
+  "estimatedSeconds": 153,
   "measuredSpokenSeconds": 20,
   "captions": "en",
   "cast": [
@@ -117,6 +117,39 @@
           "envVoice": "f"
         },
         {
+          "type": "line",
+          "speaker": "hana",
+          "en": "These vegetables are fresh.",
+          "ar": "الخضار دي طازة.",
+          "mood": "smile",
+          "gesture": "point",
+          "listenGesture": "smile",
+          "env": "000000003469972217811116357524761006797642332100000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "I like white cheese with tomatoes.",
+          "ar": "بحب الجبنة البيضا بالطماطم.",
+          "mood": "smile",
+          "gesture": "open",
+          "listenGesture": "smile",
+          "env": "018998999510399730125666512510144676555421000",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "hana",
+          "en": "Orange juice is my favourite.",
+          "ar": "عصير البرتقان هو المفضل عندي.",
+          "mood": "smile",
+          "gesture": "raise",
+          "listenGesture": "smile",
+          "env": "000000005775796110156640432544300255531432000000000000",
+          "envVoice": "f"
+        },
+        {
           "type": "branch",
           "branchId": "v-w5u4.b1",
           "kicker": "اختار",
@@ -124,7 +157,7 @@
           "options": [
             {
               "label": "This cake is too sweet.",
-              "goto": "s3",
+              "goto": "s2b",
               "why": "قلتلها الحقيقة بلطف، فجابتلك خضار وسلطة بدل الكيك."
             },
             {
@@ -165,52 +198,24 @@
       ]
     },
     {
-      "sceneId": "s3",
+      "sceneId": "s2b",
       "stage": 3,
       "background": "home",
-      "alt": "هانا بتحط طبق خضار وعصير على السفرة",
+      "alt": "لحظة ما الاختيار الصح بيفرق",
       "cast": [
         "hana",
         "omar"
       ],
       "beats": [
         {
-          "type": "line",
-          "speaker": "hana",
-          "en": "These vegetables are fresh.",
-          "ar": "الخضار دي طازة.",
-          "mood": "smile",
-          "gesture": "point",
-          "listenGesture": "smile",
-          "env": "000000003469972217811116357524761006797642332100000000",
-          "envVoice": "f"
-        },
-        {
-          "type": "line",
-          "speaker": "omar",
-          "en": "I like white cheese with tomatoes.",
-          "ar": "بحب الجبنة البيضا بالطماطم.",
-          "mood": "smile",
-          "gesture": "open",
-          "listenGesture": "smile",
-          "env": "018998999510399730125666512510144676555421000",
-          "envVoice": "m"
-        },
-        {
-          "type": "line",
-          "speaker": "hana",
-          "en": "Orange juice is my favourite.",
-          "ar": "عصير البرتقان هو المفضل عندي.",
-          "mood": "smile",
-          "gesture": "raise",
-          "listenGesture": "smile",
-          "env": "000000005775796110156640432544300255531432000000000000",
-          "envVoice": "f"
+          "type": "text",
+          "ar": "اختيار صح: قلتلها الحقيقة بلطف، فجابتلك خضار وسلطة بدل الكيك.",
+          "seconds": 4
         }
       ]
     },
     {
-      "sceneId": "s4",
+      "sceneId": "s3",
       "stage": 4,
       "background": "home",
       "alt": "هانا وعمر قاعدين بياكلوا وبيتكلموا",
@@ -258,7 +263,7 @@
       ]
     },
     {
-      "sceneId": "s5",
+      "sceneId": "s4",
       "stage": 5,
       "background": "home",
       "alt": "وقفة أسئلة على اللي سمعناه",
@@ -338,7 +343,7 @@
       ]
     },
     {
-      "sceneId": "s6",
+      "sceneId": "s5",
       "stage": 6,
       "background": "shop",
       "alt": "هانا وعمر في محل بيشتروا حلويات",
@@ -383,7 +388,7 @@
       ]
     },
     {
-      "sceneId": "s7",
+      "sceneId": "s6",
       "stage": 7,
       "background": "shop",
       "alt": "سؤال في موقف جديد عن نصيحة لصاحب",

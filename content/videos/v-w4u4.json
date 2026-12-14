@@ -12,7 +12,7 @@
     "obj.w4.g1",
     "obj.w4.g2"
   ],
-  "estimatedSeconds": 148,
+  "estimatedSeconds": 152,
   "measuredSpokenSeconds": 20.2,
   "captions": "en",
   "cast": [
@@ -134,6 +134,39 @@
           "envVoice": "m"
         },
         {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "She wears a red dress.",
+          "ar": "هي لابسة فستان أحمر.",
+          "mood": "neutral",
+          "gesture": "point",
+          "listenGesture": "think",
+          "env": "000000001111699778888414533787621455321000000000000",
+          "envVoice": "f"
+        },
+        {
+          "type": "line",
+          "speaker": "omar",
+          "en": "They sell fresh fruit here.",
+          "ar": "بيبيعوا فاكهة طازة هنا.",
+          "mood": "surprise",
+          "gesture": "open",
+          "listenGesture": "surprise",
+          "env": "007861119997117952111017972112334221",
+          "envVoice": "m"
+        },
+        {
+          "type": "line",
+          "speaker": "nadia",
+          "en": "There is a ten percent discount.",
+          "ar": "في خصم عشرة في المية.",
+          "mood": "smile",
+          "gesture": "raise",
+          "listenGesture": "smile",
+          "env": "000000014699863371136673164005554101661004554321000000000",
+          "envVoice": "f"
+        },
+        {
           "type": "branch",
           "branchId": "v-w4u4.b1",
           "kicker": "اختار",
@@ -141,7 +174,7 @@
           "options": [
             {
               "label": "I paid by card.",
-              "goto": "s3",
+              "goto": "s2b",
               "why": "الكارت بيحل مشكلة الفكة على طول، والجاكيت بيوصلك."
             },
             {
@@ -182,52 +215,24 @@
       ]
     },
     {
-      "sceneId": "s3",
+      "sceneId": "s2b",
       "stage": 3,
       "background": "shop",
-      "alt": "نادية بتحكي عن الزبونة وعمر بيبص على الفاكهة جانب المحل",
+      "alt": "لحظة ما الاختيار الصح بيفرق",
       "cast": [
         "nadia",
         "omar"
       ],
       "beats": [
         {
-          "type": "line",
-          "speaker": "nadia",
-          "en": "She wears a red dress.",
-          "ar": "هي لابسة فستان أحمر.",
-          "mood": "neutral",
-          "gesture": "point",
-          "listenGesture": "think",
-          "env": "000000001111699778888414533787621455321000000000000",
-          "envVoice": "f"
-        },
-        {
-          "type": "line",
-          "speaker": "omar",
-          "en": "They sell fresh fruit here.",
-          "ar": "بيبيعوا فاكهة طازة هنا.",
-          "mood": "surprise",
-          "gesture": "open",
-          "listenGesture": "surprise",
-          "env": "007861119997117952111017972112334221",
-          "envVoice": "m"
-        },
-        {
-          "type": "line",
-          "speaker": "nadia",
-          "en": "There is a ten percent discount.",
-          "ar": "في خصم عشرة في المية.",
-          "mood": "smile",
-          "gesture": "raise",
-          "listenGesture": "smile",
-          "env": "000000014699863371136673164005554101661004554321000000000",
-          "envVoice": "f"
+          "type": "text",
+          "ar": "اختيار صح: الكارت حلّت مشكلة الفكة، ودفعت من غير ما تستنى في الطابور.",
+          "seconds": 4
         }
       ]
     },
     {
-      "sceneId": "s4",
+      "sceneId": "s3",
       "stage": 4,
       "background": "shop",
       "alt": "عمر بيدفع ونادية بتبص على الماكينة",
@@ -275,7 +280,7 @@
       ]
     },
     {
-      "sceneId": "s5",
+      "sceneId": "s4",
       "stage": 5,
       "background": "shop",
       "alt": "وقفة أسئلة على اللي سمعناه",
@@ -355,7 +360,7 @@
       ]
     },
     {
-      "sceneId": "s6",
+      "sceneId": "s5",
       "stage": 6,
       "background": "office",
       "alt": "عمر بيحكي لزميلته هانا عن المحل",
@@ -400,7 +405,7 @@
       ]
     },
     {
-      "sceneId": "s7",
+      "sceneId": "s6",
       "stage": 7,
       "background": "office",
       "alt": "سؤال في موقف جديد عن حد لسه بيدور",
