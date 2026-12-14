@@ -9,7 +9,7 @@ import { el, clear, toast, fmt, icon } from '../ui.js';
 import { sceneView, sceneStepLabel } from '../scene-view.js';
 import {
   loadCareer, trackById, sceneById, examById, gateFor, levelOf,
-  trackProgress, scoreExam, verdictOf, certCode, certRead, certificateOf, lessonDone
+  trackProgress, scoreExam, verdictOf, certCode, certRead, certificateOf, lessonDone, nextStep
 } from '../career.js';
 
 
@@ -17,6 +17,7 @@ function withCareer(ctx, host, paint) {
   host.appendChild(el('div', { class: 'card' }, [el('p', { class: 'card-sub', text: 'بحمّل القسم…' })]));
   loadCareer().then((career) => {
     clear(host);
+    rememberNext(ctx, career);
     paint(career);
   }).catch(() => {
     clear(host);
@@ -26,6 +27,26 @@ function withCareer(ctx, host, paint) {
       el('button', { class: 'btn btn-block', onclick: () => ctx.render() }, ['جرّب تاني'])
     ]));
   });
+}
+
+/* The daily mission carries one optional career step, and it is whatever comes next in the track
+   he is already working in. Saved on the state so the mission can show it without loading content. */
+function rememberNext(ctx, career) {
+  const step = nextStep(career, ctx.state);
+  let next = null;
+  if (step) {
+    const track = trackById(career, step.trackId);
+    const label = step.kind === 'unit'
+      ? `درس: ${titlesOf(track)[step.unitId] || step.unitId}`
+      : (step.label || 'الاختبار');
+    next = { label, trackAr: step.trackAr, route: step.route };
+  }
+  const same = (!next && !ctx.state.careerNext)
+    || (next && ctx.state.careerNext && ctx.state.careerNext.route === next.route && ctx.state.careerNext.label === next.label);
+  if (same) return;
+  if (next) ctx.state.careerNext = next;
+  else delete ctx.state.careerNext;
+  ctx.save();
 }
 
 function meter(pct) {

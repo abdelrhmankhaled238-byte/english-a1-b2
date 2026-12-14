@@ -92,6 +92,23 @@ export function readinessOf({ units, unitsDone, scenes, scenesDone, exam }) {
   return Math.round(lessonShare * 60 + sceneShare * 20 + examShare * 20);
 }
 
+/* The next concrete thing in a track the learner has already started: the next unfinished lesson,
+   else that track's final assessment. The daily mission shows it as an optional step; a career
+   unit never becomes one of the course's own days. */
+export function nextStep(career, state) {
+  for (const track of (career && career.tracks) || []) {
+    if (track.ready === false) continue;
+    const prog = trackProgress(state, track);
+    const diag = state && state.careerDiag && state.careerDiag[track.id];
+    if (!(prog.unitsDone > 0 || prog.readiness > 0 || diag)) continue;
+    const unitId = (prog.units || []).find((id) => !lessonDone(state, id));
+    if (unitId) return { trackId: track.id, trackAr: track.ar, kind: 'unit', unitId, route: `#/unit/${unitId}/career/${track.id}` };
+    const exam = track.exam ? examById(career, track.exam) : null;
+    if (exam) return { trackId: track.id, trackAr: track.ar, kind: 'exam', label: exam.title || exam.ar, route: `#/career/exam/${track.id}` };
+  }
+  return null;
+}
+
 /* ---------------- the work assessment ---------------- */
 
 const NUM_WORDS = /\b(\d+|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|twenty|thirty|forty|fifty|sixty|hundred|thousand)\b/i;

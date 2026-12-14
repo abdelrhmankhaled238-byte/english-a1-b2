@@ -20,6 +20,17 @@ export function todayScreen(ctx) {
   const streak = streakOf(state.days);
 
   const plan = tasksFor(day, course, state.onb, state);
+  /* one optional step from the career section, only once he has started a track */
+  if (state.careerNext && state.careerNext.route) {
+    plan.push({
+      id: 'career',
+      kind: 'career',
+      optional: true,
+      title: state.careerNext.label,
+      sub: `إنجليزي الشغل · ${state.careerNext.trackAr}`,
+      route: state.careerNext.route
+    });
+  }
   const startTask = plan.find((t) => !isDone(state, day, t.id)) || plan[0];
   const atEnd = day.global >= course.days.length;
   const finished = atEnd && done === total;
