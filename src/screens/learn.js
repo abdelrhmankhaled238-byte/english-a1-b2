@@ -217,10 +217,11 @@ function weekSection(ctx, week, opts) {
     const d = dayDone(ctx.state, day, ctx.course);
     return d.total > 0 && d.done === d.total;
   });
+  /* his own week carries no pill: the hero above it already says «النهارده», and its kicker
+     already says «إنت هنا», so the pill there was the same fact a third time */
   const pill = !lock.open ? { text: 'مقفول', cls: '' }
-    : pinned ? { text: 'النهارده', cls: ' now' }
-      : allDaysDone ? { text: 'خلصت', cls: ' good' }
-        : null;
+    : !pinned && allDaysDone ? { text: 'خلصت', cls: ' good' }
+      : null;
   const here = currentDay(ctx.state, ctx.course);
   const kicker = pinned
     ? `إنت هنا · الأسبوع ${fmt.n(week.n)} · اليوم ${fmt.n(here.global)} من ${fmt.n(ctx.course.days.length)}`
